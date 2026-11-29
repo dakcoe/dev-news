@@ -1,5 +1,350 @@
 [
  {
+  "title": "CloakHQ / CloakBrowser",
+  "url": "https://github.com/CloakHQ/CloakBrowser",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 833,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/CloakHQ/CloakBrowser"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 833,
+  "score": 70,
+  "image": "https://opengraph.githubassets.com/1/CloakHQ/CloakBrowser",
+  "link_status": null,
+  "ko_title": "봇 탐지 테스트를 모두 통과하는 스텔스 크롬",
+  "summary": "실제 Chromium 바이너리를 C++ 수준에서 지문을 수정해 만든 브라우저이며, 패치된 설정이나 JS 주입이 아니다. Python·JavaScript용 Playwright·Puppeteer와 동일 API를 제공해 import만 교체하면 바로 사용할 수 있다. PyPI·npm·Docker 등 다양한 배포 채널을 통해 설치가 가능하다.",
+  "why": "기존 스크래핑 코드의 import만 교체하면 바로 적용할 수 있다. C++ 수준에서 지문을 수정했기에 기존 JS 주입 방식보다 탐지 회피가 안정적이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "BeeLadybug: born from a daydream",
+  "url": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 16,
+  "comments": 2,
+  "published_at": 1795969982.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7"
+  ],
+  "cross_source_count": 1,
+  "score": 68,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnzfwryoj2ccxzfkxhyh0.jpg",
+  "link_status": "ok",
+  "ko_title": "BeeLadybug: 하루의 상상에서 탄생",
+  "summary": "BeeLadybug은 BeeEngine용 디버그 오버레이에서 시작해 브라우저 확장과 npm 라이브러리로 확장된 웹 페이지용 디버깅 도구다. DOM 변화를 감시하고 레이아웃 문제를 시각적으로 표시한다. 현재 npm 패키지와 Chrome 확장으로 제공된다.",
+  "why": "DOM 변경 감시와 레이아웃 문제 시각화 기능을 제공한다. 전체 페이지를 붉은색 테두리로 칠하는 기존 방식과 달리, 마우스를 움직이며 특정 요소의 크기와 여백을 개별적으로 확인할 수 있다. npm 라이브러리를 사용해 자체 코드에 어댑터를 연결해 DOM 변경 빈도를 추적할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "web"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "Reading the Page Costs More Than Getting There",
+  "url": "https://dev.to/aheadkit/reading-the-page-costs-more-than-getting-there-52pe",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 6,
+  "published_at": 1795968000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aheadkit/reading-the-page-costs-more-than-getting-there-52pe"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjfx3wvdyv1fxylqromqq.png",
+  "link_status": "ok",
+  "ko_title": "페이지를 읽는 비용이 도착하는 비용보다 높다",
+  "summary": "ez가 MCP 도구의 실제 토큰 비용을 측정한 프로그램을 공개했다. Playwright MCP와 Chrome DevTools MCP, pilotfish를 동일한 세 페이지에서 동일한 단계로 실행해 토큰 사용량을 tiktoken으로 계산한 결과, 전체 스냅샷 방식이 큰 비용을 차지한다는 것이 확인되었다. 위키피디아 페이지 하나만으로 전체 토큰의 75%에 해당하는 185,659 토큰이 사용되었다.",
+  "why": "전체 페이지 스냅샷 방식은 긴 문서에서 컨텍스트를 급격히 소모한다. 화면 내 요소만 전송하는 방식이 토큰 비용을 크게 줄일 수 있다. MCP 서버 선택 시 페이지 길이와 전송 전략을 반드시 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "web"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+  "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+  "source": "hackernews",
+  "upvotes": 266,
+  "comments": 71,
+  "published_at": 1795969467,
+  "discussion": "https://news.ycombinator.com/item?id=50689389",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://torrentfreak.com/images/matrix-fea.jpg",
+  "link_status": "ok",
+  "ko_title": "NVIDIA, 불법 복제 도서 시드 및 공유 혐의—저자들 고소",
+  "summary": "저자들은 NVIDIA가 aria2c와 put.io를 이용해 불법 복제 도서를 다운로드하고 시드했으며, 이를 방지하지 않았다고 주장한다. 법원은 저자들의 고소 내용을 수정·추가하도록 허가했으며, NVIDIA는 비트토렌트 클라이언트 사용 시 파일 조각을 제3자에 업로드한 것으로 드러났다.",
+  "why": "NVIDIA가 AI 학습용 데이터 수집 시 파일 조각 업로드를 막지 않은 점이 확인됐다. 자체 파이프라인에서 비인가 데이터가 외부로 유출되는 구조적 위험이 드러났다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "hardware"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "How to brief an AI video model: the six lines that decide the render",
+  "url": "https://dev.to/chet103cc/how-to-brief-an-ai-video-model-the-six-lines-that-decide-the-render-2hlj",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 61,
+  "comments": 5,
+  "published_at": 1795965109.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/chet103cc/how-to-brief-an-ai-video-model-the-six-lines-that-decide-the-render-2hlj"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzxeses1pnb8vi50twugc.jpg",
+  "link_status": "ok",
+  "ko_title": "AI 비디오 모델 브리핑 방법: 렌더를 결정하는 여섯 줄",
+  "summary": "Seedance 2.5에서 AI 비디오를 렌더링할 때, 주제·동작·카메라·조명·소리·제외 항목을 각각 한 줄씩 명시하는 여섯 줄 브리핑이 가장 효율적이다. 각 줄은 모델이 자동으로 추론할 여지를 없애며, 비용은 브리핑 길이에 관계없이 출력 초당 크레딧만 차지한다. 짧은 테스트에서는 주제·동작·카메라만 있으면 충분하고, 전체 브리핑은 재렌더링 비용을 줄인다.",
+  "why": "Seedance 2.5는 출력 초당 크레딧만 과금하므로 브리핑 길이는 비용에 영향을 주지 않는다. 재렌더링을 줄이려면 여섯 줄 브리핑을 적용해 모델의 임의 추론을 차단해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "gen-media"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "If you want failover to work well, use it often",
+  "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+  "source": "hackernews",
+  "upvotes": 231,
+  "comments": 62,
+  "published_at": 1795971774,
+  "discussion": "https://news.ycombinator.com/item?id=50689816",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://bencane.com/posts/2026-11-25-failover-often/"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": "https://bencane.com/assets/images/posts/2026-11-25-failover-often.png",
+  "link_status": "ok",
+  "ko_title": "장애 조치를 잘 작동시키려면 자주 사용하라",
+  "summary": "백업 복구 테스트와 마찬가지로 장애 조치 환경도 정기적으로 실제 트래픽으로 검증해야 한다. 워밍 스탠바이 환경은 부팅 시 연결은 정상이나, 오랜 유휴 상태에서 데이터베이스 연결, 방화벽 규칙, 인증서 등이 만료될 수 있다. 헬스 체크만으로는 이러한 문제를 발견하기 어려우며, 실제 트래픽 전환 시 장애가 발생한다. Active-Active 구성이 트래픽 분산을 도와도, 장애 발생 시 남은 환경에 과부하가 걸릴 위험이 있다.",
+  "why": "헬스 체크만으로는 만료된 인증서나 방화벽 변경을 놓칠 수 있다. 실제 트래픽으로 정기 검증하지 않으면 장애 시점에 과부하가 발생한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "gary23w / f-ck_data_brokers",
+  "url": "https://github.com/gary23w/f-ck_data_brokers",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 786,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/gary23w/f-ck_data_brokers"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 786,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/gary23w/f-ck_data_brokers",
+  "link_status": null,
+  "ko_title": "gary23w / f-ck_data_brokers — 데이터 브로커 데이터를 삭제하는 파이썬 스크립트",
+  "summary": "이 저장소는 의존성이 없는 단일 파이썬 파일로, 사용자의 개인 정보를 데이터 브로커에게서 삭제하도록 요청한다. AI 모델 확산 이후 데이터 브로커가 수집량을 급증시킨 상황에서 개인이 직접 대응할 수 있게 만든다. 로컬에서 실행되며 데이터는 사용자 컴퓨터에만 남는다.",
+  "why": "의존성 없는 단일 파일이라 별도 설치 없이 로컬에서 바로 실행할 수 있다. AI 확산으로 데이터 브로커 수집량이 급증한 상황에서 직접 삭제를 요청하는 대안이 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "Microplastics in household dust",
+  "url": "https://idw-online.de/en/news881452",
+  "source": "hackernews",
+  "upvotes": 105,
+  "comments": 128,
+  "published_at": 1795974522,
+  "discussion": "https://news.ycombinator.com/item?id=50690267",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://idw-online.de/en/news881452"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "http://www.idw-online.de/en/institutionlogo40910",
+  "link_status": "ok",
+  "ko_title": "가정 먼지 속 미세플라스틱",
+  "summary": "네덜란드-독일 연구팀이 105가구 208개 먼지 샘플을 분석해 가정 먼지에 PET 등 미세·나노플라스틱이 99.5% 이상 존재함을 확인했다. 이번 연구는 대규모 가구 조사와 파이롤리시스-GC-MS를 결합한 것이 새롭다. EU 지원 AURORA 프로젝트의 일환으로 발표되었다.",
+  "why": "실내 생활 시간이 길어 가정 먼지 속 플라스틱 노출이 일상 건강에 미칠 영향을 재평가해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+  "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 8,
+  "comments": 8,
+  "published_at": 1795965000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgiq6h317f6bmtrh8bdww.jpg",
+  "link_status": "ok",
+  "ko_title": "WebMCP 도구가 등록됐지만 실패함: Chrome에서 계약 디버그",
+  "summary": "Chrome에 등록된 WebMCP 도구가 광고하는 매개변수 이름이 실제 콜백이 기대하는 이름과 달라 오류가 발생한다. 기사에서는 id → eventId 로 수정된 스키마 차이를 보여주고, ?broken 파라미터로 깨진 버전을, 파라미터 없이 정상 버전을 확인하는 방법을 제시한다. 또한 Chrome DevTools MCP 패널을 이용해 등록 상태와 스키마를 직접 검증하는 과정을 설명한다.",
+  "why": "WebMCP 도구의 스키마와 콜백 매개변수명이 다르면 에이전트가 정상적으로 호출해도 실패한다. 프롬프트 수정이나 재시도 전에 Chrome DevTools MCP 패널로 계약 경계를 먼저 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "No model grades the model. Then who grades the gate?",
+  "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 4,
+  "comments": 2,
+  "published_at": 1795972624.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi6tyeved39nof6api3u5.png",
+  "link_status": "ok",
+  "ko_title": "모델이 모델을 평가하지 않는다. 그럼 누가 게이트를 평가하나요?",
+  "summary": "Sarvar Nadaf가 AI 에이전트의 풀 리퀘스트를 검증하는 게이트를 만들었다. 에이전트가 수정 사실을 증명하지 못하면 자동으로 거부한다. 다섯 가지 결정적 검사를 통과해야 하며, 하나라도 실패하면 거부된다. 실험에서는 8개의 문제 중 4개를 거부했으며, 실제로 수정된 경우에도 거부될 수 있다.",
+  "why": "AI 에이전트가 생성한 코드 변경을 검증할 때, 결정적 검사만으로는 옳은 수정을 잘못 거부하는 오류를 구별할 수 없다. 에이전트는 검사 실패 원인이 자신의 코드 오류인지 규칙 오류인지 판단하지 못해 무한 재시도할 위험이 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "showcase"
+  ],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
+  "title": "Why I can't sell you a €1 email inbox",
+  "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+  "source": "hackernews",
+  "upvotes": 552,
+  "comments": 277,
+  "published_at": 1795977302,
+  "discussion": "https://news.ycombinator.com/item?id=50690685",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://www.jannis.io/content/images/2026/11/mp-og-fd0dc740-3fbd-4b86-8659-3d0b258bb27c.png",
+  "link_status": "ok",
+  "ko_title": "€1 이메일 인박스를 판매할 수 없는 이유",
+  "summary": "Magic Pages는 유럽 서버에서 €1~€3 월 요금제로 도메인 기반 이메일 인박스를 구축했지만, 유럽 법률 때문에 판매가 불가능하다. 설문 조사에서 소수 고객이 인박스 이용 의사를 밝혔으며, 현재 Hetzner 서버에서 서비스가 정상 작동한다.",
+  "why": "독자의 백엔드 서비스와 무관한 유럽 지역 SaaS 사업자의 법적 문제다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-11-30T08:00:06.068820+09:00",
+  "batch_label": "11월 30일 08:00"
+ },
+ {
   "title": "The app AI built for you might be leaking its database. Here is how to check.",
   "url": "https://dev.to/aheadkit/the-app-ai-built-for-you-might-be-leaking-its-database-here-is-how-to-check-43o7",
   "source": "devto",
