@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-19T00:00:50+09:00",
-   "total": 16,
-   "counts": {
-    "short": 1,
-    "ok": 11,
-    "github": 3,
-    "blocked": 1
-   },
-   "failures": [
-    {
-     "url": "https://social.anoxinon.de/@codebergstatus/117636437840688845",
-     "source": "hackernews",
-     "reason": "short"
-    },
-    {
-     "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-     "source": "rss",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-11-19T08:00:33+09:00",
    "total": 17,
    "counts": {
@@ -503,6 +481,22 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-11-30T00:00:29+09:00",
+   "total": 12,
+   "counts": {
+    "ok": 9,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
   }
  ]
 }

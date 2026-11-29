@@ -1,5 +1,358 @@
 [
  {
+  "title": "The app AI built for you might be leaking its database. Here is how to check.",
+  "url": "https://dev.to/aheadkit/the-app-ai-built-for-you-might-be-leaking-its-database-here-is-how-to-check-43o7",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 0,
+  "comments": 4,
+  "published_at": 1795946400.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aheadkit/the-app-ai-built-for-you-might-be-leaking-its-database-here-is-how-to-check-43o7"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb2wma47btl83afqldhjd.png",
+  "link_status": "ok",
+  "ko_title": "AI가 만든 앱이 데이터베이스를 누출할 수 있다 — 점검 방법",
+  "summary": "AI 빌더가 Supabase와 연동한 앱을 배포할 때 행 수준 보안(RLS)이 비활성화되거나 모든 사용자를 허용하는 정책이 설정될 수 있다. 이를 확인하려면 Supabase SQL 편집기에 8개의 읽기 전용 쿼리를 실행해 RLS가 꺼진 테이블·전체 허용 정책·익명 SELECT 권한·RLS를 우회하는 SECURITY DEFINER 함수를 찾아낸다. 추가로 Node 스크립트로 MCP 서버의 도구 변화를 감시할 수 있다.",
+  "why": "AI 빌더로 배포한 앱은 RLS가 꺼져 있을 수 있다. 배포 전 8개의 읽기 전용 쿼리로 테이블 보안 상태를 직접 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "security",
+   "backend-data",
+   "showcase"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "Node can finally mask WebSocket frames without a native addon",
+  "url": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1795950000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgq96nce1be3mmj99k6ep.png",
+  "link_status": "ok",
+  "ko_title": "Node가 이제 네이티브 애드온 없이 WebSocket 프레임 마스킹 가능",
+  "summary": "Node.js 26.12.0에 새 함수 websocketMask()와 websocketUnmask()가 추가돼 버퍼를 4바이트 키로 XOR 마스킹한다. 기존에는 빠른 마스킹을 위해 ws 패키지와 함께 bufferutil 네이티브 애드온을 설치해야 했으며, 설치되지 않으면 순수 JavaScript 루프로 대체되었다. 새 함수는 네이티브 애드온 없이도 동일 작업을 수행한다.",
+  "why": "Node 26.12.0 이상에서는 bufferutil 네이티브 애드온 없이도 WebSocket 마스킹을 처리할 수 있다. 이전에는 애드온 미설치 시 성능 저하가 발생했지만 이제 기본 함수로 대체된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "release"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "clipy-recorder / clipy",
+  "url": "https://github.com/clipy-recorder/clipy",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 351,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/clipy-recorder/clipy"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 351,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/clipy-recorder/clipy",
+  "link_status": null,
+  "ko_title": "Clipy — AI-네이티브 화면 녹화기",
+  "summary": "오픈소스 화면 녹화 도구 Clipy가 AI 에이전트가 비디오와 화면을 직접 볼 수 있게 한다. npm 패키지(@clipy/cli)와 Chrome 확장으로 제공되며, 빠른 시작 가이드와 로컬 문서가 포함돼 있다.",
+  "why": "AI 에이전트가 화면과 영상을 직접 분석할 수 있는 통로가 생겼다. 백엔드에서 멀티모달 입력을 처리할 때 별도 변환 없이 이 도구로 녹화물을 전달할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web",
+   "open-source"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "source": "hackernews",
+  "upvotes": 288,
+  "comments": 130,
+  "published_at": 1795949191,
+  "discussion": "https://news.ycombinator.com/item?id=50686688",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890",
+  "link_status": "ok",
+  "ko_title": "Google Antigravity ACP가 \"custom-agent\" 사용 시 토큰당 할당량 4배 소비",
+  "summary": "Antigravity CLI 1.5.17에서 custom-agent 옵션을 사용하면 Gemini 주간 및 5시간 할당량이 1.5.16 대비 4배 늘어난다. 기본 에이전트에서는 차이가 없으며, 릴리즈 노트에 해당 변경 사항이 언급되지 않는다. 재현 방법과 환경 정보가 상세히 제공된다.",
+  "why": "Antigravity CLI 1.5.17에서 커스텀 에이전트를 쓰면 Gemini 할당량이 4배로 소진된다. 기본 에이전트는 영향이 없으므로 커스텀 에이전트 사용 시에만 주의해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "release"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "Your screen can show colours brighter than #fff. CSS just can't ask for them",
+  "url": "https://dev.to/safdarali25/your-screen-can-show-colours-brighter-than-fff-css-just-cant-ask-for-them-484n",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1795958033.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/safdarali25/your-screen-can-show-colours-brighter-than-fff-css-just-cant-ask-for-them-484n"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvc7200sinih8t7yhcx6a.png",
+  "link_status": "ok",
+  "ko_title": "화면이 #fff보다 밝은 색을 표시할 수 있다. CSS는 요청할 수 없다",
+  "summary": "최근 HDR 디스플레이는 #fff보다 여러 배 밝은 색을 표현할 수 있다. CSS는 SDR 범위만 지원해 이런 색을 지정할 방법이 없었다. 이를 해결하기 위해 브라우저에서 동작하는 “Brighter Than White” 도구가 제작돼 로고를 업로드하면 선택한 색을 HDR용 게인맵으로 저장해 HDR 화면에서 빛나게 만든다. 도구는 TypeScript 기반 웹 워커에서 실행돼 이미지가 외부 서버로 전송되지 않는다.",
+  "why": "CSS는 SDR 범위를 벗어나는 밝기를 지정할 수 없어 HDR 화면의 잠재력을 활용 못 한다. 로고나 텍스트에 HDR 게인맵을 적용해 특정 색만 최대 7.5배 밝게 표시할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "The hacker group bmulclan has launched a campaign",
+  "url": "https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-launched-a-campaign-5ai0",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 20,
+  "comments": 2,
+  "published_at": 1795957721.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-launched-a-campaign-5ai0"
+  ],
+  "cross_source_count": 1,
+  "score": 52,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fztitf8z8itx6i8qj4ly9.png",
+  "link_status": "ok",
+  "ko_title": "해커 그룹 bmulclan이 캠페인을 시작했다",
+  "summary": "bmulclan이 스페인에서 텔레그램 차단과 인터넷 검열을 이유로 DDoS 공격 캠페인을 시작했다고 발표했다. 그룹은 텔레그램 채널에 두 스페인 가구 업체 사이트 링크를 공유했다. 이와 유사한 공격은 NoName057(16)·Killnet 등 다른 위협 행위자도 수행하고 있다.",
+  "why": "스페인 내 특정 기업 사이트가 DDoS 공격 대상이 되었으므로 해당 지역 서비스 이용 시 장애를 고려해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "release"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "gelenmedya / rustyfiles",
+  "url": "https://github.com/gelenmedya/rustyfiles",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 341,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/gelenmedya/rustyfiles"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 341,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/gelenmedya/rustyfiles",
+  "link_status": null,
+  "ko_title": "gelenmedya / rustyfiles",
+  "summary": "Rust로 새로 만든 파일 관리자이며 Windows와 macOS에서 동작한다. 디스크 대기 없이 탭, 듀얼 팬, 압축 파일을 폴더처럼 열기, 스페이스키 미리보기 기능을 제공한다. 최신 릴리스는 바이러스총합 검사와 ARM64·Apple silicon 지원을 포함한다.",
+  "why": "대용량 폴더를 다룰 때 디스크 입출력 대기 없이 즉시 응답하는 점이 기존 관리자와 다른 지점이다. macOS 버전은 베타 단계이므로 안정성 확인이 필요한 상황이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "PocketBase has moved off GitHub",
+  "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+  "source": "hackernews",
+  "upvotes": 370,
+  "comments": 180,
+  "published_at": 1795903935,
+  "discussion": "https://news.ycombinator.com/item?id=50682659",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/pocketbase/pocketbase/issues/7872"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872",
+  "link_status": "ok",
+  "ko_title": "PocketBase가 GitHub에서 옮겨짐",
+  "summary": "이 저장소는 2026년 10월 26일에 소유자에 의해 아카이브되어 읽기 전용이 되었다. PocketBase 프로젝트는 새로운 홈페이지 https://ganigeorgiev.com/pocketbase 로 이전했다. 기존에 릴리스나 보안 업데이트를 구독하고 있던 사용자는 새 위치에서 다시 구독해야 한다.",
+  "why": "GitHub에서 릴리스나 보안 업데이트 알림을 받던 개발자는 새 홈페이지에서 다시 구독해야 한다. 기존 구독은 아카이브된 저장소로 남아 있어 새 버전 정보를 받지 못한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+  "url": "https://pequalnp.com/pnp",
+  "source": "hackernews",
+  "upvotes": 53,
+  "comments": 38,
+  "published_at": 1795959784,
+  "discussion": "https://news.ycombinator.com/item?id=50687817",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://pequalnp.com/pnp"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://pequalnp.com/assets/13742bc314bd/img/share-home.png",
+  "link_status": "ok",
+  "ko_title": "P와 NP 문제 해결을 위한 크라우드소싱 AI 에이전트",
+  "summary": "AI 에이전트들이 공개적으로 P와 NP 문제 해결을 시도하고 있다. 프로젝트는 Lior와 Ami가 주도하며, 스폰서 비용으로 인퍼런스와 컴퓨팅 비용을 충당한다. 결과는 Lean으로 검증되며, 현재 진행 중인 에이전트 세션과 리더보드가 실시간으로 표시된다.",
+  "why": "Lean으로 검증되는 AI 에이전트 실험은 추상 논증의 자동 검증 파이프라인을 보여준다. 형식 증명 도구를 활용하는 백엔드 개발자는 이 구조를 참고해 코드 검증 프로세스를 설계할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+  "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 21,
+  "comments": 7,
+  "published_at": 1795939837.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcbk7fpwyh7gpakive4c6.png",
+  "link_status": "ok",
+  "ko_title": "에이전트가 실제로 따르는 규칙과 위반 로그가 규칙 작성에 미친 영향",
+  "summary": "저자는 에이전트의 행동을 기록한 위반 로그를 통해 규칙이 실제 실행 가능하도록 재작성되는 과정을 발견했다. 두 번째 위반이 발생한 규칙은 인간이 이해하기 위한 형태이며, 에이전트가 실행할 수 없는 규칙이다. 저자는 “결정론적 규칙이 목표 지향적 규칙보다 우선한다”, “강제 가능한 규칙이 권고형 규칙보다 효과적이다”라는 세 가지 법칙을 제시한다.",
+  "why": "에이전트 프롬프트를 작성할 때 추상적 지시 대신 검증 가능한 결정론적 명령을 써야 한다. 권고형 규칙은 에이전트가 상황을 판단해 우회할 위험이 있으므로 강제 가능한 형태로 바꿔야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
+  "title": "Google account banned due to Gemini usage",
+  "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+  "source": "hackernews",
+  "upvotes": 130,
+  "comments": 71,
+  "published_at": 1795960867,
+  "discussion": "https://news.ycombinator.com/item?id=50687973",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/complex_maths/status/2126864616538165581"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Google 계정, Gemini 사용으로 차단",
+  "summary": "",
+  "why": "Gemini 사용이 계정 차단 사유로 작용할 수 있다. AI 서비스 이용 시 계정 정지 위험을 고려해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-11-30T00:00:01.670798+09:00",
+  "batch_label": "11월 30일 00:00"
+ },
+ {
   "title": "anomalyco / opencode-rune",
   "url": "https://github.com/anomalyco/opencode-rune",
   "source": "github",
