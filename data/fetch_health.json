@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-20T08:00:33+09:00",
-   "total": 17,
-   "counts": {
-    "robots": 1,
-    "ok": 13,
-    "blocked": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-     "source": "rss",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-11-20T16:00:37+09:00",
    "total": 16,
    "counts": {
@@ -524,6 +502,33 @@
     },
     {
      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T08:00:51+09:00",
+   "total": 18,
+   "counts": {
+    "robots": 2,
+    "ok": 13,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
      "source": "hackernews",
      "reason": "robots"
     }

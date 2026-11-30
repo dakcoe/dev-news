@@ -1,5 +1,549 @@
 [
  {
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796055459.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/allenai/olmicro"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+  "link_status": "ok",
+  "ko_title": "Olmicro 소개: 작고 효율적인 하이브리드 모델을 공개 구축",
+  "summary": "Olmicro은 2억 7천5백만~27억 파라미터 규모의 5가지 오픈 베이스 언어 모델을 공개한다. 모든 모델은 최대 64K 토큰 컨텍스트를 지원하고, 하이브리드 구조로 긴 입력 시 메모리 사용량을 줄인다. 전체 학습 과정·중간 체크포인트·데이터·코드·평가 결과를 모두 제공한다.",
+  "why": "Pythia의 2,048 토큰 컨텍스트 한계를 넘어 64K 토큰까지 지원한다. 하이브리드 구조 덕분에 긴 입력 처리 시 메모리 부담이 줄어든다. 중간 체크포인트와 학습 데이터가 공개되어 소규모 하드웨어에서 실험이 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware",
+   "release"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "How agents are reshaping software engineering",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796058000.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "에이전트가 소프트웨어 엔지니어링을 재구성한다",
+  "summary": "Google DeepMind의 Antigravity 팀이 Gemini 4 Neon, Hydrogen, Carbon 모델과 Orchestrator, /swarm, Remote Agents 기능을 출시했다. 이 기능들은 데스크톱 앱, CLI, IDE 확장으로 긴 기간의 코딩·테스트·멀티-에이전트 워크플로를 한 곳에서 실행한다. 플러그인 마켓플레이스를 통해 50여 개 개발 도구와 클라우드 서비스를 에이전트가 직접 활용한다.",
+  "why": "멀티-에이전트 워크플로 실행 환경이 데스크톱 앱, CLI, IDE 확장으로 통합되었다. 50여 개 개발 도구와 클라우드 서비스 접근이 플러그인 마켓플레이스를 통해 에이전트에 위임된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "devops-infra"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "readmet3xt-lab / foxhound",
+  "url": "https://github.com/readmet3xt-lab/foxhound",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1245,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/readmet3xt-lab/foxhound"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1245,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/readmet3xt-lab/foxhound",
+  "link_status": null,
+  "ko_title": "readmet3xt-lab / foxhound",
+  "summary": "foxhound는 Xbox Series 게임을 Windows에서 실행하도록 만든 호환 레이어이며, NVIDIA RTX GPU에 최적화돼 DLSS 슈퍼 해상도와 프레임 생성 기능을 제공한다. 공식 릴리스에는 실행 파일과 문서만 포함되며, 게임 파일은 별도로 확보해야 한다. 다운로드 후 10분 정도면 설정을 마치고 바로 실행할 수 있다.",
+  "why": "NVIDIA RTX를 쓰는 환경이라면 기존 업스케일링 대신 DLSS를 적용해 프레임 생성과 해상도 처리를 바꿀 수 있다. 게임 파일이 포함되지 않으므로 합법적으로 확보한 타이틀 폴더를 지정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796076902.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+  "link_status": "ok",
+  "ko_title": "Hugging Face 오픈소스 현황: 2026 가을",
+  "summary": "2026 가을에 발표된 보고서는 2026 여름 이후 오픈소스 AI 모델과 데이터셋의 성장 상황을 분석한다. Qwen3.8-27B 등 중국 랩 모델이 가장 많은 좋아요를 받았으며, 서구 모델도 빠르게 인기를 얻고 있다. Hugging Face에 공개된 모델은 300만 개, 데이터셋은 100만 개, Spaces는 150만 개에 달한다.",
+  "why": "오픈소스 모델이 독점 모델 대비 10분의 1 비용으로 성능 격차를 몇 개월로 좁혔다. 백엔드 AI 서비스의 추론 비용을 크게 줄일 수 있는 시점이 도래했다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "open-source"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+  "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+  "source": "hackernews",
+  "upvotes": 252,
+  "comments": 145,
+  "published_at": 1796052616,
+  "discussion": "https://news.ycombinator.com/item?id=50701050",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/erial-view-of-a-waffle.jpg",
+  "link_status": "ok",
+  "ko_title": "조지아 와플하우스, 새로운 염기 기반 에어컨 시스템으로 냉방 에너지 사용 40% 절감",
+  "summary": "염기 기반 에어컨 시스템을 파일럿 적용해 기존 장치 대비 에너지 사용량을 40% 줄이고 운영 비용을 65% 낮췄다. 시스템은 전력 피크 시간대에 전력 사용을 89% 감소시켜 전력망 과부하와 정전 위험을 완화한다. 자체 에너지 저장 기능으로 가장 더운 오후에도 전력을 자체 공급한다.",
+  "why": "백엔드 서버나 AI 인프라의 냉방 효율을 높이는 대안 기술로 염기 기반 시스템이 검증됐다. 전력 피크 시간대 사용량을 89% 줄여 정전 위험을 낮추는 점이 데이터센터 운영에 참고할 만하다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"",
+  "url": "https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 7,
+  "comments": 1,
+  "published_at": 1796051917.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdtrwozkgv5f0b29ozjro.png",
+  "link_status": "ok",
+  "ko_title": "Pull Request를 위한 배심원 만들기: Fly.io 스프라이트가 “테스트 통과”에 대해 가르쳐 준 것",
+  "summary": "개발자는 Fly.io의 Hacksgiving 행사에서 /perjury 명령어로 PR에 배심원을 두어 설명을 검증하는 시스템을 구축했다. 스프라이트는 하드웨어 격리된 Linux VM으로 체크포인트와 복원을 지원하고, GitHub 토큰을 직접 보관하지 않는다. 두 스프라이트가 PR 코드를 실행해 주장과 실제 동작을 비교해 결과를 댓글로 남긴다.",
+  "why": "PR 설명의 주장이 실제 동작과 일치하는지 하드웨어 격리 VM에서 검증할 수 있다. 테스트는 통과했지만 성능 예산을 초과한 경우처럼 설명과 결과가 어긋나는 상황을 포착한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "backend-data",
+   "hardware",
+   "showcase"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
+  "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 14,
+  "comments": 6,
+  "published_at": 1796051460.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1psdhhp2u4oe4zcvv6tc.jpg",
+  "link_status": "ok",
+  "ko_title": "MCP Apps 2.1 WebMCP 브리지 실제 노출 내용",
+  "summary": "MCP Apps 2.1.0은 SDK가 등록한 도구와 문서가 WebMCP를 통해 노출하는 도구를 연결한다. 양방향 브리지는 각각 앱과 페이지가 관리하며, 중복 탐지를 방지한다. 예제는 @modelcontextprotocol/ext-apps@2.1.0을 사용해 SDK 동작을 검증하고, 버전 고정과 lockfile으로 재현성을 확보한다.",
+  "why": "MCP Apps 2.1.0에서 브리지는 양방향으로 작동하지만 각 방향의 소유자가 다르다. 앱이 등록한 도구의 정리와 페이지가 관리하는 기존 도구의 필터링을 구분해야 한다. 브리지로 모든 프레임의 도구를 수집하는 용도로는 쓰지 마라.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "release"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "Claude projects are now in beta on Team and Enterprise plans",
+  "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1795996800.0,
+  "origin_url": "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise",
+   "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop",
+  "link_status": "ok",
+  "ko_title": "Claude 프로젝트가 팀 및 엔터프라이즈 플랜에서 베타 출시",
+  "summary": "팀·엔터프라이즈 플랜 사용자에게 프로젝트 기능이 베타로 제공된다. 새 프로젝트는 메인 코디네이터 채팅을 통해 작업을 정의하고, 요청을 개별 스레드로 자동 분류해 병렬로 실행한다. 기존 프로젝트는 클래식 프로젝트로 유지되며, 새 프로젝트는 채팅·코드 탭에서 바로 생성하고 다른 구성원과 공유되지 않는다.",
+  "why": "기존 프로젝트는 클래식 프로젝트로 유지되므로 기존 워크플로가 즉시 중단되지 않는다. 새 프로젝트는 개별 스레드로 자동 분류되어 병렬 실행되며, 클라우드 스레드는 메모리를 활용해 작업을 지속한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "industry"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
+  "url": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 36,
+  "comments": 1,
+  "published_at": 1796060727.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9r8b4x9xdzsg95nud1sk.png",
+  "link_status": "ok",
+  "ko_title": "Placeholder는 지시가 아니다 — MVP에서 배운 UX 교훈",
+  "summary": "개발자는 주소와 WhatsApp 입력에 대한 placeholder가 사용자에게 충분히 명확하지 않아 잘못된 주문이 들어온 사례를 공유한다. 앱은 모바일 환경에서 빠르게 입력하는 사용자를 고려하지 못했으며, 입력 형식 검증과 명확한 안내가 필요함을 강조한다.",
+  "why": "모바일 환경에서 사용자가 빠르게 입력하는 경우를 고려해 입력 형식 검증을 강화해야 한다. 주소나 연락처처럼 핵심 데이터가 불완전하게 들어오면 백엔드 로직이 정상 작동해도 업무 처리가 막힌다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "Research Index: What I've Tested About Trusting AI Agents, and What It Shows",
+  "url": "https://dev.to/kenielzep97/research-index-what-ive-tested-about-trusting-ai-agents-and-what-it-shows-598c",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 12,
+  "comments": 0,
+  "published_at": 1796055812.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kenielzep97/research-index-what-ive-tested-about-trusting-ai-agents-and-what-it-shows-598c"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8j8o47xq7nolg6u27bwi.jpg",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트 신뢰에 대한 연구 인덱스와 주요 발견",
+  "summary": "저자는 6개월 동안 88개의 포스트를 발표하고, 시니어 엔지니어에게 강조하고 싶은 7가지 핵심 발견을 정리했다. 첫 번째는 권한이 목적이 아니라는 점으로, 목적 게이트가 권한만 통과한 행동을 차단한다는 실험 결과를 제시한다. 두 번째는 모든 권한 검사가 통과돼도 순서가 공격이 될 수 있다는 사례를 보여준다. 각 발견은 실험 설정과 한계, 기존 지식과의 관계를 설명한다.",
+  "why": "권한만 검증하는 기존 구조는 순서 조합 공격을 막지 못한다. 신규 에이전트 도입 시 개별 호출 권한 외에 세션 내 행동 순서까지 차단하는 게이트 설계를 검토해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "embire2 / openwebpbx",
+  "url": "https://github.com/embire2/openwebpbx",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 834,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/embire2/openwebpbx"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 834,
+  "score": 48,
+  "image": "https://opengraph.githubassets.com/1/embire2/openwebpbx",
+  "link_status": null,
+  "ko_title": "embire2 / openwebpbx – 오픈웹 PBX",
+  "summary": "OpenWeb PBX는 FreeSWITCH 기반의 멀티테넌트 전화 시스템으로, Windows 11 스타일 관리 데스크톱과 Android 앱을 제공한다. Debian 1.0.31, Windows Server 1.0.29, Android 1.0.19 버전이 각각 별도 서명 피드와 함께 배포된다. 서버와 앱 버전은 독립적으로 업데이트되며, Windows 호환성은 별도 검증 절차를 거친다.",
+  "why": "서버와 앱 버전이 독립적으로 업데이트되므로 호환성을 보장하지 않는다. 버전 번호가 같다고 해서 호환된다고 단정하면 안 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "hardware",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "Week Progress",
+  "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796068647.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Nov/30/week-progress/"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "주간 진행 상황",
+  "summary": "Anthropic 구독 한도는 매주 수요일 11시마다 초기화되는데, Claude Code는 사용량을 퍼센트로 표시한다. 작성자는 현재 월요일 오후 2시 30분에 허용량의 72%를 사용 중이며, 이를 주간 진행률과 비교할 수 있도록 시각화하는 도구를 만들었다.",
+  "why": "Claude Code의 남은 할당량과 주간 리셋 시점을 직접 비교할 수 있어, 수요일 11시 초기화 전 사용량 조절에 도움이 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "showcase"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "Cryptanalytic result from Anthropic: paper title leaked",
+  "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+  "source": "hackernews",
+  "upvotes": 459,
+  "comments": 597,
+  "published_at": 1796053296,
+  "discussion": "https://news.ycombinator.com/item?id=50701252",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/justalexoki/status/2127397764250456277"
+  ],
+  "cross_source_count": 1,
+  "score": 38,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic의 암호분석 결과: 논문 제목 유출",
+  "summary": "Anthropic이 진행한 암호분석 연구의 논문 제목이 외부에 유출되었다는 소식이다. 관련 기사와 블로그 링크가 제공된다.",
+  "why": "암호분석 결과가 공개되면 해당 기술을 사용하는 서비스의 보안 위험을 재평가해야 할 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "We Must Pace the Frontier, Part 2",
+  "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "source": "hackernews",
+  "upvotes": 298,
+  "comments": 562,
+  "published_at": 1796045752,
+  "discussion": "https://news.ycombinator.com/item?id=50699609",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+  "link_status": "ok",
+  "ko_title": "우리는 최전선을 조절해야 한다, 파트 2",
+  "summary": "",
+  "why": "백엔드 개발자에게는 직접적인 버전 변경이나 설정 조치가 없다. AI 모델의 안전성 검증과 통제 방식이 개발자의 인프라 설계에 영향을 줄 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1795996800.0,
+  "merged_sources": [
+   "OpenAI",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+  ],
+  "cross_source_count": 2,
+  "score": 20,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "사람은 미래를 통제해야 한다",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety"
+  ],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "A 5090 has more transistors than existed on the planet in 1972",
+  "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+  "source": "hackernews",
+  "upvotes": 277,
+  "comments": 126,
+  "published_at": 1796063295,
+  "discussion": "https://news.ycombinator.com/item?id=50703799",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://piyh.github.io/transistor-history-vs-flagship-devices/"
+  ],
+  "cross_source_count": 1,
+  "score": 17,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "5090은 1972년 지구에 존재하던 트랜지스터보다 많다",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
+  "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+  "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+  "source": "hackernews",
+  "upvotes": 305,
+  "comments": 93,
+  "published_at": 1796066122,
+  "discussion": "https://news.ycombinator.com/item?id=50704546",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Philip Emanuel Weidmann, Heretic 개발자 사망",
+  "summary": "",
+  "why": "독자의 백엔드·AI 개발 업무와 직접적인 연관성이 없어 확인하거나 조치할 사항이 없다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-01T08:00:06.299110+09:00",
+  "batch_label": "12월 1일 08:00"
+ },
+ {
   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
   "source": "anthropic",
