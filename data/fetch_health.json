@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-20T00:00:36+09:00",
-   "total": 18,
-   "counts": {
-    "ok": 14,
-    "github": 4
-   },
-   "failures": []
-  },
-  {
    "at": "2026-11-20T08:00:33+09:00",
    "total": 17,
    "counts": {
@@ -513,6 +504,28 @@
      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
      "source": "hackernews",
      "reason": "blocked"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T00:00:39+09:00",
+   "total": 16,
+   "counts": {
+    "short": 1,
+    "robots": 1,
+    "ok": 12,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50697631",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+     "source": "hackernews",
+     "reason": "robots"
     }
    ]
   }
