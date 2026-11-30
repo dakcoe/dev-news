@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-19T16:00:36+09:00",
-   "total": 18,
-   "counts": {
-    "ok": 15,
-    "blocked": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://openai.com/index/the-silent-consensus",
-     "source": "rss",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-11-20T00:00:36+09:00",
    "total": 18,
    "counts": {
@@ -502,6 +486,33 @@
      "url": "https://ifuckinghatesnaps.com/",
      "source": "hackernews",
      "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-11-30T16:00:32+09:00",
+   "total": 14,
+   "counts": {
+    "ok": 9,
+    "blocked": 2,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://radar.cloudflare.com/post-quantum",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+     "source": "hackernews",
+     "reason": "blocked"
     }
    ]
   }

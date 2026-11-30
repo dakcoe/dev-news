@@ -1,5 +1,430 @@
 [
  {
+  "title": "Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics",
+  "url": "https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 6,
+  "comments": 2,
+  "published_at": 1795994155.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he"
+  ],
+  "cross_source_count": 1,
+  "score": 75,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy6lfby6sksgp9jvzwmxx.png",
+  "link_status": "ok",
+  "ko_title": "OpenWeight Forensics – 오픈-웨이트 모델 정적·Docker 격리 감사 도구",
+  "summary": "오픈-웨이트 모델은 단순 데이터 파일이 아니라 실행 가능한 파이썬 모듈·Jinja2 템플릿·Pickle 체크포인트 등으로 구성돼 위험성을 내포한다. 이를 해결하기 위해 Apache 2.0 라이선스로 공개된 OpenWeight Forensics가 두 CLI 도구(owf-static, owf-dynamic)를 제공한다. owf-static은 로컬·Hub·Ollama·LM Studio 모델을 정적 분석하고 CI/CD 신호와 보고서를 출력한다. owf-dynamic은 하드닝된 Docker 컨테이너와 결합해 격리된 동적 검사를 수행한다.",
+  "why": "trust_remote_code 옵션 사용 시 임의 코드가 실행될 수 있어 모델 로딩 전 정적 분석이 필수다. Pickle 파일 역직렬화 시 객체 인스턴스화가 일어나므로 격리 환경에서 동적 검사를 병행해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "devops-infra",
+   "language",
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "Your git diff says it is safe. Why I built Athena v1.4.0 to check the callers, verify AI edits, and roll back failures bit-for-bit",
+  "url": "https://dev.to/aaryanrwt/your-git-diff-says-it-is-safe-why-i-built-athena-v140-to-check-the-callers-verify-ai-edits-and-50o0",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1796018450.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aaryanrwt/your-git-diff-says-it-is-safe-why-i-built-athena-v140-to-check-the-callers-verify-ai-edits-and-50o0"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbe8t4npnli2x37jbd45l.png",
+  "link_status": "ok",
+  "ko_title": "git diff가 안전하다고 말하지만, 호출자를 확인하고 AI 편집을 검증하며 실패를 비트 단위로 롤백하기 위해 Athena v1.4.0을 만든 이유",
+  "summary": "Athena v1.4.0은 14개 언어의 호출 관계를 로컬 그래프로 구축해 API 변경으로 인한 깨짐을 탐지한다. 자동화된 deterministic fix와 제한된 AI 수리를 제공하며, 실제 컴파일러·테스트로 검증한다. 클라우드 업로드 없이 로컬에서 동작한다.",
+  "why": "AI 코딩 도구가 단일 파일만 수정하고 성공을 선언할 때, 다른 모듈의 호출자가 깨지는 문제를 막아준다. 로컬에서 실제 컴파일러와 테스트로 검증하므로, 클라우드 업로드 없이 안전한 API 변경을 처리할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "release",
+   "showcase"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "n0de-sudo / Perfect-Rules",
+  "url": "https://github.com/n0de-sudo/Perfect-Rules",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 756,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/n0de-sudo/Perfect-Rules"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 756,
+  "score": 66,
+  "image": "https://opengraph.githubassets.com/1/n0de-sudo/Perfect-Rules",
+  "link_status": null,
+  "ko_title": "완벽 규칙",
+  "summary": "이 저장소는 아르테미스 실험실이 제공하는 프록시 분류 및 DNS 누수 방지 설정을 여러 클라이언트(Shadowrocket, FlClash, Clash Mi, Clash/Mihomo, V2rayN)용으로 제공한다. 각 클라이언트별 설정 파일과 한-클릭 가져오기 방법, 영상 튜토리얼이 포함되어 있다.",
+  "why": "클래시 계열 클라이언트를 쓰는 경우 기존 설정을 이 저장소 파일로 교체해 DNS 누수를 막을 수 있다. 클라이언트별 버전이 다르므로 Shadowrocket은 3.0, V2rayN은 2.0 설정 파일을 각각 사용해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "huaotem-bot / GeZi-downloader",
+  "url": "https://github.com/huaotem-bot/GeZi-downloader",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 891,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/huaotem-bot/GeZi-downloader"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 891,
+  "score": 61,
+  "image": "https://opengraph.githubassets.com/1/huaotem-bot/GeZi-downloader",
+  "link_status": null,
+  "ko_title": "GeZi 다운로더",
+  "summary": "Windows용 데스크톱 프로그램으로 쿠아크·UC·알리클라우드·썬더클라우드 네 개의 클라우드 스토리지를 한 번에 다운로드한다. .NET Framework 4.8 + WPF 기반이며, 최대 4096개의 연결을 활용해 고속 멀티스레드 다운로드와 실시간 스트리밍 재생을 지원한다. 공유 링크 자동 파싱·QR코드 인식·다중 계정 관리·다크 모드 등 다양한 편의 기능을 제공한다.",
+  "why": "Windows 10 1903 이상 환경이라면 .NET Framework 4.8 설치 없이 바로 실행할 수 있다. 알리클라우드와 썬더클라우드는 파일 저장 공간이 필요 없는 직결 다운로드를 지원하지 않는다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "Claude and I found a dwarf planet candidate",
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "source": "hackernews",
+  "upvotes": 293,
+  "comments": 122,
+  "published_at": 1795995577,
+  "discussion": "https://news.ycombinator.com/item?id=50693649",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
+  "link_status": "ok",
+  "ko_title": "클로드와 내가 왜소 행성 후보를 발견했다",
+  "summary": "루빈 천문대 2025년 데이터와 과거 12년간의 아카이브 이미지를 통해 약 590km 크기의 소천체를 확인했다. 궤도 코드를 수정해 50억 개의 궤도를 테스트한 결과 13장의 이미지에서 일치점을 찾았다. 현재 명칭은 없으며 공식 명칭 부여와 크기·형상 측정이 목표다.",
+  "why": "Claude 모델이 궤도 계산 코드의 버그를 찾아내는 데 활용된 사례다. 복잡한 수치 계산 로직의 오류를 AI로 교차 검증하는 워크플로우를 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "science"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+  "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 1,
+  "published_at": 1795995929.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fwebmcp-mvp%2Fmain%2Fdocs%2Fwebmcp-mvp%2Fdevto-cover.4a61f78a.jpg",
+  "link_status": "ok",
+  "ko_title": "Chrome에서 최소 WebMCP 데모: 타입 지정·테스트된 헤드리스·에이전트 구동",
+  "summary": "이 글은 Chrome 158 환경에서 WebMCP를 활용해 AI 에이전트가 도구를 호출하도록 하는 최소 페이지를 구축하고 검증하는 과정을 단계별로 안내한다. 95줄 정도의 순수 JavaScript와 webmcp-types, webmcp-extension, webmcp-tools 세 패키지를 사용해 네 가지 도구를 정의하고, puppeteer 기반 헤드리스 테스트와 Google의 webmcp-evals로 자동 검증한다. Gemini-3.6-flash 모델이 에이전트 확장과 연동돼 20번의 대화에서 모든 도구 호출을 성공적으로 수행한다.",
+  "why": "WebMCP 도구의 readOnlyHint 속성이 브라우저에서는 readOnly로 보고되므로 타입 정의 시 주의가 필요하다. 에러 처리 시 exception.description에서 메시지를 확인해야 하며, 빈 errorText를 기대하면 안 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "sqlite-utils 4.2.2",
+  "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1795991302.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "sqlite-utils 4.2.2",
+  "summary": "sqlite-utils 4.2.2는 다수의 기여자가 참여한 버그 수정 릴리스다. 이번 업데이트는 여러 버그를 해결하며 안정성을 높였다.",
+  "why": "sqlite-utils를 쓰는 백엔드 환경이라면 4.2.2로 갱신해 누적된 버그를 해소해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "Banned from Google?",
+  "url": "https://bannedfromgoogle.com/",
+  "source": "hackernews",
+  "upvotes": 458,
+  "comments": 214,
+  "published_at": 1795993347,
+  "discussion": "https://news.ycombinator.com/item?id=50693315",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://bannedfromgoogle.com/"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Google에서 차단당했나요?",
+  "summary": "bannedfromgoogle는 Gmail, 로그인, 비밀번호, 사진 등 Google 서비스 전반에 대한 단계별 마이그레이션 경로를 제공한다. Google 계정이 차단되면 “Continue with Google” 로그인, 기본 이메일, Chrome 동기화 비밀번호, Google Voice 번호 등 주요 의존성이 차단 위험을 초래한다. 가이드는 Google Takeout을 이용한 데이터 내보내기와 의존 서비스 목록 작성 방법을 제시한다. 복구는 Google만 가능하며, 이 서비스는 복구를 보장하지 않는다.",
+  "why": "Google 계정이 차단되면 'Continue with Google' 로그인과 Chrome 동기화 비밀번호가 함께 막혀 다른 서비스 접근이 끊긴다. 이 가이드는 데이터 내보내기 전 의존 서비스 목록을 작성해 단일 계정에 대한 의존도를 낮추는 절차를 제시한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "web"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1795996689.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Lenny의 팟캐스트: 코딩은 해결됐어—이제 무엇을 할까?",
+  "summary": "Simon Willison이 Lenny Rachitsky 팟캐스트에 두 번째로 출연해 코딩 에이전트 확산으로 소프트웨어 엔지니어링이 어떻게 변했는지 논의한다. 그는 코드를 직접 타이핑하는 작업이 사라질지라도 설계·성능·보안 등 엔지니어의 핵심 역할은 지속될 것이라고 강조한다. 에피소드에는 AI 열풍, 게임 개발, 로봇 모델링 등 다양한 주제가 포함된다.",
+  "why": "코딩 에이전트 확산으로 직접 코드를 타이핑하는 작업 비중이 줄어든다. 설계, 성능, 보안 같은 엔지니어의 핵심 판단 역할은 그대로 유지된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "showcase"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "The Uncanny Valley of the Stand-Up",
+  "url": "https://dev.to/debashish_ghosal/the-uncanny-valley-of-the-stand-up-2344",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1796018400.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/the-uncanny-valley-of-the-stand-up-2344"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu10za8hrrhbmjpkgppqv.png",
+  "link_status": "ok",
+  "ko_title": "스탠드업 회의의 불편한 진실",
+  "summary": "매일 아침 9시 2분에 진행되는 원격 스탠드업 회의에서 팀원들은 AI가 작성한 보고서를 읽으며 실제 문제를 숨긴다. 실제 장애와 업무 차단 상황이 존재함에도 “No blockers”라는 형식적인 답변만 반복된다. 한 엔지니어가 슬랙에 보낸 솔직한 메시지가 회의 내용보다 더 많은 정보를 제공한다.",
+  "why": "AI가 작성한 형식적인 보고서는 실제 장애나 업무 차단을 은폐한다. 솔직한 상태 공유가 사라지면 팀의 실질적인 병목 해결이 지연된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "An operator behind the agent: Entra ID sign-ins turned into five-minute tokens across Google Agent Platform and Microsoft Foundry",
+  "url": "https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 3,
+  "comments": 1,
+  "published_at": 1795994970.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhvhzyabja2ikulmi42sx.png",
+  "link_status": "ok",
+  "ko_title": "에이전트 뒤의 운영자: Entra ID 로그인은 Google Agent Platform과 Microsoft Foundry에서 5분 토큰으로 전환",
+  "summary": "이번 포스트는 Azure와 Google Cloud에 각각 배치된 두 AI 에이전트가 운영자와 고객 모두에게 동일한 규칙으로 접근하도록 하는 방식을 설명한다. 운영자는 Entra ID 토큰을 사용해 에이전트에 접근하며, 토큰 수명이 60~90분으로 고객용 5분 토큰과 차이가 있다. 토큰 수명을 10분으로 단축하려는 정책은 CAE 세션에서는 적용되지 않는다.",
+  "why": "Entra ID 토큰은 60~90분 수명으로 고객용 5분 토큰과 구조가 달라 에이전트 접근 규칙을 그대로 적용할 수 없다. 10분 단축 정책은 CAE 세션에서 작동하지 않으므로 해당 환경에서는 별도 검증이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "devops-infra"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+  "source": "hackernews",
+  "upvotes": 382,
+  "comments": 336,
+  "published_at": 1795982042,
+  "discussion": "https://news.ycombinator.com/item?id=50691466",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic, 이론적 암호 해석에서 주요 돌파구 달성",
+  "summary": "",
+  "why": "이론적 암호 해석의 돌파구는 기존 암호 체계의 안전성 전제를 흔들 수 있다. 백엔드 보안 설계 시 암화 알고리즘 선택 기준을 재검토해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
+  "title": "Post-quantum encryption adoption",
+  "url": "https://radar.cloudflare.com/post-quantum",
+  "source": "hackernews",
+  "upvotes": 207,
+  "comments": 89,
+  "published_at": 1795995108,
+  "discussion": "https://news.ycombinator.com/item?id=50693569",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://radar.cloudflare.com/post-quantum"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "포스트 양자 암호 채택",
+  "summary": "",
+  "why": "양자 컴퓨터 위협에 대비한 암호 체계 전환이 진행 중이다. 백엔드 서비스의 보안 스택에 포스트 양자 알고리즘 적용 여부를 검토해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "science"
+  ],
+  "batch": "2026-11-30T16:00:06.960376+09:00",
+  "batch_label": "11월 30일 16:00"
+ },
+ {
   "title": "CloakHQ / CloakBrowser",
   "url": "https://github.com/CloakHQ/CloakBrowser",
   "source": "github",
