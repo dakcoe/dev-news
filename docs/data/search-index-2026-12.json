@@ -1,5 +1,239 @@
 [
  {
+  "t": "Ty 1.0: 빠른 파이썬 타입 검사기 및 언어 서버",
+  "u": "https://astral.sh/blog/ty-1.0",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "backend-data",
+   "hardware",
+   "language"
+  ],
+  "d": "2026-12-02",
+  "o": "Ty 1.0: Fast Python type checker and language server",
+  "x": "ty는 Rust로 구현된 파이썬 타입 검사기와 언어 서버로, OpenAI에서 기본 타입 검사기로 채택돼 수백만 라인에 적용됐다. 내부 마이그레이"
+ },
+ {
+  "t": "구성으로 엔지니어링 활용: VAKRA가 CUGA에 가르친 것",
+  "u": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "web",
+   "open-source"
+  ],
+  "d": "2026-12-02",
+  "o": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "x": "CUGA 오픈소스 에이전트를 GPT-OSS-120B 모델 그대로 유지하면서 VAKRA 벤치마크에 맞춰 하네스 설정을 개선했다. 도구 선택, 다단"
+ },
+ {
+  "t": "DR Tulu 2 소개: 다양한 시뮬레이션 환경에서 학습된 오픈 딥 리서치 에이전트",
+  "u": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "ai-agent",
+   "research",
+   "backend-data",
+   "release"
+  ],
+  "d": "2026-12-02",
+  "o": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "x": "DR Tulu 2는 4억 파라미터 모델로 10개 벤치마크 중 9개에서 최고 성능을 기록한 오픈 딥 리서치 에이전트다. DR-Anything 프레"
+ },
+ {
+  "t": "Amazon Ergo: 빠르고 비용 효율적인 오픈 가중치 모델",
+  "u": "https://www.aboutamazon.com/amazon-ergo",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "release",
+   "industry"
+  ],
+  "d": "2026-12-02",
+  "o": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "x": "Amazon은 실무용 에이전트 추론 모델인 Ergo를 공개 가중치 형태로 출시했다. Ergo는 기업용 에이전트와 소프트웨어 개발 작업에 최적화돼"
+ },
+ {
+  "t": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 일시 중지 비용",
+  "u": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "industry"
+  ],
+  "d": "2026-12-02",
+  "o": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+  "x": "30일간 코딩 에이전트 사용량을 분석한 결과, Claude는 개발자가 5~30분 정도 떠 있을 때 청구액의 15.2%가 캐시 재작성 비용으로 발"
+ },
+ {
+  "t": "Girru — 에이전트 운영체제",
+  "u": "https://github.com/Dpro-at/Girru",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "security",
+   "web",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2026-12-02",
+  "o": "Dpro-at / Girru",
+  "x": "Girru는 AI 에이전트, 모델, 도구, 프로젝트를 하나의 작업공간에 통합하는 오픈소스 운영체제다. Girru Store를 통해 앱·확장·스킬"
+ },
+ {
+  "t": "lobomfz / VIctory-xmem (리눅스)",
+  "u": "https://github.com/lobomfz/VIctory-xmem",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "dev-tools",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2026-12-02",
+  "o": "lobomfz / VIctory-xmem",
+  "x": "AMD 카드가 장착된 리눅스에서 VIctory 게임을 실행할 때, 패치된 RADV가 타이틀 메모리를 GPU에 직접 매핑해 프레임 복사를 없앱니다"
+ },
+ {
+  "t": "에이전트가 처음 보는 것을 먼저 답한다 — 98.7% 정확도",
+  "u": "https://dev.to/aheadkit/your-agent-answers-the-first-thing-it-looks-at-987-of-the-time-2am8",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent"
+  ],
+  "d": "2026-12-02",
+  "o": "Your Agent Answers the First Thing It Looks At. 98.7% of the Time.",
+  "x": "230번 실행 중 227번이 처음 살펴본 이슈를 바로 답했다. 루프와 고정 현상을 구분하기 위해 진행 단계별 신호를 사용했으며, 평균 진행당 단"
+ },
+ {
+  "t": "OpenAI와 AWS, re:Invent에서 파트너십 확대",
+  "u": "https://openai.com/index/openai-aws-reinvent-2026",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "security",
+   "devops-infra",
+   "industry"
+  ],
+  "d": "2026-12-02",
+  "o": "OpenAI and AWS expand partnership at re:Invent",
+  "x": "OpenAI가 AWS와 협력해 사이버 방어와 AI 프로덕션을 위한 모델을 Amazon Bedrock에 제공한다. 기업은 AWS Marketpla"
+ },
+ {
+  "t": "AT Protocol: 스페이스 공개 베타가 이제 라이브",
+  "u": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "release"
+  ],
+  "d": "2026-12-02",
+  "o": "AT Protocol: The Spaces Public Beta is Now Live",
+  "x": "AT Protocol에 개인 및 선택 공유 데이터를 지원하는 새로운 “Spaces” 모델이 공개 베타로 출시됐다. 사용자는 자신의 개인 데이터 "
+ },
+ {
+  "t": "Anthropic가 연중 가장 바쁜 주에 우리를 정지시켰다",
+  "u": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm"
+  ],
+  "d": "2026-12-02",
+  "o": "Anthropic suspended us in the busiest week of the year",
+  "x": "Anthropic의 주요 Claude 모델이 갑자기 사용 정지되었다. 정지는 사용량이 정책 위반으로 오인된 테스트 스위트 트래픽 때문이었다. 회"
+ },
+ {
+  "t": "보호되지 않은 AI 엔드포인트 하나가 스타트업의 API 예산을 하룻밤 사이에 소진시킬 수 있다",
+  "u": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "backend-data",
+   "industry"
+  ],
+  "d": "2026-12-02",
+  "o": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+  "x": "IP 기반 요청 수 제한만으로는 LLM 호출 비용을 제어하기 어렵다. 입력 토큰과 출력 토큰의 비율 차이로 단일 요청이 수백 건의 정상 요청 비"
+ },
+ {
+  "t": "전 직원에게 청구서 이메일 재전송",
+  "u": "https://dev.to/wyodeb/retry-all-how-a-friday-cleanup-emails-invoices-to-a-former-employee-36b3",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "security",
+   "backend-data",
+   "career-culture"
+  ],
+  "d": "2026-12-02",
+  "o": "Retry all: emailing invoices to a former employee",
+  "x": "Solid Queue를 사용해 백그라운드 작업을 DB 테이블에 저장하면서, 큐 테이블에 쓰기 권한이 있는 경우임의의 작업을 실행할 수 있는 보안"
+ },
+ {
+  "t": "나는 지난달까지 “git forge”가 뭔지 몰랐다",
+  "u": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "release",
+   "industry"
+  ],
+  "d": "2026-12-02",
+  "o": "I didn't know what a \"git forge\" was until last month",
+  "x": "우리는 Entire와 파트너십을 맺었으며, Entire는 에이전트와 인간 협업을 위한 Git forge이다. Git forge는 리포지토리를 호"
+ },
+ {
+  "t": "내 실험을 스스로 봉인하기",
+  "u": "https://dev.to/kenwalger/sealing-my-own-experiment-1674",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "showcase"
+  ],
+  "d": "2026-12-02",
+  "o": "Sealing My Own Experiment"
+ },
+ {
+  "t": "암호 종말",
+  "u": "https://www.argmin.net/p/cryptopocalypse",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-02",
+  "o": "Cryptopocalypse"
+ },
+ {
   "t": "baidu / Unlimited-SVG",
   "u": "https://github.com/baidu/Unlimited-SVG",
   "m": "2026-12",
