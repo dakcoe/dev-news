@@ -1,5 +1,328 @@
 [
  {
+  "title": "baidu / Unlimited-SVG",
+  "url": "https://github.com/baidu/Unlimited-SVG",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 672,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/baidu/Unlimited-SVG"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 672,
+  "score": 71,
+  "image": "https://opengraph.githubassets.com/1/baidu/Unlimited-SVG",
+  "link_status": null,
+  "ko_title": "baidu / Unlimited-SVG",
+  "summary": "0.5 B 활성 파라미터를 가진 멀티모달 모델 Unlimited-SVG가 공개돼 이미지 를 구조화된 편집 가능한 SVG 로 변환한다. 모델은 DeepSeek-OCR 기반이며 GitHub, Hugging Face Spaces, ModelScope 에서 각각 코드와 데모를 제공한다. 복잡 이미지의 SVG 생성 시 10 000 토큰을 초과하는 장기 컨텍스트 문제를 완화한다.",
+  "why": "이미지를 SVG로 변환할 때 1만 토큰을 넘는 긴 컨텍스트 처리 속도가 느려지는 문제를 완화한다. 복잡한 이미지의 벡터화 파이프라인을 구축하거나 기존 방식의 병목이 있을 때 대안으로 검토할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "open-source"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM",
+  "url": "https://dev.to/gde/pre-inference-guardrails-prompt-dlp-stopping-pii-secrets-prompt-injection-before-your-llm-8g9",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 16,
+  "comments": 1,
+  "published_at": 1796118143.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/pre-inference-guardrails-prompt-dlp-stopping-pii-secrets-prompt-injection-before-your-llm-8g9"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpfi32rqg8sgmjvxdz8ln.png",
+  "link_status": "ok",
+  "ko_title": "사전 추론 가드레일 및 프롬프트 DLP — LLM에서 PII·시크릿·프롬프트 인젝션 차단",
+  "summary": "Sarrera 오픈소스 엔터프라이즈 AI 인퍼런스 게이트웨이에 사전 추론 가드레일과 프롬프트 DLP 엔진을 통합했다. 23개의 체크섬 검증 탐지기와 Cloudflare AI 가드레일 분류 체계, 전역·사용자·그룹 우선순위, SHA-256 SIEM 감사 로그를 제공한다. 엔진은 모든 추론 경로를 차단점으로 거쳐 LLM에 도달하기 전에 민감 정보를 차단한다.",
+  "why": "자체 호스팅 LLM 환경에서 프롬프트에 시크릿이나 PII가 유입되면 추론 후 감사로는 이미 늦다. 이 엔진은 모든 추론 경로에서 LLM 도달 전 민감 정보를 차단해 데이터 유출 사고를 원천 차단한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "A VS Code Extension to Paste Context and Apply Diffs (Works with Any Free Chatbot)",
+  "url": "https://dev.to/effessdev/your-ai-can-write-the-code-reptclip-makes-it-happen-1h4k",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 34,
+  "comments": 2,
+  "published_at": 1796125807.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/effessdev/your-ai-can-write-the-code-reptclip-makes-it-happen-1h4k"
+  ],
+  "cross_source_count": 1,
+  "score": 68,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpx7uevh56g4jt9jmskva.jpg",
+  "link_status": "ok",
+  "ko_title": "VS Code 확장 프로그램 ReptClip – 컨텍스트 붙여넣기와 Diff 적용",
+  "summary": "ReptClip은 VS Code에서 선택한 파일들을 마크다운 형태로 복사해 AI 챗봇에 붙여넣을 수 있게 해준다. 챗봇이 제안한 변경 사항을 한 번의 클릭으로 프로젝트에 적용한다. 버전 2.3.0에서 여러 개선이 포함됐으며, 별도 AI 구독 없이 모든 무료 챗봇과 사용 가능하다.",
+  "why": "기존에 파일을 수동으로 복사해 챗봇에 붙여넣던 방식이 사라진다. AI가 제안한 코드 변경 사항을 수작업으로 옮기지 않고 버튼 하나로 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "release"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "Benchmarking Ollama thinking models: my agent CLI never sent thinking off",
+  "url": "https://dev.to/iam-tech/benchmarking-ollama-thinking-models-my-agent-cli-never-sent-thinking-off-2i7c",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 3,
+  "comments": 8,
+  "published_at": 1796115620.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/iam-tech/benchmarking-ollama-thinking-models-my-agent-cli-never-sent-thinking-off-2i7c"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fcasareanderson%2Fblog-kit%2Fmain%2Fcovers%2Fpre-81-11-10-benchmarking-thinking-models-reasoning-off.png",
+  "link_status": "ok",
+  "ko_title": "Ollama 사고 모델 벤치마킹: 내 에이전트 CLI가 사고 끄기를 보내지 않음",
+  "summary": "벤치마크에서 think:false 플래그가 실제로 전달되지 않아 모델이 사고 모드로 동작했고, 이에 따라 토큰 사용량과 응답 시간이 크게 늘어났다. 동일한 프롬프트에 대해 think:false를 적용했을 때 2분 14초 → 10.9초, 2,501 토큰 → 119 토큰으로 비용이 크게 감소했다. Ollama의 OpenAI 호환 /v1 엔드포인트에서 사고를 끄는 정확한 방법은 요청에 think:false를 명시하는 것이었다.",
+  "why": "Ollama의 OpenAI 호환 엔드포인트를 쓰는 에이전트 CLI에서 think:false를 요청 본문에 명시해야 사고 모드가 실제로 꺼진다. 모델 생성 시 파라미터로 설정하는 방식은 무시되므로 이 방법으로만 비용을 통제할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "dev-tools"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "Hetzner Inference API",
+  "url": "https://www.hetzner.com/ai/inference-api/",
+  "source": "hackernews",
+  "upvotes": 355,
+  "comments": 126,
+  "published_at": 1796115107,
+  "discussion": "https://news.ycombinator.com/item?id=50712416",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.hetzner.com/ai/inference-api/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Hetzner Inference API — AI 추론을 직접 관리",
+  "summary": "Hetzner는 자체 데이터센터에서 GDPR·ISO 27001 인증을 받은 모델을 API 형태로 제공한다. 사용량과 비용을 실시간 확인·제한 설정 가능하며, 입력 토큰에 대해 저렴한 요금을 적용한다. OpenAI·Anthropic API와 호환돼 기존 코드를 그대로 사용할 수 있다.",
+  "why": "기존 OpenAI나 Anthropic API를 쓰는 백엔드 코드를 수정 없이 Hetzner로 옮길 수 있다. 반복되는 프롬프트 입력에 낮은 요금이 적용돼 추론 비용 구조가 달라진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "biolend83 / tubehaus",
+  "url": "https://github.com/biolend83/tubehaus",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 627,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/biolend83/tubehaus"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 627,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/biolend83/tubehaus",
+  "link_status": null,
+  "ko_title": "biolend83 / tubehaus — YouTube 대안 앱",
+  "summary": "공식 TubeHaus 저장소는 github.com/biolend83/tubehaus이며, 다른 복제본에서 제공하는 .7z·.run 파일은 악성코드일 수 있다. 공식 릴리스 페이지에서만 다운로드하고, 의심 파일을 실행했을 경우 삭제·악성코드 검사·비밀번호 변경이 권장된다.",
+  "why": "공식 저장소 외의 복제본에서 배포하는 7z와 run 파일은 악성코드일 수 있다. 이 파일들을 실행했다면 삭제하고 전체 악성코드 검사 및 비밀번호 변경을 해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "web",
+   "devops-infra",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+  "source": "hackernews",
+  "upvotes": 161,
+  "comments": 103,
+  "published_at": 1796127180,
+  "discussion": "https://news.ycombinator.com/item?id=50713966",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Squashfs: AI 문제와 AI 스타일 문제 다수 수정",
+  "summary": "최근 AI가 생성한 코드 보고서에서 발견된 여러 문제를 해결하기 위해 23개의 패치가 제출되었다. 주요 내용은 CONFIG_DYNAMIC_DEBUG가 활성화된 경우 squashfs_lookup()에서 발생하는 버그와, 조각 인덱스가 다음 테이블 시작 위치와 정확히 맞아야 하는 검증 로직 추가이다.",
+  "why": "AI가 생성한 코드 리뷰는 컨텍스트 부재로 인해 오히려 문제를 증폭시킬 수 있다. AI의 지적을 무조건 수용하면 끝없는 수정 사이클에 빠질 위험이 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "How long Traefik keeps routing to a backend that's already gone",
+  "url": "https://dev.to/alexgeorgiev17/how-long-traefik-keeps-routing-to-a-backend-thats-already-gone-24jp",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 13,
+  "comments": 0,
+  "published_at": 1796122800.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/alexgeorgiev17/how-long-traefik-keeps-routing-to-a-backend-thats-already-gone-24jp"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpadq6d3pm6winwfpglyj.png",
+  "link_status": "ok",
+  "ko_title": "트래픽 중 사라진 백엔드에 대해 Traefik이 라우팅을 유지하는 시간",
+  "summary": "기본 설정만으로는 Traefik 3.8.0이 죽은 백엔드를 감지하지 못하고 502 오류를 지속한다. 두 가지 별도 설정 블록을 적용하면 감지가 가능하지만, 상태 표시를 업데이트하려면 추가 옵션이 필요하다.",
+  "why": "기본 설정만으로는 죽은 백엔드를 감지하지 못해 502 오류가 지속된다. 두 가지 설정 블록을 적용해야 감지가 가능해진다. 상태 표시 업데이트에는 추가 옵션이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "Bob's Company",
+  "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+  "source": "hackernews",
+  "upvotes": 323,
+  "comments": 170,
+  "published_at": 1796114794,
+  "discussion": "https://news.ycombinator.com/item?id=50712373",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://lucumr.pocoo.org/2026/11/28/bob/"
+  ],
+  "cross_source_count": 1,
+  "score": 36,
+  "image": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png",
+  "link_status": "ok",
+  "ko_title": "밥의 회사",
+  "summary": "밥은 AI 도구인 Claude와 Codex에 몰두하면서 직원 16명 중 13명을 해고하고 3명만 남겼다. 남은 엔지니어들은 이제 AI가 만든 PR을 검토하며 업무를 진행한다. 그는 AI가 엔지니어를 대체할 뿐 아니라 자신의 사업 자체도 대체할 수 있다는 점을 인식했다.",
+  "why": "AI가 생성한 PR을 검토하는 업무로 전환 시, 기존 개발자의 역할이 코드 작성에서 품질 검증으로 이동한다. 이 구조에서는 AI가 산출한 결과물의 정확성을 사람이 최종 확인해야 하므로, 리뷰 기준을 명확히 설정해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "industry"
+  ],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
+  "title": "Advent of Code 2026",
+  "url": "https://adventofcode.com/2026",
+  "source": "hackernews",
+  "upvotes": 203,
+  "comments": 83,
+  "published_at": 1796132877,
+  "discussion": "https://news.ycombinator.com/item?id=50714945",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://adventofcode.com/2026"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "어드벤트 오브 코드 2026",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-02T00:00:01.783724+09:00",
+  "batch_label": "12월 2일 00:00"
+ },
+ {
   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
   "source": "rss",
