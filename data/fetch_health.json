@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-20T16:00:37+09:00",
-   "total": 16,
-   "counts": {
-    "ok": 11,
-    "short": 1,
-    "robots": 1,
-    "blocked": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://grapheneos.social/@GrapheneOS/117645038299496084",
-     "source": "hackernews",
-     "reason": "short"
-    },
-    {
-     "url": "https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://openai.com/business/learn/deploying-daybreak-red",
-     "source": "rss",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-11-21T00:00:36+09:00",
    "total": 17,
    "counts": {
@@ -533,6 +505,15 @@
      "reason": "robots"
     }
    ]
+  },
+  {
+   "at": "2026-12-01T16:00:38+09:00",
+   "total": 16,
+   "counts": {
+    "ok": 14,
+    "github": 2
+   },
+   "failures": []
   }
  ]
 }

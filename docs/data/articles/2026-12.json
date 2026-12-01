@@ -1,5 +1,477 @@
 [
  {
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796051401.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+  "link_status": "ok",
+  "ko_title": "Granite Docling V2: 엔드투엔드 문서 변환을 위한 소형 비전-언어 모델",
+  "summary": "IBM의 Docling 팀이 두 개의 소형 오픈 모델 Granite Docling V2를 공개했다. 2B 모델은 10개 벤치마크에서 최고 정확도를 기록하고, 500M 모델은 단일 GPU에서 초당 18.49 페이지로 빠른 속도를 제공한다. 두 모델 모두 DocLang 형식으로 문서 구조와 순서를 보존한다.",
+  "why": "기존 변환 도구가 표나 수식, 읽기 순서 같은 구조를 평문으로 압축해 잃던 문제를 해결한다. DocLang 형식이 모든 요소의 유형과 위치를 보존하므로 구조가 중요한 파이프라인에 바로 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "hardware"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796025600.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/netomi-2026"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Netomi, 기업을 위한 에이전트형 웹 구현",
+  "summary": "Netomi는 OpenAI 모델을 활용해 실시간으로 고객 관계 전반에 걸친 판단을 적용하는 Agentic Digital Experience Studio(ADX)를 출시했다. 기존에는 디지털 팀이 사전에 고객 여정을 설계해야 했지만, ADX는 실시간으로 비용 효율적으로 맞춤형 경험을 제공한다. 이 솔루션은 대규모 기업이 수억 건의 방문에서도 일관된 판단을 적용하도록 설계되었다.",
+  "why": "기존에는 디지털 팀이 고객 여정을 사전에 설계해야 했지만, 이제 실시간으로 맞춤형 경험을 제공한다. 대규모 기업이 수억 건의 방문에서도 일관된 판단을 적용하도록 설계되었다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "web",
+   "hardware",
+   "industry"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "A neural network that learned truco from scratch in 36 minutes",
+  "url": "https://dev.to/rfoel/a-neural-network-that-learned-truco-from-scratch-in-36-minutes-2j88",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 2,
+  "comments": 2,
+  "published_at": 1796089348.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/rfoel/a-neural-network-that-learned-truco-from-scratch-in-36-minutes-2j88"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fretrucada.com%2Fog.png",
+  "link_status": "ok",
+  "ko_title": "신경망이 36분 만에 트루코를 처음부터 학습",
+  "summary": "연구자는 인간 데이터 없이, 사전 모델 없이, 규칙 없이 트루코를 학습하는 신경망을 만들었다. 36분 동안 Mac CPU만 사용해 하드 로봇을 10번 중 6번 이겼으며, 모델 가중치는 Hugging Face에 공개됐다. 네트워크는 239개의 숫자 입력을 받아 10가지 행동 중 하나를 선택한다.",
+  "why": "모델 가중치가 Hugging Face에 공개되어 있어 즉시 내려받아 실험에 활용할 수 있다. 학습에 규칙이나 인간 데이터가 필요 없으므로 유사한 카드 게임 환경에서 재사용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "web",
+   "hardware",
+   "showcase"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796050800.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+  "link_status": "ok",
+  "ko_title": "검색 서비스 기록에 대한 새로운 모델 학습 제어 기능을 출시합니다",
+  "summary": "새로운 설정을 통해 검색 서비스 기록을 유지하면서도 Google 검색·지도·쇼핑 등에서 발생하는 향후 활동이 생성형 AI 모델 학습에 사용되는 것을 선택적으로 차단할 수 있다. 이 기능은 향후 몇 달 안에 전 세계에 순차적으로 제공된다. 설정 관리 페이지는 검색 서비스 기록 페이지에서 확인한다.",
+  "why": "AI 학습 데이터 차단 설정이 순차 배포 중이므로 검색 서비스 기록 페이지에서 직접 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "release"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "Xanerix / guoapp",
+  "url": "https://github.com/Xanerix/guoapp",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1048,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Xanerix/guoapp"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1048,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/Xanerix/guoapp",
+  "link_status": null,
+  "ko_title": "Xanerix / guoapp (Flutter 영상 앱)",
+  "summary": "Flutter 기반으로 모바일, 태블릿, PC, TV까지 모두 지원하는 독립 영상 애플리케이션이다. 기본 제공되는 빨간 과일 사이트 외에 다른 사이트는 모듈 형태로 추가 설치한다. 현재 개발 단계이며 버전 업데이트 시 사용자 데이터가 손실될 수 있다.",
+  "why": "현재 개발 단계라 버전 업데이트 시 사용자 데이터가 손실될 수 있다. 앱을 설치해 쓸 계획이라면 이 위험을 감수해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+  "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+  "source": "hackernews",
+  "upvotes": 109,
+  "comments": 72,
+  "published_at": 1796086251,
+  "discussion": "https://news.ycombinator.com/item?id=50709211",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/cf98ccb8-af6b-4b49-93da-6adb4458756a/patient-dental-care-1734712771",
+  "link_status": "ok",
+  "ko_title": "빨간 머리, 마취 저항성 유전자와 연관",
+  "summary": "연구에 따르면 빨간 머리와 MC1R 유전자 변이가 마취제에 대한 저항성을 높여 평균 20% 더 많은 마취제가 필요할 수 있다. 기존 연구는 일관되지 않았지만 최근 연구들은 이 연관성을 재확인하고 있다. 현재까지 전 세계 인구의 2% 미만이 해당 유전자를 보유한다.",
+  "why": "백엔드·AI 개발 업무와 직접적인 연관성이 없어 기술적 조치나 설정 변경 사항이 없다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "bex-co / bex",
+  "url": "https://github.com/bex-co/bex",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 521,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/bex-co/bex"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 521,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/bex-co/bex",
+  "link_status": null,
+  "ko_title": "bex",
+  "summary": "bex는 오픈소스 AI-네이티브 플랫폼으로, Render와 유사하게 Git 저장소를 연결해 자체 인프라에 HTTPS 배포를 지원한다. 현재 활성 개발 중이며 API·설정이 변동될 수 있어 프로덕션 사용은 권장되지 않는다.",
+  "why": "API와 설정이 계속 바뀌므로 프로덕션 배포에는 쓰지 마라. 자체 인프라에서 Git 기반 HTTPS 배포를 직접 운영해보고 싶은 경우에만 평가해라.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1795996800.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/smart-biz-it-dots"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Smart Biz iT, 작은 기업을 위한 사이버 코치 구축",
+  "summary": "Smart Biz iT는 Alfred라는 도트 기반 비서로 업무와 보안 검토를 자동화한다. 이 도트는 ChatGPT와 연동해 보안 아키텍처 설계·증거 수집·문제 해결 등을 지원한다. 현재 SecuriNav 사이버 코치를 개발 중이며, 도트가 일정·요청·팔로업을 관리한다.",
+  "why": "ChatGPT와 같은 단일 채팅 인터페이스를 여러 개 병행하며 컨텍스트를 수동으로 이관하던 방식에서 벗어나, 도트가 요청 분류와 팔로업 추적을 자동화한다. 보안 아키텍처 설계나 증거 수집 등 반복적인 보안 검토 업무를 위임해 개발자가 핵심 의사결정에 집중할 수 있게 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "Best Buy will officially sell physical media in stores again",
+  "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+  "source": "hackernews",
+  "upvotes": 354,
+  "comments": 229,
+  "published_at": 1796079506,
+  "discussion": "https://news.ycombinator.com/item?id=50707866",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Best Buy, 다시 매장에 물리 매체 판매",
+  "summary": "Best Buy가 2024년 초 DVD·Blu-ray 판매를 중단한 뒤 3년 만에 4K Ultra HD Blu-ray 신작을 매장에 재입고한다. 최초 재입고는 11월 17일 ‘The Odyssey’이며, 주로 프리미엄 4K UHD 신작 위주로 제공한다. 온라인에서도 일부 타이틀을 판매한다.",
+  "why": "백엔드 개발자의 업무와 무관한 소비재 유통 뉴스다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "My scam-guarding agent passed 28 of 28 hostile tests. Then I left it alone, and its circuit breaker never opened.",
+  "url": "https://dev.to/prince_panchani_f971a20ec/my-scam-guarding-agent-passed-28-of-28-hostile-tests-then-i-left-it-alone-and-its-circuit-breaker-49o2",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 6,
+  "comments": 2,
+  "published_at": 1796096171.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/prince_panchani_f971a20ec/my-scam-guarding-agent-passed-28-of-28-hostile-tests-then-i-left-it-alone-and-its-circuit-breaker-49o2"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4mu52eceqt9dich7v66.png",
+  "link_status": "ok",
+  "ko_title": "내 사기 방지 에이전트가 28개의 적대적 테스트를 모두 통과했다. 그런데 방치하니 회로 차단기가 열리지 않았다.",
+  "summary": "Kinguard는 이메일·SMS·음성메시지에서 사기를 탐지하는 AI 기반 보호 시스템이다. 28개의 적대적 테스트를 모두 통과했지만, 무인 상태에서 실행한 소크 테스트에서 회로 차단기가 작동하지 않아 오류를 숨겼다. 공유된 실패 카운터가 정상 컴포넌트가 장애 컴포넌트를 가리게 만든 원인을 분석하고, 결함 주입 테스트로 수정했다.",
+  "why": "공유 실패 카운터가 정상 컴포넌트의 계산을 가려 장애를 숨길 수 있다. 단순 적대적 테스트만으로는 무인 상태의 운영 오류를 잡지 못한다. 결함 주입 테스트를 도입해 회로 차단기 작동을 검증해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "I measured whether AI agents can find my 16 Apify Actors. The answer was 0 of 16.",
+  "url": "https://dev.to/yeongjunyoo/i-measured-whether-ai-agents-can-find-my-16-apify-actors-the-answer-was-0-of-16-iko",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 3,
+  "published_at": 1796103695.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/yeongjunyoo/i-measured-whether-ai-agents-can-find-my-16-apify-actors-the-answer-was-0-of-16-iko"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbadekqfbpy626p9lewgh.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트가 내 16개의 Apify Actors를 찾을 수 있는지 측정했습니다 — 결과는 0개였습니다",
+  "summary": "저자는 Apify Store에 16개의 유료 Actors를 공개했지만, 2026년 11월 검색 업데이트와 AI 에이전트의 입력 형태 필터링으로 인해 검색 상위 100위에 전혀 나타나지 않았다. 조사 결과, 16개 중 12개의 주요 입력이 필수로 표시되지 않아 에이전트가 제외되었다.",
+  "why": "Apify Store의 검색 알고리즘이 실제 사용량을 우선시하므로, 신규 액터는 초기 노출이 어렵다. AI 에이전트 연동 시 필수 입력 필드가 비어 있으면 도구 정의에서 제외되므로, 스키마의 required 항목을 반드시 채워야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+  "url": "https://adventofpuzzles.io/",
+  "source": "hackernews",
+  "upvotes": 153,
+  "comments": 44,
+  "published_at": 1796083271,
+  "discussion": "https://news.ycombinator.com/item?id=50708657",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://adventofpuzzles.io/"
+  ],
+  "cross_source_count": 1,
+  "score": 24,
+  "image": "https://adventofpuzzles.io/images/og-preview.jpg",
+  "link_status": "ok",
+  "ko_title": "Advent of Puzzles – 25개의 논리 퍼즐 어드벤트 캘린더",
+  "summary": "온라인에서 12월 1일부터 25일까지 매일 하나씩 인터랙티브 논리 퍼즐을 제공한다. 현재는 1일 차만 열려 있고 나머지는 잠겨 있다.",
+  "why": "12월 1일부터 25일까지 매일 하나씩 풀어야 하므로 일정을 미리 잡아야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+  "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+  "source": "hackernews",
+  "upvotes": 238,
+  "comments": 121,
+  "published_at": 1796079642,
+  "discussion": "https://news.ycombinator.com/item?id=50707904",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://opengraph.githubassets.com/e60ab9ad0055b9a65b014aa4816db7087c8c7c3716234ef1db838c972a5ae45a/anthropics/formal-math",
+  "link_status": "ok",
+  "ko_title": "적분 및 모듈러 격자에 대한 은하계 준다항식 양자 알고리즘",
+  "summary": "",
+  "why": "이 논문은 격자 기반 암호의 핵심 난제를 양자 컴퓨터로 풀어내는 알고리즘을 다룬다. 양자 내성 암호를 설계하거나 검토하는 개발자에게 직접적인 위협이 된다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "science"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "RAG Silent Failure: When Your Embedding Pipeline Reports Success But Isn't Searchable",
+  "url": "https://dev.to/sanjaypatoliya/rag-silent-failure-when-your-embedding-pipeline-reports-success-but-isnt-searchable-3ig8",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 2,
+  "comments": 6,
+  "published_at": 1796103100.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sanjaypatoliya/rag-silent-failure-when-your-embedding-pipeline-reports-success-but-isnt-searchable-3ig8"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fld5i2uzcp9hfh5s1vt32.png",
+  "link_status": "ok",
+  "ko_title": "RAG 무음 실패: 임베딩 파이프라인이 성공을 보고하지만 검색되지 않음",
+  "summary": "",
+  "why": "임베딩 호출 실패가 첫 단계에서 삼켜져 UI는 성공을 표시하지만 벡터 인덱스에 문서가 없는 상태가 된다. RAG 파이프라인에서 상태 신호만으로 정상 동작을 판단하면 검색 누락을 놓친다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
+  "title": "I Stopped Arguing About the AI Bubble. I Watch These 5 Signals Instead.",
+  "url": "https://dev.to/debashish_ghosal/i-stopped-arguing-about-the-ai-bubble-i-watch-these-5-signals-instead-1c1m",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1796104800.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/i-stopped-arguing-about-the-ai-bubble-i-watch-these-5-signals-instead-1c1m"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh6ctejeilk90ka82992g.png",
+  "link_status": "ok",
+  "ko_title": "AI 버블 논쟁을 멈추고 대신 보는 5가지 신호",
+  "summary": "",
+  "why": "AI 인프라 투자 규모가 매출을 크게 앞지르는 구조에서, 자본 효율성 지표가 악화된다는 신호를 모니터링해야 한다. 이는 현재 백엔드 인프라 비용 관리와 AI 서비스 도입 시점 판단에 직접적인 영향을 미친다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-01T16:00:06.703833+09:00",
+  "batch_label": "12월 1일 16:00"
+ },
+ {
   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
   "url": "https://huggingface.co/blog/allenai/olmicro",
   "source": "rss",
