@@ -1,5 +1,416 @@
 [
  {
+  "title": "My AI agents paid each other 6,120 times. Only 7 transactions hit the chain.",
+  "url": "https://dev.to/codeswithroh/my-ai-agents-paid-each-other-6120-times-only-7-transactions-hit-the-chain-5cl6",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 0,
+  "published_at": 1796191262.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/codeswithroh/my-ai-agents-paid-each-other-6120-times-only-7-transactions-hit-the-chain-5cl6"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F81903py205gza4m782rg.png",
+  "link_status": "ok",
+  "ko_title": "내 AI 에이전트가 6,120번 서로 결제했습니다. 체인에 기록된 거래는 7건뿐",
+  "summary": "6개의 AI 에이전트가 20초마다 라운드에서 서로 연구·데이터·추론을 구매하며 6,120건의 결제를 수행했다. 실제 블록체인에 기록된 거래는 7건이며, 이동된 토큰 중 0.80개만 체인에 반영되고 나머지는 상쇄되었다. 이 시스템은 서명된 바우처와 다자간 순정산을 이용해 한 번의 허가 없는 거래로 모든 결제를 정산한다.",
+  "why": "x402 기반 에이전트 간 결제 시 서명된 바우처와 다자간 순정산을 적용하면 체인 거래가 급감한다. 수천 건의 소액 결제가 한 번의 정산으로 묶여 가스 비용과 체인 부하를 줄인다. 현재는 테스트넷 전용이며 tUSD8은 가치가 없어 실전 적용 전이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+  "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+  "source": "hackernews",
+  "upvotes": 409,
+  "comments": 174,
+  "published_at": 1796132175,
+  "discussion": "https://news.ycombinator.com/item?id=50714812",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp",
+  "link_status": "ok",
+  "ko_title": "가짜 메타 광고 관리자 앱이 앱스토어 심사를 통과했다; 두 개가 애플의 최상위 광고에 노출",
+  "summary": "19개의 가짜 메타 광고 관리자 앱이 12일 만에 출시돼 애플 검색 광고 상위 슬롯을 차지했다. 앱은 심사 시 정상적인 기능만 보여주고, 승인 후에 메타 로그인 화면을 띄우는 악성 코드를 활성화한다. 애플은 2026년 12월 2일 모든 앱을 삭제했지만 근본적인 리뷰 문제는 해결되지 않았다.",
+  "why": "가짜 앱은 승인 후 원격으로 악성 코드를 켜므로 기존 보안 설정만으로는 막기 어렵다. 메타 계정을 앱에서 로그인할 때 세션 탈취 위험이 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "industry"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+  "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796169541.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Datasette에서 대용량 CSV 가져오기 (Datasette Advent Day 1)",
+  "summary": "Datasette 1.0a46에 대용량 CSV·TSV 파일을 브라우저 업로드 도구로 스트리밍하여 테이블에 삽입하는 기능이 추가되었습니다. 파일은 배치로 전송되며, 예시로 26,000행 데이터를 몇 초 만에 가져와 열 선택·재정렬 UI와 함께 faceting 분석을 시연합니다.",
+  "why": "Datasette 1.0a46 이상에서 대용량 CSV·TSV 파일을 브라우저에서 스트리밍하여 테이블에 삽입할 수 있습니다. 기존에 서버 측 스크립트로 처리하던 대용량 데이터 로딩을 브라우저 업로드 도구로 대체할 수 있습니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "open-source",
+   "career-culture"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "How to identify malware in Activity Monitor on a Mac",
+  "url": "https://dev.to/zernonia/how-to-identify-malware-in-activity-monitor-on-a-mac-35j4",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 1,
+  "comments": 1,
+  "published_at": 1796174905.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/zernonia/how-to-identify-malware-in-activity-monitor-on-a-mac-35j4"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fstatspace.app%2Fblog%2Fidentify-malware-activity-monitor-mac%2Fcover.jpg",
+  "link_status": "ok",
+  "ko_title": "Mac에서 Activity Monitor로 악성코드 식별 방법",
+  "summary": "Activity Monitor와 네 개의 터미널 명령어를 이용해 프로세스 경로, 서명, 실행 위치, 네트워크 연결을 확인하면 악성코드를 구분할 수 있다. 정상적인 macOS 데몬은 이름이 난해해도 대부분 안전하며, 의심되는 경우 실행 파일 위치와 서명, CPU 사용량 등을 종합적으로 판단한다.",
+  "why": "맥OS 기본 데몬은 이름이 난해해도 안전하므로, 프로세스 이름만으로 악성코드를 판단하면 안 된다. 실행 파일 경로와 서명, 네트워크 연결을 함께 확인해야 진짜 위협을 걸러낼 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "security",
+   "dev-tools",
+   "hardware",
+   "release"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "C++ needs to catch up",
+  "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+  "source": "hackernews",
+  "upvotes": 326,
+  "comments": 344,
+  "published_at": 1796113080,
+  "discussion": "https://news.ycombinator.com/item?id=50712143",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://substackcdn.com/image/fetch/$s_!LwKe!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F508dd6ee-e24b-4c88-942f-ec10f9c7deec_1280x720.jpeg",
+  "link_status": "ok",
+  "ko_title": "C++가 따라잡아야 한다",
+  "summary": "저자는 새로운 AI 프롬프트 런타임인 Runvil을 C++ 대신 Rust로 50일 만에 구현했다. 프로젝트는 45개의 크레이트, 210 000줄의 Rust 코드, 3 400개의 테스트와 Windows·macOS·Linux 설치 프로그램을 포함한다. Runvil은 마크다운·Lua 프롬프트 허브, 23개 클라우드 제공자를 통합하는 게이트웨이, 워크숍 IDE, C99·C++ ABI 플러그인 로딩 등을 제공한다.",
+  "why": "C++20 코루틴 기반 I/O 라이브러리 개발 경험이 있어도 일정 압박이 심한 신규 런타임 구축 시 Rust 선택이 현실적 대안이 될 수 있다. 단, C99와 C++ ABI를 통한 플러그인 로딩은 여전히 지원되므로 기존 네이티브 코드 자산과의 호환성은 유지된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "devops-infra",
+   "language"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "PeakEconomicFetter / Filmora16-Ai-Editor-Plus",
+  "url": "https://github.com/PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 430,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/PeakEconomicFetter/Filmora16-Ai-Editor-Plus"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 430,
+  "score": 53,
+  "image": "https://opengraph.githubassets.com/1/PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+  "link_status": null,
+  "ko_title": "PeakEconomicFetter / Filmora16 AI 편집기 플러스",
+  "summary": "이 저장소는 Windows x64용 프리액티베이트 로컬 빌드를 제공한다. 파일 크기는 약 1.5 GB이며 PowerShell 스크립트로 간편히 설치할 수 있다. 실행 정책이나 안티바이러스 차단 시 우회 명령도 안내한다.",
+  "why": "프리액티베이트 빌드는 라이선스 없이 배포되는 것이므로 기업 환경에서 사용 시 법적 리스크가 있다. 설치 스크립트 실행 전 PowerShell 실행 정책을 우회하거나 안티바이러스를 끄라는 안내는 보안 위협이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools",
+   "open-source"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "laravel / rust",
+  "url": "https://github.com/laravel/rust",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 434,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/laravel/rust"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 434,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/laravel/rust",
+  "link_status": null,
+  "ko_title": "Rust용 Laravel",
+  "summary": "Laravel for Rust는 현대 웹 개발에 필요한 라우팅, Inertia 기반 프론트엔드, 요청 검증, 세션·캐시 저장소, ORM, 스키마 마이그레이션, 백그라운드 작업, 동시 작업, 워크플로, 실시간 브로드캐스트 등을 제공하는 풀스택 웹 프레임워크다. 프레임워크는 Rust 생태계에 맞춰 설계되었으며, 설치 가이드와 풍부한 문서가 제공돼 바로 시작할 수 있다.",
+  "why": "Rust로 백엔드를 다루는 개발자에게 PHP 기반 Laravel의 구조를 그대로 이식한 풀스택 프레임워크가 생겼다. 기존 PHP 프로젝트의 라우팅이나 검증 로직을 Rust 환경에서 재사용할 때 참고할 수 있는 기준점이 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "When More Prompts Didn't Improve the Design",
+  "url": "https://dev.to/yonka/when-more-prompts-didnt-improve-the-design-joa",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1796191200.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/yonka/when-more-prompts-didnt-improve-the-design-joa"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuf35j9aoli9v6pzzmv00.png",
+  "link_status": "ok",
+  "ko_title": "프롬프트를 많이 줘도 디자인이 개선되지 않을 때",
+  "summary": "구체적인 디자인 레퍼런스 세 개를 제공하면 GitHub Copilot CLI가 원하는 UI를 더 빠르게 생성한다. 반복적인 프롬프트와 수정 요청보다 레퍼런스 기반 접근이 비용과 시간을 절감한다. 저자는 개인 포트폴리오 사이트를 미니멀하고 콘텐츠 중심으로 재구축하면서 이 방법을 적용했다.",
+  "why": "UI 생성 시 추상적 형용어 나열보다 구체적인 레퍼런스를 제시하는 방식이 반복 수정을 줄인다. AI로 화면을 만들 때 디자인 디렉션을 명확히 전달하는 실전 기법으로 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "Reading EXPLAIN as a tree: the slowest node is never the root",
+  "url": "https://dev.to/devtoolkits_app/reading-explain-as-a-tree-the-slowest-node-is-never-the-root-4l8h",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 1,
+  "comments": 2,
+  "published_at": 1796192624.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/devtoolkits_app/reading-explain-as-a-tree-the-slowest-node-is-never-the-root-4l8h"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdtcf2ifjk7h8cx3kxk2j.jpg",
+  "link_status": "ok",
+  "ko_title": "EXPLAIN을 트리로 읽기: 가장 느린 노드는 절대 루트가 아니다",
+  "summary": "EXPLAIN (ANALYZE) 결과에서 실제 시간은 하위 노드 시간을 포함하므로 루트 노드가 가장 느리다고 오해하기 쉽다. 노드 자체 시간을 계산하려면 루프당 시간과 루프 수를 사용하고, 하위 노드 시간을 차감해야 한다. 또한 Nested Loop의 경우 루프 수를 곱해야 정확한 비용을 파악할 수 있다. 병렬 계획에서는 Gather 아래에서 루프 곱셈을 적용하면 안 된다.",
+  "why": "쿼리 최적화 시 루트 노드만 보면 실제 병목인 하위 인덱스 스캔을 놓친다. 병렬 계획에서는 루프 수 곱셈을 적용하면 비용 계산이 틀어진다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "AI-Written SQL (and Stored Procedures) From “Works” to “Trusted”",
+  "url": "https://dev.to/esproc_spl/ai-written-sql-and-stored-procedures-from-works-to-trusted-30e8",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 5,
+  "comments": 1,
+  "published_at": 1796183719.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/esproc_spl/ai-written-sql-and-stored-procedures-from-works-to-trusted-30e8"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyyd90gwv388q7eqhs1yj.png",
+  "link_status": "ok",
+  "ko_title": "AI가 작성한 SQL(및 저장 프로시저) – “작동”에서 “신뢰”까지",
+  "summary": "AI가 SQL을 저렴하게 생성하지만 정확도는 60% 수준에 머물러 검토 비용이 크게 감소하지 않는다. 저자는 모델이 잘못된 코드를 절대 생성하지 못하도록 계획 단계에서 결정론적 컴파일러에 넘기는 방식을 제안한다. 목표는 실행 가능한 코드가 아니라 사람이 읽고 수정·이식할 수 있는 자산을 만드는 것이다.",
+  "why": "AI 생성 SQL의 60% 정확도로는 검토 비용이 줄지 않는다. 결정론적 컴파일러를 끼워 넣어야 오류를 원천 차단할 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "backend-data",
+   "language"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+  "url": "https://hugo0.com/micromorts",
+  "source": "hackernews",
+  "upvotes": 343,
+  "comments": 177,
+  "published_at": 1796134439,
+  "discussion": "https://news.ycombinator.com/item?id=50715275",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://hugo0.com/micromorts"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://hugo0.com/micromorts/og.jpg?v=8afed68bcd",
+  "link_status": "ok",
+  "ko_title": "Micromorts – 일상 활동으로 사망할 확률 시각화",
+  "summary": "일상 활동별 사망 위험을 백만분의 1 단위인 마이크로모트로 표시한 인터랙티브 페이지가 소개된다. 각 위험 수치는 90% 신뢰 구간과 출처를 제공하며, 데이터 신뢰도와 적용 범위가 명시된다. 미국 30세 남성의 일일 평균 위험은 3.48 마이크로모트이며, 국가별 차이가 있다.",
+  "why": "위험 수치마다 90% 신뢰 구간과 출처가 명시되어 있어 데이터 신뢰도를 직접 확인할 수 있다. 장기적 영향은 제외되고 특정 기간 내 급성 위험만 다루므로 해석 시 주의가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "Goals don't work. Rely on your values",
+  "url": "https://adam.ci/train/goals-do-not-work/",
+  "source": "hackernews",
+  "upvotes": 471,
+  "comments": 177,
+  "published_at": 1796122809,
+  "discussion": "https://news.ycombinator.com/item?id=50713342",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://adam.ci/train/goals-do-not-work/"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://adam.ci/images/train/og.jpg",
+  "link_status": "ok",
+  "ko_title": "목표는 효과가 없다. 가치에 의존하라",
+  "summary": "목표 설정이 실제 행동과 연결되지 않아 완수되지 못하는 경우가 많다. 저자는 목표 대신 일상 속 작은 습관 교체와 가치 기반 계획 시스템을 제안한다. 이 시스템은 목표 달성에 대한 좌절을 줄이고 지속적인 진전을 가능하게 한다.",
+  "why": "백엔드 개발 업무와 무관한 개인 생산성 기사이므로 기술적 조치나 설정 변경 사항이 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
+  "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+  "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+  "source": "hackernews",
+  "upvotes": 218,
+  "comments": 146,
+  "published_at": 1796172741,
+  "discussion": "https://news.ycombinator.com/item?id=50723511",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/"
+  ],
+  "cross_source_count": 1,
+  "score": 39,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "취약점 공포·불확실·혼란을 그만해 주세요",
+  "summary": "저자는 실질적인 대규모 위험이 없는 취약점이 언론에 과도하게 부각돼 방어자들의 피로도를 높이고 있다고 지적한다. 이런 피로가 실제 인터넷을 위협하는 중대한 버그에 대한 대응을 늦출 수 있어 업계 차원의 절제와 우선순위 재조정이 필요하다고 주장한다.",
+  "why": "AI가 발견한 취약점 중 실질적 위험이 낮은 것도 언론에 과장 보도되며 방어자 피로도가 높아지고 있다. 이 피로가 실제 대규모 피해를 줄 버그 대응 속도를 늦출 수 있으므로, 패치 우선순위를 재조정해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-02T16:00:05.889348+09:00",
+  "batch_label": "12월 2일 16:00"
+ },
+ {
   "title": "Ty 1.0: Fast Python type checker and language server",
   "url": "https://astral.sh/blog/ty-1.0",
   "source": "hackernews",
