@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-22T08:00:27+09:00",
-   "total": 13,
-   "counts": {
-    "ok": 10,
-    "github": 3
-   },
-   "failures": []
-  },
-  {
    "at": "2026-11-22T16:00:31+09:00",
    "total": 13,
    "counts": {
@@ -488,6 +479,28 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-03T08:00:45+09:00",
+   "total": 17,
+   "counts": {
+    "blocked": 1,
+    "robots": 1,
+    "ok": 13,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
   }
  ]
 }
