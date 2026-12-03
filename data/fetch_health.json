@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-23T00:00:29+09:00",
-   "total": 12,
-   "counts": {
-    "ok": 9,
-    "github": 3
-   },
-   "failures": []
-  },
-  {
    "at": "2026-11-24T08:00:31+09:00",
    "total": 19,
    "counts": {
@@ -504,6 +495,28 @@
    "failures": [
     {
      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-04T00:00:33+09:00",
+   "total": 16,
+   "counts": {
+    "blocked": 1,
+    "ok": 11,
+    "github": 3,
+    "robots": 1
+   },
+   "failures": [
+    {
+     "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
      "source": "hackernews",
      "reason": "robots"
     }

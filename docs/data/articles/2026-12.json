@@ -1,5 +1,460 @@
 [
  {
+  "title": "dickwu / apple-design-skill",
+  "url": "https://github.com/dickwu/apple-design-skill",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 525,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/dickwu/apple-design-skill"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 525,
+  "score": 67,
+  "image": "https://opengraph.githubassets.com/1/dickwu/apple-design-skill",
+  "link_status": null,
+  "ko_title": "dickwu / apple-design-skill — Apple 디자인 가이드 검토 에이전트",
+  "summary": "Apple Human Interface Guidelines를 기반으로 UI를 자동 검토하고 개선하는 AI 스킬이다. Flutter, React Native, Tauri, Electron, SwiftUI, UIKit, AppKit 등 여러 프레임워크를 지원한다. skills CLI를 통해 Claude Code, Cursor, Codex 등 다양한 에이전트에 손쉽게 설치할 수 있다.",
+  "why": "Apple HIG를 기반으로 UI를 자동 검토하는 도구다. Flutter, React Native, SwiftUI 등 여러 프레임워크의 코드를 대상으로 사용할 수 있다. Claude Code, Cursor, Codex 등 기존에 쓰는 에이전트에 바로 설치할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "Cloudflare will be fully post-quantum in 2027",
+  "url": "https://blog.cloudflare.com/project-quantum-leap/",
+  "source": "hackernews",
+  "upvotes": 290,
+  "comments": 166,
+  "published_at": 1796300798,
+  "discussion": "https://news.ycombinator.com/item?id=50744609",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.cloudflare.com/project-quantum-leap/"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+  "link_status": "ok",
+  "ko_title": "Cloudflare, 2027년 완전 포스트양자화 목표",
+  "summary": "Cloudflare는 2027년까지 모든 서비스에 포스트양자 암호화를 적용하겠다고 발표했다. 기존에 포스트양자 TLS와 터널을 제공해 왔으며, 현재 73%의 브라우저 연결이 포스트양자 암호화된다. 이번 가속은 양자 컴퓨터 위험과 AI 기반 연구 결과에 기반한다.",
+  "why": "Cloudflare가 2029년에서 2027년으로 포스트양자 전환 시점을 앞당겼다. 백엔드 서비스의 TLS 구성을 점검할 시점이 도래했다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "web",
+   "devops-infra",
+   "science"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796169600.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/voice-code-bench"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "Voice Code Bench, Open ASR Leaderboard에 합류",
+  "summary": "Voice Code Bench는 300개의 인간 녹음 영어 직장 클립과 1,482개의 주석값을 포함한 벤치마크로, Hugging Face Open ASR Leaderboard의 영어 단문 결과에 추가되었다. 기존 WER 외에 Critical Token Entity Match 지표를 제공해 이메일, 파일 경로 등 중요한 엔터티 정확도를 측정한다. Whisper large-v3와 NVIDIA Parakeet TDT 0.6B v3 모델은 약 10% WER이지만 엔터티 매치 점수는 각각 87.31%와 78.81%로 차이를 보인다.",
+  "why": "WER가 비슷한 모델이라도 이메일이나 파일 경로 같은 핵심 값의 정확도는 크게 갈린다. 음성 데이터로 후속 작업을 돌리는 시스템이라면 WER만 보고 모델을 고르면 안 된다. Hugging Face 리더보드의 Entity Match 항목을 기준으로 모델을 재평가해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "hardware"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "margbug01 / MyDouyin",
+  "url": "https://github.com/margbug01/MyDouyin",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 456,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/margbug01/MyDouyin"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 456,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/margbug01/MyDouyin",
+  "link_status": null,
+  "ko_title": "MyDouyin·MyHongguo·MyTikTok·MyBili·MyYouTube·MyRenren·MyTV — 7가지 동영상 데스크톱 클라이언트",
+  "summary": "Go와 MyGo 기반의 경량 네이티브 데스크톱 앱으로, 하나의 창에서 국내·해외 7개 동영상 플랫폼을 통합한다. macOS(Apple Silicon·Intel)와 Windows 10/11을 지원하며, Electron이나 별도 FFmpeg·Node·Deno 없이 시스템 하드웨어 디코딩으로 바로 재생한다. 국내 플랫폼은 직결, 해외는 프록시 사용으로 서로 간섭 없이 동작한다.",
+  "why": "Electron이나 별도 FFmpeg 설치 없이 시스템 하드웨어 디코딩만으로 재생한다. Go 기반 네이티브 구조라 백엔드 개발자가 소스를 빠르게 읽거나 수정할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796306400.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/intuit"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "NightFalcon, 복잡한 워크플로우 보안 강화",
+  "summary": "Intuit와 OpenAI가 AI 기반 보안 검토 시스템 NightFalcon을 오픈소스로 공개했다. 이 시스템은 OpenAI 모델(Daybreak Red·Blue)을 활용해 서비스와 저장소 전반의 비즈니스 규칙·권한을 검토하고, 취약점을 워크플로우와 연결해 엔지니어가 수정하도록 돕는다. Intuit 내부 적용 결과 87%가 실제 취약점으로 확인돼 수정되었다.",
+  "why": "오픈소스 공개로 다중 서비스 워크플로우의 권한과 비즈니스 규칙을 자동 검토할 수 있다. 기능 테스트를 통과해도 놓치기 쉬운 보안 취약점을 워크플로우 맥락과 함께 제시해 수정에 활용한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "dev-tools",
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796169600.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/godaddy"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "GoDaddy, OpenAI Daybreak를 일상 보안 업무에 적용",
+  "summary": "GoDaddy는 OpenAI Daybreak 모델 두 가지를 활용해 코드 리뷰·취약점 분류와 레드팀 테스트를 자동화한다. 새로운 제품이나 주요 업데이트 시 보안 검증을 제품 배포 과정에 통합한다. 이를 통해 개발 속도를 유지하면서 보안 위험을 사전에 차단한다.",
+  "why": "코드 리뷰와 취약점 분류에 Daybreak Blue를, 레드팀 테스트에 Daybreak Red를 활용해 보안 검증을 배포 과정에 통합한다. 수동 보안 검토의 병목을 줄여 개발 속도를 유지하면서 신규 위험을 사전에 차단하는 방식이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety",
+   "security"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "What this week's quantum-safe SSH warning means for my own servers",
+  "url": "https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 8,
+  "comments": 0,
+  "published_at": 1796295600.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1srrkcsgxepll03t5we1.png",
+  "link_status": "ok",
+  "ko_title": "이번 주 양자 안전 SSH 경고가 내 서버에 의미하는 바",
+  "summary": "NSA가 양자 이후 암호화로 즉시 전환을 권고했으며, OpenSSH는 2022년부터 기본적으로 혼합 키 교환을 제공한다. 저자는 다양한 OpenSSH 버전을 Docker에서 테스트해 실제 협상되는 키 교환 알고리즘을 확인했다. 최신 버전에서는 mlkem768x25519-sha256가 기본이며, 구버전에서는 여전히 classic curve25519-sha256가 사용된다.",
+  "why": "서버가 Ubuntu 22.04라면 양자 안전 키 교환이 적용되지 않으므로 버전 업그레이드가 필요합니다. 최신 OpenSSH 10.0 이상에서만 표준화된 mlkem768x25519-sha256가 기본으로 동작합니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "devops-infra",
+   "science"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "What a missing signal taught me about building CTG-Escalate",
+  "url": "https://dev.to/sumit0rn/what-a-missing-signal-taught-me-about-building-ctg-escalate-2dlc",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 11,
+  "comments": 2,
+  "published_at": 1796293761.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sumit0rn/what-a-missing-signal-taught-me-about-building-ctg-escalate-2dlc"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzr1wzf9k8cgqwgnai8ob.png",
+  "link_status": "ok",
+  "ko_title": "누락된 신호가 CTG-Escalate 구축에 가르쳐 준 것",
+  "summary": "CTG-Escalate는 태아 심박수와 자궁 수축 데이터를 분석해 저산소 위험을 예측하는 파이썬 프로토타입이다. 마지막 17분의 신호가 완전히 누락돼도 품질 검사 없이 점수를 반환했던 문제를 발견하고, 신호 품질 검사를 모델과 분리했다. 이제 누락된 구간이 있으면 “읽을 수 없음”으로 표시해 전문가 검토를 유도한다.",
+  "why": "신호 품질 검사를 모델과 분리해 누락 구간이 있으면 점수를 반환하지 않는 구조로 바뀌었다. 데이터 전처리 단계에서 신호의 위치별 결측 여부를 검증하는 로직을 적용해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "language"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "Collaborative robot for small business: 5 cobots compared",
+  "url": "https://dev.to/pointl4/collaborative-robot-for-small-business-5-cobots-compared-4f2n",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 11,
+  "comments": 0,
+  "published_at": 1796308187.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/pointl4/collaborative-robot-for-small-business-5-cobots-compared-4f2n"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frlmhdpitdkycffu7d5fd.png",
+  "link_status": "ok",
+  "ko_title": "소기업용 협동 로봇: 5개 코봇 비교",
+  "summary": "소기업이 조립·포장·검사 자동화를 위해 코봇을 도입하려면 로봇 자체 가격 외에 엔드 이펙터, 프로그래밍, 안전 평가, 교육, 유지보수 비용이 추가돼 총비용이 두 배 이상 될 수 있다. 납기 기간도 8~16주로 길어져 일정 관리가 중요하다. 기사에서는 2026년에 고려할 만한 5개 코봇 모델을 비교한다.",
+  "why": "코봇 도입 시 로봇 가격 외에 엔드 이펙터와 안전 평가 등 부대 비용이 추가된다. 총 예산이 초기 예상의 두 배 이상으로 늘 수 있어 사전 계획이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
+  "url": "https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 8,
+  "comments": 0,
+  "published_at": 1796298034.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu5x2ebbb3t0dr0jw0ng1.png",
+  "link_status": "ok",
+  "ko_title": "JavaScript 번들용 SQLite, Lambda에서 분산 버전",
+  "summary": "JavaScript 번들을 실제 SQLite 파일로 저장해 모듈 관리와 트리 쉐이킹을 SQL 쿼리로 수행하는 실험을 소개한다. 이 방식은 기존 번들러인 esbuild와 비교 테스트를 포함하고, 512개의 AWS Lambda 함수에 걸쳐 빌드를 분산했을 때 속도 향상이 제한적임을 보여준다. 또한 첫 방문 시 자체 번들을 생성하는 웹사이트 구현 예시와 AWS Lambda Web Functions 활용 사례를 다룬다.",
+  "why": "esbuild와의 비교 테스트와 Lambda 분산 빌드 실험 결과를 참고할 수 있다. 단, 512개 Lambda 분산 시 속도 향상이 제한적이라는 점은 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "datasette 1.0a47",
+  "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796242145.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/2/datasette/"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://static.simonwillison.net/static/2026/column-drag-drop.webp",
+  "link_status": "ok",
+  "ko_title": "datasette 1.0a47",
+  "summary": "이번 알파 버전에서는 many-to-one 관계 행을 many-to-many와 동일하게 테이블에 표시하고, 관계 열과 일반 열을 섞어 열 순서를 재배열할 수 있다. 데스크톱에서는 열을 끌어다 놓아 순서를 바꿀 수 있으며, 이 순서는 URL과 localStorage에 저장된다. 관련 행 라벨 템플릿을 UI에서 설정 가능해졌다.",
+  "why": "관계 열이 더 이상 테이블 맨 뒤에 고정되지 않고 일반 열과 섞어 배치할 수 있다. 열 순서를 URL과 로컬 스토리지에 저장해 세션 간 설정이 유지된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "Verifying Git Webhooks Across GitHub, GitLab, Gitea, and Forgejo Without Timing or Replay Bugs",
+  "url": "https://dev.to/hoagminh/verifying-git-webhooks-across-github-gitlab-gitea-and-forgejo-without-timing-or-replay-bugs-bcc",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 2,
+  "comments": 3,
+  "published_at": 1796296780.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/hoagminh/verifying-git-webhooks-across-github-gitlab-gitea-and-forgejo-without-timing-or-replay-bugs-bcc"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5nvu14j6ilj3bekqu7q.png",
+  "link_status": "ok",
+  "ko_title": "GitHub·GitLab·Gitea·Forgejo 웹훅 검증, 타이밍·재생 버그 방지",
+  "summary": "Nitrobase는 GitHub, GitLab, Gitea, Forgejo 및 사용자 CI 스크립트의 푸시 이벤트를 검증하는 경량 파이프라인을 제공한다. 각 제공자별 헤더 차이와 서명 방식에 맞춰 순서를 지정하고, 길이 노출 없이 상수 시간 비교를 구현한다. 이 설계는 401 응답을 통한 URL 열거와 중복 빌드 발생을 방지한다. 현재 베타 단계이며 전체 WAF를 대체하지 않는다.",
+  "why": "Gitea와 Forgejo는 호환성을 위해 X-GitHub-Event 헤더를 함께 보내므로, 검증 로직에서 GitHub를 먼저 검사하면 서명 확인이 실패한다. GitLab은 HMAC 서명 대신 토큰을 전달하므로, 단순 비교나 길이 체크 시 타이밍 공격으로 시크릿이 유출될 수 있다. 이러한 제공자별 헤더 차이와 검증 순서 문제를 해결하지 않으면 유효한 웹훅이 거부되거나 보안 취약점이 생길 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "Anatomy of an AI Kill Chain",
+  "url": "https://ai-killchain.airwars.org",
+  "source": "hackernews",
+  "upvotes": 361,
+  "comments": 265,
+  "published_at": 1796285918,
+  "discussion": "https://news.ycombinator.com/item?id=50742477",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://ai-killchain.airwars.org"
+  ],
+  "cross_source_count": 1,
+  "score": 36,
+  "image": "https://ai-killchain.airwars.org/images/small-og-image.png",
+  "link_status": "ok",
+  "ko_title": "AI 킬 체인 분석",
+  "summary": "군사 AI는 단일 프로그램이 아니라 인간이 수행하던 작업을 자동화하는 겹치는 머신러닝 알고리즘으로 구성된다. 기사에서는 6단계(센서·데이터, 감시, 정보·식별, 선택, 타격, 사후 평가)로 이루어진 AI 타깃팅 사이클을 가상 시나리오로 설명한다. 실제로 우크라이나·가자·이란 등에서 사용되는 기술을 기반으로 AI 도입이 빠른 의사결정과 치명적 오류 위험을 동시에 초래한다는 점을 강조한다.",
+  "why": "AI가 인간 분석가의 역할을 대체하며 의사결정 속도를 높이지만 치명적 오류 위험도 함께 커진다. 빠른 자동화 도입이 인간의 감독과 책임 소재를 약화시키는 구조를 이해해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
+  "title": "Stop It. Just Stop It",
+  "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+  "source": "hackernews",
+  "upvotes": 650,
+  "comments": 320,
+  "published_at": 1796301615,
+  "discussion": "https://news.ycombinator.com/item?id=50744748",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.science.org/content/blog-post/stop-it-just-stop-it"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "그만해. 그냥 그만해",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-04T00:00:01.756418+09:00",
+  "batch_label": "12월 4일 00:00"
+ },
+ {
   "title": "wrong-nebula / forma",
   "url": "https://github.com/wrong-nebula/forma",
   "source": "github",
