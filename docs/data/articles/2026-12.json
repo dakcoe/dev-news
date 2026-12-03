@@ -1,5 +1,558 @@
 [
  {
+  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "source": "hackernews",
+  "upvotes": 369,
+  "comments": 129,
+  "published_at": 1796313154,
+  "discussion": "https://news.ycombinator.com/item?id=50747624",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/MiniMax-AI/MiniMax-M4"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://opengraph.githubassets.com/1/MiniMax-AI/MiniMax-M4",
+  "link_status": null,
+  "ko_title": "MiniMax-M4, 오픈 가중치 멀티모달 MoE 모델",
+  "summary": "MiniMax-M4는 총 2.74조 파라미터, 토큰당 660억 활성 파라미터, 100만 토큰 컨텍스트 윈도우를 갖춘 오픈 가중치 멀티모달 Mixture-of-Experts 모델이다. 모델·시스템 공동 설계로 계산 효율성을 높였으며, 곧 가중치를 공개한다.",
+  "why": "100만 토큰 컨텍스트 윈도우 덕분에 기존에 분할 처리하던 장문 문서나 코드베이스를 한 번에 처리할 수 있다. 가중치 공개 전까지는 API를 통해 접근해야 하므로, 로컬 배포를 계획 중이라면 공개 시점을 기다려야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "Rex is now available to everyone",
+  "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+  "source": "hackernews",
+  "upvotes": 534,
+  "comments": 202,
+  "published_at": 1796318453,
+  "discussion": "https://news.ycombinator.com/item?id=50749139",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.superlogical.com/updates/rex-available-to-everyone"
+  ],
+  "cross_source_count": 1,
+  "score": 68,
+  "image": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
+  "link_status": "ok",
+  "ko_title": "Rex, 이제 모두에게 공개",
+  "summary": "Rex가 대기자 명단을 없애고 모든 사용자가 다운로드할 수 있게 되었다. macOS, iPhone·iPad, Linux·Windows·FreeBSD용 서버 등 다양한 플랫폼을 지원한다. 베타 기간 동안 14만 명이 초대받아 사용했으며, 버그 보고와 기능 요청을 반영해 개선되었다.",
+  "why": "기존 터미널이나 멀티플렉서 설정을 Rex로 즉시 교체할 수 있다. 개발 머신이나 빌드 서버에 Rex 서버를 띄우고 SSH로 접속하는 방식이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "5 Real-World Engineering Lessons From Solo Building a Multimodal AI Workspace",
+  "url": "https://dev.to/arpa/5-real-world-engineering-lessons-from-solo-building-a-multimodal-ai-workspace-fjj",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 7,
+  "comments": 2,
+  "published_at": 1796315941.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/arpa/5-real-world-engineering-lessons-from-solo-building-a-multimodal-ai-workspace-fjj"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3slee7feb74y464cn79c.png",
+  "link_status": "ok",
+  "ko_title": "멀티모달 AI 워크스페이스 단독 구축에서 얻은 5가지 실전 엔지니어링 교훈",
+  "summary": "ARPA.CHAT v0.38에서 웹 오디오, Firestore 트랜잭션, 채팅 전환, 컨테이너 쿼리, 모바일 터치 물리 처리 등 다섯 핵심 문제를 해결한 코드 패턴을 공개한다. 해당 패턴은 React, FastAPI, 서버리스 환경에 바로 적용 가능하도록 일반화돼 있다. 이번 업데이트는 이전 v0.36 대비 가장 어려운 스택 부분을 재구축한 결과다.",
+  "why": "웹 오디오, Firestore 트랜잭션, 채팅 전환 등 다섯 가지 문제를 해결한 코드 패턴이 공개됐다. React, FastAPI, 서버리스 환경에 바로 적용할 수 있도록 일반화되어 있다. 기존 스택의 취약한 부분을 재구축할 때 참고할 수 있는 실전 사례다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "web"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796299200.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/how-we-measure-alignment"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "우리는 정렬을 어떻게 측정하는가",
+  "summary": "OpenAI는 정렬 측정을 위해 정적 평가, 실제 서비스 환경에서의 행동 관찰, AI 에이전트를 이용한 적대적 테스트 세 가지 접근을 사용한다. 각 방법은 알려진 위험을 평가하거나 미지의 상황에서의 일반화 능력을 확인하는 데 초점을 둔다. 이 접근들은 개별적으로는 한계가 있지만 함께 사용할 때 정렬에 대한 보다 강력한 증거를 제공한다.",
+  "why": "AI 에이전트를 활용한 적대적 테스트는 기존 정적 평가가 포착하지 못하는 미지의 상황에서의 실패를 드러낸다. 모델 배포 전 정적 평가와 실제 서비스 환경 관찰을 병행해야 한다. 각 방법은 개별적으로 한계가 있으므로 세 가지를 함께 봐야 정렬에 대한 신뢰를 확보할 수 있다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-safety",
+   "research",
+   "devops-infra"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "Prelude 9B open European model",
+  "url": "https://openeurollm.eu/blog/prelude-announcement",
+  "source": "hackernews",
+  "upvotes": 680,
+  "comments": 167,
+  "published_at": 1796319171,
+  "discussion": "https://news.ycombinator.com/item?id=50749376",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openeurollm.eu/blog/prelude-announcement"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://openeurollm.eu/opengraph-image.jpg",
+  "link_status": "ok",
+  "ko_title": "Prelude 9B, 유럽형 오픈 모델 발표",
+  "summary": "OpenEuroLLM 컨소시엄이 35개 언어를 지원하는 텍스트 전용 베이스 모델 Prelude 9B를 공개했다. 모델·학습 데이터·구성·코드·로그 모두 Apache 2.0 라이선스로 제공된다. 유럽 슈퍼컴퓨터 Leonardo에서 1,024 GPU로 약 10조 토큰을 학습했으며, 256k 토크나이저와 4K~256K 컨텍스트 길이를 지원한다. 현재는 지시 튜닝·정렬·안전 필터가 적용되지 않아 챗봇으로 바로 사용하기는 어렵다.",
+  "why": "지시 튜닝과 안전 필터가 없어 챗봇으로 바로 배포하면 안 된다. 추가 파인튜닝과 안전 조치 없이는 다음 토큰 예측만 수행한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796313332.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/allenai/molmo3"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+  "link_status": "ok",
+  "ko_title": "Molmo 3: 3D 이해와 위치 추정을 지원하는 오픈 비전-언어 모델",
+  "summary": "Molmo 3은 장면 기하 이해와 3D 위치 추정, 공간·구현 추론을 하나의 모델에 통합한 오픈 비전-언어 모델이다. 물체 거리 추정, 표면 방향 파악, 다중 카메라 뷰 간 동일 점 매핑 등을 지원한다. 평가에서 Gemini 4 Argon·GPT-6 Astra 등 폐쇄 모델을 능가하고, Qwen3.8-27B·Qwen3-VL 등 오픈 가중치 모델보다 전반적인 2D·3D 포인팅 및 공간 질문 응답에서 우수했다.",
+  "why": "로봇이나 증강현실 개발 시 폐쇄 모델 API 의존도를 낮출 수 있다. 오픈 가중치 모델 중 3D 위치 추정 성능이 가장 뛰어나다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "The latest AI news we announced in November 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796317200.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "2026년 11월 발표된 최신 AI 소식",
+  "summary": "구글이 Gemini 4 시리즈에 Neon, Carbon, Hydrogen 모델을 공개하고, 1백만 토큰 컨텍스트와 실시간 세계 생성·영상 생성 기능을 추가했다. 해당 모델은 코딩, 보안 워크플로, 과학 연구 등 복잡한 작업을 빠르게 처리하도록 설계됐으며, Gemini API와 Google AI Studio 등에서 즉시 이용 가능하다.",
+  "why": "Gemini 4 Neon은 1백만 토큰 컨텍스트를 지원해 방대한 코드베이스나 문서 분석에 즉시 적용할 수 있다. 기존보다 긴 문맥을 다루는 백엔드 작업에서 모델 교체나 설정 변경을 검토해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "gen-media",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "We probed 25,316 remote MCP servers: the #1 reason a 'live' one won't connect is auth, not bugs",
+  "url": "https://dev.to/serverdex/we-probed-25316-remote-mcp-servers-the-1-reason-a-live-one-wont-connect-is-auth-not-bugs-5c70",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 10,
+  "published_at": 1796319546.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/serverdex/we-probed-25316-remote-mcp-servers-the-1-reason-a-live-one-wont-connect-is-auth-not-bugs-5c70"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgdnjwsx0kfh4z603mlzc.png",
+  "link_status": "ok",
+  "ko_title": "원격 MCP 서버 25,316개 조사 결과, 연결 안 되는 가장 큰 이유는 인증이며 버그가 아니다",
+  "summary": "25,316개의 원격 MCP 서버에 단일 연결을 시도한 결과, 6,627개(26.2%)가 첫 핸드쉐이크에서 인증 요구로 차단되었다. 최신 서버와 2024-11-05 레거시 서버를 모두 포함하도록 프로브를 업데이트해 42개의 실제 작동 서버를 새로 확인했다. 결제 관련 차단은 112개(0.4%)에 불과했다.",
+  "why": "원격 MCP 서버를 연동할 때 인증 설정이 연결 실패의 주된 원인이다. 서버가 응답하지 않을 때 버그를 의심하기 전에 인증 요구 여부를 먼저 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "security",
+   "release"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "microsoft / FreeHand",
+  "url": "https://github.com/microsoft/FreeHand",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 614,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/microsoft/FreeHand"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 614,
+  "score": 61,
+  "image": "https://opengraph.githubassets.com/1/microsoft/FreeHand",
+  "link_status": null,
+  "ko_title": "Freehand — 모델에게 결정을 맡기는 에이전트 하네스",
+  "summary": "Freehand는 Microsoft가 공개한 에이전트 하네스로, 모델이 직접 의사결정을 내리도록 설계됐다. AgentOpt 시리즈의 일환으로 GitHub에 소스가 공개돼 있으며, Python 3.10+ 환경에서 PyPI 패키지(freehand-ai)로 설치할 수 있다. 현재 영어, 한국어 등 다국어 README를 제공한다.",
+  "why": "기존에 개발자가 에이전트 흐름을 직접 코딩하던 방식과 달라진다. 모델이 스스로 결정을 내리는 하네스를 PyPI로 바로 설치해 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796320800.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "Gemini API에 대화 중 지시문 추가",
+  "summary": "Gemini API의 Interactions API에서 미리보기 형태로 대화 중 시스템 지시문과 도구 변경을 보낼 수 있게 되었다. 이를 통해 캐시를 무효화하지 않고도 에이전트가 새로운 규칙이나 도구를 적용할 수 있다. 기존에는 사용자 메시지에 지시를 넣거나 시스템 지시문을 재작성해야 했으며, 둘 다 비용·지연이 늘어나는 단점이 있었다.",
+  "why": "장기 에이전트에서 규칙이나 도구가 바뀌면 캐시를 무효화하지 않고도 새 지시를 적용할 수 있다. 사용자 메시지에 지시를 넣는 우회 방식은 권한이 낮아 사용자가 모방할 위험이 있다. Interactions API의 system_input 스텝을 사용해 상위 시스템 지시문과 동일한 권한으로 변경을 반영한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796284800.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/pillsbury"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Pillsbury, 집단 법률 지식 접근 방식 재고",
+  "summary": "Pillsbury는 ChatGPT Enterprise를 활용해 변호사가 과거 M&A 계약 조항을 검색·비교하도록 지원한다. AI가 방대한 내부 데이터에서 유사 사례를 찾아 가장 흔한 문구를 제시해 의사결정에 도움을 준다. 변호사는 이를 통해 기존 작업을 효율적으로 재활용할 수 있다.",
+  "why": "법률 문서 검색에 ChatGPT Enterprise를 적용하는 사례다. 내부 데이터에서 유사 조항을 비교해 가장 흔한 문구를 제시하는 방식이다. AI 기반 검색 도구를 도입할 때 참고할 수 있는 실무 적용 예시다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "industry"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+  "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 23,
+  "comments": 1,
+  "published_at": 1796312437.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
+  "link_status": "ok",
+  "ko_title": "Gemini Neon을 전체 영상 제작 파이프라인으로 전환한 방법",
+  "summary": "Google Cloud 직원 엔지니어가 Gemini Neon을 활용해 원본 촬영부터 편집, 애니메이션까지 전 과정을 자동화한 AI 기반 영상 제작 파이프라인을 구축했다. 파이프라인은 오디오와 영상을 자동 동기화하고, 전사 분석을 통해 불필요한 구간을 제거해 최종 영상을 만든다. Premiere나 DaVinci Resolve 같은 기존 편집 툴을 전혀 사용하지 않는다.",
+  "why": "기존 편집 툴 없이 AI 에이전트 대화만으로 영상 제작을 끝낼 수 있다. 수동 타임라인 편집을 생략해 콘텐츠 제작에 쓰는 시간을 줄일 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "devops-infra",
+   "career-culture"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "Understanding the business value of Claude Code",
+  "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796256000.0,
+  "origin_url": "https://claude.com/blog/understanding-the-business-value-of-claude-code",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/understanding-the-business-value-of-claude-code",
+   "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://claude.com/ko/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Claude Code의 비즈니스 가치 이해",
+  "summary": "IDC가 수행한 연구에 따르면, 미국 4개 기업이 Claude Code를 도입해 소프트웨어 개발 전 단계에서 평균 46.7%의 개발자 시간 절감을 달성했다. 이는 주당 40시간 기준 개발자당 18.7시간에 해당하며, 연간 약 4,960만 달러의 인건비 가치를 창출한다. 기업들은 절감된 시간을 백로그 처리, 기술 부채 해소, 시스템 현대화 및 실험 등에 재투자하고 있다.",
+  "why": "절감된 시간을 백로그 처리와 기술 부채 해소, 시스템 현대화에 재투자할 수 있다. 반복적 코딩과 디버깅, 테스트 단계에서 시간이 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "How Far Behind Are Open-Weight Models?",
+  "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "source": "hackernews",
+  "upvotes": 443,
+  "comments": 362,
+  "published_at": 1796314977,
+  "discussion": "https://news.ycombinator.com/item?id=50748168",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+  "link_status": "ok",
+  "ko_title": "오픈 가중치 모델은 얼마나 뒤처져 있나?",
+  "summary": "2024년 5월부터 2026년 12월까지 오픈 가중치 모델과 독점 모델의 성능 차이를 인공 분석 진행 지수로 측정했다. 주요 오픈 모델들은 출시 시점에 2~6개월 정도 뒤처졌으며, Kimi K3.1 Pro와 Amazon Ergo가 각각 64일, 175일 차이로 선두에 올랐다. 최신 독점 모델 Claude Fable 5.2가 최고 점수를 기록했다.",
+  "why": "자체 모델 배포 시 성능 격차가 최대 6개월까지 벌어질 수 있다. 독점 모델 대비 2~6개월의 지연을 전제로 인프라를 계획해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "How to Show Buyers What Comes With a Secondhand NFT",
+  "url": "https://dev.to/azaleakuts/how-to-show-buyers-what-comes-with-a-secondhand-nft-1jje",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 11,
+  "comments": 1,
+  "published_at": 1796313636.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/azaleakuts/how-to-show-buyers-what-comes-with-a-secondhand-nft-1jje"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7gol0n8f4mex78t2t732.png",
+  "link_status": "ok",
+  "ko_title": "중고 NFT에 포함된 혜택 보여주기",
+  "summary": "판매자는 동일 가격의 두 Bored Ape NFT 중 하나는 Mudwater 팩을 이미 청구했고, 다른 하나는 Totem을 아직 사용하지 않았다. 마켓플레이스는 토큰 소유자와 청구 가능 여부를 각각 읽어 차이를 표시해야 한다. 이를 위해 체인, 계약 주소, 토큰 ID를 사용해 ERC-721 ownerOf와 토큰 메타데이터를 조회하고, 청구 상태와 마감일을 카드에 표시한다.",
+  "why": "중고 NFT 거래 시 토큰 메타데이터만으로는 혜택 사용 여부를 알 수 없다. ERC-721 ownerOf와 캠페인 데이터를 함께 조회해 카드에 표시해야 한다. 2027년 1월 19일 마감일과 가스비 부담 조건을 반드시 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+  "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+  "source": "hackernews",
+  "upvotes": 282,
+  "comments": 201,
+  "published_at": 1796312423,
+  "discussion": "https://news.ycombinator.com/item?id=50747415",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"
+  ],
+  "cross_source_count": 1,
+  "score": 46,
+  "image": "https://uploads-us-west-2.insided.com/adobedme-en/attachment/302a6295-016b-4b77-bf04-2613fd15db5c.png",
+  "link_status": "ok",
+  "ko_title": "Adobe Acrobat Pro 2020 영구 라이선스 더 이상 지원되지 않음",
+  "summary": "2025년 1월에 구매한 Adobe Acrobat Pro 2020 영구 라이선스가 오늘부터 활성화되지 않는다. 시리얼 번호를 입력해도 인증이 실패한다.",
+  "why": "영구 라이선스를 보유한 환경에서 Acrobat Pro 2020을 사용 중이라면 즉시 대체 수단을 준비해야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
+  "title": "tyr0nsur / Darner",
+  "url": "https://github.com/tyr0nsur/Darner",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 410,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/tyr0nsur/Darner"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 410,
+  "score": 35,
+  "image": "https://opengraph.githubassets.com/1/tyr0nsur/Darner",
+  "link_status": null,
+  "ko_title": "Darner",
+  "summary": "Darner는 Windows PC에서 Xbox Series X|S 게임을 실행할 수 있게 하는 에뮬레이터이다. 게임 파일은 사용자가 직접 콘솔에서 덤프한 합법적인 파일만 사용한다. 현재 초기 개발 단계이며, 한 게임만 동작하고 다른 게임의 호환성은 다양하다.",
+  "why": "초기 개발 단계라 현재 한 게임만 동작한다. 나머지 게임의 호환성은 다양하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-04T08:00:06.669750+09:00",
+  "batch_label": "12월 4일 08:00"
+ },
+ {
   "title": "dickwu / apple-design-skill",
   "url": "https://github.com/dickwu/apple-design-skill",
   "source": "github",
