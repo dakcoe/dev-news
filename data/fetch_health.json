@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-24T16:00:36+09:00",
-   "total": 19,
-   "counts": {
-    "ok": 15,
-    "robots": 1,
-    "blocked": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://www.science.org/doi/10.1126/scisignal.aef1375",
-     "source": "hackernews",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-11-25T00:00:32+09:00",
    "total": 15,
    "counts": {
@@ -514,6 +492,22 @@
     "github": 3
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-04T16:00:35+09:00",
+   "total": 17,
+   "counts": {
+    "ok": 14,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://tech.kakao.com/posts/851",
+     "source": "rss",
+     "reason": "short"
+    }
+   ]
   }
  ]
 }

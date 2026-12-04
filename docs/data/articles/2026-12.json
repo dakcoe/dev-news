@@ -1,5 +1,561 @@
 [
  {
+  "title": "jzbz / patina",
+  "url": "https://github.com/jzbz/patina",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 444,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/jzbz/patina"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 444,
+  "score": 71,
+  "image": "https://opengraph.githubassets.com/1/jzbz/patina",
+  "link_status": null,
+  "ko_title": "Patina 미디어 플레이어",
+  "summary": "Patina는 Rust와 Slint UI를 사용해 mpv를 기반으로 만든 크로스플랫폼 미디어 플레이어이다. Jellyfin 서버와 YouTube 스트리밍을 별도 클라이언트 없이 지원한다. 현재 영상 재생, 창·컨트롤러 UI, 재생목록·챕터 사이드바 등 핵심 기능이 동작한다.",
+  "why": "Rust 기반 Slint UI로 mpv를 감싸는 구조라, 기존 mpv 설정을 그대로 살리면서 자체 UI를 적용할 수 있다. Jellyfin 서버와 YouTube 스트리밍을 별도 클라이언트 없이 통합해, 백엔드 개발자가 로컬에서 미디어를 관리할 때 추가 도구 설치를 줄여준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "url": "https://huggingface.co/blog/qwen4",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796342400.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/qwen4"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "Qwen 4 출시: 디바이스에서 최첨단 인텔리전스",
+  "summary": "Qwen4-35B-A3B는 35억 파라미터와 1백만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델이다. 텍스트·이미지·비디오 입력을 네이티브로 처리하며, Apache-2.0 라이선스로 Hugging Face에 공개됐다. transformers, llama.cpp, vLLM 등 주요 프레임워크에 day-0 지원이 제공된다.",
+  "why": "Apache-2.0 라이선스라 상용 프로젝트에 자유롭게 쓸 수 있다. vLLM과 llama.cpp에 즉시 지원되므로 기존 파이프라인에 바로 통합할 수 있다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Building AstraForxIDE: An Ultra-Lightweight, Native-Speed AI Code Editor in Rust & SolidJS",
+  "url": "https://dev.to/quantumtechcoder/building-astraforxide-an-ultra-lightweight-native-speed-ai-code-editor-in-rust-solidjs-2lo1",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 10,
+  "comments": 1,
+  "published_at": 1796366233.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/quantumtechcoder/building-astraforxide-an-ultra-lightweight-native-speed-ai-code-editor-in-rust-solidjs-2lo1"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FQuantumTechCoder%2FAstraForxIDE%2Fmain%2Fassets%2Fcover.jpg",
+  "link_status": "ok",
+  "ko_title": "AstraForxIDE 구축: Rust와 SolidJS 기반 초경량 네이티브 AI 코드 편집기",
+  "summary": "AstraForxIDE는 Electron 없이 Cursor와 Antigravity IDE와 동일한 기능을 제공하는 오픈소스 프로젝트다. 설치 파일은 10~15 MB이며, 대기 메모리는 80 MB 이하, 시작 시간은 200 ms 미만이다. 프론트엔드는 SolidJS와 CodeMirror 6, 백엔드는 Rust 기반으로 파일 감시, PTY 스트리밍, LSP 멀티플렉서를 제공한다. 하드웨어를 인식해 로컬 Ollama 모델을 자동 선택하고, 다양한 클라우드 AI 서비스와 키체인 연동도 지원한다.",
+  "why": "Electron 기반 편집기보다 메모리 사용량이 크게 줄어 제한된 리소스에서 AI 코딩 도구를 돌릴 수 있다. 로컬 Ollama 모델을 하드웨어 사양에 맞춰 자동 선택해 별도 설정 없이 즉시 사용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "devops-infra",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Deploying OpenSearch as a Self-Hosted Amazon OpenSearch Alternative",
+  "url": "https://dev.to/vultr/deploying-opensearch-as-a-self-hosted-amazon-opensearch-alternative-2jhe",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1796353483.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/vultr/deploying-opensearch-as-a-self-hosted-amazon-opensearch-alternative-2jhe"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0qpbvzd5cjoegnfqmn42.png",
+  "link_status": "ok",
+  "ko_title": "Self-Hosted OpenSearch 배포 가이드",
+  "summary": "이 가이드는 Ubuntu 24.04 서버에 Docker Compose를 이용해 3노드 OpenSearch 클러스터와 OpenSearch Dashboards를 HTTPS로 설정하고, 자체 인증서와 사용자로 보안을 강화한다. 스냅샷을 S3 호환 객체 저장소에 자동으로 저장하도록 스케줄링하고, Amazon OpenSearch Service에서 마이그레이션하는 절차를 제공한다.",
+  "why": "AWS 관리형 서비스의 IAM 의존을 벗어나 자체 인증서와 사용자로 접근 제어를 직접 관리하게 된다. S3 호환 저장소로 스냅샷을 자동화해 데이터 복구 절차를 자체 인프라에 맞게 재구성해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "source": "hackernews",
+  "upvotes": 511,
+  "comments": 102,
+  "published_at": 1796350332,
+  "discussion": "https://news.ycombinator.com/item?id=50755448",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+  "link_status": "ok",
+  "ko_title": "Qwen4-35B-A3B 모델",
+  "summary": "Hugging Face가 제공하는 관리형 컴퓨팅 환경(HF Jobs)에서 Qwen4-35B-A3B 모델을 실행, 파인튜닝, 배치 추론, 벤치마크 평가, 4비트 양자화까지 할 수 있는 방법을 안내한다. 모델을 Transformers와 vLLM 라이브러리로 로드하고, 코드 에이전트를 통해 데이터셋 선택·버킷 지정·벤치마크 선택 등을 대화형으로 수행한다.",
+  "why": "HF Jobs를 쓰면 별도 인프라 없이 파인튜닝과 배치 추론을 대화형으로 처리할 수 있다. 4비트 양자화 버전 생성 후 메모리 사용량을 바로 확인하는 워크플로우도 지원한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "career-culture",
+   "science"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "datasette-graphql 3.1a0",
+  "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796324697.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-graphql 3.1a0",
+  "summary": "이번 릴리스에서는 GraphQL 쿼리가 로그인한 사용자 권한으로 실행되어 인증이 필요한 인스턴스와 테이블에 접근할 수 있게 되었다. 번들된 GraphiQL이 1.5.1에서 4.1.2로 업그레이드되었으며, base_url를 사용할 때 올바른 엔드포인트로 요청을 보낸다. 플러그인 사용을 위해 Datasette 1.0a47 이상이 필요하다.",
+  "why": "인증이 필요한 인스턴스나 테이블에 대한 GraphQL 쿼리가 이제 로그인한 사용자 권한으로 실행된다. 기존에는 인증이 필요한 리소스에 접근할 수 없었지만, 이제 쿼리 실행 주체가 사용자로 변경됐다. 플러그인 사용 전 Datasette 버전이 1.0a47 이상인지 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "My backups are encrypted. That might not be enough in 10 years.",
+  "url": "https://dev.to/kushal1o1/my-backups-are-encrypted-that-might-not-be-enough-in-10-years-12d3",
+  "source": "devto",
+  "tag": "go",
+  "upvotes": 10,
+  "comments": 0,
+  "published_at": 1796366127.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kushal1o1/my-backups-are-encrypted-that-might-not-be-enough-in-10-years-12d3"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5j5jhgx57l3exbbba6is.png",
+  "link_status": "ok",
+  "ko_title": "내 백업은 암호화돼 있다. 10년 뒤엔 충분하지 않을 수도 있다.",
+  "summary": "bunker 백업 도구가 v1.4.0에서 레거시 키로 암호화된 파일이 미래에 양자 컴퓨터로 복호화될 위험을 경고한다. v0.6.0부터 기본적으로 포스트-양자 키를 생성하고, 레거시 키 사용 시 경고와 키 회전 명령을 제공한다. 기존 백업은 키 파일에 기록된 키를 사용해 검증 가능하도록 설계되었다.",
+  "why": "bunker v0.6.0 이상에서 포스트-양자 키로 백업을 생성해야 한다. 기존 레거시 키로 암호화된 백업은 양자 컴퓨터 등장 시 복호화 위험이 있다. 키 파일에 새 키를 추가하는 방식으로 전환하면 기존 백업 검증도 유지된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "release",
+   "science"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "NixOS 26.11",
+  "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+  "source": "hackernews",
+  "upvotes": 445,
+  "comments": 188,
+  "published_at": 1796325874,
+  "discussion": "https://news.ycombinator.com/item?id=50751083",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://nixos.org/blog/announcements/2026/nixos-2611/"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://nixos.org/blog/announcements/2026/nixos-2611/index.webp",
+  "link_status": "ok",
+  "ko_title": "NixOS 26.11 출시",
+  "summary": "NixOS 26.11 “Zokor”가 공개되었습니다. 이번 릴리스는 2027-06-30까지 보안 업데이트를 제공하고, 이전 26.05 “Yarara”는 2026-12-31에 지원이 종료됩니다. Nixpkgs에 8,486개의 새 패키지가 추가되고 23,965개가 업데이트되었으며, 1,352개의 새 모듈·2,276개의 설정 옵션이 추가되었습니다. GNOME이 51 버전으로, GCC가 16 버전으로 업데이트되었습니다.",
+  "why": "26.05를 쓰는 환경은 2026-12-31까지 보안 업데이트를 받는다. 그 날짜 전에 26.11로 전환해야 한다. GCC 16과 GNOME 51은 기존 빌드 환경과 호환성을 다시 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
+  "url": "https://dev.to/vultr/deploying-apache-kafka-with-strimzi-on-kubernetes-as-a-self-hosted-azure-event-hubs-alternative-1gg8",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1796353430.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/vultr/deploying-apache-kafka-with-strimzi-on-kubernetes-as-a-self-hosted-azure-event-hubs-alternative-1gg8"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzgqi3sphepvz94q9p0j3.png",
+  "link_status": "ok",
+  "ko_title": "Kubernetes에서 Strimzi로 Apache Kafka 배포 – 자체 호스팅 Azure Event Hubs 대안",
+  "summary": "이 가이드는 Strimzi 운영자를 설치하고 KRaft 기반 Kafka 클러스터와 Kafka Connect를 배포한다. S3 호환 객체 저장소용 싱크 커넥터와 SMT, SASL/SCRAM·TLS 보안, Prometheus 메트릭을 설정한다. 최종적으로 Azure Event Hubs를 대체할 수 있는 자체 호스팅 Kafka 환경을 구축한다.",
+  "why": "Kafka 4.0 이후 ZooKeeper가 더 이상 지원되지 않으므로 KRaft 모드로의 전환이 필수다. Azure Event Hubs에서 자체 호스팅 환경으로 이관할 때 파티션과 소비자 그룹 매핑이 근사치에 불과하다는 점을 유의해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "luka0x12 / Lyra",
+  "url": "https://github.com/luka0x12/Lyra",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 308,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/luka0x12/Lyra"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 308,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/luka0x12/Lyra",
+  "link_status": null,
+  "ko_title": "luka0x12 / Lyra 모델",
+  "summary": "14세 세르비아 청년이 RTX 3060 Ti 한 대로 6.4 B 토큰을 사용해 326 M 파라미터 디코더-전용 트랜스포머를 처음부터 학습했다. 사전학습, SFT, 터미널 채팅 인터페이스까지 전체 파이프라인을 GitHub에 공개했다. 모델 가중치는 Hugging Face에 베이스와 인스트럭트 두 버전으로 제공된다.",
+  "why": "RTX 3060 Ti 한 대로 326M 파라미터 모델을 학습하는 전체 파이프라인이 공개되어 있다. 소규모 모델 학습을 직접 시도할 때 데이터 스트리밍과 VRAM 관리 코드를 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+  "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796342361.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://img.youtube.com/vi/i3dfR7xm3iI/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Datasette에서 테이블 생성 및 데이터 입력",
+  "summary": "이번 영상에서는 Datasette 1.0a47에 추가된 라벨 컬럼 설정 기능을 포함해 테이블 생성, 데이터 삽입·수정, 테이블 구조 변경, 외래키·다대다 관계 설정 방법을 시연한다. uvx --pre 명령으로 사전 설치 없이 최신 알파 버전을 실행하고, --create 옵션으로 데이터베이스 파일을 자동 생성한다.",
+  "why": "Datasette 1.0a47부터 라벨 컬럼을 지정할 수 있어 관계 조회 시 요약 표시가 명확해진다. uvx --pre 명령으로 알파 버전을 설치 없이 실행하고 --create 옵션으로 데이터베이스 파일을 자동 생성할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
+  "url": "https://tech.kakao.com/posts/851",
+  "source": "rss",
+  "feed": "카카오 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796310000.0,
+  "merged_sources": [
+   "카카오 기술블로그"
+  ],
+  "merged_urls": [
+   "https://tech.kakao.com/posts/851"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F39ab906701a200001.png",
+  "link_status": "ok",
+  "ko_title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
+  "summary": "카카오 멀티모달 모델 팀이 옴니 언어모델 Kanana-o의 일환으로 자체 개발한 오디오 인코더 Kanana-2-audio-encoder가 실시간 대화와 장시간 녹음 모두를 처리하도록 설계되었다. 기존 인코더 대비 긴 입력을 효율적으로 다루는 구조적 개선이 포함된다. 현재 내부 연구·개발 단계이며, 향후 모델에 통합될 예정이다.",
+  "why": "옴니 언어모델을 직접 구축하는 경우, 실시간 대화와 장시간 녹음을 하나의 인코더로 처리할 수 있는 구조를 참고할 수 있다. 현재는 내부 연구 단계라 외부에서 바로 적용할 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+  "url": "https://toss.tech/article/terms",
+  "source": "rss",
+  "feed": "토스 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796367120.0,
+  "merged_sources": [
+   "토스 기술블로그"
+  ],
+  "merged_urls": [
+   "https://toss.tech/article/terms"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": "https://static.toss.im/disposables/contents/techblog-onseolmu-thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+  "summary": "토스뱅크 대출 화면을 개선해 사용자가 약관을 이해하도록 설계했으며, 전환율이 90%에서 94.6%로 상승했다. 기존에는 사용자가 약관을 읽지 않고 동의만 하는 문제가 있었고, 법적 요구사항을 충족하면서도 전환율을 유지하는 것이 목표였다. 개선 과정에서 내용 변경과 화면 길이 제한이라는 제약을 고려해 UI·UX를 조정했다.",
+  "why": "백엔드 개발자가 동의 이력을 저장할 때 단순 체크박스 상태만 기록하면 법적 효력이 약해질 수 있다. 금융소비자보호법상 '이해'를 전제로 한 동의가 요구되므로, 사용자 이해를 돕는 UI 개선이 필수적이다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+  "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+  "source": "hackernews",
+  "upvotes": 113,
+  "comments": 88,
+  "published_at": 1796357652,
+  "discussion": "https://news.ycombinator.com/item?id=50756365",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+  ],
+  "cross_source_count": 1,
+  "score": 52,
+  "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+  "link_status": "ok",
+  "ko_title": "OpenAI, 자금 조달에 어려움 겪어: “버블에서 공기가 빠졌다”",
+  "summary": "OpenAI가 200억 달러 규모의 투자 유치에 어려움을 겪으며 목표 금액을 낮췄다. 투자자들은 재무 투명성 부족과 현금 소진 속도에 불만을 표했다. 경쟁사 Anthropic은 IPO 후 810억 달러를 조달해 OpenAI보다 유리한 위치에 있다.",
+  "why": "OpenAI의 자금 조달 난항은 AI 산업 전반의 투자 심리 위축을 보여준다. 이는 향후 AI 모델 서비스의 가격 정책이나 기능 유지에 영향을 미칠 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "I quit big tech to build with AI",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "source": "hackernews",
+  "upvotes": 415,
+  "comments": 232,
+  "published_at": 1796345748,
+  "discussion": "https://news.ycombinator.com/item?id=50754860",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://drawsolve.com/blog/building-with-ai"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+  "link_status": "ok",
+  "ko_title": "AI와 함께 일하기 위해 대기업을 떠나다",
+  "summary": "저자는 23년 경력의 제품 설계 엔지니어로, 5개월간 300,000줄 이상의 코드를 작성해 AI 기반 엔지니어링 계산기 DrawSolve를 출시했다. AI는 반복적인 파생 작업을 효율적으로 처리하지만 핵심 로직 설계에는 여전히 인간의 아이디어와 판단이 필요하다는 점을 강조한다.",
+  "why": "핵심 로직 설계는 여전히 인간의 판단이 필수적이다. AI는 반복적인 파생 작업만 처리하므로, 복잡한 시스템의 근본 원인을 직접 통제해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "security",
+   "backend-data",
+   "career-culture",
+   "science"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Deploying Spinifex on Vultr: An AWS-Compatible Infrastructure Platform",
+  "url": "https://dev.to/vultr/deploying-spinifex-on-vultr-an-aws-compatible-infrastructure-platform-bpo",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1796353199.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/vultr/deploying-spinifex-on-vultr-an-aws-compatible-infrastructure-platform-bpo"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F41nsglreqh3bzi2sm6z7.png",
+  "link_status": "ok",
+  "ko_title": "Spinifex를 Vultr에 배포하기: AWS 호환 인프라 플랫폼",
+  "summary": "Spinifex는 AWS와 호환되는 컴퓨트·스토리지·네트워킹 API를 제공하는 오픈소스 인프라 플랫폼이다. 이번 가이드에서는 Vultr의 VX1상표 클라우드 컴퓨트 인스턴스 또는 베어메탈 서버에 Spinifex 클러스터를 배포하고, AWS CLI로 인스턴스 실행·볼륨 연결·객체 저장을 시연한다. 최소 16-vCPU VX1상표 플랜을 권장하며, 단일 노드와 3노드 고가용성 옵션을 선택할 수 있다.",
+  "why": "AWS CLI와 Terraform을 그대로 사용해 자체 인프라에서 AWS 호환 API를 구동할 수 있다. 기존 AWS 스크립트 수정 없이 로컬이나 엣지 환경으로 워크로드를 옮길 때 유용하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "web",
+   "backend-data",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
+  "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+  "url": "https://www.grilled.media/feed-a-bee/",
+  "source": "hackernews",
+  "upvotes": 515,
+  "comments": 179,
+  "published_at": 1796308986,
+  "discussion": "https://news.ycombinator.com/item?id=50746447",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.grilled.media/feed-a-bee/"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": "https://storage.ghost.io/c/29/e8/29e80d64-2cf5-435f-9e09-e2a1fb93997f/content/images/2026/11/feedabee_zoomed_out_55.png",
+  "link_status": "ok",
+  "ko_title": "Bayer의 ‘Feed a Bee’ 캠페인, 벌 보호 반대에 활용",
+  "summary": "Bayer가 PR 업체와 협력해 벌 보호 규제에 맞서기 위해 ‘Feed a Bee’ 캠페인을 전개했다. 캠페인은 2012~2019년 동안 진행됐으며, 꽃 심기 서약, 연구자·양봉가 시상, 어린이·블로거 행사 등을 포함했다. 문서에 따르면 이 활동은 네오니코티노이드 규제 반대를 위한 여론 조작 목적이었다.",
+  "why": "독자는 이 기사가 백엔드나 AI 개발 업무와 무관하다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety"
+  ],
+  "batch": "2026-12-04T16:00:06.758440+09:00",
+  "batch_label": "12월 4일 16:00"
+ },
+ {
   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
   "source": "hackernews",
