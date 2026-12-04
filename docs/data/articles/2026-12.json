@@ -1,5 +1,435 @@
 [
  {
+  "title": "scottsturrock / open-suite",
+  "url": "https://github.com/scottsturrock/open-suite",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 441,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/scottsturrock/open-suite"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 441,
+  "score": 70,
+  "image": "https://opengraph.githubassets.com/1/scottsturrock/open-suite",
+  "link_status": null,
+  "ko_title": "scottsturrock / open-suite — 무료 오픈소스 Burp Suite 대안",
+  "summary": "Open Suite는 OWASP ZAP 엔진을 기반으로 한 무료 오픈소스 웹 보안 테스트 도구이다. 최신 릴리스에서는 Linux용 AppImage, Apple Silicon용 macOS dmg, 64비트 Windows zip 파일을 제공한다. GitHub에서 AGPL-3.0 라이선스로 배포되고 있다.",
+  "why": "OWASP ZAP 엔진을 기반으로 하므로 기존 ZAP 워크플로우를 그대로 이식할 수 있다. Burp Suite 라이선스 비용이 부담되는 경우 대안으로 검토할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "web",
+   "hardware",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
+  "source": "hackernews",
+  "upvotes": 661,
+  "comments": 471,
+  "published_at": 1796400011,
+  "discussion": "https://news.ycombinator.com/item?id=50762585",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://an.dywa.ng/ecc.html"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "AI가 2015년부터 NSA가 알고 있던 암호 공격을 재발견했을까?",
+  "summary": "AI 기반 대형 언어 모델이 256비트 타원곡선 암호의 취약점을 재현해 NSA가 2015년부터 알고 있던 공격을 다시 발견한 것으로 보인다. 해당 취약점은 Curve25519 등 주요 프로토콜에 사용돼 왔으며, 현재는 양자 내성 암호 전환이 권고된다. NSA는 기존 알고리즘 중 일부는 여전히 안전하다고 발표했다.",
+  "why": "Curve25519를 기본으로 쓰는 WireGuard나 Signal 같은 프로토콜을 다루면 양자 내성 암호 전환을 검토해야 한다. NSA는 일부 기존 알고리즘은 여전히 안전하다고 밝혔지만, 256비트 곡선 사용의 위험이 감시 이익을 초과했기 때문이다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "backend-data",
+   "science"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Claude still falls for old jailbreak exploits",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "source": "hackernews",
+  "upvotes": 241,
+  "comments": 122,
+  "published_at": 1796407399,
+  "discussion": "https://news.ycombinator.com/item?id=50764475",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://spectrum.ieee.org/anthropic-ipo-security"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+  "link_status": "ok",
+  "ko_title": "Claude 여전히 오래된 탈옥 익스플로잇에 속는다",
+  "summary": "연구자는 7가지 LLM 탈옥 방법을 발표했으며, 그 중 두 가지가 Anthropic의 Claude에 적용됐다고 보고했다. Anthropic은 해당 취약점을 “해결”했다고 선언했지만, IPO 직전에도 동일한 탈옥이 여전히 작동했다. 이는 기본적인 프롬프트 차단조치가 적용되지 않았기 때문이다.",
+  "why": "Claude를 백엔드에 연동한 서비스는 기본 프롬프트 차단조치가 누락된 상태일 수 있다. 기존에 차단된 줄 알았던 입력이 여전히 위험한 정보를 출력할 수 있으므로 즉시 재검사가 필요하다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "security",
+   "industry"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796398206.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+  "link_status": "ok",
+  "ko_title": "Ash: 엣지를 위한 선도적인 물리 AI 모델",
+  "summary": "Ash는 Physical Intelligence의 오픈소스 로봇 모델 파이0.5를 CompactifAI 기술로 60% 압축한 VLA이다. 두 버전(Ash-Droid, Ash-Libero)은 원본보다 메모리 사용량이 절반이며 실행 시간이 40-50% 감소한다. JetPack 6.2.1 환경에서 PyTorch와 TensorRT를 사용해 온프레시전으로 실행 가능하다.",
+  "why": "",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "url": "https://cleanyour.tv",
+  "source": "hackernews",
+  "upvotes": 336,
+  "comments": 128,
+  "published_at": 1796399069,
+  "discussion": "https://news.ycombinator.com/item?id=50762368",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://cleanyour.tv"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://cleanyour.tv/docs/og.png",
+  "link_status": "ok",
+  "ko_title": "CleanYourTV: Android TV와 Google TV에서 광고와 불필요한 기능 제거",
+  "summary": "이 오픈소스 도구는 루트 없이 한 번의 명령으로 Android TV와 Google TV의 광고와 불필요한 앱을 제거한다. GitHub 저장소에 프롬프트를 복사해 코딩 어시스턴트가 TV를 찾아 설정을 적용한다. 지원 모델은 147 브랜드 537개이며, Samsung Tizen·LG webOS·Fire TV 등 비 Android TV는 별도 웹사이트를 이용한다.",
+  "why": "Android TV와 Google TV를 쓰는 경우 루트 권한 없이 코딩 어시스턴트로 광고와 불필요한 앱을 제거할 수 있다. 삼성 티젠이나 LG 웹OS, 파이어 TV는 이 도구가 작동하지 않으므로 별도 웹사이트를 써야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "open-source"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "VRonGitHub / RustCord",
+  "url": "https://github.com/VRonGitHub/RustCord",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 218,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/VRonGitHub/RustCord"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 218,
+  "score": 53,
+  "image": "https://opengraph.githubassets.com/1/VRonGitHub/RustCord",
+  "link_status": null,
+  "ko_title": "VRonGitHub / RustCord — 경량 네이티브 Discord 클라이언트",
+  "summary": "RustCord는 Rust로 구현된 Windows, Linux, macOS용 Discord 클라이언트다. Electron이나 브라우저 엔진 없이 하나의 작은 실행 파일로 동작한다. 최신 릴리스에서는 설치 파일이 제공되며, Windows 10(1903 이상) 및 Windows 11에서 관리자 권한 없이 실행할 수 있다.",
+  "why": "Discord 서비스 약관에 위배되어 계정 제재 위험이 있다. Electron 기반 클라이언트보다 메모리 사용량이 적다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796400000.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/expanding-ai-access-california-government"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "캘리포니아 공무원을 위한 AI 접근 확대",
+  "summary": "OpenAI가 캘리포니아 주와 지방 정부 직원들에게 자사의 AI 도구를 제공하는 전역 계약을 체결했다. 이를 통해 행정 업무 시간을 줄이고 서비스 제공을 개선할 수 있다. 다른 주에서 이미 활용된 사례를 들어, 문서 검토·예산 관리·신청 처리 등을 지원한다.",
+  "why": "캘리포니아 주·지방 공무원이 OpenAI 도구를 공식적으로 사용할 수 있게 됐다. 문서 검토와 예산 관리 등 반복 행정 업무에 AI를 적용해 처리 시간을 줄이는 방식이다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "industry"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Do I need a laptop with a lot of RAM in 2026?",
+  "url": "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 22,
+  "comments": 4,
+  "published_at": 1796397446.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfk5id03cshvu148w458.jpg",
+  "link_status": "ok",
+  "ko_title": "2026년에 많은 RAM이 탑재된 노트북이 필요할까?",
+  "summary": "저자는 현재 16GB RAM 노트북으로 AI 도구와 터미널 중심 작업을 충분히 수행하고 있다. 클라우드 에이전트가 코드 리뷰와 위험 평가 등 무거운 작업을 대신해 로컬 메모리 요구를 크게 낮춘다. 로컬에서 대형 모델을 실행하려면 고사양 하드웨어가 필요하지만, 월 15~25시간 정도의 GPU 사용량은 클라우드 렌탈 비용이 저렴하다.",
+  "why": "클라우드 에이전트가 코드 리뷰와 위험 평가를 처리하므로 로컬 메모리 부담이 줄어든다. 월 15~25시간 정도의 GPU 사용량이면 클라우드 렌탈 비용이 저렴하다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "devops-infra",
+   "hardware"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+  "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 56,
+  "comments": 3,
+  "published_at": 1796404451.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
+  "link_status": "ok",
+  "ko_title": "Her AI Studio 연말 모금 행사 진행 중, 여러분의 도움이 필요합니다",
+  "summary": "Her AI Studio는 여성에게 AI 엔지니어링을 가르치는 비영리 교육 프로그램으로, 학생들에게 사이버덱 키트를 제공한다. 연말 모금 행사를 통해 3,000달러를 모금해 1인당 $25에 카메라·마이크, $250에 전체 키트를 지원한다. 프로그램은 3주 과정이며, 사전 경험 없이도 참여 가능하고 완성품을 학생이 보관한다.",
+  "why": "무료 커리큘럼을 활용해 로컬 AI 모델 실행 환경을 직접 구축해 볼 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "release",
+   "industry",
+   "career-culture"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "November sponsors-only newsletter",
+  "url": "https://simonwillison.net/2026/Dec/4/november/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796410132.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/4/november/"
+  ],
+  "cross_source_count": 1,
+  "score": 27,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "11월 스폰서 전용 뉴스레터",
+  "summary": "스폰서에게만 제공되는 11월 호 뉴스레터가 발행되었으며, 내용에는 AIE Code Summit에서 논의된 LLM 전환점, Lenny의 팟캐스트에서 LLM이 엔지니어링에 미친 영향, Claude Fable 5.2 사용 경험, 코딩 에이전트를 위한 외부 샌드박스, Claude가 리만 가설을 해결한 사례, 그리고 11월에 발표된 모델들이 포함된다. 이전 10월 호도 미리보기 형태로 공개되었으며, 월 $10 구독 시 무료 사본보다 한 달 앞선 정보를 받을 수 있다.",
+  "why": "코딩 에이전트 외부 샌드박스 구성과 LLM 전환점 분석을 다루므로 백엔드 보안 설계에 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "release",
+   "industry"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Into which trinitarian heresy hath ye fallen?",
+  "url": "https://blesswrong.com",
+  "source": "hackernews",
+  "upvotes": 276,
+  "comments": 190,
+  "published_at": 1796406534,
+  "discussion": "https://news.ycombinator.com/item?id=50764235",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blesswrong.com"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://heresy.rachelshu.com/og.jpg",
+  "link_status": "ok",
+  "ko_title": "어느 삼위일체 이단에 빠졌는가?",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "HN Jobs Trends",
+  "url": "https://hnjobs.mathieularose.com/",
+  "source": "hackernews",
+  "upvotes": 273,
+  "comments": 159,
+  "published_at": 1796399877,
+  "discussion": "https://news.ycombinator.com/item?id=50762554",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://hnjobs.mathieularose.com/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "HN 잡 트렌드",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "career-culture"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
+  "title": "Before AI, we made our slop by hand: a brief museum tour",
+  "url": "https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 9,
+  "comments": 0,
+  "published_at": 1796413258.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fcopyleftdev%2Fslop-reflection%2Fmain%2Fassets%2Fsilicon-valley-slop-edition.png",
+  "link_status": "ok",
+  "ko_title": "AI 이전에 우리는 수작업으로 엉망을 만들었다: 짧은 박물관 투어",
+  "summary": "",
+  "why": "AI가 코드 품질 저하의 원인이 아님을 보여주는 사례 모음이다. 수작업 도구 시절에도 유지보수 부담이 존재했음을 확인해 AI 도입 논쟁의 기준을 세울 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding",
+   "showcase"
+  ],
+  "batch": "2026-12-05T08:00:06.333435+09:00",
+  "batch_label": "12월 5일 08:00"
+ },
+ {
   "title": "How I almost found the eMudhra d=4 Private Key",
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "source": "hackernews",
