@@ -1,5 +1,421 @@
 [
  {
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "source": "hackernews",
+  "upvotes": 237,
+  "comments": 43,
+  "published_at": 1796375731,
+  "discussion": "https://news.ycombinator.com/item?id=50758376",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+  ],
+  "cross_source_count": 1,
+  "score": 74,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "eMudhra d=4 개인키 거의 찾음",
+  "summary": "여러 인증서의 eMudhra 발급 개인키가 매우 작은 값(예: 4)으로 설정돼 웹 신뢰 인증서 발급이 위험에 처했다. 해당 키들은 ECDSA p384r1 곡선을 사용했으며, 작은 정수값으로 인해 취약했다. 보안 도구 badkeys는 이 취약점을 거의 탐지했으나 아직 발견하지 못했다.",
+  "why": "ECDSA p384r1 곡선의 개인키가 1바이트 이하의 작은 정수일 경우 웹 신뢰 체인이 무너질 수 있다. 이런 취약한 키를 사용하는 인증서를 발급받거나 검증하는 환경이라면 badkeys 도구로 사전 점검이 필요하다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "ravindu644 / Droidspaces-OSS",
+  "url": "https://github.com/ravindu644/Droidspaces-OSS",
+  "source": "github",
+  "upvotes": 134,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/ravindu644/Droidspaces-OSS"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 134,
+  "score": 70,
+  "image": "https://opengraph.githubassets.com/1/ravindu644/Droidspaces-OSS",
+  "link_status": null,
+  "ko_title": "Droidspaces - Android에서 전체 Linux 실행",
+  "summary": "Droidspaces는 루팅된 Android 폰이나 Linux PC에서 전체 Linux 배포판을 컨테이너 형태로 실행한다. 450 KB 정적 바이너리 하나로 시스템d·OpenRC 등 자체 init을 PID 1로 구동해 에뮬레이션이나 가상 머신 없이 네이티브 속도를 제공한다. NAT·게이트웨이·macvlan 등 다양한 네트워킹 옵션과 화면·GPU·오디오 지원으로 휴대폰에서도 데스크톱 환경을 사용할 수 있다.",
+  "why": "루팅된 폰에서 가상 머신 없이 네이티브 속도로 리눅스 배포판을 구동한다. 기존 PRoot 방식과 달리 systemd 같은 init 시스템이 PID 1로 정상 작동한다. 휴대폰에서 데스크톱 환경을 띄울 때 에뮬레이션 오버헤드를 제거할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "andrewyng / openworker",
+  "url": "https://github.com/andrewyng/openworker",
+  "source": "github",
+  "upvotes": 291,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/andrewyng/openworker"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 291,
+  "score": 64,
+  "image": "https://opengraph.githubassets.com/1/andrewyng/openworker",
+  "link_status": null,
+  "ko_title": "일상 업무용 데스크톱 앱 OpenWorker",
+  "summary": "OpenWorker는 로컬 머신에서 실행되는 데스크톱 앱으로, 연구·작성·코드 리뷰·작업 자동화를 지원한다. 사용자는 Ollama 등 로컬 모델이나 클라우드 모델 키를 직접 연결해 사용할 수 있다. 또한 OpenWorker Harness SDK를 통해 자체 에이전트 기반 데스크톱·웹 앱을 개발할 수 있다.",
+  "why": "로컬 모델 키나 클라우드 키를 직접 연결해 에이전트 권한을 설정할 수 있다. 자체 에이전트 기반 데스크톱이나 웹 앱을 만들 때 하네스 SDK를 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "cullenwebber / wprs",
+  "url": "https://github.com/cullenwebber/wprs",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 150,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/cullenwebber/wprs"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 150,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/1/cullenwebber/wprs",
+  "link_status": null,
+  "ko_title": "cullenwebber / wprs — Rust 기반 단일 바이너리 CMS",
+  "summary": "이 프로젝트는 PHP 없이 Rust로 만든 독립형 CMS로, 단일 바이너리로 배포된다. MySQL·PostgreSQL·SQLite 등 다양한 DB와 S3·Vercel Blob 등 여러 스토리지를 지원한다. 128 동시 요청에서 동적 페이지 1,700건·캐시 페이지 120,000건을 처리하는 성능을 보인다.",
+  "why": "PHP 기반 스택을 유지하면서 성능을 올리는 대신, 단일 바이너리로 배포 환경을 단순화할 수 있다. 기존 WordPress 호환 API와 CLI를 제공하므로 기존 도구 체인을 그대로 유지할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "devops-infra",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "DEEIX-AI / cpui",
+  "url": "https://github.com/DEEIX-AI/cpui",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 283,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/DEEIX-AI/cpui"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 283,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/DEEIX-AI/cpui",
+  "link_status": null,
+  "ko_title": "CPUI",
+  "summary": "CPUI 0.1이 첫 릴리즈되었습니다. Rust 기반 네이티브 UI 프레임워크로, GPU 없이 CPU만으로 렌더링합니다. 800×600 창이 27 MB 메모리만 사용하고, macOS에서 2 MB 실행 파일이 100 ms 내에 창을 엽니다.",
+  "why": "Rust 데스크톱 앱 개발 시 GPU 의존 없이 CPU만으로 렌더링할 수 있는 옵션이 생겼다. 기존 웹 기반 UI나 GPU 가속 프레임워크 대비 메모리 27 MB, 실행 파일 2 MB 수준의 경량화가 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+  "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 66,
+  "comments": 29,
+  "published_at": 1796384186.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
+  "link_status": "ok",
+  "ko_title": "VS Code 확장으로 무료 챗봇을 이용해 유료 AI 코딩 에이전트 대체",
+  "summary": "ReptClip이라는 VS Code 확장은 무료 챗봇과 클립보드를 이용해 파일 편집·읽기 작업을 자동화한다. 사용자는 컨텍스트를 복사해 챗봇에 붙이고, 반환된 코드 블록을 실행 버튼으로 처리한다. 이 과정은 파일 생성·수정·읽기 등을 구조화된 출력으로 수행한다.",
+  "why": "유료 에이전트 구독 없이 무료 챗봇으로 파일 편집 자동화를 할 수 있다. 컨텍스트 복사, 챗봇 입력, 결과 실행의 수동 반복이 필수다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "security",
+   "showcase"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
+  "url": "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 37,
+  "comments": 8,
+  "published_at": 1796369733.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhkpizkz3g3mpwvawvh5j.png",
+  "link_status": "ok",
+  "ko_title": "Claude Code를 가볍게 만들기: 비용 절감, 속도 향상, 생산성 증가",
+  "summary": "Claude Code는 시스템 프롬프트·툴 정의·메모리 파일 등으로 초기 토큰 사용량이 많아 실행이 느려질 수 있다. 글에서는 전역 CLAUDE.md 파일을 200줄 이하로 간소화하고, 불필요한 규칙을 권한 설정으로 옮기며, 세션 시작 시 `/context` 명령으로 현재 로드된 토큰을 확인하는 네 가지 습관을 제시한다. 각 습관마다 바로 적용 가능한 예시가 제공된다.",
+  "why": "전역 CLAUDE.md 파일이 길어질수록 규칙이 무시되므로 200줄 이하로 줄여야 한다. \"절대 하지 말라\"는 문장형 규칙은 세션 중 잊히므로 권한 설정으로 옮기면 매번 강제된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools",
+   "hardware"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "The kill switch passed every test I wrote. The real agent took 2,046 ms to stop.",
+  "url": "https://dev.to/ashutosh_mishra/the-kill-switch-passed-every-test-i-wrote-the-real-agent-took-2046-ms-to-stop-1687",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 3,
+  "comments": 8,
+  "published_at": 1796372156.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/ashutosh_mishra/the-kill-switch-passed-every-test-i-wrote-the-real-agent-took-2046-ms-to-stop-1687"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa8iauolvv08phushgjoj.png",
+  "link_status": "ok",
+  "ko_title": "킬 스위치가 내가 만든 모든 테스트를 통과했다. 실제 에이전트는 중지하는 데 2,046 ms 걸렸다.",
+  "summary": "테스트에서는 킬 스위치가 160~270 ms 안에 작동했으나 실제 에이전트는 2 초 이상 걸렸다. 실제 실행에서는 예상치 못한 레이스 컨디션과 잘못된 파일 검증이 발생했다. 코드와 데모는 GitHub와 YouTube에 공개돼 있다.",
+  "why": "테스트 에이전트와 실제 에이전트 간 응답 시간 차이가 10배 이상 벌어질 수 있다. 레이스 컨디션과 파일 검증 오류는 실제 실행 환경에서만 드러난다. 안전장치 검증 시 실제 에이전트로 테스트를 수행해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "Intellectual Debt After Generative AI",
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "source": "hackernews",
+  "upvotes": 287,
+  "comments": 237,
+  "published_at": 1796369084,
+  "discussion": "https://news.ycombinator.com/item?id=50757517",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+  "link_status": "ok",
+  "ko_title": "생성 AI 이후의 지적 부채",
+  "summary": "1992년 Ward Cunningham이 처음 제시한 “기술 부채” 개념이 코드 수정과 재작성으로 상환될 때 개발 속도를 높일 수 있다는 점을 설명한다. 이 개념은 이후 애자일 소프트웨어 개발 철학의 기반이 되었으며, 2019년 Jonathan Zittrain이 이를 사회문화적 현상으로 확장했다.",
+  "why": "생성 AI가 코드 작성 속도를 높여도 이해 부재로 인한 지적 부채는 그대로 쌓인다. 기존 기술 부채가 코드 재작성으로 상환된 반면, 이번 개념은 학습된 이해를 코드에 반영하는 과정까지 포함한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "I let my coding agents decide without me, and judged them afterwards",
+  "url": "https://dev.to/dsiacci/i-let-my-coding-agents-decide-without-me-and-judged-them-afterwards-c38",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 3,
+  "comments": 7,
+  "published_at": 1796378644.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/dsiacci/i-let-my-coding-agents-decide-without-me-and-judged-them-afterwards-c38"
+  ],
+  "cross_source_count": 1,
+  "score": 42,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyab455xcumd6l40gdolr.png",
+  "link_status": "ok",
+  "ko_title": "코딩 에이전트에게 판단을 맡기고 나중에 평가했다",
+  "summary": "저자는 최대 20개의 코딩 에이전트를 인간 개입 없이 스스로 판단하게 하고, 이후 그 결정들을 검토하는 방식을 6일간 적용했다. 작업은 빌더의 각 파트를 단위로 나누어 큐에 넣고, 에이전트가 처리 후 통합 에이전트가 병합·배포한다. 에이전트가 스스로 판단하지 못할 경우 질문을 남기고 다른 작업을 이어받는 규칙을 두었다.",
+  "why": "에이전트가 판단을 보류하면 해당 작업만 대기하고 다른 작업을 이어받는다. 인간 개입 없이 병렬 처리가 가능해진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "Are We Still Building Software to Solve Problems, or Just to Add More Features?",
+  "url": "https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 21,
+  "comments": 7,
+  "published_at": 1796386182.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m"
+  ],
+  "cross_source_count": 1,
+  "score": 25,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7dxn1qp5tjdc0mnvqc2.png",
+  "link_status": "ok",
+  "ko_title": "우리는 여전히 문제 해결을 위한 소프트웨어를 만들고 있는가, 아니면 기능만 추가하고 있는가?",
+  "summary": "",
+  "why": "기능 추가보다 불필요한 기능을 덜어내는 것이 더 큰 성과가 될 수 있다. 사용자는 기술 스택이 아닌 제품이 실제로 작동하는지 여지만을 본다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "Universidade-Livre / ciencia-da-computacao",
+  "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+  "source": "github",
+  "upvotes": 58,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/Universidade-Livre/ciencia-da-computacao"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 58,
+  "score": 22,
+  "image": "https://opengraph.githubassets.com/1/Universidade-Livre/ciencia-da-computacao",
+  "link_status": null,
+  "ko_title": "Universidade-Livre / 컴퓨터 과학",
+  "summary": "",
+  "why": "브라질어권 컴퓨터 과학 자습자료를 참고할 수 있는 목록이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
+  "title": "Avoiding embarrassment is getting expensive",
+  "url": "https://tornikeo.com/avoiding-embarrassment/",
+  "source": "hackernews",
+  "upvotes": 251,
+  "comments": 163,
+  "published_at": 1796369358,
+  "discussion": "https://news.ycombinator.com/item?id=50757548",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://tornikeo.com/avoiding-embarrassment/"
+  ],
+  "cross_source_count": 1,
+  "score": 12,
+  "image": "https://tornikeo.com/assets/img/og/avoiding-embarrassment.png",
+  "link_status": "ok",
+  "ko_title": "당황을 피하는 비용이 늘어나고 있다",
+  "summary": "",
+  "why": "AI로 인한 실업 위험이 사회적 당황감보다 훨씬 크므로, 백엔드 개발자도 화면 뒤에서 일하는 것만으로 안전하다고 단정할 수 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-05T00:00:01.606519+09:00",
+  "batch_label": "12월 5일 00:00"
+ },
+ {
   "title": "jzbz / patina",
   "url": "https://github.com/jzbz/patina",
   "source": "github",
