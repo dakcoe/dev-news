@@ -1,5 +1,492 @@
 [
  {
+  "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+  "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+  "source": "hackernews",
+  "upvotes": 155,
+  "comments": 78,
+  "published_at": 1796467398,
+  "discussion": "https://news.ycombinator.com/item?id=50772179",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
+  ],
+  "cross_source_count": 1,
+  "score": 72,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "중고 5G 라우터에 내 이름이 붙은 Tailscale 백도어가 있었다",
+  "summary": "중고 5G 라우터를 구매했을 때 펌웨어에 이미 다른 사용자의 Tailscale 네트워크가 설정돼 있었고, 탈출 노드와 LAN 서브넷이 노출돼 있었다. 장치 이름은 구매자 성을 포함해 변경돼 있었다. 펌웨어에는 비밀번호 없는 루트 쉘도 포함돼 있었다.",
+  "why": "중고 라우터를 구매할 때 펌웨어에 남의 Tailscale 네트워크가 남아 있을 수 있다. 이 경우 내 LAN이 외부에 노출되고 비밀번호 없는 루트 쉘까지 열려 있어 즉시 펌웨어를 교체해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "hardware"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "MisaZhu / ewokos",
+  "url": "https://github.com/MisaZhu/ewokos",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 884,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/MisaZhu/ewokos"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 884,
+  "score": 66,
+  "image": "https://opengraph.githubassets.com/1/MisaZhu/ewokos",
+  "link_status": null,
+  "ko_title": "MisaZhu / EwokOS 운영체제",
+  "summary": "EwokOS는 AI 시대의 엣지 컴퓨팅을 위해 설계된 경량 마이크로커널 운영체제이다. QEMU, 라즈베리파이, x86, RISC-V, Qualcomm 8gen3, NVIDIA Jetson 등 다양한 하드웨어를 지원한다. 커널·유저스페이스·GUI·표준 GPU/컴퓨트 API(GLES2, Vulkan, OpenCL, KUDA)까지 모두 새로 구현했으며, 동일 바이너리로 온-디바이스 양자화 LLM 추론이 가능하다.",
+  "why": "온-디바이스 양자화 LLM 추론을 위해 단일 바이너리를 여러 하드웨어에 배포할 수 있다. 기존 Linux 기반 스택 대신 독립적 마이크로커널 환경에서 GPU API를 직접 다루는 방식이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "hardware",
+   "open-source",
+   "science"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Cloudflare security-audit skill: a six-phase audit where a second agent disproves every finding",
+  "url": "https://dev.to/alexr/cloudflare-security-audit-skill-a-six-phase-audit-where-a-second-agent-disproves-every-finding-4gk1",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 6,
+  "comments": 1,
+  "published_at": 1796460945.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/alexr/cloudflare-security-audit-skill-a-six-phase-audit-where-a-second-agent-disproves-every-finding-4gk1"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fopengraph.githubassets.com%2F1%2Fcloudflare%2Fsecurity-audit-skill",
+  "link_status": "ok",
+  "ko_title": "Cloudflare 보안 감사 스킬: 두 번째 에이전트가 모든 결과를 반박하는 6단계 감사",
+  "summary": "이 오픈소스 도구는 보안 버그 탐지 에이전트의 결과를 두 번째 에이전트가 검증해 실제 버그만 확인한다. 6단계 프로세스로 이전 감사 결과를 재활용해 놓친 코드를 목표로 한다. MIT 라이선스로 2026-12-05 기준 82,408 스타를 기록했으며 최신 커밋은 2026-09-14이다.",
+  "why": "확정된 버그만 findings.json에 기록하므로 미검증 항목은 별도 확인이 필요하다. 마지막 커밋이 2026년 9월 14일이므로 최신 코드베이스 적용 전 README를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "security",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "ArnasDon / wacrm",
+  "url": "https://github.com/ArnasDon/wacrm",
+  "source": "github",
+  "upvotes": 156,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/ArnasDon/wacrm"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 156,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/ArnasDon/wacrm",
+  "link_status": null,
+  "ko_title": "wacrm — 오픈소스 WhatsApp CRM",
+  "summary": "MIT 라이선스로 배포되는 self-hosted CRM가 공식 WhatsApp Business API와 연동된다. Next.js 16와 Supabase 기반으로 공유 인박스, 연락처, 영업 파이프라인, 방송, 노코드 자동화를 제공한다. 저장소를 복제·포크해 자체 인프라에 배포할 수 있다.",
+  "why": "Supabase를 백엔드로 쓰는 프로젝트라면 CRM 기능을 별도 서비스로 분리하지 않고 내부 인프라에 직접 배포할 수 있다. MIT 라이선스이므로 소스를 수정해 자체 브랜딩을 적용하거나 기능을 확장하는 데 제약이 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796427250.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "WebAssembly에서 실행되는 Datasette Lite",
+  "summary": "Datasette Lite는 WebAssembly와 Pyodide를 이용해 브라우저에서 전체 Datasette 파이썬 웹 애플리케이션을 실행한다. 이를 통해 2019년 다람쥐 조사 데이터를 지도 위에 시각화할 수 있다. 자세한 옵션은 공식 문서를 참고한다.",
+  "why": "서버 없이 브라우저에서 파이썬 웹앱을 돌릴 수 있다. 데이터 시각화 데모를 로컬에서 바로 검증할 때 쓸 만하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "language"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Undo `sed -i` Edits from AI Agents + 3 Hook Pitfalls Building SafeLatch",
+  "url": "https://dev.to/joejibewater/undo-sed-i-edits-from-ai-agents-3-hook-pitfalls-building-safelatch-22gn",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 3,
+  "comments": 4,
+  "published_at": 1796477117.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/joejibewater/undo-sed-i-edits-from-ai-agents-3-hook-pitfalls-building-safelatch-22gn",
+   "https://dev.to/joejibewater/undo-sed-i-edits-from-ai-agents-3-hook-pitfalls-building-safelatch-cai"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftbd4ie9hkd4qhgcn0a73.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트의 `sed -i` 편집 되돌리기와 SafeLatch 구축 시 3가지 훅 함정",
+  "summary": "SafeLatch는 Claude Code, Cursor, Google Antigravity 등에서 파일을 직접 수정하는 셸 명령이 발생했을 때 구조화된 undo가 작동하지 않는 문제와 플러그인 훅이 사전에 드러나지 않는 문제를 해결한다. v0.3.1 버전에서 발견된 세 가지 엔지니어링 함정과 읽기 전용 감사 모드를 10초 안에 실행하는 방법을 소개한다.",
+  "why": "Claude Code나 Cursor에서 셸 명령으로 파일을 고치면 기존 편집기 되돌리기 기능이 작동하지 않는다. SafeLatch는 이 공백을 메우며, Antigravity 훅에서 빈 객체를 반환하면 모든 도구 호출이 차단된다. 호스트마다 허용과 거부의 기본값이 다르므로 훅 응답 형식을 반드시 맞춰야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "release"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Ray-lea / Argus",
+  "url": "https://github.com/Ray-lea/Argus",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 811,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Ray-lea/Argus"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 811,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/Ray-lea/Argus",
+  "link_status": null,
+  "ko_title": "Ray-lea / Argus",
+  "summary": "Argus는 Windows 10·11용 빠르고 현대적인 작업 관리자이며, 풍부한 정보와 다국어 지원을 제공한다. 공식 웹사이트에서 설치 없이 브라우저로 전체 UI와 기능을 체험할 수 있다. Rust로 구현된 오픈소스 프로젝트이며, 최신 릴리스와 다운로드 통계가 GitHub에 표시된다.",
+  "why": "Windows 기본 작업 관리자를 대체할 대안으로, Rust 기반의 경량 환경에서 풍부한 프로세스 정보를 확인하는 용도로 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+  "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 42,
+  "comments": 16,
+  "published_at": 1796473356.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
+  "link_status": "ok",
+  "ko_title": "AI로 뭔가 만들고 싶어서… 그래서 당신에게 배우는 닌자 게임을 만들었습니다",
+  "summary": "개발자는 GPU 없이 AI 모델을 직접 학습하지 않고 Q-learning을 활용해 JavaScript 기반 닌자 격투 게임을 구현했다. UI 개선은 DeepSeek에 의뢰했으며, 완성된 게임은 GitHub와 웹에서 공개돼 직접 플레이할 수 있다.",
+  "why": "GPU나 ML 인프라 없이 브라우저에서 Q-learning을 직접 구현해볼 수 있는 실용적 사례다. AI 에이전트를 경량 환경에 적용할 때 참고할 수 있는 구조를 제공한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "hardware",
+   "showcase"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Day 100: An Alarm With No Subscriber and App Gateway Built in Seconds",
+  "url": "https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 25,
+  "comments": 11,
+  "published_at": 1796464800.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvjbtcxsb4dsxwm89yumq.jpg",
+  "link_status": "ok",
+  "ko_title": "100일 차: 구독자 없는 알람과 초단위로 만든 앱 게이트웨이",
+  "summary": "Terraform을 이용해 EC2 CPU 사용량 90% 초과 시 SNS 토픽에 알림을 보내는 CloudWatch 알람을 정의하고, 기존에 존재한다고 가정한 SNS 토픽을 실제로 선언해 소유권을 주장하는 예시를 보여준다. 또한 Azure에서 이전에 만든 Application Gateway를 짧은 시간 안에 재구성하는 과정을 소개한다.",
+  "why": "Terraform에서 기존 리소스를 참조할 때 data 소스를 쓰지 않으면 소유권을 주장하게 된다. 이로 인해 terraform destroy 실행 시 의도치 않은 리소스가 삭제될 위험이 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Your side project broke. Good. Write about it.",
+  "url": "https://dev.to/bootloop/your-side-project-broke-good-write-about-it-341n",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 11,
+  "comments": 0,
+  "published_at": 1796457848.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/bootloop/your-side-project-broke-good-write-about-it-341n"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy9jpzrkkzd3ik3ta6utr.jpg",
+  "link_status": "ok",
+  "ko_title": "사이드 프로젝트가 고장났다. 좋은 일이다.",
+  "summary": "개발자는 점심 메뉴를 파악하는 AI를 만들었지만, 인용 위치가 원문과 일치하지 않아 검증에 실패했다. 프롬프트를 수정하고 검증을 강화해 문제를 해결했으며, 이를 계기로 AI가 출처를 인용하는 것이 실제로는 위험할 수 있음을 깨달았다. 저자는 이러한 실험과 교훈을 공유하는 커뮤니티 “Bootloop”을 시작한다.",
+  "why": "AI가 출처를 인용하는 기능은 위치 검증이 없으면 오히려 신뢰성을 떨어뜨린다. 인용 검증 로직을 도입할 때 위치 일치 여부를 반드시 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "showcase"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "figma / mcp-server-guide",
+  "url": "https://github.com/figma/mcp-server-guide",
+  "source": "github",
+  "upvotes": 36,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/figma/mcp-server-guide"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 36,
+  "score": 50,
+  "image": "https://opengraph.githubassets.com/1/figma/mcp-server-guide",
+  "link_status": null,
+  "ko_title": "figma / mcp-server-guide — Figma MCP 서버 가이드",
+  "summary": "Figma MCP 서버는 디자인 파일에서 AI 에이전트가 코드를 생성하도록 설계 정보를 제공한다. 서버 도구는 읽기 작업에 레이트 제한이 적용되며, Starter 플랜 사용자는 월 6회 호출 제한이 있다. Dev·Full 좌석 사용자는 분당 제한이 적용되며, 이는 Figma REST API Tier 1 제한과 동일하다. 현재 베타 단계이며 캔버스에 쓰기 기능은 무료로 제공된다.",
+  "why": "Starter 플랜 사용자는 월 6회 호출 제한이 있어 대량 코드 생성 시 병목이 된다. 캔버스 쓰기 기능은 베타 기간 중 무료지만 정식 출시 시 유료화될 예정이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Attention Costs $100k",
+  "url": "https://tornikeo.com/your-attention-costs-100k/",
+  "source": "hackernews",
+  "upvotes": 515,
+  "comments": 243,
+  "published_at": 1796467313,
+  "discussion": "https://news.ycombinator.com/item?id=50772169",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://tornikeo.com/your-attention-costs-100k/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
+  "link_status": "ok",
+  "ko_title": "당신의 주목 비용은 10만 달러",
+  "summary": "Doomers AI가 X 플랫폼에서 게시물 상단에 노출되도록 10만~20만 달러를 받고 서비스를 제공한다. TypeSafe AI가 8억 7천만 달러 투자 유치 시 최소 10만 달러를 지불한 사례가 공개됐다. 가격 가이드는 시작 가격이 20만 달러로 상승했으며, 팔로워 수에 따라 기술 크리에이터의 비용도 제시된다.",
+  "why": "X 피드 상단의 기술 제품 노출이 자연스러운 바이럴이 아닌 유료 홍보일 수 있다. 새로운 AI 도구나 벤치마크 결과를 평가할 때 이 점을 고려해야 한다. 실제 성능이 아닌 마케팅 비용에 의해 순위가 정해질 위험이 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Google Play Integrity locks out alternative operating systems",
+  "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+  "source": "hackernews",
+  "upvotes": 461,
+  "comments": 207,
+  "published_at": 1796453059,
+  "discussion": "https://news.ycombinator.com/item?id=50770970",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+  ],
+  "cross_source_count": 1,
+  "score": 46,
+  "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+  "link_status": "ok",
+  "ko_title": "Google Play 무결성, 대체 운영체제 차단",
+  "summary": "Google은 Play Integrity API를 도입해 인증된 Android 기기에서만 앱 사용을 허용한다. 이로 인해 GrapheneOS·LineageOS 등 커스텀 ROM을 사용하는 사용자는 Volkswagen 차량 제어 앱과 EU 디지털 신원 지갑 등 주요 앱에 접근할 수 없게 되었다. 해당 정책은 보안·사기 방지를 목표로 하지만, 비공식 OS 사용자를 사실상 배제한다.",
+  "why": "Play Integrity API는 Android 13 이상에서만 동작하므로 저버전 환경은 대상에서 제외된다. 커스텀 ROM 사용 시 차량 제어나 EU 디지털 지갑 등 필수 앱 접근이 차단된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "Why not rewrite ESLint in Rust?",
+  "url": "https://github.com/eslint/eslint/discussions/21626",
+  "source": "hackernews",
+  "upvotes": 70,
+  "comments": 66,
+  "published_at": 1796476795,
+  "discussion": "https://news.ycombinator.com/item?id=50773224",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/eslint/eslint/discussions/21626"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://opengraph.githubassets.com/a025afe72df20cff357a918986765da707e1ee978913d3767d05fa9447ea7b7b/eslint/eslint/discussions/21626",
+  "link_status": "ok",
+  "ko_title": "ESLint를 Rust로 다시 쓰면 안 될까?",
+  "summary": "ESLint는 전적으로 자원봉사자들이 운영하는 프로젝트이며, 전임 유지보수 인력이 없다. 팀은 주당 몇 시간만 투자할 수 있어 대규모 언어 재작성에 필요한 협업과 검증을 감당하기 어렵다. 또한 기존 기여자들은 JavaScript·TypeScript에 깊은 전문성을 가지고 있어, Rust로 전환하면 지식 전환 비용이 크게 증가한다.",
+  "why": "Rust 기반 린터가 빠르다는 이유만으로 ESLint 재작성이 불가능한 것은 아니다. 기존 JS·TS 전문성이 유지되어 신규 기여 장벽이 낮아지는 구조가 유지된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
+  "title": "California to require businesses to provide customers with human support",
+  "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+  "source": "hackernews",
+  "upvotes": 280,
+  "comments": 167,
+  "published_at": 1796457658,
+  "discussion": "https://news.ycombinator.com/item?id=50771319",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://calmatters.digitaldemocracy.org/bills/b-29278"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "캘리포니아, 기업에 고객에게 인간 지원 제공 의무화",
+  "summary": "",
+  "why": "백엔드 개발자의 코드 로직과는 무관한 규제이므로 기술적 조치 대상이 아니다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-06T00:00:01.978518+09:00",
+  "batch_label": "12월 6일 00:00"
+ },
+ {
   "title": "How I Built a 60fps Frosted-Glass Shatter & Crystal Sound Effect with Pure CSS + Web Audio API (0 KB Audio Files)",
   "url": "https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79",
   "source": "devto",
