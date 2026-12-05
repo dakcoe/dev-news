@@ -1,5 +1,423 @@
 [
  {
+  "title": "Lemxy / WinRust",
+  "url": "https://github.com/Lemxy/WinRust",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 406,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Lemxy/WinRust"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 406,
+  "score": 67,
+  "image": "https://opengraph.githubassets.com/1/Lemxy/WinRust",
+  "link_status": null,
+  "ko_title": "WinRust — Windows, 불필요한 요소 없이",
+  "summary": "Rust로 구현한 작업표시줄, 파일 탐색기, 파일 검색, 작업 관리자를 제공한다. .NET이나 Electron 없이 네이티브 바이너리이며 크기가 작고 빠르다. 최신 릴리스와 다운로드 통계가 GitHub에 공개돼 있다.",
+  "why": ".NET이나 Electron 의존 없이 네이티브 바이너리라 Windows 데스크톱 환경에서 부하를 줄일 수 있다. 기존 작업표시줄이나 파일 탐색기를 대체할 경량 대안을 찾는 경우에만 고려하면 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "How to Stream LLM Responses in React Without Breaking SSE, UTF-8, or Scroll",
+  "url": "https://dev.to/rishsri/how-to-stream-llm-responses-in-react-without-breaking-sse-utf-8-or-scroll-5hml",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 1,
+  "comments": 2,
+  "published_at": 1796497438.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/rishsri/how-to-stream-llm-responses-in-react-without-breaking-sse-utf-8-or-scroll-5hml"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fynwc02x1xlli6gopuqij.png",
+  "link_status": "ok",
+  "ko_title": "React에서 LLM 응답을 스트리밍하는 방법 — SSE와 UTF-8 깨짐 없이 스크롤 유지",
+  "summary": "이 글은 React와 TypeScript 환경에서 fetch와 ReadableStream을 이용해 LLM 스트리밍을 안정적으로 구현하는 방법을 제시한다. 주요 문제로는 SSE 프레임이 네트워크 청크 경계에서 분할되는 JSON 파싱 오류, 멀티바이트 문자(특히 이모지) 손상, “생성 중단” 버튼이 스트림을 닫지 못함, 자동 스크롤이 사용자의 읽기 동작을 방해함을 들며 각각의 해결책을 코드 예시와 함께 설명한다.",
+  "why": "SSE 프레임이 청크 경계에서 끊기면 JSON 파싱이 실패하므로 버퍼링 로직이 필수다. 멀티바이트 문자가 깨지지 않도록 TextDecoder에 stream 옵션을 적용해야 한다.",
+  "relevance": "게재",
+  "kind": "튜토리얼",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "RSS Still Works",
+  "url": "https://toolbox.rss.here.now/",
+  "source": "hackernews",
+  "upvotes": 137,
+  "comments": 49,
+  "published_at": 1796506639,
+  "discussion": "https://news.ycombinator.com/item?id=50778105",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://toolbox.rss.here.now/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://here.now/og/proud-hollow-p79v.jpg",
+  "link_status": "ok",
+  "ko_title": "RSS 여전히 작동함",
+  "summary": "여러 호스팅 RSS 리더가 업데이트되었다. Feedly는 AI 보조 기능과 150개 소스까지 무료 지원을 추가했으며, Inoreader는 소셜 레이어와 학습 필터를 제공한다. Newsblur는 유료 플랜에 이메일 주소 생성 기능을, Feedbin은 RSS/Atom/JSON 지원과 전체 텍스트 추출을 강조한다.",
+  "why": "Feedbin은 뉴스레터를 RSS로 변환하는 이메일 생성 기능을 제공한다. 기존 뉴스레터 수신 방식을 RSS 파이프라인으로 통합하려는 경우 이 기능을 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "openai / mcpfs",
+  "url": "https://github.com/openai/mcpfs",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1103,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/openai/mcpfs"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 1103,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/openai/mcpfs",
+  "link_status": null,
+  "ko_title": "openai / mcpfs",
+  "summary": "mcpfs는 MCP 서버를 읽기 전용 파일시스템으로 노출하는 개발자 데모이며, Linux FUSE와 virtio-fs를 통해 로컬 마운트와 VM 내 마운트를 지원한다. Rust와 Cargo로 빌드하며 TLS 백엔드에 C 컴파일러와 OpenSSL 헤더가 필요하다. 예제 스크립트와 문서가 포함돼 있어 단일·다중 서버 환경을 시험할 수 있다.",
+  "why": "MCP 서버를 파일시스템으로 마운트하면 기존 유닉스 도구로 리소스를 읽고 도구를 실행할 수 있다. 서버 카탈로그 처리가 마운트 시점에 즉시 일어나므로 느린 서버가 전체 기동을 지연시킨다. 프로덕션 환경이 아닌 신뢰할 수 있는 서버에서만 데모용으로 사용해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "8, 32 or 64 GiB? We let an AI agent find out what big sandboxes are really for",
+  "url": "https://dev.to/thomasmetz/8-32-or-64-gib-we-let-an-ai-agent-find-out-what-big-sandboxes-are-really-for-3c6f",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 0,
+  "comments": 4,
+  "published_at": 1796501363.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/thomasmetz/8-32-or-64-gib-we-let-an-ai-agent-find-out-what-big-sandboxes-are-really-for-3c6f"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8m06b8uycnt130r39c1u.png",
+  "link_status": "ok",
+  "ko_title": "8·32·64 GiB? AI 에이전트가 대형 샌드박스의 실제 용도를 찾아냄",
+  "summary": "AI 에이전트 Claude가 8 GiB, 32 GiB, 64 GiB Firecracker 샌드박스에서 동일 작업을 수행해 메모리 사용량과 비용을 측정했다. 테스트는 1억 6400만 건의 NYC 택시 데이터셋을 pandas와 DuckDB로 처리하는 작업이었다. 측정 결과, 64 GiB 샌드박스는 메모리 사용량이 30.7 GiB에 달했으며, 작은 샌드박스에서도 충분히 처리 가능한 경우가 있었다.",
+  "why": "pandas로 1억 6천만 행 데이터를 로드하면 30 GiB가 넘는 메모리가 필요하다. 작은 샌드박스로도 처리 가능한 작업이 많으므로, 작업 규모에 맞춰 용량을 선택해야 한다. 불필요하게 큰 샌드박스를 쓰면 비용이 낭비되므로, 실제 피크 메모리를 확인하는 것이 중요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "hardware",
+   "language"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796461200.0,
+  "merged_sources": [
+   "Anthropic",
+   "OpenAI",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "https://www.anthropic.com/news/joint-statement-cryptography"
+  ],
+  "cross_source_count": 3,
+  "score": 58,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "OpenAI와 Anthropic의 최신 암호학 진전에 관한 공동 성명",
+  "summary": "OpenAI와 Anthropic 연구진이 비공개 모델 테스트 중 기존 암호 체계의 수학적 취약점을 발견했다. 해당 취약점은 NIST 포스트-양자 표준에 영향을 주지 않으며 즉각적인 위협은 아니다. 두 회사는 미국 정부에 즉시 보고했으며, 포스트-양자 암호로의 전환을 가속화하기 위해 2027년 상반기까지 자체 시스템을 이전할 계획이다.",
+  "why": "포스트-양자 암호 전환 시점이 2027년 상반기로 앞당겨졌다. 기존 암호 체계의 수학적 취약점은 이미 존재했으나 이제 공개되었다. NIST 포스트-양자 표준에는 영향이 없어 즉각적인 대응이 필요하지 않다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "science"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "url": "https://mistral.ai/products/vibe/",
+  "source": "hackernews",
+  "upvotes": 274,
+  "comments": 103,
+  "published_at": 1796485116,
+  "discussion": "https://news.ycombinator.com/item?id=50774578",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://mistral.ai/products/vibe/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "link_status": "ok",
+  "ko_title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+  "summary": "Vibe는 단일 대화로 코드베이스 전체에 걸쳐 코드를 작성·테스트·배포하는 AI 에이전트를 제공한다. 사용자 데이터와 기존 도구에 맞춰 모델을 미세조정하고, 클라우드·데이터센터 어디서든 데이터 거주성을 유지한다. 개인·팀·기업용 플랜을 무료 및 유료로 제공한다.",
+  "why": "기존 코딩 도구가 로컬 파일이나 단일 모듈에 집중하던 것과 달리, Vibe는 코드베이스 전체를 단일 대화로 처리한다. 개발자는 반복적인 구현 대신 아키텍처 설계와 비즈니스 로직에 집중할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "devops-infra"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "Yes, P-256 is probably cooked",
+  "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+  "source": "hackernews",
+  "upvotes": 165,
+  "comments": 83,
+  "published_at": 1796492241,
+  "discussion": "https://news.ycombinator.com/item?id=50775795",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.int08h.com/post/how-cooked-are-your-keys/"
+  ],
+  "cross_source_count": 1,
+  "score": 56,
+  "image": "http://localhost:1313/images/prince_tweet.png",
+  "link_status": "ok",
+  "ko_title": "Yes, P-256은 아마도 취약함",
+  "summary": "최근 암호학 커뮤니티에서 P-256 타원곡선이 기대했던 128비트 보안 수준보다 낮을 가능성이 제기됐다. 현재 구체적인 논문은 없으며, 약점이 어느 정도까지 확장되는지는 알려지지 않았다. 다른 곡선이나 ECC 기반 기술(FROST, VOPRF, VRF, BLS 서명, 페어링)에도 영향을 미칠 수 있다.",
+  "why": "P-256의 보안 수준이 128비트보다 낮을 수 있다는 점이 제기됐다. BLS 서명이나 VRF 같은 ECC 기반 기술을 백엔드에 쓰면 영향 범위를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "research"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+  "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 8,
+  "comments": 2,
+  "published_at": 1796494432.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
+  "link_status": "ok",
+  "ko_title": "AGENTS.md가 부패하는 이유: 9.87% 반사 한계와 D < N·C 법칙, 압축 후 가드레일 유지",
+  "summary": "893명의 독자와 63개의 댓글을 통해 마크다운 규칙이 물리적 한계에 도달하는 상황과 프로세스가 정형화되었다. 프로세스에서는 9.87%의 실행 도구 반사율을 초과하면 결정적 검사를 도입하고, D < N·C 조건을 만족하면 스칼라 코드를 정형화한다. 또한, 장기 세션에서 컨텍스트 압축이 발생하면 부정적인 제약이 먼저 사라진다.",
+  "why": "AGENTS.md의 마크다운 규칙은 실행 도구 반사율을 9.87% 넘으면 한계에 부딪힌다. 이때 D < N·C 조건을 만족하면 해당 규칙을 결정적 코드로 전환해야 한다. 장기 세션에서 컨텍스트 압축이 일어나면 부정적 제약이 먼저 사라지므로 주의가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-safety"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "Find the Busiest Five Minutes With a Sliding Window in Go",
+  "url": "https://dev.to/alex_andi_c3b1c648ffce94a/find-the-busiest-five-minutes-with-a-sliding-window-in-go-3hf3",
+  "source": "devto",
+  "tag": "go",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1796484533.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/alex_andi_c3b1c648ffce94a/find-the-busiest-five-minutes-with-a-sliding-window-in-go-3hf3"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frhkyn3xlaud3nhwjyepz.png",
+  "link_status": "ok",
+  "ko_title": "Go에서 슬라이딩 윈도우로 가장 바쁜 5분 찾기",
+  "summary": "입력된 1분 단위 요청 수 배열과 윈도우 크기(5)를 받아 연속 5분 구간의 합을 계산하고, 최대 합을 가진 구간의 시작 인덱스와 합계를 반환한다. 여러 구간이 동점이면 가장 앞쪽을 선택한다. 입력이 5분 미만이면 결과를 반환하지 않는다.",
+  "why": "API 요청 로그를 1분 단위로 집계할 때 연속 5분 구간의 최대 부하를 정확히 파악하는 데 쓰인다. 대시보드의 블록 단위 합계와 달리 특정 시간대의 실제 피크 트래픽을 식별할 수 있다.",
+  "relevance": "게재",
+  "kind": "튜토리얼",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "When the Agent Causes the Incident, Whose Name Goes in the Postmortem?",
+  "url": "https://dev.to/debashish_ghosal/when-the-agent-causes-the-incident-whose-name-goes-in-the-postmortem-123k",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 15,
+  "comments": 5,
+  "published_at": 1796486400.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/when-the-agent-causes-the-incident-whose-name-goes-in-the-postmortem-123k"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq0cjefkusmxerkumrjis.png",
+  "link_status": "ok",
+  "ko_title": "에이전트가 사고를 일으켰을 때, 사후보고서에 적히는 이름은?",
+  "summary": "사후보고서 템플릿의 이름 필드에 에이전트 사고 시 누가 적혀야 하는지 논의한다. 기존 단일 필드 대신 행동, 작성자, 책임 소유자 세 필드로 구성된 삼각형 모델을 제안한다. 이는 에이전트 사고의 원인 분석과 학습을 촉진한다.",
+  "why": "에이전트 사고 시 단일 이름 필드 대신 행동, 작성자, 책임 소유자 세 필드를 구분해야 한다. 이 구조를 적용하면 지시 누락 같은 실제 원인을 파악하고 학습으로 연결할 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "Anthropic is not living up to its ideals",
+  "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+  "source": "hackernews",
+  "upvotes": 188,
+  "comments": 126,
+  "published_at": 1796503381,
+  "discussion": "https://news.ycombinator.com/item?id=50777628",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+  "link_status": "ok",
+  "ko_title": "Anthropic이 이상을 실천하지 못하고 있다",
+  "summary": "",
+  "why": "Anthropic의 내부 운영 방식이 AI 안전 커뮤니티의 기대와 괴리되고 있다는 비판이 제기됐다. 백엔드 개발자가 AI 모델을 선택하거나 도입할 때, 공급사의 윤리적 원칙이 실제 제품 정책과 일치하는지 확인하는 기준이 달라진다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "source": "hackernews",
+  "upvotes": 497,
+  "comments": 257,
+  "published_at": 1796475067,
+  "discussion": "https://news.ycombinator.com/item?id=50772977",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "link_status": "ok",
+  "ko_title": "OpenSSH: 기본 키 유형을 ECDSA NISTP384으로 전환",
+  "summary": "",
+  "why": "기존 RSA 키를 쓰던 환경은 새 버전부터 생성되는 기본 키가 ECDSA NISTP384으로 바뀐다. 서버 간 호환성이나 키 관리 정책에서 이 변경을 반영해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-12-06T08:00:05.981881+09:00",
+  "batch_label": "12월 6일 08:00"
+ },
+ {
   "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
   "source": "hackernews",
