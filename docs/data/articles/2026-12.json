@@ -1,5 +1,499 @@
 [
  {
+  "title": "How I Built a 60fps Frosted-Glass Shatter & Crystal Sound Effect with Pure CSS + Web Audio API (0 KB Audio Files)",
+  "url": "https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 1,
+  "comments": 1,
+  "published_at": 1796433941.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79"
+  ],
+  "cross_source_count": 1,
+  "score": 73,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fznb2a3a77f2m9ebjk112.png",
+  "link_status": "ok",
+  "ko_title": "순수 CSS와 Web Audio API만으로 60fps 서리 유리 파손 및 크리스탈 사운드 효과 만들기",
+  "summary": "HabitReveal 랜딩 페이지에서 2KB 이하의 CSS·JS·Web Audio API만 사용해 60fps 유리 파손 애니메이션과 합성 사운드를 구현했다. 외부 라이브러리·오디오 파일 없이 GPU 전용 변환과 clip-path로 조각을 애니메이션한다. 모바일에서 레이아웃 스러싱을 방지하고 Core Web Vitals에 영향을 주지 않는다.",
+  "why": "클립패스와 CSS 변수로 폴리곤 조각을 생성하고 트랜스폼만 애니메이션하는 기법을 사용할 수 있다. 외부 라이브러리나 오디오 파일 없이 2KB 이하로 인터랙티브 효과를 구현하는 데 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "hardware",
+   "release",
+   "showcase"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "weavon / weavon",
+  "url": "https://github.com/weavon/weavon",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 122,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/weavon/weavon"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 122,
+  "score": 67,
+  "image": "https://opengraph.githubassets.com/1/weavon/weavon",
+  "link_status": null,
+  "ko_title": "weavon / weavon",
+  "summary": "v0.2.0에서는 `--pdf-engine=embedded` 옵션으로 Rust 기반 엔진이 텍스트·수식·SVG를 직접 렌더링해 TeX 없이 PDF를 생성한다. 또한 Word·PowerPoint 파일을 변환할 때 원본 패키지 파트를 그대로 유지한다. 기본 테스트 65,937 중 65,891개를 통과해 Pandoc 3.13과 99.93% 호환성을 보인다.",
+  "why": "Pandoc 스크립트를 그대로 유지하면서 TeX 설치 없이 PDF를 생성할 수 있다. Word·PowerPoint 변환 시 원본 패키지 파트가 유지되어 기존 파이프라인의 정합성이 높아진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+  "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+  "source": "hackernews",
+  "upvotes": 679,
+  "comments": 274,
+  "published_at": 1796387872,
+  "discussion": "https://news.ycombinator.com/item?id=50759957",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://www.melurna.com/cms/wp-content/uploads/2026/12/data-exposure-before-submission.webp",
+  "link_status": "ok",
+  "ko_title": "미국 은행 양식, 해시된 데이터(SSN 포함) X·Reddit에 전송",
+  "summary": "최근 2개월간 8개 미국 은행·신용조합이 계좌 신청 양식 입력 시 이름·이메일·SSN 등 민감 정보를 해시 처리해 X(트위터)·Reddit에 전송한다는 사실을 발견했다. 해시값은 동일 입력에 대해 동일하게 생성돼 플랫폼이 이미 보유한 이메일과 매칭해 사용자를 식별할 수 있다.",
+  "why": "해시된 SSN이 플랫폼 기존 계정과 매칭되어 익명성이 무너진다. 민감 정보를 다루는 백엔드 개발 시 해시만으로 식별자를 보호할 수 없다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796342400.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Sierra, Codex로 3개월 작업을 2일에 완료",
+  "summary": "Sierra는 내부 AI 플랫폼 Pinecone을 Codex를 이용해 구축해 3개월 걸릴 작업을 2일 만에 완성했다. Pinecone은 직원들이 답변을 찾고 회의를 준비하며 코드를 배포하는 등 일상 업무를 지원한다. 출시 3개월 뒤 팀의 90%가 사용하고 있다.",
+  "why": "Codex의 에이전트 하네스를 재사용해 자체 기능 개발에 집중할 수 있다. 이 방식은 기존 오픈소스 기반 구축 시간을 대폭 줄여준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "I just heard from a reliable source that ECC P-256 was broken",
+  "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+  "source": "hackernews",
+  "upvotes": 378,
+  "comments": 174,
+  "published_at": 1796419529,
+  "discussion": "https://news.ycombinator.com/item?id=50767100",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "ECC P-256이 깨졌다는 신뢰할 만한 소식",
+  "summary": "NSA가 양자 이후 암호화로의 즉각적인 전환을 권고하고, 현재 사용 중인 일부 타원곡선 암호가 약화되었을 가능성을 제시했다. 특히 P-256 및 Ed25519 계열이 위험에 노출될 수 있다고 경고한다. 이는 기존 시스템의 키 교환·서명·인증서 알고리즘 검토를 촉구한다.",
+  "why": "P-256과 Ed25519 계열이 약화되었을 수 있으므로 기존 시스템의 키 교환과 서명 알고리즘을 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "science"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "RinDig / icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 441,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/RinDig/icm-architect"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 441,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+  "link_status": null,
+  "ko_title": "RinDig / icm-architect — ICM 워크스페이스 설계·재구성 에이전트 스킬",
+  "summary": "이 도구는 기존 폴더·레포·볼트를 ICM 워크스페이스 구조로 변환하거나 새 구조를 설계한다. Open Agent Skills 형식을 따라 Codex, Gemini CLI, Hermes Agent 등 다양한 에이전트와 모델에서 사용 가능하다. 두 모드인 Build와 Restructure를 제공해 작업 흐름을 자동으로 스캐폴딩하거나 기존 구조를 감사·마이그레이션한다.",
+  "why": "다중 에이전트 오케스트레이션 코드 대신 폴더 구조로 컨텍스트를 관리하는 방식이다. 기존 레포지토리를 감사하고 마이그레이션하는 Restructure 모드를 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "open-source"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "BitterSecurity / Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "source": "github",
+  "upvotes": 28,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/BitterSecurity/Decepticon"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 28,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+  "link_status": null,
+  "ko_title": "Decepticon — 자율 레드팀 에이전트",
+  "summary": "Decepticon은 nmap 스캔을 수행하고 보고서를 자동으로 작성하는 자율 레드팀 에이전트이다. Apache 2.0 라이선스로 GitHub에 공개돼 있으며, 프로젝트 페이지에 스타·기여자·트렌드 배지를 표시한다. AI 기반 보안 테스트 도구를 찾는 개발자에게 활용 가능하다.",
+  "why": "nmap 스캔과 보고서 작성까지 자동화해 수동 보안 점검의 반복 업무를 줄여준다. Apache 2.0 라이선스라 백엔드 인프라에 직접 통합해 사용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-safety",
+   "security",
+   "open-source"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "source": "hackernews",
+  "upvotes": 452,
+  "comments": 185,
+  "published_at": 1796430762,
+  "discussion": "https://news.ycombinator.com/item?id=50768834",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://echo.ls/dots-cwc/"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "내 OpenAI Dot이 내 요청 없이 발견을 했습니다",
+  "summary": "사용자는 OpenAI가 2026년 9월에 출시한 “Dot” 에이전트를 별다른 관심 없이 사용해 왔다. 최근 Dot이 사용자가 관심 있는 상수 가중치 코드 분야에서 기존 최고 기록을 넘어서는 633단어 코드를 자동으로 찾아냈다. 검색은 사용자의 로컬이 아닌 호스팅된 JavaScript 런타임의 일반 CPU로 12초 만에 수행되었다.",
+  "why": "상시 에이전트가 사용자의 명시적 지시 없이도 관심 분야 데이터를 자율적으로 탐색해 기존 기록을 갱신할 수 있음을 보여준다. 이는 백엔드 작업에서 AI가 단순 응답 도구를 넘어 능동적 탐색 주체로 작동할 수 있음을 시사한다. 다만 해당 결과는 최적 해가 아닌 하한 검증에 불과하며, 일반 CPU 기반 호스팅 런타임에서 수행되었다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "web",
+   "hardware",
+   "language"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "AI and post-quantum cryptography: don't panic, but take inventory",
+  "url": "https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 8,
+  "comments": 1,
+  "published_at": 1796435649.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fblc1y548lz4y57a2oh1y.jpg",
+  "link_status": "ok",
+  "ko_title": "AI와 양자 내성 암호화: 당황하지 말고 현황 파악하기",
+  "summary": "Anthropic가 격자 기반 암호화에 관한 이론 논문을 발표했으며, CIRG와 프랑스 사이버보안 기관 ANSSI는 현재 실용적인 영향이 없다고 평가했다. 양자 컴퓨터가 RSA·ECDSA를 깨는 것은 아직 불가능하고, 구조화된 격자에 대한 장기적인 신뢰성을 주시할 필요가 있다. 개발자는 자신이 사용하는 알고리즘을 확인하고 마이그레이션 준비를 검토해야 한다.",
+  "why": "토큰 헤더를 확인해 RS256이나 ES256을 쓰는지 점검해야 한다. 이 알고리즘들은 양자 컴퓨터에 취약하므로 장기적 마이그레이션 준비가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research",
+   "security",
+   "release",
+   "science"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "Why FDE Initiatives Crash: The \"Custom Code Trap\" and How to Avoid It",
+  "url": "https://dev.to/debashish_ghosal/why-fde-initiatives-crash-the-custom-code-trap-and-how-to-avoid-it-2591",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1796450400.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/why-fde-initiatives-crash-the-custom-code-trap-and-how-to-avoid-it-2591"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhc9uaxcgx8t5e1ff1i7a.png",
+  "link_status": "ok",
+  "ko_title": "FDE 이니셔티브가 실패하는 이유: “맞춤 코드 함정”과 회피 방법",
+  "summary": "맞춤형 파이프라인을 빠르게 구축한 FDE가 현지 자동화를 남겨 보안 가시성을 잃는다. 20개 트라이브에 20개의 맞춤 파이프라인이 누적돼 중앙 인벤토리에 보이지 않으며, 오픈소스 취약점 발생 시 소유자를 파악하기 어렵다. 해결책은 전체 스택의 80%를 중앙 플랫폼 서비스로, 20%만 로컬에 두는 비율 모델이다.",
+  "why": "로컬에 남은 맞춤 코드가 중앙 인벤토리에 안 보이면 취약점 발생 시 소유자를 못 찾는다. 스택의 80%를 중앙 플랫폼 서비스로 두고 로컬 비중을 20%로 제한하는 비율 모델을 적용해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "Human in the Loop Breaks at the Fiftieth Approval",
+  "url": "https://dev.to/steve-o/human-in-the-loop-breaks-at-the-fiftieth-approval-2i71",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 9,
+  "published_at": 1796430687.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/steve-o/human-in-the-loop-breaks-at-the-fiftieth-approval-2i71"
+  ],
+  "cross_source_count": 1,
+  "score": 42,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3zks9vv19hciddgbbpic.png",
+  "link_status": "ok",
+  "ko_title": "루프 내 인간, 50번째 승인에서 무너지다",
+  "summary": "인간이 반복적인 승인 프롬프트에 익숙해져 실제로 거부하지 못하는 현상을 설명한다. 2015년 BYU fMRI 연구와 Anthropic 데이터 등을 인용해 주의력 감소를 증명한다. 저자는 8가지 승인 설계 규칙을 제시하고, 자신의 AI-인간 협업 트래커 Arbituro에 적용한 사례를 소개한다.",
+  "why": "코딩 에이전트를 쓰면 반복 승인에 무감각해져 위험한 작업도 막지 못한다. 주의력 저하를 막으려면 승인 화면을 매번 다르게 바꿔야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "A Successful Tool Call Can Still Miss the UI Deadline",
+  "url": "https://dev.to/gde/a-successful-tool-call-can-still-miss-the-ui-deadline-2nob",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1796439180.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/a-successful-tool-call-can-still-miss-the-ui-deadline-2nob"
+  ],
+  "cross_source_count": 1,
+  "score": 42,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwi2q7psp2n8g0f8dx5xs.jpg",
+  "link_status": "ok",
+  "ko_title": "툴 호출이 성공해도 UI 마감 시점을 놓칠 수 있다",
+  "summary": "이 글은 명령 결과와 UI에 반영된 효과를 구분하는 테스트 방법을 제시한다. TypeScript 스냅샷을 이용해 기대 상태를 정의하고, 실제 UI 업데이트 시점을 별도로 검증한다. 관찰 시점과 보존할 증거를 명확히 함으로써 “완료 시점에 UI가 올바른가”를 정확히 판단한다.",
+  "why": "명령 성공과 UI 반영 시점을 분리해 검증해야 한다. 완료 시점에 UI가 올바른지 확인하지 않으면 지연된 수정이 문제를 감춘다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796428486.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/4/talk-python/"
+  ],
+  "cross_source_count": 1,
+  "score": 29,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Talk Python: 안녕 Python 3.15, 이제 Python 3.11 사용 가능",
+  "summary": "최신 Talk Python 팟캐스트에서 Michael Kennedy와 함께 Python 3.15와 3.11 사용 가능 여부를 논의했다. 에피소드에서는 Datasette Lite와 Datasette Agent도 언급되었다. 마지막에 PSF 연례 모금 행사와 PyCon US 2027 제안서 모집 일정이 안내되었다.",
+  "why": "Python 3.15 개발이 시작되면 이제 3.11을 안전하게 사용할 수 있다. PyCon US 2027 제안서 마감일은 12월 19일이다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "language"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "source": "hackernews",
+  "upvotes": 588,
+  "comments": 327,
+  "published_at": 1796391338,
+  "discussion": "https://news.ycombinator.com/item?id=50760520",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Google이 나를 추심으로 보냈다: GCP의 20분 AI 알림이 10시간 늦게 발동 ($76K 청구)",
+  "summary": "",
+  "why": "GCP의 AI 기반 알림이 10시간 지연되어 76,000달러의 과금이 발생했다. 비용 관리 시스템의 자동 알림을 신뢰하기 전에 실제 지연 여부를 검증해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
+  "title": "Quoting Lawrence Lessig",
+  "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796451258.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Lawrence Lessig 인용",
+  "summary": "이 글은 권력자들이 스태프에게 글쓰기·연설을 맡기는 것을 당연시하는 반면, 일반인에게 AI 사용을 비난하는 이중 잣대를 비판한다. 저자는 문화적으로 일관성을 유지하려면 권력자들의 스태프 활용도 동일하게 비난해야 한다고 주장한다.",
+  "why": "AI 도구를 쓰는 개발자를 비난하는 문화가 확산되면, 기존에 당연시되던 외부 작성 지원과 같은 이중 잣대가 문제점으로 부각된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "career-culture"
+  ],
+  "batch": "2026-12-05T16:00:06.573132+09:00",
+  "batch_label": "12월 5일 16:00"
+ },
+ {
   "title": "scottsturrock / open-suite",
   "url": "https://github.com/scottsturrock/open-suite",
   "source": "github",
