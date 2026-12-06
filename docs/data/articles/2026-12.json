@@ -1,5 +1,373 @@
 [
  {
+  "title": "How to Pet Cats? Building Sub-2ms Optimistic Petting & a Zero-DB Leaderboard in React",
+  "url": "https://dev.to/katpolis/how-to-pet-cats-building-sub-2ms-optimistic-petting-a-zero-db-leaderboard-in-react-345i",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1796549149.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/katpolis/how-to-pet-cats-building-sub-2ms-optimistic-petting-a-zero-db-leaderboard-in-react-345i"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr94lhmhbghhcvmcdhfej.jpg",
+  "link_status": "ok",
+  "ko_title": "고양이 쓰다듬기? React에서 2ms 이하 낙관적 쓰다듬과 제로-DB 리더보드 구축",
+  "summary": "Katpolis는 900마리 고양이 픽셀 마을로, 로그인 없이 고양이를 탭해 즉시 쓰다듬을 기록한다. 커스텀 useCatPets 훅은 로컬 델타와 서버 카운트를 합산해 1초 간격으로 최대 100건씩 전송해 서버 부하를 방지한다. 페이지 종료 시 남은 델타는 keepalive 옵션으로 즉시 전송한다. 사운드는 Web Audio API로 직접 생성해 오디오 파일을 배포하지 않는다.",
+  "why": "로컬 델타와 서버 카운트를 합산하는 구조는 즉각적인 UI 피드백을 유지하는 데 쓸 수 있다. 페이지 종료 시 keepalive로 남은 데이터를 전송하는 방식은 데이터 유실을 막는 참고 사례다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "The 429 that waiting doesn't fix",
+  "url": "https://dev.to/apiceilings/the-429-that-waiting-doesnt-fix-oa9",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1796565141.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/apiceilings/the-429-that-waiting-doesnt-fix-oa9"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4i8vib8zae900atcko2d.png",
+  "link_status": "ok",
+  "ko_title": "기다린다고 해결되지 않는 429 오류",
+  "summary": "Anthropic API가 반환한 429 오류는 실제로 월 사용 한도 초과를 의미한다. 기존 재시도 로직은 헤더가 없고 본문에 있는 enforced_spend_limit_reached 코드를 확인하지 않아 무한 재시도를 초래한다. JavaScript SDK에서도 동일하게 동작한다. 오류 유형만 확인하고 본문 상세 코드를 검사해 한도 초과 시 재시도를 중단하도록 수정하면 된다.",
+  "why": "Anthropic API 재시도 로직이 상단 오류 유형만 검사하면 월 한도 초과 시 무한 재시도가 일어난다. 본문의 details.error_code를 확인해 한도 초과 시 재시도를 중단하도록 수정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools",
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "OpenBridge, a modern standard for industrial UIs",
+  "url": "https://www.openbridge.no",
+  "source": "hackernews",
+  "upvotes": 388,
+  "comments": 91,
+  "published_at": 1796506311,
+  "discussion": "https://news.ycombinator.com/item?id=50778049",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.openbridge.no"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "http://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6887660ae232ea3d9350a3bb/1753703946170/openbridge-1.jpg?format=1500w",
+  "link_status": "ok",
+  "ko_title": "OpenBridge, 산업 UI를 위한 현대 표준",
+  "summary": "OpenBridge는 해양·산업 현장을 위한 오픈소스 디자인 시스템이다. 디자인 툴킷, 아이콘 세트, 코드 라이브러리 등을 제공해 UI 설계·구현을 지원한다. 2017년부터 노르웨이 연구위원회·EU 지원 연구를 거쳐 안전·비용 절감 효과를 강조한다.",
+  "why": "산업 HMI를 직접 구축하거나 유지보수할 때 표준화된 오픈소스 툴킷을 활용할 수 있다. GitHub와 Storybook에서 코드 컴포넌트를 바로 가져와 개발 시간을 단축할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "ibelick / skills",
+  "url": "https://github.com/ibelick/skills",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 693,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/ibelick/skills"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 693,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/ibelick/skills",
+  "link_status": null,
+  "ko_title": "ibelick / 스킬",
+  "summary": "ibelick이 만든 UI Skills 컬렉션을 npx 명령으로 설치해 사용할 수 있다. 다양한 에이전트 기반 스킬이 포함돼 사이트 색상·폰트 추출, 세션 리엘 제작, 제품 영상·스크린샷 생성 등 UI 작업을 자동화한다. 각 스킬은 Markdown 파일로 상세히 설명되어 있다.",
+  "why": "npx skills add ibelick/skills 명령으로 설치해 에이전트 기반 UI 자동화 스킬을 활용할 수 있다. 사이트 색상·폰트 추출부터 세션 리엘 제작, 제품 영상 생성까지 기존 수작업이던 UI 작업 흐름을 바꾼다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "open-source"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "Our AI Development Process: 1,238 PRs in 3 Months",
+  "url": "https://dev.to/smakosh/our-ai-development-process-1238-prs-in-3-months-3f98",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 1,
+  "published_at": 1796563979.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/smakosh/our-ai-development-process-1238-prs-in-3-months-3f98"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fllmgateway.io%2Fblog%2Fai-development-process.png",
+  "link_status": "ok",
+  "ko_title": "우리 AI 개발 프로세스: 3개월에 1,238개 PR",
+  "summary": "AI 에이전트가 코드를 저렴하게 작성하지만 병합 안전성은 보장하지 않는다. 팀은 코드베이스 규칙 파악, 변경 검증, 리뷰, 프로덕션 배포 등 병목을 코드 작성에서 주변 작업으로 옮긴다. 2026년 9월 1일부터 12월 2일까지 1,238개의 PR을 통해 9단계 AI 개발 프로세스를 적용했으며, 11개 중 1개는 실제 제품이 아닌 지시사항을 변경했다.",
+  "why": "AI 에이전트가 코드 작성 비용만 낮추고 병합 안전성은 보장하지 않는다. 병목이 코드 작성에서 검증과 배포로 이동했으므로 주변 프로세스를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "Fifty-three questions and a gate: testing a document chat that refuses to answer",
+  "url": "https://dev.to/ghon4/fifty-three-questions-and-a-gate-testing-a-document-chat-that-refuses-to-answer-2lde",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 1,
+  "published_at": 1796565419.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/ghon4/fifty-three-questions-and-a-gate-testing-a-document-chat-that-refuses-to-answer-2lde"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbcp17zv3tspqql7jnkat.png",
+  "link_status": "ok",
+  "ko_title": "53개의 질문과 문서 챗 테스트 – 답변을 거부하는 경우",
+  "summary": "문서 챗은 8개의 Markdown 파일을 기반으로 295개의 청크를 사용해 답변하고, 질문이 파일에 없으면 거부한다. 53개의 질문을 직접, 다중, 근접, 오프-토픽으로 구분해 32개는 답변, 21개는 거부했다. 거부 판단과 인용, 근거 검증을 자동화해 모델 없이 정확성을 측정한다.",
+  "why": "근거 검증에 단어 중복을 쓰면 실제 패러프레이즈와 그럴듯한 발명을 구분하지 못한다. 이 한계 때문에 모델 기반 판정을 병행해야 하는 구조를 설계할 때 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "showcase"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+  "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+  "source": "hackernews",
+  "upvotes": 194,
+  "comments": 98,
+  "published_at": 1796543627,
+  "discussion": "https://news.ycombinator.com/item?id=50781892",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+  ],
+  "cross_source_count": 1,
+  "score": 52,
+  "image": "https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png",
+  "link_status": "ok",
+  "ko_title": "Intel, Alder·Raptor·Meteor Lake CPU에서 하이퍼스레딩 결함 확인",
+  "summary": "Intel이 Alder Lake, Raptor Lake, Meteor Lake 등 여러 세대 CPU의 하이퍼스레딩 결함을 공식 문서화했다. 결함은 동일 물리 코어의 논리 스레드 간 실행 지연을 일으키며 실리콘 수정은 없고 BIOS·펌웨어 완화가 가능하다고 제시한다. 영향을 받는 모델과 구체적인 트리거 명령은 공개되지 않아 실제 성능 영향은 불명확하다.",
+  "why": "하이퍼스레딩이 켜진 서버에서 스레드 간 지연이 발생해 작업 처리가 불안정해질 수 있다. 실리콘 수정이 없으므로 메인보드 펌웨어 업데이트 여부를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "The query I rank #1 for is a copy-pasted error message",
+  "url": "https://dev.to/apiceilings/the-query-i-rank-1-for-is-a-copy-pasted-error-message-gen",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 0,
+  "comments": 3,
+  "published_at": 1796553532.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/apiceilings/the-query-i-rank-1-for-is-a-copy-pasted-error-message-gen"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl47ocm8ubi0tfz7m5yix.png",
+  "link_status": "ok",
+  "ko_title": "내가 1위로 랭크된 검색어는 복사-붙여넣기 오류 메시지",
+  "summary": "검색 콘솔에서 “GitHub too many requests you have exceeded a secondary rate limit.” 문장이 1위에 오르지만 클릭이 없었다. 같은 페이지가 “GitHub rate limit”이라는 카테고리 검색어에서는 15위 정도에 머물며 역시 클릭이 없다. 저자는 두 검색어가 다른 의도와 경쟁 상황을 가지고 있음을 깨달았다. 이를 바탕으로 오류 메시지를 그대로 제목으로 하는 트랩 페이지 네 개를 새로 만들었다.",
+  "why": "GitHub 429 오류 메시지에 'secondary rate limit'이 포함되면 시간당 5,000회 한도를 초과한 것이 아니다. Stripe 429 응답에 Rate-Limited-Reason 헤더가 없으면 레이트 리밋이 아닌 락 타임아웃이다. Cloudflare 429는 스로틀링이 아니라 페널티 박스 상태다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "showcase"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "LLM UI Smells and How to Avoid Them",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "source": "hackernews",
+  "upvotes": 95,
+  "comments": 52,
+  "published_at": 1796564171,
+  "discussion": "https://news.ycombinator.com/item?id=50783703",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+  "link_status": "ok",
+  "ko_title": "LLM UI 냄새와 회피 방법",
+  "summary": "LLM이 UI 디자인에 과도한 시각 효과를 삽입하는 원인을 설명하고, 가장 흔한 UI 냄새를 정리한다. 통계적 평균에 수렴하는 경향과 RLHF 튜닝에서 발생하는 과장 함정을 분석한다. 실용적인 규칙을 제시해 불필요한 시각 요소를 제거하고 사용자 중심 인터페이스를 만든다.",
+  "why": "LLM이 생성한 UI에서 불필요한 시각 효과를 제거하는 기준을 적용할 수 있다. 각 요소가 사용자 이해나 다음 액션을 돕지 못하면 삭제해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "gamingwithhomie / larp",
+  "url": "https://github.com/gamingwithhomie/larp",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 2729,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/gamingwithhomie/larp"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 2729,
+  "score": 48,
+  "image": "https://opengraph.githubassets.com/1/gamingwithhomie/larp",
+  "link_status": null,
+  "ko_title": "gamingwithhomie / larp — Xbox 시리즈 타이틀을 Windows에서 실행",
+  "summary": "이 저장소는 VIctory를 기반으로 만든 호환 레이어로, 사용자가 제공한 Xbox Series 게임 파일을 Windows에서 네이티브로 실행한다. 코드와 에셋은 포함되지 않으며, 자체 게임 사본이 필요하다. CI 상태와 최신 릴리스 배지를 제공하고, 설정 가이드와 트러블슈팅 문서를 포함한다.",
+  "why": "Xbox 시리즈 타이틀을 Windows에서 네이티브로 실행하려면 자체 게임 사본이 필수다. 코드와 에셋이 저장소에 없어 별도 준비가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "The need for at least a third mobile OS option",
+  "url": "https://blog.ovalerio.net/archives/3359",
+  "source": "hackernews",
+  "upvotes": 353,
+  "comments": 291,
+  "published_at": 1796499007,
+  "discussion": "https://news.ycombinator.com/item?id=50776982",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.ovalerio.net/archives/3359"
+  ],
+  "cross_source_count": 1,
+  "score": 28,
+  "image": null,
+  "link_status": "unknown",
+  "ko_title": "최소 세 번째 모바일 OS 옵션의 필요성",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
+  "title": "Local models are good enough now",
+  "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "source": "hackernews",
+  "upvotes": 90,
+  "comments": 41,
+  "published_at": 1796560370,
+  "discussion": "https://news.ycombinator.com/item?id=50783316",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.potluria.com/blog/local-models-are-good-enough-now"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "로컬 모델이 이제 충분히 좋다",
+  "summary": "",
+  "why": "로컬 모델의 성능이 실용 수준에 도달했다는 평가다. 서버 의존도를 낮추고 데이터 주권을 확보하는 설계가 가능해진다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-07T00:00:02.273357+09:00",
+  "batch_label": "12월 7일 00:00"
+ },
+ {
   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
   "source": "hackernews",
