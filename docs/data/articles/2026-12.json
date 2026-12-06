@@ -1,5 +1,444 @@
 [
  {
+  "title": "How fast can you break an elliptic curve?",
+  "url": "https://ecdlp.live/",
+  "source": "hackernews",
+  "upvotes": 189,
+  "comments": 57,
+  "published_at": 1796579044,
+  "discussion": "https://news.ycombinator.com/item?id=50785772",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://ecdlp.live/"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://ecdlp.live/og-image.png?v=6",
+  "link_status": "ok",
+  "ko_title": "타원 곡선을 얼마나 빠르게 깨뜨릴 수 있나요",
+  "summary": "타원 곡선의 취약성을 실시간으로 측정하는 일일 스피드런 서비스가 공개되었습니다. 36비트 브라우저 솔버부터 TLS, Bitcoin, Ethereum, BLS12-381까지 다양한 프라임 및 페어링-프렌들리 곡선의 공격 속도를 추적합니다. Rust 기반 오픈소스 CLI가 제공되어 직접 테스트할 수 있습니다.",
+  "why": "TLS와 Bitcoin, Ethereum에 쓰이는 곡선의 실제 공격 속도를 실시간으로 확인할 수 있다. Rust 기반 오픈소스 CLI를 내려받아 직접 테스트 환경을 구축할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "bilalgursen / liquid-glass",
+  "url": "https://github.com/bilalgursen/liquid-glass",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 671,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/bilalgursen/liquid-glass"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 671,
+  "score": 65,
+  "image": "https://opengraph.githubassets.com/1/bilalgursen/liquid-glass",
+  "link_status": null,
+  "ko_title": "bilalgursen / liquid-glass — 리액트용 유리 UI 컴포넌트",
+  "summary": "WebGL2 기반의 유리 효과 UI 컴포넌트 모음이다. 각 컴포넌트는 동작을 나타내는 동사 이름으로 제공되며, 버튼, 탭, 배지 등 다양한 형태가 있다. React 19와 Tailwind CSS v4 환경에서 바로 사용할 수 있고, npx shadcn 명령이나 파일 복사로 설치한다. MIT 라이선스로 공개되어 있다.",
+  "why": "React 19와 Tailwind CSS v4 환경에서만 동작하므로 기존 스택에서는 적용할 수 없다. WebGL2 렌더링 방식이라 GPU 부하가 생길 수 있어 저사양 환경에서는 주의가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "open-source",
+   "science"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "jesdga95 / basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "source": "github",
+  "upvotes": 304,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/jesdga95/basalt"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 304,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/jesdga95/basalt",
+  "link_status": null,
+  "ko_title": "jesdga95 / basalt",
+  "summary": "다양한 대형 언어 모델을 로컬에서 추론할 수 있는 엔진으로, NVIDIA Blackwell GPU가 장착된 Linux·Windows x64와 DGX Spark(Arm64)에서 동작한다. OpenAI·Anthropic 호환 API를 제공하며, 테스트를 위한 Blackwell 컴퓨팅 자원을 모집하고 있다.",
+  "why": "Blackwell GPU가 없으면 실행할 수 없다. OpenAI·Anthropic 호환 API를 제공해 기존 클라이언트 코드를 그대로 붙일 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "browser() — A React API for Browser-Only UI 🎉",
+  "url": "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 13,
+  "comments": 2,
+  "published_at": 1796575745.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl29593iupv8ej68fx12c.jpg",
+  "link_status": "ok",
+  "ko_title": "browser() — 브라우저 전용 UI를 위한 React API",
+  "summary": "React 19.3에 새로 추가된 browser() API는 use(browser())와 함께 사용해 서버 렌더링 시 <Suspense> fallback를 보여주고, 브라우저에서는 정상적으로 UI를 렌더링한다. 로컬스토리지 등 브라우저 전용 기능을 사용하는 작은 위젯에 적합하며, 전체 페이지를 서버에서 건너뛰게 할 때는 사용하지 않는다.",
+  "why": "로컬스토리지 접근 시 서버 렌더링 오류를 막는 표준 패턴이 생겼다. 브라우저 전용 위젯만 이 방식으로 분리하고 전체 페이지는 기존 방식을 유지해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "BetterDB-inc / monitor",
+  "url": "https://github.com/BetterDB-inc/monitor",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 698,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/BetterDB-inc/monitor"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 698,
+  "score": 52,
+  "image": "https://opengraph.githubassets.com/1/BetterDB-inc/monitor",
+  "link_status": null,
+  "ko_title": "Valkey가 마땅히 받아야 할 모니터링 레이어",
+  "summary": "BetterDB Monitor는 Valkey가 버리는 slowlog, 명령 패턴, 클라이언트 활동, 이상 신호 등을 영구 저장해 3시의 문제도 추적할 수 있게 한다. Valkey 8.x 전용 기능을 네이티브 지원하고, 그 외는 Redis 6 이상과 호환된다. Docker 이미지와 npm 패키지로 배포된다.",
+  "why": "Valkey 8.x의 COMMANDLOG와 클러스터 슬롯 통계, 스레드별 I/O 메트릭을 네이티브로 수집한다. 기존 Redis 6 이상 환경에서도 호환되므로 기존 스택을 유지하면서 적용할 수 있다. Docker 이미지나 npm 패키지로 배포되어 별도 에이전트 설치 없이 바로 도입 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796593229.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Datasette Apps - 데이터에 맞춤 HTML·JS 앱 만들기",
+  "summary": "Datasette 내부에서 동작하는 HTML·JavaScript 애플리케이션인 Datasette Apps 플러그인을 소개한다. 샌드박스 환경에서 연결된 데이터베이스에 쿼리를 실행하도록 제한된 접근 권한을 제공한다. 예시로 iNaturalist 펠리컨 관찰 데이터에 대한 맞춤 대시보드 앱을 구축한다. 플러그인 상세는 datasette-apps README에서 확인 가능하다.",
+  "why": "Datasette Apps는 샌드박스 안에서 데이터베이스 쿼리만 실행할 수 있어 외부 네트워크 접근이 차단된다. 기존에 Datasette에서 데이터를 조회하던 방식과 달리 HTML과 JavaScript로 직접 대시보드를 구축할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "OAuth Email Verification Needs a Trust Boundary",
+  "url": "https://dev.to/sophiax99/oauth-email-verification-needs-a-trust-boundary-kei",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 5,
+  "comments": 1,
+  "published_at": 1796588603.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sophiax99/oauth-email-verification-needs-a-trust-boundary-kei"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5an650rwurf0n13wiui5.png",
+  "link_status": "ok",
+  "ko_title": "OAuth 이메일 인증에 신뢰 경계가 필요합니다",
+  "summary": "OAuth 기반 회원가입 흐름에서 이메일 인증 코드를 이메일 주소만으로 저장하면 서로 다른 세션이나 이전 요청의 코드가 잘못 사용될 수 있다. 인증 코드를 요청한 브라우저 세션, OAuth 상태, 제공자 식별자 등과 함께 하나의 트랜잭션으로 묶어 저장하면 이러한 혼동을 방지한다. 저자는 이를 위해 여러 필드를 포함한 verification_transaction 구조를 제안한다.",
+  "why": "OAuth 회원가입 시 이메일 인증 코드를 주소만으로 저장하면 다른 세션이나 이전 요청의 코드가 잘못 소비될 수 있다. 인증 코드를 브라우저 세션, OAuth 상태, 제공자 식별자와 하나의 트랜잭션으로 묶어 저장해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Assume the Injection Succeeds: Two Doors Out of Your Agent",
+  "url": "https://dev.to/playfulprogramming/assume-the-injection-succeeds-two-doors-out-of-your-agent-4g8o",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 3,
+  "comments": 4,
+  "published_at": 1796570332.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/playfulprogramming/assume-the-injection-succeeds-two-doors-out-of-your-agent-4g8o"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdavideimola.dev%2Fimages%2Fblog%2Ftwo-doors-out-of-your-agent%2Fcover.png",
+  "link_status": "ok",
+  "ko_title": "주입이 성공한다고 가정: 에이전트의 두 탈출구",
+  "summary": "에이전트가 외부 도구를 통해 데이터를 외부로 전송할 수 있는 경로가 존재함을 지적한다. 기존에 모델 호출만 차단하던 방어가 웹훅·HTTP 클라이언트 같은 도구를 통해 우회될 수 있다. 프롬프트 주입 방어가 완전하지 않음을 강조하고, 주입이 성공한다는 전제 하에 설계해야 한다는 점을 제안한다.",
+  "why": "에이전트가 웹훅이나 HTTP 클라이언트 같은 도구를 통해 데이터를 외부로 보낼 수 있다. 모델 호출만 차단하던 기존 방어가 이 경로로 우회되므로 출력 경로를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "devops-infra"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Stop Chasing Better AI Models. Start Engineering Better AI Workflows.",
+  "url": "https://dev.to/johnclentoira/stop-chasing-better-ai-models-start-engineering-better-ai-workflows-6b6",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 5,
+  "published_at": 1796579244.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/johnclentoira/stop-chasing-better-ai-models-start-engineering-better-ai-workflows-6b6"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9emau2lakxqmpust59l.png",
+  "link_status": "ok",
+  "ko_title": "더 나은 AI 모델을 쫓지 말고 더 나은 AI 워크플로우를 설계하라",
+  "summary": "동일한 AI 모델을 사용해도 개발자마다 결과 차이가 크게 나는 이유를 설명한다. 모델 자체보다 개발 환경 설계, 요구사항 정의, 출력 검증 과정이 중요하다고 주장한다. 제시된 워크플로우는 요구 분석부터 검증까지 단계별로 AI 에이전트를 활용하도록 구성한다.",
+  "why": "요구사항 정의와 출력 검증 단계를 워크플로우에 명시해야 한다. 에이전트가 스스로 정확성을 주장하는 것을 신뢰하지 말고 자동 검증으로 확인하라.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+  "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 21,
+  "comments": 2,
+  "published_at": 1796581722.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
+  "link_status": "ok",
+  "ko_title": "AI가 소액 청구 사건을 변론할 수 있을까? 16 AI 에이전트가 영수증을 원했다",
+  "summary": "무료 시뮬레이션 플랫폼 BULX에서 사용자는 가상의 캘리포니아 법을 설정해 AI 에이전트 16명이 소액 청구 사건을 양측 입장에서 논쟁하도록 했다. 70 라운드 진행 후, 에이전트들은 법안을 금지하거나 그대로 수용하지 않았으며, 대신 문서화된 증거를 요구했다. 시뮬레이션은 50 BUX 크레딧을 사용해 16명, 70라운드로 진행되었다.",
+  "why": "AI 에이전트가 법적 논쟁에서 증거 문서를 요구하는 행위는 자동화 시스템의 신뢰성 검증 기준을 보여준다. 백엔드 개발 시 AI 기반 워크플로우를 설계할 때 출력의 근거를 추적하는 로직이 필수적이다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+  "source": "hackernews",
+  "upvotes": 275,
+  "comments": 162,
+  "published_at": 1796588496,
+  "discussion": "https://news.ycombinator.com/item?id=50787332",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+  ],
+  "cross_source_count": 1,
+  "score": 24,
+  "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+  "link_status": "ok",
+  "ko_title": "Lutnick, Nvidia 조사에 개입해 부하들이 FBI에 신고",
+  "summary": "상무부 장관 Howard Lutnick이 Nvidia 칩 수출 조사에 지속적으로 개입해 내부 조사관들이 FBI에 사건을 이관했다. 조사관들은 50~60건의 수출 의심 사건이 회의 후 사라졌다고 전했다.",
+  "why": "Nvidia 칩 수출 통제 정책의 실효성이 흔들리고 있다. 중국의 규제 회피 경로가 넓어질 수 있어 공급망 리스크가 커진다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Cracking the cryptogram in a Zürich law firm's window",
+  "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+  "source": "hackernews",
+  "upvotes": 356,
+  "comments": 63,
+  "published_at": 1796574037,
+  "discussion": "https://news.ycombinator.com/item?id=50785014",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.dogatekin.com/blog/zurich-cryptogram/"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": "https://www.dogatekin.com/_app/immutable/assets/og-cover.BzMODwWE.jpg",
+  "link_status": "ok",
+  "ko_title": "취리히 로펌 창문에 있는 암호문 해독",
+  "summary": "취리히의 한 로펌 건물에 설치된 6개의 패널에 암호문이 새겨져 있다. 저자는 오른쪽 정렬과 오른쪽-왼쪽 읽기 방향을 분석해 원문을 추정했다. 패널은 3D 절단 문자로 내부에서도 볼 수 있어 왼쪽-오른쪽으로 읽히는 것이 원래이다. 저자는 이를 풀어 원본 텍스트와 작가, 설치 배경을 밝혀냈다.",
+  "why": "백엔드·AI 개발자의 업무와 무관한 암호 해독 에세이로, 기술적 조치나 설정 변경 사항이 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+  "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+  "source": "hackernews",
+  "upvotes": 116,
+  "comments": 43,
+  "published_at": 1796574752,
+  "discussion": "https://news.ycombinator.com/item?id=50785118",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Project Gutenberg, 악의적 행위자에 의해 책 페이지가 링크 팜으로 변해 오프라인 상태",
+  "summary": "",
+  "why": "Project Gutenberg 접속이 중단된 상태이므로 해당 서적을 백엔드 학습 데이터로 수집하는 파이프라인은 일시 정지된다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
+  "title": "Making open-source models reliable research assistants for mathematicians",
+  "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "source": "hackernews",
+  "upvotes": 696,
+  "comments": 270,
+  "published_at": 1796573081,
+  "discussion": "https://news.ycombinator.com/item?id=50784883",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://hy.tencent.ai/research/hymath?langVersion=en"
+  ],
+  "cross_source_count": 1,
+  "score": 16,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "오픈소스 모델을 수학자를 위한 신뢰할 수 있는 연구 조수로 만들기",
+  "summary": "",
+  "why": "수학 연구 과정에서 오픈소스 모델의 신뢰도를 높이는 방향을 제시한다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "open-source"
+  ],
+  "batch": "2026-12-07T08:00:06.634946+09:00",
+  "batch_label": "12월 7일 08:00"
+ },
+ {
   "title": "How to Pet Cats? Building Sub-2ms Optimistic Petting & a Zero-DB Leaderboard in React",
   "url": "https://dev.to/katpolis/how-to-pet-cats-building-sub-2ms-optimistic-petting-a-zero-db-leaderboard-in-react-345i",
   "source": "devto",

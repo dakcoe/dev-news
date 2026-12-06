@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T08:00:33+09:00",
-   "total": 14,
-   "counts": {
-    "github": 4,
-    "empty": 1,
-    "ok": 9
-   },
-   "failures": [
-    {
-     "url": "https://devnull.land/amd-specific-llama-cpp",
-     "source": "hackernews",
-     "reason": "empty"
-    }
-   ]
-  },
-  {
    "at": "2026-11-27T16:00:38+09:00",
    "total": 12,
    "counts": {
@@ -462,6 +446,27 @@
      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
      "source": "hackernews",
      "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T08:00:35+09:00",
+   "total": 14,
+   "counts": {
+    "robots": 2,
+    "ok": 9,
+    "github": 3
+   },
+   "failures": [
+    {
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+     "source": "hackernews",
+     "reason": "robots"
     }
    ]
   }
