@@ -1,5 +1,459 @@
 [
  {
+  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+  "source": "hackernews",
+  "upvotes": 140,
+  "comments": 32,
+  "published_at": 1796529836,
+  "discussion": "https://news.ycombinator.com/item?id=50780836",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://microsoft.ai/news/mai-transcribe-2-5/"
+  ],
+  "cross_source_count": 1,
+  "score": 72,
+  "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+  "link_status": "ok",
+  "ko_title": "MAI Transcribe 2.5: 새로운 음성 인식 최전선",
+  "summary": "MAI Transcribe 2.5가 기존 모델보다 속도·정확도·다이어리제이션 모두에서 개선되었으며, 65개 언어와 10,000 키워드 지원을 $0.10/시간에 제공한다. FLEURS와 David AI 벤치마크에서 1위를 차지했고, 화자 구분 오류율을 66% 감소시켰다. 고품질 다이어리제이션이 필요한 콜센터·팟캐스트·회의 기록에 적합하다.",
+  "why": "회의나 콜센터 녹음에서 화자 구분 오류가 줄어 기존 전사 결과의 수작업 교정 부담이 낮아진다. 1시간 오디오를 6초 만에 처리하므로 대용량 음성 데이터 파이프라인의 병목이 해소된다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research",
+   "industry"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "A Python set in Your Tool List Can Break Prompt Caching on Every Restart",
+  "url": "https://dev.to/gabrielanhaia/a-python-set-in-your-tool-list-can-break-prompt-caching-on-every-restart-49n2",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 3,
+  "comments": 3,
+  "published_at": 1796529655.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gabrielanhaia/a-python-set-in-your-tool-list-can-break-prompt-caching-on-every-restart-49n2"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ruq2vc0eq94xpnbtx9v.jpg",
+  "link_status": "ok",
+  "ko_title": "파이썬 집합이 툴 목록에 있으면 매 재시작 시 프롬프트 캐시가 깨질 수 있음",
+  "summary": "파이썬의 해시값이 실행마다 무작위로 달라져 집합(set) 순서가 변하고, 이는 Claude AI의 프롬프트 캐시가 바이트 단위로 동일해야 하는 요구와 충돌한다. PYTHONHASHSEED 환경변수를 고정하면 순서가 일정해져 문제를 해결할 수 있다.",
+  "why": "Claude AI 프롬프트 캐시는 바이트 단위 동일성을 요구하므로, 집합 순서 변동은 캐시 적중을 막는다. PYTHONHASHSEED 환경변수를 고정해야 재시작 시에도 툴 목록 순서가 일정해진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "backend-data",
+   "language"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "open-embodied / deephand",
+  "url": "https://github.com/open-embodied/deephand",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 544,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/open-embodied/deephand"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 544,
+  "score": 69,
+  "image": "https://opengraph.githubassets.com/1/open-embodied/deephand",
+  "link_status": null,
+  "ko_title": "open-embodied / deephand — DeepHand, 로봇 학습용 오픈소스 촉각 손",
+  "summary": "DeepHand는 UCLA RoMeLa 실험실의 MIDAS Hand를 1:1 복제한 오픈소스 촉각 손이다. 16 자유도와 283개의 3축 촉각 센서를 갖추고 3시간 이내 조립이 가능하며, Python API와 MuJoCo 시뮬레이션을 제공한다. 프로젝트는 하드웨어 비용이 약 3,000 달러이며, 10,000회 이상의 내구성 테스트를 통과했다.",
+  "why": "MuJoCo 시뮬레이션 모델과 Python API가 제공되어 로봇 학습 파이프라인에 바로 연결할 수 있다. 직접 구동 방식이라 로프 장력 보정이나 복잡한 캘리브레이션 과정이 생략된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "source": "hackernews",
+  "upvotes": 93,
+  "comments": 32,
+  "published_at": 1796523252,
+  "discussion": "https://news.ycombinator.com/item?id=50780204",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+  "link_status": "ok",
+  "ko_title": "Gaia, 20억 개 별 지도 공개",
+  "summary": "ESA가 11년간 수집한 관측 데이터 절반을 포함한 Gaia 데이터 릴리스 4가 발표됐다. 66개월 동안 수집된 400TB 데이터에 2.8억 개 별과 천체에 대한 1.5조 관측이 포함된다. 이번 릴리스는 23개의 새로운 ‘휴면’ 블랙홀과 수천 개의 잠재적 외계행성을 추가한다.",
+  "why": "천문 관측 데이터셋이므로 백엔드 개발 업무와 직접적인 연관성이 없다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "release",
+   "industry",
+   "science"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "CrashLoopBackOff: A Practical Kubernetes Debugging Playbook",
+  "url": "https://dev.to/yash_sonawane25/crashloopbackoff-a-practical-kubernetes-debugging-playbook-575g",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1796534335.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/yash_sonawane25/crashloopbackoff-a-practical-kubernetes-debugging-playbook-575g"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F933t3obnof1hjs3b4zie.png",
+  "link_status": "ok",
+  "ko_title": "CrashLoopBackOff: 실용적인 쿠버네티스 디버깅 플레이북",
+  "summary": "CrashLoopBackOff은 근본 원인이 아니라 재시도 지연임을 강조하고, 원인 파악을 위한 명령어 순서를 제시한다. kubectl 명령 다섯 개와 로그·이벤트 확인 방법을 단계별로 안내한다. 로컬 클러스터(kind·minikube)에서 재현 가능한 실습 예제도 포함한다.",
+  "why": "CrashLoopBackOff 상태의 포드를 디버깅할 때 재시도 지연이 원인임을 인지하고, 제시된 5개의 kubectl 명령 순서대로 로그와 이벤트를 확인하면 된다.",
+  "relevance": "게재",
+  "kind": "튜토리얼",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "devops-infra"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796515054.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://img.youtube.com/vi/K3cf-0cBg9A/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Datasette Agent - SQLite 데이터 분석을 위한 AI 어시스턴트",
+  "summary": "Datasette Agent는 SQLite 데이터베이스에 저장된 데이터를 분석하고 탐색할 수 있게 도와주는 AI 어시스턴트이다. 데모 영상에서는 Datasette Charts와 연동해 차트에 주석을 추가하도록 요청하는 모습을 보여준다. GitHub 인증을 통해 agent.datasette.io 프리뷰 인스턴스에 직접 체험할 수 있다.",
+  "why": "SQLite 데이터 분석 워크플로에 AI 어시스턴트를 직접 붙일 수 있는 경로가 생겼다. 차트 주석 자동 생성 기능은 시각화 해석 단계의 수작업을 줄여준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "superdurable / dex",
+  "url": "https://github.com/superdurable/dex",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 569,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/superdurable/dex"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 569,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/superdurable/dex",
+  "link_status": null,
+  "ko_title": "superdurable / dex",
+  "summary": "Dex는 AI 에이전트와 워크플로우를 위한 경량 내구 실행 플랫폼이다. 코드 흐름을 단계와 RPC로 작성하면 충돌·배포·대기 중에도 실행을 유지한다. 객체 저장소(S3 등)만 필요하고 데이터베이스·메시지 큐·코디네이션 서비스가 없다.",
+  "why": "기존 워크플로우에 데이터베이스나 메시지 큐를 붙이던 구조를 S3 같은 객체 저장소 하나로 대체할 수 있다. AI 에이전트 실행 중 충돌이나 배포로 인한 중단 없이 상태를 유지해야 하는 백엔드 로직에 적용 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "When a restic backup meets a path it cannot reach: how to check the exit code and the snapshot",
+  "url": "https://dev.to/landisaac1/when-a-restic-backup-meets-a-path-it-cannot-reach-how-to-check-the-exit-code-and-the-snapshot-4e81",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 1,
+  "comments": 2,
+  "published_at": 1796526000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/landisaac1/when-a-restic-backup-meets-a-path-it-cannot-reach-how-to-check-the-exit-code-and-the-snapshot-4e81"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgw5hbifdfzdvb5o7iihy.png",
+  "link_status": "ok",
+  "ko_title": "restic 백업이 접근할 수 없는 경로를 만나면: 종료 코드와 스냅샷 확인 방법",
+  "summary": "restic 0.19.0에서 존재하지 않는 백업 경로가 있으면 종료 코드 3을 반환하도록 수정되었다. 0.19.1에서는 접근 불가능한 경로를 건너뛰고, 사용 가능한 경로가 없으면 백업을 중단한다. 이는 스크립트가 백업 성공 여부를 정확히 판단하도록 돕는다.",
+  "why": "restic 0.19.0부터 존재하지 않는 경로가 있으면 종료 코드 3을 반환한다. 이전 버전은 경로 누락에도 종료 코드 0을 돌려 스크립트가 실패를 놓쳤다. 0.19.1에서는 접근 불가 경로를 건너뛰고 유효 경로가 없으면 백업을 중단한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "The bitter lesson for agent memory",
+  "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "source": "hackernews",
+  "upvotes": 246,
+  "comments": 81,
+  "published_at": 1796515588,
+  "discussion": "https://news.ycombinator.com/item?id=50779419",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+  "link_status": "ok",
+  "ko_title": "에이전트 메모리의 쓴 교훈",
+  "summary": "에이전트가 자체 이벤트 로그에 SQL 질의를 수행하면 주요 메모리 벤치마크에서 최첨단 성능을 달성하고 모델 지능이 증가함에 따라 확장된다. 기존 메모리 시스템은 압축 과정에서 중요한 정보를 잃을 수 있지만, 이벤트 로그에 대한 검색은 압축을 질의 시점까지 미루어 정보 손실을 최소화한다. 저자는 불변 이벤트 로그와 파생 뷰 계층을 활용한 메모리 설계를 제안한다.",
+  "why": "기존 메모리 시스템은 압축 과정에서 정보를 잃지만, 이벤트 로그 검색은 이를 질의 시점으로 미루어 손실을 줄인다. 불변 이벤트 로그와 파생 뷰 계층 구조를 도입하면 모델 지능 향상과 함께 성능이 확장된다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research",
+   "backend-data",
+   "hardware"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "IT Skills Shortage or Surplus in Germany? Why Qualifications Will Matter More Than Ever",
+  "url": "https://dev.to/thomasdelfing_de/it-skills-shortage-or-surplus-in-germany-why-qualifications-will-matter-more-than-ever-dnb",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 10,
+  "comments": 0,
+  "published_at": 1796539374.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/thomasdelfing_de/it-skills-shortage-or-surplus-in-germany-why-qualifications-will-matter-more-than-ever-dnb"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyp3ydugsmoojaotcmjcj.jpg",
+  "link_status": "ok",
+  "ko_title": "독일 IT 인력 부족·과잉? 자격이 더 중요해지는 이유",
+  "summary": "독일 디지털 협회 Bitkom은 2026년까지 7만9천 명의 IT 인력이 부족할 것으로 전망하지만, 연방 고용청은 소프트웨어 개발 직종을 공식적인 부족 직종에서 제외했다. 두 기관은 동시에 존재할 수 있으며, 핵심은 인원 수가 아니라 보유 기술·자격이다. 기업들은 채용 시 전문 자격·최신 기술·소프트 스킬 부족을 크게 호소한다.",
+  "why": "채용 기준이 인원 수에서 보유 기술과 자격으로 이동했다. 최신 기술 지식과 소프트 스킬 부족이 채용 실패의 주요 원인으로 꼽힌다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "career-culture"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "The AI said it added one line. The branch had zero changes.",
+  "url": "https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 3,
+  "comments": 3,
+  "published_at": 1796526281.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FEarthLinkNetwork%2Fblog_public%2Fmain%2Fimages%2Flc-082%2Fhero-devto-en.png",
+  "link_status": "ok",
+  "ko_title": "AI가 한 줄을 추가했다고 보고했지만, 브랜치는 변경 사항이 없었다.",
+  "summary": "AI가 로컬 작업 복사본에 README에 한 줄을 삽입했지만 커밋하지 않아 GitHub에 푸시된 브랜치는 실제 변경이 없었다. 시스템은 AI가 작업을 마쳤다고 판단해 바로 푸시하고 풀 리퀘스트를 생성했으며, GitHub은 422 오류로 이를 거부했다. 이 사례는 AI 에이전트가 작업을 위임할 때 커밋 단계가 누락될 수 있음을 보여준다.",
+  "why": "AI 에이전트 위임 파이프라인을 운영 중이라면 커밋 누락으로 인한 빈 브랜치 푸시를 막아야 한다. 작업 완료 보고와 실제 커밋 상태를 반드시 분리 검증하는 로직이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "datasette-llm 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796512372.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-llm 0.2a0",
+  "summary": "datasette-llm 플러그인이 datasette에 llm 서브커맨드를 추가해 표준 LLM 명령을 직접 사용할 수 있게 되었다. 이제 `datasette llm keys set openai`와 같이 API 키를 datasette 명령으로 설정할 수 있다. 이전에는 LLM을 별도로 설치해야 했으며, Homebrew나 uv로 datasette를 설치한 경우 LLM이 $PATH에 없었다.",
+  "why": "datasette를 Homebrew나 uv로 설치한 환경에서는 LLM이 $PATH에 없어 직접 실행이 불가능했다. 이제 datasette llm 서브커맨드를 통해 API 키 설정 등 LLM 명령을 바로 처리할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+  "url": "https://github.com/ActionRetro/nugget-linux",
+  "source": "hackernews",
+  "upvotes": 106,
+  "comments": 30,
+  "published_at": 1796517465,
+  "discussion": "https://news.ycombinator.com/item?id=50779630",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/ActionRetro/nugget-linux"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://opengraph.githubassets.com/1/ActionRetro/nugget-linux",
+  "link_status": null,
+  "ko_title": "Linux 7.3, 기본 4 MB Macintosh Plus에서 실행",
+  "summary": "메인라인 Linux 7.3을 7.83 MHz 68000 CPU와 4 MB RAM을 가진 Macintosh Plus에 직접 부팅할 수 있다. 800 KB 플로피 디스크 두 장을 이용해 네트워킹과 작은 데스크톱 환경을 제공한다. 네트워크는 SCSI 이더넷 어댑터 또는 프린터 포트 SLIP으로 연결한다.",
+  "why": "MMU가 없는 68000 아키텍처에서 메인라인 커널이 구동된다는 점은 레거시 하드웨어 제약 조건을 확인하는 데 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
+  "title": "I gave Claude a $100 drone and some instructions",
+  "url": "https://oleksgorpynich.com/blog/claude-drone",
+  "source": "hackernews",
+  "upvotes": 146,
+  "comments": 47,
+  "published_at": 1796512383,
+  "discussion": "https://news.ycombinator.com/item?id=50778976",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://oleksgorpynich.com/blog/claude-drone"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "나는 클로드에게 100달러짜리 드론과 몇 가지 지시를 줬다",
+  "summary": "클로드라는 AI에게 100달러짜리 드론을 제공하고 간단한 명령을 내려 자율 비행 시연을 수행했다. 글에서는 재난 구조, 물류 배송, 농업 관개 등 드론의 잠재적 활용 사례를 제시한다. 또한 인간이 수행하기 위험하고 지치기 쉬운 작업을 드론이 대신할 수 있다는 전망을 제시한다.",
+  "why": "클로드가 100달러짜리 드론을 자율 비행하게 한 개념 검증 사례다. 물리적 AI 모델이 드론 영역까지 포괄할 것이라는 전망이 제시된다. 백엔드 개발자가 직접 드론 하드웨어를 다루지 않는 한 즉시 조치할 사항은 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "industry"
+  ],
+  "batch": "2026-12-06T16:00:05.473472+09:00",
+  "batch_label": "12월 6일 16:00"
+ },
+ {
   "title": "Lemxy / WinRust",
   "url": "https://github.com/Lemxy/WinRust",
   "source": "github",

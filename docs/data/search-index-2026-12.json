@@ -1,5 +1,201 @@
 [
  {
+  "t": "MAI Transcribe 2.5: 새로운 음성 인식 최전선",
+  "u": "https://microsoft.ai/news/mai-transcribe-2-5/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "research",
+   "industry"
+  ],
+  "d": "2026-12-06",
+  "o": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "x": "MAI Transcribe 2.5가 기존 모델보다 속도·정확도·다이어리제이션 모두에서 개선되었으며, 65개 언어와 10,000 키워드 지원을 $"
+ },
+ {
+  "t": "파이썬 집합이 툴 목록에 있으면 매 재시작 시 프롬프트 캐시가 깨질 수 있음",
+  "u": "https://dev.to/gabrielanhaia/a-python-set-in-your-tool-list-can-break-prompt-caching-on-every-restart-49n2",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "backend-data",
+   "language"
+  ],
+  "d": "2026-12-06",
+  "o": "A Python set in Your Tool List Can Break Prompt Caching on Every Restart",
+  "x": "파이썬의 해시값이 실행마다 무작위로 달라져 집합(set) 순서가 변하고, 이는 Claude AI의 프롬프트 캐시가 바이트 단위로 동일해야 하는 "
+ },
+ {
+  "t": "open-embodied / deephand — DeepHand, 로봇 학습용 오픈소스 촉각 손",
+  "u": "https://github.com/open-embodied/deephand",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "backend-data",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-06",
+  "o": "open-embodied / deephand",
+  "x": "DeepHand는 UCLA RoMeLa 실험실의 MIDAS Hand를 1:1 복제한 오픈소스 촉각 손이다. 16 자유도와 283개의 3축 촉각 "
+ },
+ {
+  "t": "Gaia, 20억 개 별 지도 공개",
+  "u": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "release",
+   "industry",
+   "science"
+  ],
+  "d": "2026-12-06",
+  "o": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "x": "ESA가 11년간 수집한 관측 데이터 절반을 포함한 Gaia 데이터 릴리스 4가 발표됐다. 66개월 동안 수집된 400TB 데이터에 2.8억 개"
+ },
+ {
+  "t": "CrashLoopBackOff: 실용적인 쿠버네티스 디버깅 플레이북",
+  "u": "https://dev.to/yash_sonawane25/crashloopbackoff-a-practical-kubernetes-debugging-playbook-575g",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "devops-infra"
+  ],
+  "d": "2026-12-06",
+  "o": "CrashLoopBackOff: A Practical Kubernetes Debugging Playbook",
+  "x": "CrashLoopBackOff은 근본 원인이 아니라 재시도 지연임을 강조하고, 원인 파악을 위한 명령어 순서를 제시한다. kubectl 명령 다"
+ },
+ {
+  "t": "Datasette Agent - SQLite 데이터 분석을 위한 AI 어시스턴트",
+  "u": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "ai-agent",
+   "backend-data"
+  ],
+  "d": "2026-12-06",
+  "o": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "x": "Datasette Agent는 SQLite 데이터베이스에 저장된 데이터를 분석하고 탐색할 수 있게 도와주는 AI 어시스턴트이다. 데모 영상에서는"
+ },
+ {
+  "t": "superdurable / dex",
+  "u": "https://github.com/superdurable/dex",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "open-source"
+  ],
+  "d": "2026-12-06",
+  "x": "Dex는 AI 에이전트와 워크플로우를 위한 경량 내구 실행 플랫폼이다. 코드 흐름을 단계와 RPC로 작성하면 충돌·배포·대기 중에도 실행을 유지"
+ },
+ {
+  "t": "restic 백업이 접근할 수 없는 경로를 만나면: 종료 코드와 스냅샷 확인 방법",
+  "u": "https://dev.to/landisaac1/when-a-restic-backup-meets-a-path-it-cannot-reach-how-to-check-the-exit-code-and-the-snapshot-4e81",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "release"
+  ],
+  "d": "2026-12-06",
+  "o": "When a restic backup meets a path it cannot reach: how to check the exit code and the snapshot",
+  "x": "restic 0.19.0에서 존재하지 않는 백업 경로가 있으면 종료 코드 3을 반환하도록 수정되었다. 0.19.1에서는 접근 불가능한 경로를 건"
+ },
+ {
+  "t": "에이전트 메모리의 쓴 교훈",
+  "u": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "ai-agent",
+   "research",
+   "backend-data",
+   "hardware"
+  ],
+  "d": "2026-12-06",
+  "o": "The bitter lesson for agent memory",
+  "x": "에이전트가 자체 이벤트 로그에 SQL 질의를 수행하면 주요 메모리 벤치마크에서 최첨단 성능을 달성하고 모델 지능이 증가함에 따라 확장된다. 기존"
+ },
+ {
+  "t": "독일 IT 인력 부족·과잉? 자격이 더 중요해지는 이유",
+  "u": "https://dev.to/thomasdelfing_de/it-skills-shortage-or-surplus-in-germany-why-qualifications-will-matter-more-than-ever-dnb",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "career-culture"
+  ],
+  "d": "2026-12-06",
+  "o": "IT Skills Shortage or Surplus in Germany? Why Qualifications Will Matter More Than Ever",
+  "x": "독일 디지털 협회 Bitkom은 2026년까지 7만9천 명의 IT 인력이 부족할 것으로 전망하지만, 연방 고용청은 소프트웨어 개발 직종을 공식적"
+ },
+ {
+  "t": "AI가 한 줄을 추가했다고 보고했지만, 브랜치는 변경 사항이 없었다.",
+  "u": "https://dev.to/uehara/the-ai-said-it-added-one-line-the-branch-had-zero-changes-1e98",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent"
+  ],
+  "d": "2026-12-06",
+  "o": "The AI said it added one line. The branch had zero changes.",
+  "x": "AI가 로컬 작업 복사본에 README에 한 줄을 삽입했지만 커밋하지 않아 GitHub에 푸시된 브랜치는 실제 변경이 없었다. 시스템은 AI가 "
+ },
+ {
+  "t": "datasette-llm 0.2a0",
+  "u": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data",
+   "release"
+  ],
+  "d": "2026-12-06",
+  "x": "datasette-llm 플러그인이 datasette에 llm 서브커맨드를 추가해 표준 LLM 명령을 직접 사용할 수 있게 되었다. 이제 `da"
+ },
+ {
+  "t": "Linux 7.3, 기본 4 MB Macintosh Plus에서 실행",
+  "u": "https://github.com/ActionRetro/nugget-linux",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "hardware"
+  ],
+  "d": "2026-12-06",
+  "o": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+  "x": "메인라인 Linux 7.3을 7.83 MHz 68000 CPU와 4 MB RAM을 가진 Macintosh Plus에 직접 부팅할 수 있다. 80"
+ },
+ {
+  "t": "나는 클로드에게 100달러짜리 드론과 몇 가지 지시를 줬다",
+  "u": "https://oleksgorpynich.com/blog/claude-drone",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "industry"
+  ],
+  "d": "2026-12-06",
+  "o": "I gave Claude a $100 drone and some instructions",
+  "x": "클로드라는 AI에게 100달러짜리 드론을 제공하고 간단한 명령을 내려 자율 비행 시연을 수행했다. 글에서는 재난 구조, 물류 배송, 농업 관개 "
+ },
+ {
   "t": "WinRust — Windows, 불필요한 요소 없이",
   "u": "https://github.com/Lemxy/WinRust",
   "m": "2026-12",
