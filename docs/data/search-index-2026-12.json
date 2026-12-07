@@ -1,5 +1,180 @@
 [
  {
+  "t": "TeamViewer 원격 코드 실행 취약점",
+  "u": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security"
+  ],
+  "d": "2026-12-08",
+  "o": "RCE Exploit in TeamViewer",
+  "x": "TeamViewer 클라이언트에 네트워크를 통한 코드 실행이 가능한 취약점 체인이 존재한다. 현재까지 악용 사례는 확인되지 않았으며, 모든 지원"
+ },
+ {
+  "t": "OpenCLI — 웹사이트를 CLI로 변환하고 로그인된 Chrome에서 브라우저 사용 실행",
+  "u": "https://github.com/jackwener/OpenCLI",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web",
+   "open-source"
+  ],
+  "d": "2026-12-08",
+  "o": "jackwener / OpenCLI",
+  "x": "OpenCLI는 AI 에이전트를 위한 일반 목적 브라우저 자동화 CLI 도구다. 사이트 어댑터 없이도 탐색·클릭·폼 입력·데이터 추출·스크린샷을"
+ },
+ {
+  "t": "인터넷 없이도 괜찮아: 오프그리드 알프스 별장을 위한 LoRa",
+  "u": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "hardware",
+   "language"
+  ],
+  "d": "2026-12-08",
+  "o": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+  "x": "저자는 3km 거리의 알프스 별장에 LoRa와 ESP32 기반 센서 시스템을 구축해 온도·태양광·배터리 상태를 MQTT 대시보드로 전송한다. 직"
+ },
+ {
+  "t": "AgenticOrgLab / ExecOrchestra (실행오케스트라)",
+  "u": "https://github.com/AgenticOrgLab/ExecOrchestra",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "open-source"
+  ],
+  "d": "2026-12-08",
+  "o": "AgenticOrgLab / ExecOrchestra",
+  "x": "ExecOrchestra는 도구·모델·스킬·에이전트를 하나의 실행 가능한 워크플로우로 결합하는 이종 자원 오케스트레이션 프레임워크다. 각 서브태"
+ },
+ {
+  "t": "APIC v2 vs APIC Studio: 오프라인 사진 편집기 vs 브라우저 사진 편집기",
+  "u": "https://dev.to/akhourianmolkumar/apic-v2-vs-apic-studio-offline-photo-editor-vs-browser-photo-editor-10-round-honest-comparison-14pi",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "dev-tools",
+   "web",
+   "language",
+   "showcase"
+  ],
+  "d": "2026-12-08",
+  "o": "APIC v2 vs APIC Studio: Offline Photo Editor vs Browser Photo Editor (10-Round Honest Comparison)",
+  "x": "APIC v2는 Windows 전용 오프라인 데스크톱 앱이며, 16비트 편집, 레이어, ICC 색 관리 등 풍부한 기능을 제공한다. APIC S"
+ },
+ {
+  "t": "MiniMax에서 희소 어텐션을 SSD로 오프로드",
+  "u": "https://github.com/MiniMax-AI/MFlashKV",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "backend-data",
+   "hardware"
+  ],
+  "d": "2026-12-08",
+  "o": "Sparse attention offload to SSD from MiniMax",
+  "x": "MFlashKV는 NVMe SSD에 4 KiB 블록을 읽고 쓰는 기능을 가속기 커널에 제공한다. 각 IoLink가 하나의 I/O 큐 쌍을 소유하"
+ },
+ {
+  "t": "AI 실험으로 만든 닌자 듀얼 V2 출시",
+  "u": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "release",
+   "showcase"
+  ],
+  "d": "2026-12-08",
+  "o": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+  "x": "기존 Q-learning 기반 AI를 개선해 플레이어 행동을 프로파일링하고 예측하는 기능을 추가했다. 상황에 맞는 행동 선택과 지속적인 적응을 "
+ },
+ {
+  "t": "SQLite 버그 보고서 테스트",
+  "u": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "backend-data",
+   "release"
+  ],
+  "d": "2026-12-08",
+  "o": "Testing bug reports that never touched a SQLite database",
+  "x": "SQLite 주요 개발자가 최근 버그 보고서가 급증했으며 대부분 자동 생성이라고 밝혔다. 저자는 Claude 모델에 문서만 읽고 버그 보고서를 "
+ },
+ {
+  "t": "AliceHub",
+  "u": "https://github.com/TomorrowX6/AliceHub",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "hardware",
+   "open-source"
+  ],
+  "d": "2026-12-08",
+  "o": "TomorrowX6 / AliceHub",
+  "x": "AliceSoft System 1–4용 다중 플랫폼 네이티브 런처이다. Android arm64-v8a, iOS 15+, Nintendo Swi"
+ },
+ {
+  "t": "Flectar Mail",
+  "u": "https://github.com/flectar/mail",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "hardware",
+   "language",
+   "open-source",
+   "industry"
+  ],
+  "d": "2026-12-08",
+  "o": "flectar / mail",
+  "x": "오픈소스 이메일 클라이언트로 Rust로 구현돼 속도와 낮은 메모리 사용을 강조한다. 인스턴트 시작과 유휴 시 약 20 MB 메모리 사용을 제공한"
+ },
+ {
+  "t": "ForxFuel — 암호화폐로 크리에이터에게 팁을 보내는 간편 서비스",
+  "u": "https://dev.to/necoz/show-dev-im-building-forxfuel-tip-any-creator-in-crypto-sneak-peek-preview-57eo",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "security",
+   "release"
+  ],
+  "d": "2026-12-08",
+  "o": "Show DEV: I'm building ForxFuel - Tip any creator in crypto! (Sneak-Peek Preview)",
+  "x": "ForxFuel은 여러 블록체인 네트워크를 지원해 원하는 금액과 메시지를 담아 크리에이터에게 직접 암호화폐 팁을 보낼 수 있는 플랫폼이다. 현재"
+ },
+ {
+  "t": "WhatsApp 봇 출시 전 테스트 방법",
+  "u": "https://dev.to/rajni_walia_e6082454c67a9/how-to-test-a-whatsapp-bot-before-launch-5c4i",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "release"
+  ],
+  "d": "2026-12-08",
+  "o": "How to Test a WhatsApp Bot Before Launch",
+  "x": "본문은 WhatsApp 봇을 실제 운영 전에 검증하는 구체적인 절차를 제시한다. 정책 충돌을 해결하고, 세 가지 결과(정답 제공, 상세 정보 요"
+ },
+ {
+  "t": "모든 소프트웨어가 이제 금전적으로도 무료인가?",
+  "u": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-08",
+  "o": "So all software is free as in money now?"
+ },
+ {
   "t": "iMessage와 WhatsApp 내보내기 파일을 ChatGPT와 Claude용으로 정리하는 방법",
   "u": "https://dev.to/noha1337/how-to-clean-imessage-and-whatsapp-exports-for-chatgpt-and-claude-2nhg",
   "m": "2026-12",
