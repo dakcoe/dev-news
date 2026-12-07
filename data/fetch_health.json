@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T16:00:38+09:00",
-   "total": 12,
-   "counts": {
-    "ok": 10,
-    "github": 2
-   },
-   "failures": []
-  },
-  {
    "at": "2026-11-28T00:00:29+09:00",
    "total": 13,
    "counts": {
@@ -465,6 +456,34 @@
     },
     {
      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T16:00:33+09:00",
+   "total": 13,
+   "counts": {
+    "ok": 8,
+    "blocked": 1,
+    "empty": 1,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://chetaslua.github.io/pelican-ride/",
+     "source": "hackernews",
+     "reason": "empty"
+    },
+    {
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
      "source": "hackernews",
      "reason": "robots"
     }

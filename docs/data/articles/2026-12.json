@@ -1,5 +1,311 @@
 [
  {
+  "title": "How to Clean iMessage and WhatsApp Exports for ChatGPT and Claude",
+  "url": "https://dev.to/noha1337/how-to-clean-imessage-and-whatsapp-exports-for-chatgpt-and-claude-2nhg",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1796621991.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/noha1337/how-to-clean-imessage-and-whatsapp-exports-for-chatgpt-and-claude-2nhg"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi966lf6k3b9jy47et62o.png",
+  "link_status": "ok",
+  "ko_title": "iMessage와 WhatsApp 내보내기 파일을 ChatGPT와 Claude용으로 정리하는 방법",
+  "summary": "iMessage와 WhatsApp 대화를 LLM에 입력하려면 스크린샷 대신 깨끗한 텍스트·CSV 파일을 사용해야 한다. WhatsApp 내보내기에는 보이지 않는 유니코드 문자와 시스템 라인이 포함돼 파서가 오류를 일으키며, macOS iMessage는 최신 메시지를 binary attributedBody에 저장한다. 이를 정규화하고 토큰 제한에 맞게 청크로 나누는 짧은 파이썬 스크립트가 제공된다.",
+  "why": "macOS Ventura 이상에서 iMessage를 분석할 때 chat.db의 text 필드가 NULL인 경우가 있다. 실제 메시지는 attributedBody 바이너리 컬럼에 들어 있으므로 이 부분을 파싱해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "language"
+  ],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+  "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 18,
+  "comments": 1,
+  "published_at": 1796609773.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcodcgt1p2m2wj380kep.png",
+  "link_status": "ok",
+  "ko_title": "자율 에이전트에서 “폭주 빌딩”까지: 소프트웨어 아바타 시대가 온다",
+  "summary": "Microsoft AI와 Google DeepMind 연구자가 자율 AI 기업과 인간 중심 소프트웨어 구축의 두 흐름을 비교했다. Microsoft AI CEO는 실제 돈을 주고 AI가 스스로 사업을 운영하도록 하는 “Make Me a Million” 벤치마크 실험 결과, 15개 AI 사업 모두 손실을 보았지만 제품을 만들고 주문을 처리한 점을 강조했다. 그는 수익을 스스로 창출하는 자율 에이전트가 내년부터 등장할 수 있다고 전망했다.",
+  "why": "자율 에이전트가 실제 매출을 올리는 시대가 오면 백엔드 인프라 설계 기준이 바뀐다. 현재는 인간 개발자의 요청을 전제로 한 처리량과 안정성만 고려하면 된다. 앞으로는 AI가 스스로 자산을 사고 매출을 발생시키는 구조를 감당할 수 있는지가 핵심이 된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research",
+   "industry"
+  ],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "We built an llms.txt validator, and it flagged our own file 17 times",
+  "url": "https://dev.to/kugie/we-built-an-llmstxt-validator-and-it-flagged-our-own-file-17-times-4b72",
+  "source": "devto",
+  "tag": "go",
+  "upvotes": 11,
+  "comments": 1,
+  "published_at": 1796618843.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kugie/we-built-an-llmstxt-validator-and-it-flagged-our-own-file-17-times-4b72"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqnx1zxl5x139onqnsk15.png",
+  "link_status": "ok",
+  "ko_title": "llms.txt 검증기를 만들었더니 우리 파일에 17개의 경고가 표시됨",
+  "summary": "llms.txt는 AI 에이전트를 위한 페이지 맵을 제공하는 마크다운 파일이며, 형식은 고정된 구조를 가진다. 저자는 자체 사이트에 검증기를 적용해 17개의 경고를 받았지만 모두 잘못된 것으로 확인했다. 검증기는 순수 함수로 동작하며 오류와 경고를 구분해 수정 방안을 제시한다.",
+  "why": "llms.txt 검증기를 직접 만들거나 도입할 때 위젯의 경고를 맹신하면 안 된다. 검증기가 내는 경고가 실제 오류인지 형식 해석 차이인지 반드시 수동으로 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "showcase"
+  ],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "Manufactured Developer Credibility: Revisiting My GitHub Account Farm Investigation",
+  "url": "https://dev.to/gnomeman4201/manufactured-developer-credibility-revisiting-my-github-account-farm-investigation-4i0",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 2,
+  "comments": 3,
+  "published_at": 1796598233.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gnomeman4201/manufactured-developer-credibility-revisiting-my-github-account-farm-investigation-4i0"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkrleijwe9rg83d985x6w.png",
+  "link_status": "ok",
+  "ko_title": "제조된 개발자 신뢰성: 내 GitHub 계정 농장 조사 재조명",
+  "summary": "SafeDep이 12월 5일에 발표한 조사에서 악성코드 캠페인과 연관된 GitHub 계정 농장을 밝혀냈다. 이전 연구와 동일한 기술적 특징(동일 README 템플릿, 비슷한 저장소 구조, 짧은 생성 시간, hajigur69 공동 작성자)과 더 큰 규모(79개 계정, 688개 저장소)를 확인했다. 두 조사 모두 hajigur69이 공동 작성자로 포함된 저장소가 대부분이며, 9Michael Cooley 계정이 양쪽에 나타났다.",
+  "why": "GitHub 저장소를 의존성으로 채택할 때 계정 생성 시점과 커밋 이력을 확인해야 한다. 짧은 시간 내 대량 생성된 저장소는 악성코드 캠페인과 연관될 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "industry"
+  ],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "HKUDS / Game-Anything",
+  "url": "https://github.com/HKUDS/Game-Anything",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 455,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/HKUDS/Game-Anything"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 455,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/HKUDS/Game-Anything",
+  "link_status": null,
+  "ko_title": "Game-Anything: 게임을 하고, 무엇이든 배우세요",
+  "summary": "AI를 활용해 학습 내용을 인터랙티브 게임으로 전환하는 오픈소스 플랫폼이다. Node.js 20.10 이상·Python 3.10 이상 환경에서 실행되며, AGX 학습용 게임 플랫폼과 연동된다. 학습·피드백·재플레이 기능을 기본 제공한다.",
+  "why": "Node.js 20.10 이상과 Python 3.10 이상 환경이 필요하므로 기존 스택과 다르면 업그레이드가 필요하다. 학습용 인터랙티브 게임 생성 파이프라인을 백엔드 서비스로 구축할 때 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "Why It's Still Worth Learning to Code In Times of AI",
+  "url": "https://dev.to/canro91/why-its-still-worth-learning-to-code-in-times-of-ai-5ejc",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 6,
+  "comments": 2,
+  "published_at": 1796619600.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/canro91/why-its-still-worth-learning-to-code-in-times-of-ai-5ejc"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6dvn0l6md3gaikh3yx6y.png",
+  "link_status": "ok",
+  "ko_title": "AI 시대에도 코딩을 배울 가치가 아직 있다",
+  "summary": "코딩이 문제 해결·학습 방법 등 전이 가능한 기술을 길러준다는 점을 강조한다. AI가 코드 생성 속도를 높이지만, 오류 대응·책임 소재 등에서는 인간 개발자의 역량이 여전히 필요하다. 기본적인 소프트웨어 설계 원칙은 AI가 대체하기 어려우며, 미래에도 중요한 기반이 될 것이다.",
+  "why": "AI가 코드 생성 속도를 높여도 오류 대응과 책임 소재는 여전히 개발자가 짊어진다. 문제를 분해하고 추상화하는 설계 원칙은 AI로 대체되지 않는 핵심 역량이다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "Anonymous Lean proof of resolution of singularities",
+  "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+  "source": "hackernews",
+  "upvotes": 296,
+  "comments": 142,
+  "published_at": 1796608738,
+  "discussion": "https://news.ycombinator.com/item?id=50790089",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "익명 Lean 증명, 특이점 해소",
+  "summary": "",
+  "why": "Lean으로 특이점 해소를 익명 증명한 사례다. 형식화 검증 도구를 쓰는 백엔드 개발자에게 참고가 된다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "\"ARR\" Stands for \"Fraud\"",
+  "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+  "source": "hackernews",
+  "upvotes": 147,
+  "comments": 66,
+  "published_at": 1796600732,
+  "discussion": "https://news.ycombinator.com/item?id=50789142",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://maddo.xxx/assets/portrait-800.jpg",
+  "link_status": "ok",
+  "ko_title": "“ARR”은 사기다",
+  "summary": "",
+  "why": "AI 스타트업의 ARR 수치는 특정 일 매출을 연환산한 허상일 수 있다. 투자 뉴스나 벤치마크를 볼 때 단일 날짜 데이터를 근거로 한 수치를 그대로 믿지 말아야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+  "source": "hackernews",
+  "upvotes": 267,
+  "comments": 261,
+  "published_at": 1796588953,
+  "discussion": "https://news.ycombinator.com/item?id=50787397",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "NSA, AI 기반 암호학 작업에 제한 검토",
+  "summary": "",
+  "why": "NSA의 제한 검토로 AI 기반 암호학 작업의 규제 환경이 불확실해진다. 백엔드 보안 설계 시 해당 정책 변화가 향후 표준에 미칠 영향을 고려해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
+  "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+  "url": "https://chetaslua.github.io/pelican-ride/",
+  "source": "hackernews",
+  "upvotes": 345,
+  "comments": 74,
+  "published_at": 1796614888,
+  "discussion": "https://news.ycombinator.com/item?id=50790743",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://chetaslua.github.io/pelican-ride/"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Pelican Ride – 자전거를 탄 3D ASCII 펠리컨, 하나의 <pre>로 렌더링",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-07T16:00:07.506937+09:00",
+  "batch_label": "12월 7일 16:00"
+ },
+ {
   "title": "How fast can you break an elliptic curve?",
   "url": "https://ecdlp.live/",
   "source": "hackernews",
