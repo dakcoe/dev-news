@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T08:00:36+09:00",
-   "total": 12,
-   "counts": {
-    "robots": 1,
-    "ok": 8,
-    "short": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://bouncemarket.minhanhday.com/",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-11-28T16:00:30+09:00",
    "total": 14,
    "counts": {
@@ -480,6 +458,27 @@
      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
      "source": "hackernews",
      "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-08T08:00:46+09:00",
+   "total": 16,
+   "counts": {
+    "ok": 12,
+    "short": 2,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50798828",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=50797973",
+     "source": "hackernews",
+     "reason": "short"
     }
    ]
   }

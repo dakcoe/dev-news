@@ -1,5 +1,512 @@
 [
  {
+  "title": "Part 2: 92/100 on Lighthouse, 151 Errors on axe — Auditing The Startup Café's App ☕",
+  "url": "https://dev.to/startupcafe/part-2-i-joined-the-startup-cafe-ordered-a-second-cup-and-ran-axe-devtools-on-their-social-app-1odd",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 14,
+  "comments": 5,
+  "published_at": 1796659552.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/part-2-i-joined-the-startup-cafe-ordered-a-second-cup-and-ran-axe-devtools-on-their-social-app-1odd"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fextfgepnuajhrox4nhuw.jpg",
+  "link_status": "ok",
+  "ko_title": "Part 2: Lighthouse 92점·axe 151 오류 — 스타트업 카페 앱 감사",
+  "summary": "스타트업 카페의 소셜 앱을 Next.js App Router로 구축한 코드를 실제 접근성 검증 도구인 Lighthouse, WAVE, axe DevTools로 평가했다. Lighthouse는 92/100 점을 주었지만 WAVE는 69개의 대비 오류를, axe는 151개의 문제를 발견했다. 대부분의 axe 문제는 하나의 CSS 변수에서 비롯된 것으로, 해당 변수를 수정하면 다수 오류를 해결할 수 있다.",
+  "why": "Lighthouse 점수만 믿으면 실제 접근성 문제를 놓칠 수 있다. 단일 CSS 변수 수정으로 다수 오류를 해결할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "industry"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "A web app for running live transcription through Cohere Transcribe 2",
+  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796680016.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Cohere Transcribe 2 실시간 전사 웹 앱",
+  "summary": "Cohere가 Apache 2.0 라이선스의 전체 모델과 Nano 모델 두 가지를 포함한 Transcribe 2 음성-텍스트 모델을 공개했다. 저자는 Claude Opus 5.5를 활용해 웹 앱을 구축했으며, 이 앱은 오디오 업로드·마이크 입력을 통해 두 모델을 동시에 사용하거나 실시간 전사 모드를 제공한다. 실시간 전사는 모델 자체가 지원하지 않지만, 짧은 정지 구간을 감지해 20초까지의 클립을 반복 처리하는 방식으로 구현했다.",
+  "why": "모델이 실시간 전사를 직접 지원하지 않으므로 짧은 정지 구간을 감지해 20초 클립을 반복 처리하는 방식이 필요하다. 클립이 길어질수록 이전 추측이 바뀌어 단어 치환이 발생하므로 이 한계를 인지해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Little Snitch 7 is available",
+  "url": "https://www.obdev.at/products/littlesnitch/index.html",
+  "source": "hackernews",
+  "upvotes": 210,
+  "comments": 114,
+  "published_at": 1796661315,
+  "discussion": "https://news.ycombinator.com/item?id=50797207",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.obdev.at/products/littlesnitch/index.html"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://www.obdev.at/Images/social-graphs/opengraph-littlesnitch.jpg",
+  "link_status": "ok",
+  "ko_title": "Little Snitch 7 출시",
+  "summary": "Little Snitch 7이 새롭게 출시돼 macOS용 네트워크 모니터 및 개인 방화벽 기능을 강화했다. 실시간 트래픽 차트, 12개월 데이터 보관, 앱·서버·국가별 계층형 그룹화 등 시각화 기능이 추가됐다. Silent Mode와 새로운 Control Center가 메뉴바에서 바로 네트워크를 관리하도록 설계됐다.",
+  "why": "macOS 개발 환경에서 백그라운드 프로세스의 네트워크 연결을 추적할 때 12개월치 데이터를 시각적으로 분석할 수 있다. 실시간 트래픽 차트와 계층형 그룹화로 비정상적인 데이터 전송 패턴을 빠르게 식별하는 데 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "EL4CTEO / rust-blender-mcp",
+  "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 504,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/EL4CTEO/rust-blender-mcp"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 504,
+  "score": 65,
+  "image": "https://opengraph.githubassets.com/1/EL4CTEO/rust-blender-mcp",
+  "link_status": null,
+  "ko_title": "rust-blender-mcp — Blender MCP를 러스트로 구현, 도구 호출 30배 가속",
+  "summary": "rust-blender-mcp는 21개의 타입이 지정된 도구를 제공해 모델링·재질·UV·베이킹·애니메이션·렌더링·내보내기를 파이썬 없이 수행한다. 배치 모드에서는 한 번에 최대 200개의 도구를 실행해 한 번의 라운드 트립으로 처리한다. 모든 변경은 트랜잭션으로 관리돼 하나의 언두 단계와 씬 차이(diff)를 반환하고, 실패 시 롤백한다.",
+  "why": "기존 파이썬 스크립트 방식과 달리 타입 지정된 도구 호출만으로 작업이 가능하다. 배치 모드에서 최대 200개 도구를 한 번에 실행해 라운드 트립을 줄인다. 트랜잭션 관리 덕분에 실패 시 롤백이 가능해 씬 상태 훼손 위험이 낮다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Why except Exception isn't enough: 6 ways LLM output crashed my parser",
+  "url": "https://dev.to/vedant_brahmbhatt_7be1822/why-except-exception-isnt-enough-6-ways-llm-output-crashed-my-parser-18fc",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 4,
+  "comments": 14,
+  "published_at": 1796667318.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/vedant_brahmbhatt_7be1822/why-except-exception-isnt-enough-6-ways-llm-output-crashed-my-parser-18fc"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy16d07dy5p0efzv2sxxb.png",
+  "link_status": "ok",
+  "ko_title": "LLM 출력이 파서를 충돌시킨 6가지 사례",
+  "summary": "BOOTH는 LLM 응답의 JSON을 파싱하고 신뢰도와 모호성을 검사해 ACCEPTED 또는 UNCERTAIN 상태를 반환한다. 이번 글에서는 파서가 마주한 6가지 오류와 각각의 해결 방법을 소개한다. 주요 오류는 너무 큰 숫자, 과도한 중첩 깊이 등으로, 각 경우에 맞는 예외 처리와 제한을 추가했다.",
+  "why": "LLM 응답 파싱 시 예외를 광범위하게 잡아두면 실제 버그를 숨기거나 잘못된 결과를 신뢰하게 만든다. 숫자 변환이나 깊은 중첩 구조에서 발생하는 특정 예외를 개별적으로 처리해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "How Anthropic's engineers turn ideas into AI agents",
+  "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796601600.0,
+  "origin_url": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+   "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://claude.com/ko/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Anthropic 엔지니어가 아이디어를 AI 에이전트로 전환하는 방법",
+  "summary": "기업이 아이디어 단계에서 AI 에이전트를 프로덕션까지 이끌기 위한 5단계·13단계 프로세스를 공개했다. 실제 고객 배포 사례를 바탕으로 시스템 접근, 전문가 검토, 위험·컴플라이언스 승인 등 필요한 절차를 정리한다. 엔터프라이즈 환경에서 프로토타입을 며칠 안에 만들 수 있지만, 규제 산업에서는 배포까지 시간이 오래 걸린다.",
+  "why": "프로토타입 제작은 며칠이면 되지만 프로덕션 배포는 훨씬 오래 걸린다. 대부분의 시간은 에이전트 개발이 아니라 시스템 접근, 전문가 검토, 위험 승인 같은 주변 업무에 소모된다. 반복 가능한 절차가 없으면 데이터 접근 누락이나 보안 심사 지연으로 반복적 차질이 생긴다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-safety"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Harness Adapters for All, Now!",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796601600.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/harness-adapters-for-all"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "모두를 위한 Harness 어댑터, 지금 사용 가능",
+  "summary": "커뮤니티가 오픈-웨이트 모델에 적용할 수 있는 작은 가중치 집합인 Harness 어댑터를 훈련시켜 기존 도구와의 호환성을 높이고 있다. Inkling 2 Mini 어댑터는 6개의 하네스를 대상으로 70.8%의 성공률을 기록했으며, 훈련 레시피와 200여 개의 공개 실행 결과가 Hub에 제공된다. 사용자는 동일한 레시피로 자신만의 모델과 하네스에 맞는 어댑터를 직접 만들 수 있다.",
+  "why": "기존 오픈-웨이트 모델이 특정 하네스에서 도구를 효율적으로 쓰도록 LoRA 어댑터를 추가할 수 있다. Inkling 2 Mini 기준 성공률이 56.2%에서 70.8%로 상승했다. 공개된 레시피로 자체 모델에 맞는 어댑터를 직접 훈련해 배포할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+  "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 20,
+  "comments": 0,
+  "published_at": 1796676760.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhlpawwbotmb5qhjdqyuu.png",
+  "link_status": "ok",
+  "ko_title": "테스트를 테스트한다 — 테스트 품질 분석기 오픈소스 구축",
+  "summary": "테스트 자체의 품질을 측정하기 위한 오픈소스 프로젝트가 소개된다. CI 환경에서 테스트 실행 시간, 느린 테스트 수, 데이터 의존성 비율, 데이터 차단 테스트 수 등을 지표로 정의한다. AI로 테스트 작성이 쉬워진 현재, 비효율적·데이터 차단 테스트를 사전에 탐지하는 것이 목표다.",
+  "why": "AI로 테스트 생성이 쉬워지면서 느린 테스트나 데이터 의존성 문제가 늘고 있다. 이 도구는 CI에서 실행 시간과 데이터 차단 여부를 사전에 잡아낸다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "open-source"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "They are vibecoding in the field",
+  "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+  "source": "hackernews",
+  "upvotes": 359,
+  "comments": 227,
+  "published_at": 1796662854,
+  "discussion": "https://news.ycombinator.com/item?id=50797510",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "그들은 현장에서 바이브코딩을 한다",
+  "summary": "현장 연구원들이 전기와 코딩 경험이 부족한 상황에서도 AI 에이전트를 활용해 맞춤형 소프트웨어를 만들고 있다. 예시로는 산호 건강 추적, 모금·상품 사이트 구축, GitHub에 공개된 모델을 현장 영상에 적용하는 작업이 있다. 이러한 흐름은 비전문가도 AI를 이용해 문제를 해결할 수 있음을 보여준다.",
+  "why": "AI 에이전트가 기존에 요구되던 깃과 패키지 관리 지식을 대체한다. 이로써 현장 데이터에 즉시 모델을 적용하는 작업의 진입 장벽이 낮아진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Rebuilding Amplify for a World Where Everybody Builds",
+  "url": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 14,
+  "comments": 1,
+  "published_at": 1796674518.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpm1i0onj57sgzagm741o.gif",
+  "link_status": "ok",
+  "ko_title": "Amplify 재구축 – 모두가 구축하는 세상을 위해",
+  "summary": "새 Amplify는 AWS에서 코드를 바로 실행 가능한 애플리케이션으로 전환하는 과정을 단순화한다. 기존에 라이브러리·UI·호스팅·백엔드·전체 스택 도구 등을 포함해 왔던 Amplify가, 초기에 한 곳에서 시작해 필요에 따라 점진적으로 기능을 드러내는 방식으로 재설계되었다. AWS 방대한 서비스들을 처음 접하는 개발자도 최소 학습으로 적절한 서비스를 선택하고 배포할 수 있게 돕는다.",
+  "why": "기존에 라이브러리나 UI 컴포넌트, 호스팅을 따로 조합하던 방식에서 벗어나 단일 진입점으로 시작한다. 필요할 때만 추가 기능을 노출하는 점진적 공개 구조로 바뀌어 초기 설정 부담이 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "aliothman123 / zadtop-api",
+  "url": "https://github.com/aliothman123/zadtop-api",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 762,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/aliothman123/zadtop-api"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 762,
+  "score": 50,
+  "image": "https://opengraph.githubassets.com/1/aliothman123/zadtop-api",
+  "link_status": null,
+  "ko_title": "aliothman123 / zadtop-api — 리셀러용 텔레그램 봇 및 HTTP API",
+  "summary": "독립적인 텔레그램 봇과 HTTP API를 제공해 Free Fire, PUBG, Yalla Ludo, Jawaker, iTunes, Razer Gold 등의 코드 교환·검증·플레이어 조회·재고 관리 기능을 지원한다. 공식 게임·서비스와는 제휴되지 않았다. GitHub 저장소에 문서와 Swagger OpenAPI가 공개돼 바로 연동 가능하다.",
+  "why": "게임 코드를 직접 발급받거나 검증하는 백엔드 로직을 자체 구축할 필요가 없다. 공개된 Swagger OpenAPI 스펙을 참고해 즉시 외부 API를 호출하도록 클라이언트를 구성할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796666400.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchmarks_Hero.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "Google과 Kaggle의 새로운 AI 평가 집중 과정",
+  "summary": "무료 5일 과정이 2027년 1월 25일부터 29일까지 진행된다. 개발자와 AI 엔지니어가 자신이 만든 AI 에이전트를 모델·프레임워크·스택에 관계없이 체계적으로 평가할 수 있도록 설계됐다. 매일 백서, 팟캐스트, 코덱랩, 사례 연구, 실시간 스트리밍이 제공된다.",
+  "why": "배포한 AI 에이전트의 성능을 반복 가능한 벤치마크로 측정하는 방법을 배울 수 있다. 2027년 1월 25일부터 29일까지 진행되는 무료 과정에 미리 등록해 두면 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "My Multi-Tenant Vector Search Was Correct but Broken: Debugging HNSW Filtering in pgvector",
+  "url": "https://dev.to/sneha_kumari/my-multi-tenant-vector-search-was-correct-but-broken-debugging-hnsw-filtering-in-pgvector-1hjm",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 5,
+  "comments": 6,
+  "published_at": 1796668074.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sneha_kumari/my-multi-tenant-vector-search-was-correct-but-broken-debugging-hnsw-filtering-in-pgvector-1hjm"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fag6mneyo5bgi1yx7l85t.png",
+  "link_status": "ok",
+  "ko_title": "내 다중 테넌트 벡터 검색은 정확했지만 깨졌음: pgvector의 HNSW 필터 디버깅",
+  "summary": "저자는 다중 테넌트 임상시험 매칭 플랫폼 MedMatch에서 작은 병원에 대한 검색 결과가 거의 반환되지 않는 문제를 발견했다. 문제는 PostgreSQL + pgvector에서 테넌트 ID를 이용한 벡터 검색 필터가 논리적으로는 맞지만, 실질적인 데이터 양이 적은 경우 성능이 크게 저하된 것이었다. 글에서는 해당 원인 분석과 HNSW 필터링 수정 방법, 그리고 인증·인가 흐름에서 발견된 보안 격차와 남은 격차를 설명한다.",
+  "why": "pgvector의 HNSW 인덱스에서 테넌트 ID 필터를 사용할 때 데이터 양이 적으면 검색 결과가 크게 줄어든다. 다중 테넌트 벡터 검색을 구현 중이라면 이 필터링 방식의 성능 저하를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Ask HN: Is Learning a Waste of Time?",
+  "url": "https://news.ycombinator.com/item?id=50797973",
+  "source": "hackernews",
+  "upvotes": 171,
+  "comments": 190,
+  "published_at": 1796665056,
+  "discussion": "https://news.ycombinator.com/item?id=50797973",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50797973"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: 학습은 시간 낭비일까?",
+  "summary": "개발자가 3년간 3천 시간 투자해 만든 시간 추적 앱이 AI로 25분 만에 복제된 사례를 공유한다. AI가 전체 앱을 하루 만에 만들 수 있는 시점이 오면 어떤 기술을 배우는 것이 의미 있는지 고민한다. 현재 학습한 기술들이 미래에 시장성을 유지할 수 있을지에 대한 불확실성을 토로한다.",
+  "why": "AI가 25분 만에 만든 복제본은 극도로 깨져 있었고, 프로젝트 후반 10%가 가장 많은 시간을 차지한다는 점이 확인되었다. 단순 기능 구현 속도만으로는 3년간 축적한 시간대 처리, 오프라인 동기화, 상태 매칭 등 복잡한 시스템 설계 역량을 대체할 수 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "web",
+   "industry",
+   "career-culture",
+   "showcase"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Thank You HN: Six Years of Mathematics",
+  "url": "https://news.ycombinator.com/item?id=50798828",
+  "source": "hackernews",
+  "upvotes": 496,
+  "comments": 66,
+  "published_at": 1796669169,
+  "discussion": "https://news.ycombinator.com/item?id=50798828",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50798828"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Thank You HN: 수학 6년",
+  "summary": "",
+  "why": "백엔드 개발자가 수학 석사 과정을 완주했다는 사례다. 직장인 신분으로 15년 만에 복귀해 6년간 수학한 기록이다. AI 모델 내부 원리를 이해하려는 개발자에게 학습 로드맵 참고자료가 된다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "career-culture"
+  ],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
+  "title": "Small acts of kindness matter more than you think (2023)",
+  "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+  "source": "hackernews",
+  "upvotes": 226,
+  "comments": 145,
+  "published_at": 1796661874,
+  "discussion": "https://news.ycombinator.com/item?id=50797321",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&strip=all&crop=0%2C47.643979057592%2C100%2C52.356020942408&w=1200",
+  "link_status": "ok",
+  "ko_title": "작은 친절이 생각보다 더 큰 의미를 갖는다",
+  "summary": "",
+  "why": "이 기사는 백엔드나 AI 개발 업무와 직접적인 관련이 없다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-08T08:00:06.407874+09:00",
+  "batch_label": "12월 8일 08:00"
+ },
+ {
   "title": "RCE Exploit in TeamViewer",
   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
   "source": "hackernews",
