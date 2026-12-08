@@ -1,5 +1,192 @@
 [
  {
+  "t": "비특권 사용자가 Linux 커널 4.11부터 TCP 포트를 탈취할 수 있음",
+  "u": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security",
+   "release"
+  ],
+  "d": "2026-12-08",
+  "o": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+  "x": "CVE-2026-143532는 Linux 커널 TCP 구현의 결함으로, 비특권 사용자·프로세스가 다른 사용자의 포트를 가로채 트래픽을 획득할 수"
+ },
+ {
+  "t": "Clara Denari와 가짜 카운트다운 사건 — 새로운 미스터리 어드벤처",
+  "u": "https://dev.to/cloudinary/clara-denari-and-the-case-of-the-counterfeit-countdown-a-new-mystery-adventure-27nk",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "web"
+  ],
+  "d": "2026-12-08",
+  "o": "Clara Denari and the Case of the Counterfeit Countdown - a New Mystery Adventure",
+  "x": "인터랙티브 탐정 스토리 형식의 튜토리얼로 Cloudinary 업로드 프리셋 설정, 도메인 제한, URL 서명, 워터마크 추가, 비디오 트림을 실"
+ },
+ {
+  "t": "25분 만에 백만 개의 HTTPS 인증서를 읽었습니다. 257개가 다른 브랜드처럼 위장",
+  "u": "https://dev.to/elliot_brenya/i-read-a-million-https-certificates-in-25-minutes-257-were-made-to-look-like-someone-elses-brand-21ef",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "open-source",
+   "showcase"
+  ],
+  "d": "2026-12-08",
+  "o": "I read a million HTTPS certificates in 25 minutes. 257 were made to look like someone else's brand",
+  "x": "Clone Radar는 실시간 인증서 투명성 로그를 모니터링해 가나의 28개 브랜드를 대상으로 도메인 위장을 탐지한다. 초당 500~3,400개"
+ },
+ {
+  "t": "LLM CLI 도구, 추론 지원, OpenAI 엔드포인트, Datasette 통합",
+  "u": "https://simonwillison.net/2026/Dec/7/llm/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "backend-data",
+   "language"
+  ],
+  "d": "2026-12-08",
+  "o": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+  "x": "LLM 0.32에 도입된 두 가지 주요 기능이 공개됐다. 첫 번째는 모델의 추론 토큰을 회색 텍스트로 stderr에 표시하고 Python API"
+ },
+ {
+  "t": "SQLazy: 복잡한 SQL을 자연어로 작성하기",
+  "u": "https://dev.to/esproc_spl/sqlazy-write-complex-sql-in-plain-language-56hm",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "backend-data"
+  ],
+  "d": "2026-12-08",
+  "o": "SQLazy: Write Complex SQL in Plain Language",
+  "x": "SQLazy는 복잡한 요구사항을 단계별로 자연어로 분해해 SQL로 변환해 주는 도구다. 각 단계는 별도로 디버깅 가능하고 중간 결과를 즉시 확인"
+ },
+ {
+  "t": "Muse4AI — 하나의 설립자, 전체 AI 인력",
+  "u": "https://github.com/andrew-babo/muse4ai",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2026-12-08",
+  "o": "andrew-babo / muse4ai",
+  "x": "Muse4AI는 무료 오픈소스 데스크톱 앱으로, 사용자의 Muse 계정을 이름이 있는 AI 직원으로 전환한다. 각 직원은 고유 신원·메모리·스킬"
+ },
+ {
+  "t": "How-Agentic — 스마트 에이전트 설계",
+  "u": "https://github.com/datawhalechina/how-agentic",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "open-source"
+  ],
+  "d": "2026-12-08",
+  "o": "datawhalechina / how-agentic",
+  "x": "How-Agentic은 2026년 최신 에이전트 지식을 정리한 학습 핸드북을 제공한다. 기존 Datawhale 프로젝트인 Hello-Agents"
+ },
+ {
+  "t": "Allstate CEO: 광범위한 기술 중단은 ‘필요했으며’ ‘고의적으로’ 진행됐다고 밝혀",
+  "u": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "security",
+   "devops-infra",
+   "industry"
+  ],
+  "d": "2026-12-08",
+  "o": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+  "x": "Allstate는 11월 23일부터 시작된 일주일 넘는 시스템 중단을 의도적인 운영 회복 계획에 따라 고의적으로 시행했다고 CEO가 내부 팟캐스"
+ },
+ {
+  "t": "DoorDash 2억7400만 계정 데이터 유출, 직접 통보받았나요?",
+  "u": "https://news.ycombinator.com/item?id=50795410",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "hardware"
+  ],
+  "d": "2026-12-08",
+  "o": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+  "x": "해커뉴스 사용자는 HIBP를 통해 2026년 10월 DoorDash 데이터 유출 사실을 처음 알았다. 유출된 정보는 이름·이메일·전화번호·주소이"
+ },
+ {
+  "t": "datasette-llm 0.3a0",
+  "u": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "backend-data",
+   "release"
+  ],
+  "d": "2026-12-08",
+  "x": "새 권한 manage-llm-models를 통해 사용자는 각 목적별 기본 모델과 허용·차단 모델을 /-/llm 페이지에서 설정할 수 있다. 설정"
+ },
+ {
+  "t": "솔직히 말해라: 2026년에 AI가 작성한 코드 비율은 얼마인가?",
+  "u": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "web",
+   "backend-data",
+   "career-culture"
+  ],
+  "d": "2026-12-08",
+  "o": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+  "x": "여러 개발자를 대상으로 한 설문에서 백엔드 엔지니어는 공식적으로 10%, 비공식적으로는 테스트 코드를 거의 작성하지 않았다고 답했다. 프론트엔드"
+ },
+ {
+  "t": "시공업자는 망치를 자랑하지 않는다. 당신의 LLM은 방어벽이 아니다.",
+  "u": "https://dev.to/debashish_ghosal/contractors-dont-brag-about-their-hammers-your-llm-isnt-your-moat-18f4",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "devops-infra"
+  ],
+  "d": "2026-12-08",
+  "o": "Contractors Don't Brag About Their Hammers. Your LLM Isn't Your Moat.",
+  "x": "LLM은 AI 전략에서 가장 흥미롭지 않은 요소이며, 모델 자체보다 고객에게 제공하는 결과와 프롬프트, 평가, 히스토리 관리가 차별점이다. 기업"
+ },
+ {
+  "t": "테슬라와 스페이스X, 합병 논의 종료",
+  "u": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-08",
+  "o": "Tesla and SpaceX end talks over merger"
+ },
+ {
+  "t": "Materia-UI: 파이널 판타지 VII UI 컴포넌트 라이브러리",
+  "u": "https://www.materia-ui.com/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-08",
+  "o": "Materia-UI: A Final Fantasy VII UI component library"
+ },
+ {
   "t": "Part 2: Lighthouse 92점·axe 151 오류 — 스타트업 카페 앱 감사",
   "u": "https://dev.to/startupcafe/part-2-i-joined-the-startup-cafe-ordered-a-second-cup-and-ran-axe-devtools-on-their-social-app-1odd",
   "m": "2026-12",

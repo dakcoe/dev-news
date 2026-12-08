@@ -1,27 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T16:00:30+09:00",
-   "total": 14,
-   "counts": {
-    "ok": 10,
-    "blocked": 2,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-     "source": "hackernews",
-     "reason": "blocked"
-    },
-    {
-     "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-     "source": "hackernews",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-11-29T00:00:30+09:00",
    "total": 12,
    "counts": {
@@ -477,6 +456,34 @@
     },
     {
      "url": "https://news.ycombinator.com/item?id=50797973",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-08T16:00:32+09:00",
+   "total": 14,
+   "counts": {
+    "blocked": 1,
+    "ok": 9,
+    "empty": 1,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://www.materia-ui.com/",
+     "source": "hackernews",
+     "reason": "empty"
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=50795410",
      "source": "hackernews",
      "reason": "short"
     }
