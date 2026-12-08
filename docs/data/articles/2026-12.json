@@ -1,5 +1,586 @@
 [
  {
+  "title": "zeux / meshoptimizer",
+  "url": "https://github.com/zeux/meshoptimizer",
+  "source": "github",
+  "upvotes": 60,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/zeux/meshoptimizer"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 60,
+  "score": 70,
+  "image": "https://opengraph.githubassets.com/1/zeux/meshoptimizer",
+  "link_status": null,
+  "ko_title": "meshoptimizer",
+  "summary": "이 라이브러리는 GPU에서 삼각 메쉬를 효율적으로 처리하도록 정점·인덱스 데이터를 최적화하고, 메쉬 복잡도와 저장 용량을 감소시키는 알고리즘을 제공한다. C·C++ 인터페이스와 함께 Rust용 meshopt 크레이트·JavaScript용 meshoptimizer.js도 지원한다. gltfpack 명령줄 도구와 clusterlod.h 단일 헤더 라이브러리가 동반 프로젝트로 제공된다. 최신 릴리스(v1.3)는 GitHub에서 클론하거나 패키지 매니저(ArchLinux, Debian, FreeBSD 등)로 설치할 수 있다.",
+  "why": "백엔드에서 3D 에셋을 처리할 때 gltfpack으로 저장 용량을 줄일 수 있다. Rust나 JavaScript 프로젝트에서는 각각 meshopt와 meshoptimizer.js로 동일 알고리즘을 호출할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "hardware",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "grafana / loki",
+  "url": "https://github.com/grafana/loki",
+  "source": "github",
+  "upvotes": 28,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/grafana/loki"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 28,
+  "score": 67,
+  "image": "https://opengraph.githubassets.com/1/grafana/loki",
+  "link_status": null,
+  "ko_title": "grafana / loki — 로그 시스템",
+  "summary": "Loki는 Prometheus와 동일한 라벨을 사용해 메타데이터만 인덱싱하는 비용 효율적인 로그 집계 시스템이다. 전체 텍스트 인덱싱을 하지 않아 운영이 간단하고, Kubernetes Pod 로그를 자동으로 라벨링한다. Grafana v6.0 이상에서 네이티브 지원되며, Alloy 에이전트와 함께 스택을 구성한다.",
+  "why": "Prometheus 라벨을 그대로 재사용해 메트릭과 로그를 같은 기준으로 조회할 수 있다. 전체 텍스트 인덱싱이 없어 운영 비용이 낮고 Kubernetes Pod 로그는 자동으로 라벨링된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
+  "url": "https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 20,
+  "comments": 2,
+  "published_at": 1796736736.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvof1zp7exp7pcc2ozy4k.jpg",
+  "link_status": "ok",
+  "ko_title": "Amazon Ergo 리뷰: 코딩 에이전트를 위한 빠르고, 오픈이며, 저렴함",
+  "summary": "Amazon이 자체 개발한 1.1조 파라미터 오픈-웨이트 모델 Ergo가 1M 토큰 컨텍스트와 초당 400~2,000 토큰 처리 속도를 제공한다. 토큰당 비용이 저렴하고, Bedrock에서 데이터 보존 없이 사용할 수 있다. 다만 모델이 항상 사고 과정을 거치기 때문에 간단한 작업에서도 비용이 증가할 수 있다.",
+  "why": "코딩 에이전트 세션에서 반복 입력 캐싱 시 토큰당 비용이 0.03달러로 낮아진다. 단, 모델이 항상 추론 과정을 거치므로 간단한 작업에서는 비용이 증가할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "release"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "HashiCorp Has Been Breached",
+  "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+  "source": "hackernews",
+  "upvotes": 403,
+  "comments": 131,
+  "published_at": 1796734635,
+  "discussion": "https://news.ycombinator.com/item?id=50807594",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+  "link_status": "ok",
+  "ko_title": "HashiCorp 해킹당함",
+  "summary": "2026년 12월 5일 HashiCorp는 CI 시스템에서 악의적 활동을 발견하고 조사에 들어갔다. 현재까지는 공개된 제품에 대한 침해 증거가 없으며, 신규 릴리즈를 일시 중단하고 인증서와 자격증명을 교체하고 있다. 고객에게는 로그 검토와 Terraform 의존성 고정, 공식 채널 이용을 권고한다.",
+  "why": "Terraform 의존성을 HashiCorp 의존성 잠금 파일로 고정해야 한다. 조사 완료 전까지 Terraform과 프로바이더의 자동 업그레이드를 멈추고 공식 레지스트리만 사용해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Bringing QuickBooks Financial Platform into Claude",
+  "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796688000.0,
+  "origin_url": "https://claude.com/blog/intuit-quickbooks-in-claude",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/intuit-quickbooks-in-claude",
+   "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://claude.com/ko/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Claude에 QuickBooks 재무 플랫폼 연동",
+  "summary": "Intuit와 협업해 QuickBooks와 Accountant Suite 플러그인을 출시했다. 플러그인을 통해 사업자는 Claude에게 거래 분류, 계정 조정, 청구서 관리, 연체 청구서 알림 초안을 요청하고 변경 사항을 검토·승인할 수 있다. Accountant Suite 베타 버전은 회계사가 여러 고객의 장부를 한 곳에서 관리하고 자체 기준을 적용하도록 지원한다. 새 플러그인은 일반 원장에 대한 읽기·쓰기 접근을 제공한다.",
+  "why": "기존 연결기는 조회만 가능했던 반면 새 플러그인은 원장에 대한 읽기·쓰기 접근을 제공한다. Claude를 통한 작업은 QuickBooks에 기록되므로 데이터가 한 곳에 유지된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "fluxcd / flux2",
+  "url": "https://github.com/fluxcd/flux2",
+  "source": "github",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/fluxcd/flux2"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 5,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/fluxcd/flux2",
+  "link_status": null,
+  "ko_title": "fluxcd / flux2 플럭스",
+  "summary": "Flux v2는 Kubernetes API 확장 시스템을 기반으로 설계돼 다중 테넌시와 무제한 Git 저장소 동기화를 지원한다. GitOps Toolkit을 활용해 연속 배포 파이프라인을 구성하며, CNCF 졸업 프로젝트로 다양한 조직과 클라우드 제공업체에서 사용된다.",
+  "why": "Kubernetes API 확장 시스템을 기반으로 설계돼 다중 테넌시와 무제한 Git 저장소 동기화를 지원한다. 기존 방식과 달리 여러 팀이 같은 클러스터에서 독립된 배포 파이프라인을 운영할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "gen-media",
+   "dev-tools",
+   "backend-data",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "rancher / rancher",
+  "url": "https://github.com/rancher/rancher",
+  "source": "github",
+  "upvotes": 2,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/rancher/rancher"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 2,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/rancher/rancher",
+  "link_status": null,
+  "ko_title": "Rancher",
+  "summary": "Rancher는 프로덕션 환경에서 컨테이너를 운영하는 조직을 위한 오픈소스 컨테이너 관리 플랫폼이다. 이번에 stable 버전 v2.16.0이 출시되었으며 Docker 이미지 `rancher/rancher:v2.16.0` 로 바로 실행할 수 있다. 설치 옵션과 최소 요구사항은 공식 문서와 지원 매트릭스에서 확인할 수 있다.",
+  "why": "Rancher를 프로덕션에서 쓰는 경우 v2.16.0으로 갱신할 때 지원 매트릭스를 확인해야 한다. 최소 요구사항은 버전별로 다르므로 공식 문서의 해당 항목을 대조해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Post-quantum SSH on the Hub",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796688000.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/ssh-post-quantum"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "Post-quantum SSH on the Hub",
+  "summary": "12월 9일 09:00 UTC에 hf.co, ssh.hf.space, ssh.hf.jobs의 SSH 호스트 키가 교체된다. 새 키에는 하이브리드 포스트-양자 키 교환(mlkem768x25519-sha256)이 포함되고, RSA-SHA-1 서명이 차단된다. 사용자는 기존 SSH 키를 유지하면서 새 호스트 키를 known_hosts에 추가해야 한다.",
+  "why": "hf.co를 SSH로 쓰는 환경은 12월 9일 키 교체 전 known_hosts를 갱신해야 한다. 기존 RSA 키는 SHA-2 서명으로 계속 작동하지만, SHA-1만 쓰는 구형 클라이언트는 접속이 차단된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "career-culture",
+   "science"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
+  "url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 36,
+  "comments": 25,
+  "published_at": 1796732325.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FQuantumTechCoder%2Fforxmas-2026%2Fmain%2Fassets%2Fcovers%2Fpart1-cover.jpg",
+  "link_status": "ok",
+  "ko_title": "Show DEV: Forxé 코지 캐빈 만들기 — 자산 없이 만든 인터랙티브 크리스마스 웹 앱 (1부)",
+  "summary": "Forxé 코지 캐빈은 React·TypeScript·Vite·SVG·Canvas·CSS·Web Audio API만으로 브라우저에서 100% 생성되는 인터랙티브 겨울 테마 웹 앱이다. GitHub 저장소(QuantumTechCoder/forxmas-2026)에서 전체 코드와 라이브 데모를 확인할 수 있다. 사용자는 창, 난로, 머그, 트리 장식 등을 클릭해 날씨·불꽃·음향을 직접 조작한다.",
+  "why": "Web Audio API로 사운드 파일을 쓰지 않고 소리를 합성하는 구조를 참고할 수 있다. 브라우저에서 자산을 직접 생성하는 인터랙티브 UI를 만들 때 적용 가능한 기법이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "science",
+   "showcase"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796706000.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/millennium-expands-openai-access"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "밀레니엄, OpenAI 모델 및 전문 지식 접근 확대",
+  "summary": "밀레니엄은 다년 계약을 통해 ChatGPT·Codex·OpenAI 전문 지식에 대한 접근을 확대한다. 금융권에서 GPT-6 Astra·GPT-6.2 Sol 등 모델 채택이 가속화되는 가운데, 양사는 기술·운영 팀이 AI 도구를 복잡한 워크플로에 적용하도록 협력한다. 이번 협력은 기존 금융기관과의 OpenAI 협업에 추가된다.",
+  "why": "금융권에서 GPT-6 Astra와 GPT-6.2 Sol 도입이 가속화되고 있다. 복잡한 워크플로에 AI 도구를 적용하는 방식이 업계 표준으로 자리 잡고 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "industry"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Are You a JavaScript Developer or an Image Processing Expert? 9 Engineering Tests I Faced Building an AI Photo Editor",
+  "url": "https://dev.to/akhourianmolkumar/are-you-a-javascript-developer-or-an-image-processing-expert-9-engineering-tests-i-faced-building-3pfa",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 34,
+  "comments": 32,
+  "published_at": 1796726178.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/akhourianmolkumar/are-you-a-javascript-developer-or-an-image-processing-expert-9-engineering-tests-i-faced-building-3pfa"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftsc1pn57nke521y97kbo.png",
+  "link_status": "ok",
+  "ko_title": "당신은 자바스크립트 개발자인가 이미지 처리 전문가인가? AI 사진 편집기 제작 시 겪은 9가지 엔지니어링 테스트",
+  "summary": "APIC Studio는 브라우저 기반 무료 이미지 편집기로, AI 배경·객체 제거, 레이어, 압축 등 다양한 기능을 제공한다. 이 앱은 AI 모델을 로컬에 다운로드해 사진을 서버에 전송하지 않고 처리한다. 개발 과정에서 메모리 제한, 브라우저 멈춤, 압축 목표 미달 등 실용적인 엔지니어링 문제와 해결책을 9가지 테스트 형태로 정리했다. 각 테스트는 설명, 코드 예시, 설계 이유를 포함한다.",
+  "why": "브라우저에서 200MB급 AI 모델을 로컬에 내려받아 처리하는 구조를 직접 구현해 본 사례다. 서버 전송 없이 기기 메모리 한계 내에서 추론을 끝내는 설계 판단을 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools",
+   "web",
+   "hardware"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+  "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 58,
+  "comments": 32,
+  "published_at": 1796724461.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg",
+  "link_status": "ok",
+  "ko_title": "The Third Cup: 30초에 작성, 3시간에 디버그",
+  "summary": "개발자가 AI 비서에게 기능 구현을 요청해 30초 만에 코드를 받아 적용했지만, 실제 사용 시 예상치 못한 버그가 발생해 저녁 내내 디버깅에 몰두했다. 간단한 흐름은 정상 동작했지만, 예외 상황을 놓쳐 전체 서비스가 중단되었다.",
+  "why": "AI가 생성한 코드는 정상 흐름은 통과하지만 예외 처리가 누락될 수 있다. 단순 동작 확인만으로는 서비스 중단 위험을 막지 못한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "goharbor / harbor",
+  "url": "https://github.com/goharbor/harbor",
+  "source": "github",
+  "upvotes": 22,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/goharbor/harbor"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 22,
+  "score": 39,
+  "image": "https://opengraph.githubassets.com/1/goharbor/harbor",
+  "link_status": null,
+  "ko_title": "Harbor",
+  "summary": "Harbor 프로젝트는 격주로 두 개 시간대에서 커뮤니티 콜을 진행한다. 회의 일정과 녹화는 GitHub 저장소에서 확인할 수 있다.",
+  "why": "Harbor를 운영 중인 환경이라면 커뮤니티 콜 참석이 필수적인 조치는 아니다. 단, 특정 기능 개선이나 버그 수정을 원할 때 회의록과 녹화를 참고해 이슈를 제기할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+  "url": "https://defyallchallenges.com/",
+  "source": "hackernews",
+  "upvotes": 444,
+  "comments": 96,
+  "published_at": 1796670684,
+  "discussion": "https://news.ycombinator.com/item?id=50799160",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://defyallchallenges.com/"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": "https://defyallchallenges.com/og.jpg",
+  "link_status": "ok",
+  "ko_title": "Show HN: $3 티셔츠에 있던 죽은 Microsoft URL을 찾아 등록함",
+  "summary": "2007년 Microsoft가 진행한 Visual Studio 캠페인용 도메인 www.defyallchallenges.com이 티셔츠 뒷면에 인쇄되었다가 도메인이 만료돼 공백이 되었다. 3달러에 중고로 구매한 티셔츠를 본 작성자가 해당 주소를 확인하고 등록했다. 현재 해당 도메인은 개인이 운영 중이며, Microsoft와는 무관하다.",
+  "why": "이 기사는 특정 기술 스택이나 개발 환경에 직접적인 영향을 주지 않는다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "industry",
+   "showcase"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+  "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 27,
+  "comments": 21,
+  "published_at": 1796731655.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
+  "link_status": "ok",
+  "ko_title": "코드베이스에서 AI가 절대 건드리지 못하게 하는 한 가지는?",
+  "summary": "AI에게 전체 레포 접근 권한을 주더라도 인증, 결제, 데이터베이스 마이그레이션 같은 핵심 영역은 보호해야 한다는 의견이다. 인증 로직 오류 예시와 결제 중복 청구, 마이그레이션 복구 불가 문제를 들어 위험성을 강조한다. 최종적으로 AI에게는 “코드가 무엇을 해야 하는지”를 결정하게 하지 말아야 한다고 주장한다.",
+  "why": "AI가 인증 로직의 권한 체크 누락을 놓치거나 결제 중복 청구를 유발할 수 있다. 데이터베이스 마이그레이션 실패 시 되돌릴 수 없는 손실이 발생한다. 핵심 영역의 동작 방식을 AI에 위임하지 말고 개발자가 직접 결정해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "backend-data"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "url": "https://news.ycombinator.com/item?id=50796504",
+  "source": "hackernews",
+  "upvotes": 432,
+  "comments": 383,
+  "published_at": 1796657946,
+  "discussion": "https://news.ycombinator.com/item?id=50796504",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50796504"
+  ],
+  "cross_source_count": 1,
+  "score": 29,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: AI 기술은 무관한가?",
+  "summary": "글쓴이는 AI 기술 자체가 크게 중요하지 않으며, 작업 품질은 사용자의 도메인 지식과 모델 능력에 의해 거의 결정된다고 주장한다. 워크플로우는 개인 취향에 따라 다르지만 최종 결과를 크게 향상시키지는 못한다. AI 도구를 사용할 때 기본 컨텍스트 제공을 놓치는 경우는 여전히 문제가 될 수 있다.",
+  "why": "도메인 지식과 모델 성능이 결과 품질을 좌우하므로, 복잡한 워크플로우 설계에 시간을 들일 필요는 없다. 기본 컨텍스트 제공만 제대로 하면, 나머지 도구 선택은 개인 취향에 맡겨도 된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Ten years ago I asked HN for help",
+  "url": "https://news.ycombinator.com/item?id=50805617",
+  "source": "hackernews",
+  "upvotes": 874,
+  "comments": 139,
+  "published_at": 1796717854,
+  "discussion": "https://news.ycombinator.com/item?id=50805617",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50805617"
+  ],
+  "cross_source_count": 1,
+  "score": 19,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "10년 전 나는 HN에 도움을 요청했다",
+  "summary": "2016년 취업에 어려움을 겪던 저자가 250번 이상의 지원 후 2018년에 직장을 얻고 생활이 안정되었지만 우울증은 지속되었다. 2023년에 ADHD와 경미한 우울증 진단을 받고 치료를 시작했으며, 현재는 스태프 엔지니어로서 주니어 채용과 멘토링에 집중하고 있다.",
+  "why": "AI 도입으로 주니어 채용 문턱이 더 높아지는 구조적 문제가 심화되고 있다. 주니어 개발자의 입사 경쟁이 치열해져 경력 개발자의 멘토링 역할이 중요해졌다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "language",
+   "career-culture"
+  ],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
+  "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+  "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+  "source": "hackernews",
+  "upvotes": 498,
+  "comments": 463,
+  "published_at": 1796686446,
+  "discussion": "https://news.ycombinator.com/item?id=50802204",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/__alpoge__/status/2130080183470411888"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Alpöge가 ABC, Vojta 및 기타 주요 정수론 추측에 대한 증명을 주장",
+  "summary": "",
+  "why": "백엔드·AI 개발 업무와 직접적인 연관성이 없어 확인이나 조치가 필요 없다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-09T00:00:01.845741+09:00",
+  "batch_label": "12월 9일 00:00"
+ },
+ {
   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
   "source": "hackernews",
