@@ -1,5 +1,571 @@
 [
  {
+  "title": "QwinkleTee / fastsh",
+  "url": "https://github.com/QwinkleTee/fastsh",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 648,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/QwinkleTee/fastsh"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 648,
+  "score": 75,
+  "image": "https://opengraph.githubassets.com/1/QwinkleTee/fastsh",
+  "link_status": null,
+  "ko_title": "fastsh — Windows에서 AI 코딩 에이전트를 리눅스 속도로 실행",
+  "summary": "fastsh는 Windows에서 AI 코딩 에이전트가 매 명령마다 새 쉘을 띄우는 비용을 없애는 단일 실행 파일이다. 50개 이상의 내장 명령을 직접 실행하고 64 MB RAM 캐시를 사용해 자식 프로세스를 생성하지 않는다. 명령 종료 시 즉시 결과를 반환하고, 백그라운드 파이프가 열려 있어도 150 ms 안에 핸들을 닫아 25–60 s 대기 시간을 제거한다. 배치 호출당 10–15개의 명령을 동시에 보내어 LLM 라운드-트립을 줄인다.",
+  "why": "Windows에서 AI 에이전트를 쓰는 경우, 매 명령마다 새 쉘을 띄우는 지연과 파이프 대기 시간을 없앨 수 있다. 배치 호출로 여러 명령을 한 번에 보내 LLM 왕복 횟수를 줄여 작업 비용을 낮춘다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "web",
+   "backend-data",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "sai2fast / zword",
+  "url": "https://github.com/sai2fast/zword",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 622,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/sai2fast/zword"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 622,
+  "score": 75,
+  "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
+  "link_status": null,
+  "ko_title": "sai2fast / zword",
+  "summary": "Zword는 AI 에이전트를 위해 만든 역공학 엔진으로, 실행 파일·라이브러리·펌웨어 등을 몇 초 안에 전체 함수 수준으로 디컴파일해 타입이 지정된 C 의사코드와 원본 바이트 근거를 제공한다. Rust로 작성됐으며 Linux·macOS·Windows를 지원하고, 터미널용 `zword`와 다중 에이전트가 공유 가능한 MCP 서버 `zword-mcp` 두 바이너리 형태로 배포된다.",
+  "why": "AI 에이전트가 바이너리 분석을 수행할 때 함수 단위 디컴파일을 즉시 호출할 수 있다. MCP 서버를 공유해 여러 에이전트가 동시에 역공학 작업을 처리할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Earshot: speech to text that stays on your device",
+  "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796769480.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/8/earshot/"
+  ],
+  "cross_source_count": 1,
+  "score": 72,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Earshot: 기기 내에서 동작하는 음성-텍스트 변환",
+  "summary": "Robert Wittams가 Opus 5.5를 이용해 Cohere Transcript 2 Nano 모델을 ONNX로 변환하고 4비트 양자화해 약 290 MB로 축소했다. 이를 브라우저에서 실행해 iPhone의 Mobile Safari에서 실시간 전사 데모를 공개했다.",
+  "why": "기존 933MB 모델 대비 290MB로 줄어 모바일 브라우저에서 실시간 실행이 가능해졌다. 서버 전송 없이 기기 내에서만 처리되므로 데이터 프라이버시 요구가 있는 전사 작업에 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "language",
+   "science"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796749200.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+  "link_status": "ok",
+  "ko_title": "Nano Banana 3으로 검색에서 이미지 생성·편집",
+  "summary": "구글 검색에 Nano Banana 3 이미지 모델이 전 세계적으로 배포된다. 이 모델은 이미지 생성·편집 시 정밀도와 제어성을 높이고, 배경 투명화와 캐릭터 일관성 등을 개선한다. 검색창이나 AI 모드에서 이미지 생성·업로드·편집 기능을 바로 사용할 수 있다.",
+  "why": "검색에서 이미지 생성과 편집을 바로 수행할 수 있어 별도 도구 전환이 줄어든다. 배경 투명화 지원으로 자잘한 후처리 단계를 생략할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "gen-media"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Nano Banana 3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "source": "hackernews",
+  "upvotes": 728,
+  "comments": 367,
+  "published_at": 1796749435,
+  "discussion": "https://news.ycombinator.com/item?id=50810966",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "나노 바나나 3",
+  "summary": "Nano Banana 3는 이미지 내 객체를 개별적으로 인식·분리해 한 번에 하나씩 편집할 수 있다. 탭·프롬프트·드로잉으로 원하는 부분을 격리하고, 레이어로 분할해 배경·텍스트·오브젝트를 별도 수정한다. 색상은 정확한 HEX 코드로, 텍스트는 지정 폰트로 교체 가능하며, 투명 배경 출력도 지원한다. API를 통해 SVG 등 실시간 편집 가능한 형식도 제공한다.",
+  "why": "이미지 편집 파이프라인에서 전체 재생성 대신 개별 객체 격리 및 레이어 분할로 전환할 수 있다. HEX 코드 지정 및 SVG 출력 지원으로 디자인 자산의 정밀한 반복 수정이 가능해진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "The EU is sneaking Chat Control through the backdoor",
+  "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+  "source": "hackernews",
+  "upvotes": 538,
+  "comments": 240,
+  "published_at": 1796749181,
+  "discussion": "https://news.ycombinator.com/item?id=50810882",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp",
+  "link_status": "ok",
+  "ko_title": "EU가 비밀리에 채팅 감시 도입을 추진",
+  "summary": "EU는 2021년 임시 도입된 채팅 감시 제도를 영구화하고 확대하려는 초안을 제시했다. 초안은 법원 명령 없이 독립 행정기관이 아동 성범죄 관련 서비스 이용 시 모든 사용자의 사생활 메시지를 스캔하도록 허용한다. 종단 간 암호화는 제외하지만, 클라이언트 측 스캔은 배제되지 않는다.",
+  "why": "클라이언트 측 스캔이 허용되면 종단 간 암호화 적용 전 메시지를 기기에서 검사할 수 있다. 백엔드 서비스의 메시지 처리 파이프라인 설계 시 이 단계를 우회할 수 없는 구조가 될 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796760381.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/allenai/specter3"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+  "link_status": "ok",
+  "ko_title": "SPECTER3: 과학 논문·특허 검색을 위한 임베딩",
+  "summary": "SPECTER3은 과학 논문과 특허 검색을 위한 임베딩 모델 4종을 공개한다. 모델은 2억 7천만~40억 파라미터 규모이며, 학습 데이터와 평가 코드도 함께 제공한다. 기존 SPECTER2는 1,200만 다운로드와 리뷰어 매칭 등에 활용된 바 있다.",
+  "why": "SPECTER2를 논문 검색이나 리뷰어 매칭에 쓰고 있다면 SPECTER3으로 교체해야 한다. 학습 데이터와 평가 코드가 함께 제공되어 기존 파이프라인을 검증하고 개선할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+  "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+  "source": "hackernews",
+  "upvotes": 528,
+  "comments": 271,
+  "published_at": 1796753367,
+  "discussion": "https://news.ycombinator.com/item?id=50812001",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
+  "link_status": "ok",
+  "ko_title": "젠슨 황 청문회에 참석한 상원의원들, 앤소로픽 관련 기부금 120만 달러 받았다",
+  "summary": "독립 연구원 Kevin Bass는 12월 3일 NVIDIA 최고경영자와 청문회에 참석한 상원 은행위원회 23명 중 19명의 정치 기부 기록을 분석해, 앤소로픽 직원, AnthroPAC, 그리고 회사 로비스트를 통해 총 1,205,740달러가 기부된 것으로 확인했다. 기부금은 대부분 지난 12개월 내에 이루어졌으며, 직원 및 로비스트의 개인 기부이며 회사가 직접 지급한 것은 아니다. 네 명의 상원의원은 해당 기부 기록이 없었다.",
+  "why": "AI 규제 입법 과정에 기업 로비가 개입된 정황이 확인됐다. 정책 변화가 개발 환경에 미칠 영향을 판단할 때 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware",
+   "industry"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Unhobbling agent harnesses",
+  "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "source": "anthropic",
+  "feed": "Claude 개발자 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796731200.0,
+  "merged_sources": [
+   "Claude 개발자 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.dev/blog/unhobbling-agent-harnesses/"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png",
+  "link_status": "ok",
+  "ko_title": "에이전트 하니스 최적화",
+  "summary": "Claude 모델이 자체 검증 능력을 갖추면서 기존에 권장되던 검증 지시가 비용만 늘리는 반패턴으로 변했다. Anthropic은 이러한 안티패턴을 식별하고, 하니스와 프롬프트를 점검하는 `harness-audit`·`prompt-audit` 명령을 공개했다. Opus 5.5에 검증 의식을 적용했을 때 비용이 약 23 % 상승했으며, 최신 Opus 4.6에서는 중간 단계 검증을 최종 검증으로 축소했다.",
+  "why": "기존 프롬프트에 검증 지시를 넣으면 비용만 늘리는 안티패턴이 된다. claude-api 스킬의 harness-audit 명령으로 하니스를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796752800.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/vulnerability-response-with-ai"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "중요한 취약점에 대한 조정된 대응 확대",
+  "summary": "AI를 활용해 수십 년간 사용된 소프트웨어의 취약점을 빠르게 탐지하고 있다. Codex와 최신 모델을 이용해 취약점 보고 후 조사와 패치 준비 과정을 자동화한다. 최근 .NET Windows 취약점(NemesIIS)을 AI가 발견해 보안팀과 공동 대응을 진행했다.",
+  "why": ".NET Windows 환경에서 Exchange Server와 SharePoint Server를 함께 쓰는 경우 NemesIIS 취약점 노출 여부를 점검해야 한다. 두 제품이 공유 소프트웨어를 다르게 쓰기 때문에 한쪽만 확인해도 다른 쪽의 위험을 알 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding",
+   "security"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Claude Tag is now generally available in Slack",
+  "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796688000.0,
+  "origin_url": "https://claude.com/blog/claude-tag-generally-available-in-slack",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/claude-tag-generally-available-in-slack",
+   "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://claude.com/ko/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Claude Tag, 슬랙에서 일반 제공 시작",
+  "summary": "Claude Tag를 슬랙 채널에 초대하면 대화 흐름을 파악해 별도 설명 없이 작업을 수행한다. 20,000개 이상의 조직이 주간 사용 중이며, 베타 이후 관리 기능과 개인 커넥터, 그룹 DM, Slack Connect 채널 지원이 추가됐다. 엔터프라이즈 플랜에서는 위임 관리와 베타 단계 Claude Tag API를 제공한다.",
+  "why": "슬랙 채널에 초대하면 대화 맥락을 파악해 별도 설명 없이 작업을 수행한다. 개인 커넥터와 그룹 DM, 슬랙 커넥트 채널 지원이 추가됐다. 엔터프라이즈 플랜에서는 위임 관리와 베타 단계 API를 제공한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+  "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+  "source": "anthropic",
+  "feed": "Claude 개발자 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796731200.0,
+  "merged_sources": [
+   "Claude 개발자 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png",
+  "link_status": "ok",
+  "ko_title": "PR이 45일마다 두 배로 늘었다 — 코드 리뷰가 따라잡은 방법",
+  "summary": "6월부터 10월까지 Claude 제품군에서 PR 제출량이 45일마다 두 배로 증가했지만, 변경 취소 비율은 2/3 감소했고 적용된 변경은 7배 늘었다. AI 코드 리뷰만으로는 한계가 있어 인간 검토가 필요한 PR을 자동으로 선별하는 정책을 도입했다. 이를 위해 GitHub 워크플로와 봇을 통합한 ‘Claude Approvals’ 베타 버전을 출시했다.",
+  "why": "AI 코드 리뷰만으로는 병목이 풀리지 않으므로 인간 검토가 필요한 PR을 자동 선별하는 정책이 핵심이다. 모든 변경을 사람이 승인하는 방식은 더 이상 지속 불가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Workload Authorization Grant: an open standard for secure agent access",
+  "url": "https://claude.com/resources/articles/workload-authorization-grant",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796688000.0,
+  "origin_url": "https://claude.com/blog/workload-authorization-grant",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/workload-authorization-grant",
+   "https://claude.com/resources/articles/workload-authorization-grant"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://claude.com/ko/resources/articles/workload-authorization-grant/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "워크로드 권한 부여: 안전한 에이전트 접근을 위한 개방형 표준",
+  "summary": "Anthropic이 공동 개발한 워크로드 권한 부여(WAG)는 OAuth 기반의 개방형 표준으로, 에이전트마다 짧은 수명의 고유 인증 정보를 제공한다. 이를 통해 에이전트는 시스템에 접근할 때 개별 신원을 증명하고, 권한을 최소화하며, 키 교체 없이도 개별 에이전트를 차단할 수 있다. 현재 Claude Tag와 Claude Managed Agents 베타 버전에서 지원된다.",
+  "why": "공유 API 키나 서비스 계정을 쓰던 기존 방식과 달리 에이전트별로 짧은 수명의 인증 정보를 발급받는다. 특정 에이전트를 차단할 때 전체 키를 교체하지 않아도 되므로 백엔드 인증 로직을 수정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "security"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "The Singularity",
+  "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+  "source": "hackernews",
+  "upvotes": 110,
+  "comments": 229,
+  "published_at": 1796746609,
+  "discussion": "https://news.ycombinator.com/item?id=50810265",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.math.columbia.edu/~woit/wordpress/?p=16037"
+  ],
+  "cross_source_count": 1,
+  "score": 52,
+  "image": "https://s0.wp.com/i/blank.jpg",
+  "link_status": "ok",
+  "ko_title": "특이점",
+  "summary": "최근 AI가 리만 가설, 푸앵카레 추측, 특이점 해소 등 수학의 주요 난제에 대한 증명 혹은 반증을 제시했다는 주장이 잇따랐다. 그러나 현재 공개된 결과물은 인간이 이해하기 어려운 방대한 코드 형태로만 제공되고 있다. 이에 따라 실제 유용한 수학적 통찰을 얻기 위해서는 AI 에이전트가 인간이 읽을 수 있는 형태로 정보를 정제할 필요가 있다.",
+  "why": "AI가 산출한 방대한 코드는 인간이 읽을 수 없어 직접 활용이 어렵다. 유용한 통찰을 얻으려면 AI 에이전트가 정보를 정제하는 과정을 거쳐야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
+  "url": "https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 21,
+  "comments": 2,
+  "published_at": 1796742157.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzzyoew9mxqhtiwvv2gjt.png",
+  "link_status": "ok",
+  "ko_title": "BeeEngine·BeeLadybug이 영어 지원, 새 디자인, 기여자 모집",
+  "summary": "BeeEngine 2.13.2와 BeeLadybug 0.6.20의 문서·주석·오류 메시지가 모두 영어로 번역되었다. BeeEngine README 상단에 새 배너가 추가되었으며, 플러그인 로드맵과 기여 가능한 이슈가 공개됐다. 향후 플러그인 확대와 PerfMonitor 완성이 예정돼 있다.",
+  "why": "BeeEngine의 플러그인은 코어에 무언크 패칭을 하지 않고 첨부·분리 계약만 따르므로 기존 코드 수정 없이 확장할 수 있다. 로드맵에 명시된 BeePreload와 BeeTransition 이슈는 코어 변경 없이 해결할 수 있어 기여 진입 장벽이 낮다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "Quoting Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796757445.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/8/anthropic/"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Anthropic 인용",
+  "summary": "오늘부터 Anthropic은 Claude 사용 정책에 암호 해독 및 보안 수학 문제 해결을 금지한다. 이는 널리 쓰이는 암호와 그 기반 수학 문제를 대상으로 새로운 혹은 개선된 공격 방법 개발을 제한한다.",
+  "why": "Claude로 암호 해독이나 보안 수학 문제 해결을 위한 신규 공격 방법 개발을 할 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "research",
+   "security",
+   "release",
+   "career-culture"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "source": "hackernews",
+  "upvotes": 566,
+  "comments": 429,
+  "published_at": 1796741333,
+  "discussion": "https://news.ycombinator.com/item?id=50809071",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+  "link_status": "ok",
+  "ko_title": "도널드 크누스 강연 “클로드와 컴퓨터 프로그래밍 예술”",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "career-culture"
+  ],
+  "batch": "2026-12-09T08:00:06.089917+09:00",
+  "batch_label": "12월 9일 08:00"
+ },
+ {
   "title": "zeux / meshoptimizer",
   "url": "https://github.com/zeux/meshoptimizer",
   "source": "github",
