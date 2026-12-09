@@ -1,5 +1,247 @@
 [
  {
+  "t": "도구를 기다리는 동안 에이전트 작업 지속",
+  "u": "https://claude.com/resources/articles/async-tools",
+  "m": "2026-12",
+  "s": "anthropic",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "d": "2026-12-10",
+  "o": "Keep agents working while they wait for tools",
+  "x": "Anthropic이 Messages API와 Claude Managed Agents(공개 베타)에서 비동기 툴(async tools)을 정식 제"
+ },
+ {
+  "t": "Google AI Ultra 플랜을 지원 코딩 에이전트에서 사용해 보세요",
+  "u": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "backend-data",
+   "devops-infra",
+   "hardware"
+  ],
+  "d": "2026-12-10",
+  "o": "Try your Google AI Ultra plan in eligible coding agents",
+  "x": "Google AI Ultra 구독자는 Amp, Vercel fx, Hermes Agent 등 지정된 코딩 도구에서 Gemini 4 모델을 직접 "
+ },
+ {
+  "t": "HashiCorp, HCP Terraform 무단 접근 확인",
+  "u": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "devops-infra"
+  ],
+  "d": "2026-12-10",
+  "o": "HashiCorp has identified unauthorized access to HCP Terraform",
+  "x": "무단 접근이 HCP Terraform(구 Terraform Cloud) 환경에서 발생했고 서비스가 중단됨. 자체 관리형 Vault·Terrafo"
+ },
+ {
+  "t": "마즈다와 OpenAI, Astra로 자동차 설계 재고",
+  "u": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "ai-agent",
+   "research"
+  ],
+  "d": "2026-12-10",
+  "o": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "x": "마즈다와 OpenAI는 Astra를 활용해 충돌 캔과 차량 전면 패널 설계를 최적화했다. Astra는 Siemens NX와 HyperMesh를 "
+ },
+ {
+  "t": "usemoss / moss — 에이전트를 생각하고 기억하고 행동하게 하는 인프라",
+  "u": "https://github.com/usemoss/moss",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "web",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-10",
+  "o": "usemoss / moss",
+  "x": "Moss는 실시간 및 장기 실행 에이전트를 위한 내장 검색 기능이 포함된 저지연 LLM 추론 서비스를 제공한다. Python 패키지와 npm 모"
+ },
+ {
+  "t": "React 19 use(): 왜 103개의 fetch 요청이 Suspense를 떠나지 않았는가",
+  "u": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "web"
+  ],
+  "d": "2026-12-10",
+  "o": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+  "x": "use()는 Promise를 읽을 뿐 요청을 시작하지 않으며, 매 렌더마다 동일한 Promise 객체가 필요하다. 클라이언트에서 거부된 Prom"
+ },
+ {
+  "t": "mrnote-ai / MRNote — 메모·캔버스·오피스 파일을 한 번에",
+  "u": "https://github.com/mrnote-ai/MRNote",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "open-source"
+  ],
+  "d": "2026-12-10",
+  "o": "mrnote-ai / MRNote",
+  "x": "MRNote는 오픈소스 기반의 AI 워크스페이스로, 노트, 캔버스, 데이터베이스와 실제 Word·Excel·PowerPoint·PDF 파일을 동"
+ },
+ {
+  "t": "인터넷은 새로운 잠금이 필요하다. NSA가 선택하게 두지 말라",
+  "u": "https://soghoian.net/blog/internet-needs-new-locks/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "web",
+   "science"
+  ],
+  "d": "2026-12-10",
+  "o": "The internet needs new locks. Don't let NSA pick them",
+  "x": "AI가 인터넷을 보호하는 암호에 결함을 드러내면서 기업과 정부는 전면 교체가 필요해졌다. NSA는 즉각적인 포스트양자 암호 전환을 권고했지만, "
+ },
+ {
+  "t": "OpenAI와 Moonshot, 폭력 관련 위험 예방을 위한 조기 개입 도입",
+  "u": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "industry"
+  ],
+  "d": "2026-12-10",
+  "o": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "x": "OpenAI가 온라인 안전·폭력 예방 단체 Moonshot과 협력해 ChatGPT에 새로운 안전 개입 기능을 추가한다. 대화 중 폭력에 집착하는"
+ },
+ {
+  "t": "Lenovo ThinkStation PGX(NVIDIA GB10)에서 소형 언어 모델로 24시간 안에 만들 수 있는 것",
+  "u": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "hardware",
+   "science"
+  ],
+  "d": "2026-12-10",
+  "o": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "x": "Dharma-AI는 Lenovo·NVIDIA 해커톤에서 ThinkStation PGX 한 대에 두 개 모델을 학습·양자화하고 네 개를 동시에 서"
+ },
+ {
+  "t": "동료가 공유한 아티팩트를 찾아 활용하기",
+  "u": "https://claude.com/resources/articles/explore-artifacts",
+  "m": "2026-12",
+  "s": "anthropic",
+  "g": [
+   "ai",
+   "llm"
+  ],
+  "d": "2026-12-10",
+  "o": "Find and build on artifacts your coworkers share",
+  "x": "오늘부터 팀용 Explore 페이지가 베타로 제공돼 동료가 Claude로 만든 대시보드·계산기 등 아티팩트를 찾아 바로 사용할 수 있다. 팀·엔"
+ },
+ {
+  "t": "솔리테어, Windows 11에서 광고 표시·연간 $19.99에 제거",
+  "u": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "industry"
+  ],
+  "d": "2026-12-10",
+  "o": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+  "x": "Windows 11에 기본 제공되는 솔리테어가 Microsoft Store 앱 형태로 전환되면서 화면 하단에 배너 광고가 표시된다. 광고 제거는"
+ },
+ {
+  "t": "우리는 정책 입안자를 위한 AI 연구 보조 도구를 공동 설계하고 있습니다.",
+  "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "research"
+  ],
+  "d": "2026-12-10",
+  "o": "We’re co-designing an AI research assistant for policymakers.",
+  "x": "Google Research가 남아프리카 공화국 대통령실과 스텔렌보스 대학교 정책 혁신 연구소와 2년간 협업해 Policy Compass라는 초"
+ },
+ {
+  "t": "Sentry 에이전트 트레이싱 챌린지에 참여하고 3명에게 총 3,000달러 상금 받기",
+  "u": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "industry"
+  ],
+  "d": "2026-12-10",
+  "o": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
+  "x": "Sentry와 공동으로 AI 에이전트 트레이싱 챌린지를 12월 9일부터 27일까지 진행한다. 참가자는 에이전트 호출, 도구 호출, 토큰 사용량을"
+ },
+ {
+  "t": "Cozy Bytes 맥주 | Rust::고양이를 얼마나 오래 빌릴 수 있을까? 고양이와게",
+  "u": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "language"
+  ],
+  "d": "2026-12-10",
+  "o": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+  "x": "Rust의 스코프와 라이프타임 개념을 예제로 설명한다. 변수 스코프를 벗어나면 소유권이 해제되고, 그에 대한 참조는 컴파일 오류가 발생한다. N"
+ },
+ {
+  "t": "Anthropic CEO, AI 학습을 위해 불법 복제 도서 토렌트 허용",
+  "u": "https://twitter.com/i/trending/2130681329087906197",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "industry"
+  ],
+  "d": "2026-12-10",
+  "o": "Anthropic CEO Approved Torrenting Pirated Books for AI Training"
+ },
+ {
+  "t": "왜 우리는 AI 경영진을 진지하게 받아들이는가?",
+  "u": "https://news.ycombinator.com/item?id=50822944",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "science"
+  ],
+  "d": "2026-12-10",
+  "o": "Why are we taking AI executives seriously?"
+ },
+ {
   "t": "대다수 암호화폐 블록 시간 내 타원곡선 암호에 대한 양자 공격",
   "u": "https://arxiv.org/abs/2612.13694",
   "m": "2026-12",

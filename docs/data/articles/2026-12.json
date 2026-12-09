@@ -1,5 +1,566 @@
 [
  {
+  "title": "Keep agents working while they wait for tools",
+  "url": "https://claude.com/resources/articles/async-tools",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796774400.0,
+  "origin_url": "https://claude.com/blog/async-tools",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/async-tools",
+   "https://claude.com/resources/articles/async-tools"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://claude.com/ko/resources/articles/async-tools/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "도구를 기다리는 동안 에이전트 작업 지속",
+  "summary": "Anthropic이 Messages API와 Claude Managed Agents(공개 베타)에서 비동기 툴(async tools)을 정식 제공한다. 비동기 툴을 사용하면 하나의 툴 호출 결과를 기다리는 동안 다른 작업을 진행할 수 있어, 예를 들어 테스트 실행 중에 릴리즈 노트를 동시에 작성할 수 있다. 기존 툴 정의를 유지하면서 호출별로 결과 전달 시점을 선택할 수 있다.",
+  "why": "기존 툴 호출 시 대기 때문에 멈추던 에이전트 파이프라인 구조를 바꾼다. Claude Opus 4.8 이상 모델에서만 사용할 수 있다. Google Cloud의 Google managed 환경과 Microsoft Foundry에서는 Messages API만 지원한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796855400.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "Google AI Ultra 플랜을 지원 코딩 에이전트에서 사용해 보세요",
+  "summary": "Google AI Ultra 구독자는 Amp, Vercel fx, Hermes Agent 등 지정된 코딩 도구에서 Gemini 4 모델을 직접 사용할 수 있는 파일럿 프로그램에 참여할 수 있다. 이 파일럿은 2027년 1월 9일까지 진행되며, 기존 Google Antigravity 등 서비스의 사용 한도에는 영향을 주지 않는다. 월별 별도 할당량을 소진하면 언제든 Gemini API 키를 연결해 계속 사용할 수 있다.",
+  "why": "Amp, Vercel fx, Hermes Agent 등 지정된 도구에서 Gemini 4 모델을 쓸 수 있다. 기존 Antigravity나 Gemini 앱의 한도와는 별개로 월별 할당량이 주어진다. 이 할당량을 다 쓰면 Gemini API 키를 연결해 계속 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "backend-data",
+   "devops-infra",
+   "hardware"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+  "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+  "source": "hackernews",
+  "upvotes": 339,
+  "comments": 111,
+  "published_at": 1796835707,
+  "discussion": "https://news.ycombinator.com/item?id=50825254",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+  "link_status": "ok",
+  "ko_title": "HashiCorp, HCP Terraform 무단 접근 확인",
+  "summary": "무단 접근이 HCP Terraform(구 Terraform Cloud) 환경에서 발생했고 서비스가 중단됨. 자체 관리형 Vault·Terraform·Packer·Boundary·Consul·Nomad 등은 영향 없으며, 제공된 Terraform Provider와 Vault 플러그인의 무결성도 확인되었다.",
+  "why": "HCP Terraform 서비스 중단으로 해당 플랫폼 기반 파이프라인이 멈췄다. 자체 관리형 제품과 공식 릴리스 무결성은 확인되었으니 로컬 환경은 유지된다. 서드파티 프로바이더는 HashiCorp 서명 과정에 포함되지 않아 별도 검증이 필요하다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "devops-infra"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796832000.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/mazda-openai-automotive-design-astra"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "마즈다와 OpenAI, Astra로 자동차 설계 재고",
+  "summary": "마즈다와 OpenAI는 Astra를 활용해 충돌 캔과 차량 전면 패널 설계를 최적화했다. Astra는 Siemens NX와 HyperMesh를 이용해 수십 차례 시뮬레이션을 자동으로 수행해 에너지 흡수량을 두 배로 늘리고 무게는 감소시켰다. 동일한 방법으로 전면 패널의 공기 저항을 감소시키는 설계도 탐색했다.",
+  "why": "Astra는 기존 도구인 Siemens NX와 HyperMesh를 활용해 시뮬레이션을 자동 반복한다. 이로써 수작업으로 수십 차례 형태를 수정하던 설계 프로세스가 자동화된다. 물리 기반 엔지니어링 설계에 AI를 적용하는 구체적인 워크플로우를 확인해 볼 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "usemoss / moss",
+  "url": "https://github.com/usemoss/moss",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1148,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/usemoss/moss"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1148,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/usemoss/moss",
+  "link_status": null,
+  "ko_title": "usemoss / moss — 에이전트를 생각하고 기억하고 행동하게 하는 인프라",
+  "summary": "Moss는 실시간 및 장기 실행 에이전트를 위한 내장 검색 기능이 포함된 저지연 LLM 추론 서비스를 제공한다. Python 패키지와 npm 모듈이 공개돼 쉽게 통합할 수 있으며, 프로젝트 ID와 키를 발급받아 API 호출 방식으로 사용한다. 가격 정책과 벤치마크 정보가 문서에 정리돼 있다.",
+  "why": "기존 OpenAI 클라이언트를 그대로 유지하면서 Moss로 전환할 수 있다. 실시간 또는 장기 실행 에이전트에 내장 검색 기능을 결합해야 할 때 이 인프라를 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "web",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+  "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 34,
+  "comments": 4,
+  "published_at": 1796830770.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F05jbyydz1y3ep9wi8zwz.png",
+  "link_status": "ok",
+  "ko_title": "React 19 use(): 왜 103개의 fetch 요청이 Suspense를 떠나지 않았는가",
+  "summary": "use()는 Promise를 읽을 뿐 요청을 시작하지 않으며, 매 렌더마다 동일한 Promise 객체가 필요하다. 클라이언트에서 거부된 Promise는 가장 가까운 Error Boundary로 전달되고, 재시도하려면 새로운 Promise와 Error Boundary 리셋이 모두 필요하다. React 19.3에서는 서버에서 렌더링할 수 없는 컴포넌트를 위한 use(browser())가 추가되었다.",
+  "why": "use()는 요청을 시작하지 않고 Promise만 읽으므로, 매 렌더마다 동일한 객체를 유지해야 한다. 새 요청을 보내려면 Error Boundary 리셋과 함께 새로운 Promise를 만들어야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "mrnote-ai / MRNote",
+  "url": "https://github.com/mrnote-ai/MRNote",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 720,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/mrnote-ai/MRNote"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 720,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/mrnote-ai/MRNote",
+  "link_status": null,
+  "ko_title": "mrnote-ai / MRNote — 메모·캔버스·오피스 파일을 한 번에",
+  "summary": "MRNote는 오픈소스 기반의 AI 워크스페이스로, 노트, 캔버스, 데이터베이스와 실제 Word·Excel·PowerPoint·PDF 파일을 동시에 편집할 수 있다. Notion·Miro·Microsoft Office의 대안으로 온라인 사용과 로컬 다운로드를 제공한다. 개발자를 위한 npm SDK와 AI 앱 연동용 MCP를 포함한다.",
+  "why": "npm SDK와 MCP를 제공해 백엔드 코드에서 문서 편집 기능을 직접 호출할 수 있다. AI 앱 연동 시 별도 서버 구축 없이 MRNote 기능을 통합하는 구조다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "The internet needs new locks. Don't let NSA pick them",
+  "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+  "source": "hackernews",
+  "upvotes": 563,
+  "comments": 171,
+  "published_at": 1796840207,
+  "discussion": "https://news.ycombinator.com/item?id=50826306",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://soghoian.net/blog/internet-needs-new-locks/"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "인터넷은 새로운 잠금이 필요하다. NSA가 선택하게 두지 말라",
+  "summary": "AI가 인터넷을 보호하는 암호에 결함을 드러내면서 기업과 정부는 전면 교체가 필요해졌다. NSA는 즉각적인 포스트양자 암호 전환을 권고했지만, 그 목록에 포함된 알고리즘이 가장 안전하지 않을 수 있다. 독립적인 암호학자들이 신뢰하는 옵션을 선택하면 향후 긴급 교체를 줄일 수 있다. Chrome은 2027년 3월 15일부터 약한 256비트 곡선 인증서를 신뢰하지 않겠다고 발표했다.",
+  "why": "Chrome가 2027년 3월 15일부터 약한 256비트 곡선 인증서를 신뢰하지 않는다. 백엔드 서버와 클라이언트 간 TLS 설정을 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "web",
+   "science"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796839200.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/violence-interventions-in-chatgpt"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "OpenAI와 Moonshot, 폭력 관련 위험 예방을 위한 조기 개입 도입",
+  "summary": "OpenAI가 온라인 안전·폭력 예방 단체 Moonshot과 협력해 ChatGPT에 새로운 안전 개입 기능을 추가한다. 대화 중 폭력에 집착하는 징후가 보이면 자동 경고를 표시하고, 위험 상황이면 대화를 종료해 접근을 차단한다. 종료된 대화는 사용자가 다시 볼 수 없으며, 위기 지원 서비스 안내 메시지가 제공된다.",
+  "why": "ChatGPT를 폭력적 시나리오 작성이나 위험한 대화에 활용하던 방식은 이제 차단된다. 대화 종료 시 기록이 삭제되므로 해당 세션의 맥락을 외부에 백업해 두어야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "industry"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796843693.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+  "link_status": "ok",
+  "ko_title": "Lenovo ThinkStation PGX(NVIDIA GB10)에서 소형 언어 모델로 24시간 안에 만들 수 있는 것",
+  "summary": "Dharma-AI는 Lenovo·NVIDIA 해커톤에서 ThinkStation PGX 한 대에 두 개 모델을 학습·양자화하고 네 개를 동시에 서비스했다. 두 개 모델에 대해 연속 학습 루프를 구축해 야간에 네 차례 업데이트했다. 측정된 성능 수치와 아직 개선이 필요한 부분을 공개했다.",
+  "why": "128GB 통합 메모리를 가진 GB10 칩에서 민감한 데이터가 외부로 나가지 않도록 온프레미스 AI를 구축할 수 있다. 단일 워크스테이션에서 모델 학습, 양자화, 동시 서비스, 연속 학습을 동시에 돌리는 아키텍처를 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware",
+   "science"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "Find and build on artifacts your coworkers share",
+  "url": "https://claude.com/resources/articles/explore-artifacts",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796774400.0,
+  "origin_url": "https://claude.com/blog/explore-artifacts",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/explore-artifacts",
+   "https://claude.com/resources/articles/explore-artifacts"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://claude.com/ko/resources/articles/explore-artifacts/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "동료가 공유한 아티팩트를 찾아 활용하기",
+  "summary": "오늘부터 팀용 Explore 페이지가 베타로 제공돼 동료가 Claude로 만든 대시보드·계산기 등 아티팩트를 찾아 바로 사용할 수 있다. 팀·엔터프라이즈 고객은 전용 페이지를, 누구는 공개 페이지를 이용할 수 있다. 아티팩트는 실시간 데이터와 질문 기능을 지원하며 Mac·Windows 앱으로 설치할 수 있다.",
+  "why": "팀 내 중복 개발을 줄이고 기존 아티팩트를 기반으로 수정하는 방식이 가능해진다. 엔터프라이즈 환경에서는 이 기능이 기본적으로 꺼져 있어 관리자의 설정 확인이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+  "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+  "source": "hackernews",
+  "upvotes": 486,
+  "comments": 334,
+  "published_at": 1796837944,
+  "discussion": "https://news.ycombinator.com/item?id=50825765",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+  ],
+  "cross_source_count": 1,
+  "score": 43,
+  "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-Solitaire-and-Casual-Games.jpg",
+  "link_status": "ok",
+  "ko_title": "솔리테어, Windows 11에서 광고 표시·연간 $19.99에 제거",
+  "summary": "Windows 11에 기본 제공되는 솔리테어가 Microsoft Store 앱 형태로 전환되면서 화면 하단에 배너 광고가 표시된다. 광고 제거는 월 $2.99 또는 연 $19.99 구독 옵션으로 제공된다. 광고 제거 옵션은 2013년 Windows 8 버전부터 존재했으며, 이번에 Windows 11에서도 동일하게 적용된다.",
+  "why": "솔리테어가 Microsoft Store 앱으로 전환되며 기본 제공 방식이 바뀌었다. 화면 하단에 배너 광고가 표시되어 게임 진행에 시각적 방해가 생긴다. 광고 제거를 원하면 월 2.99달러 또는 연 19.99달러 구독이 필요하다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "industry"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796835600.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+  ],
+  "cross_source_count": 1,
+  "score": 43,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass__Students_Th.max-1440x810.jpg",
+  "link_status": "ok",
+  "ko_title": "우리는 정책 입안자를 위한 AI 연구 보조 도구를 공동 설계하고 있습니다.",
+  "summary": "Google Research가 남아프리카 공화국 대통령실과 스텔렌보스 대학교 정책 혁신 연구소와 2년간 협업해 Policy Compass라는 초기 단계 AI 연구 보조 도구를 공동 설계한다. 프리토리아에서 진행되는 생활 실험을 통해 정책 초안을 실제 공공 데이터와 연계해 경제적 영향을 사전 평가한다. 또한 Google Earth AI 지리공간 모델을 활용해 비공식 경제 활동 등 기존 정부 데이터가 놓칠 수 있는 정보를 포착한다.",
+  "why": "정책 초안을 실제 공공 데이터와 연계해 경제적 영향을 사전 평가하는 방식이 적용된다. 기존 정부 데이터가 놓치는 비공식 경제 활동을 지리공간 모델로 포착할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
+  "url": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 47,
+  "comments": 0,
+  "published_at": 1796835600.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4"
+  ],
+  "cross_source_count": 1,
+  "score": 38,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqe4s8bsq0v6bsrg8okmk.png",
+  "link_status": "ok",
+  "ko_title": "Sentry 에이전트 트레이싱 챌린지에 참여하고 3명에게 총 3,000달러 상금 받기",
+  "summary": "Sentry와 공동으로 AI 에이전트 트레이싱 챌린지를 12월 9일부터 27일까지 진행한다. 참가자는 에이전트 호출, 도구 호출, 토큰 사용량을 Sentry에 전송하고, 트레이싱 결과를 분석·시연한 뒤 글과 영상·링크를 제출한다. 1,000달러 현금·DEV++ 멤버십·전용 배지를 3명에게 수여한다.",
+  "why": "12월 27일까지 AI 에이전트 트레이싱 결과를 분석해 제출해야 한다. 에이전트 구조와 성능을 디버깅하는 실전 사례를 만들 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "industry"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+  "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 68,
+  "comments": 12,
+  "published_at": 1796829866.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcdfd0rf7mzfz6xr8ayj1.gif",
+  "link_status": "ok",
+  "ko_title": "Cozy Bytes 맥주 | Rust::고양이를 얼마나 오래 빌릴 수 있을까? 고양이와게",
+  "summary": "Rust의 스코프와 라이프타임 개념을 예제로 설명한다. 변수 스코프를 벗어나면 소유권이 해제되고, 그에 대한 참조는 컴파일 오류가 발생한다. Non-Lexical Lifetimes(NLL) 도입으로 같은 스코프 내에서도 가변·불변 참조를 순차적으로 사용할 수 있다.",
+  "why": "NLL 적용으로 같은 스코프 내에서도 불변 참조 사용 후 가변 참조를 순차적으로 만들 수 있다. 이전처럼 참조 종료 시점을 수동으로 계산하거나 코드를 분할할 필요가 없어진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "url": "https://twitter.com/i/trending/2130681329087906197",
+  "source": "hackernews",
+  "upvotes": 397,
+  "comments": 187,
+  "published_at": 1796841830,
+  "discussion": "https://news.ycombinator.com/item?id=50826766",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/i/trending/2130681329087906197"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic CEO, AI 학습을 위해 불법 복제 도서 토렌트 허용",
+  "summary": "",
+  "why": "AI 학습 데이터의 출처가 저작권 분쟁에 휘말리면 서비스 중단이나 법적 리스크로 이어질 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
+  "title": "Why are we taking AI executives seriously?",
+  "url": "https://news.ycombinator.com/item?id=50822944",
+  "source": "hackernews",
+  "upvotes": 700,
+  "comments": 666,
+  "published_at": 1796826213,
+  "discussion": "https://news.ycombinator.com/item?id=50822944",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50822944"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "왜 우리는 AI 경영진을 진지하게 받아들이는가?",
+  "summary": "",
+  "why": "경영진의 규제 요청은 실질적 규제 도입이 아닌 규제 포획을 위한 전략일 수 있다. AI 관련 정책이나 규제 뉴스의 진의를 판단할 때 이 관점을 적용해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "science"
+  ],
+  "batch": "2026-12-10T08:00:05.691233+09:00",
+  "batch_label": "12월 10일 08:00"
+ },
+ {
   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
   "url": "https://arxiv.org/abs/2612.13694",
   "source": "hackernews",
