@@ -1,5 +1,526 @@
 [
  {
+  "title": "32 security fixes landed in the MCP reference servers. Check which version your agent actually runs",
+  "url": "https://dev.to/redliolabs/32-security-fixes-landed-in-the-mcp-reference-servers-check-which-version-your-agent-actually-runs-cmo",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 5,
+  "published_at": 1796794566.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/redliolabs/32-security-fixes-landed-in-the-mcp-reference-servers-check-which-version-your-agent-actually-runs-cmo"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvmns0urzfgaulg4kdazn.png",
+  "link_status": "ok",
+  "ko_title": "32개의 보안 수정이 MCP 레퍼런스 서버에 적용되었습니다. 에이전트가 실제로 실행 중인 버전을 확인하세요",
+  "summary": "12월 5일 Model Context Protocol 프로젝트가 레퍼런스 서버 v2.7.0을 출시했고, 32개의 보안 권고(중대 5개, 고위 11개, 중위 9개, 저위 7개)를 해결했습니다. 주요 취약점은 mcp-server-git에 있으며, 레포지토리 설정을 통해 악성 프로그램이 실행될 수 있습니다. 기존 설정은 버전 고정이 없거나 로컬 캐시·Docker 이미지에 의존해 여전히 취약할 수 있어 실제 실행 버전을 확인해야 합니다. 스크립트(mcp-fix-check.mjs)가 일반적인 MCP 설정 파일을 읽어 영향을 받는 서버와 버전을 검사합니다.",
+  "why": "에이전트가 신뢰하지 않는 레포지토리를 열 때 mcp-server-git의 설정이 악성 프로그램을 실행할 수 있습니다. npx나 uvx로 실행 시 로컬 캐시에 구버전이 남아 있어 최신 보안 패치가 적용되지 않을 수 있습니다. 제공된 스크립트로 현재 설정 파일에서 실제로 실행 중인 서버 버전을 확인해야 합니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "security",
+   "dev-tools",
+   "backend-data",
+   "devops-infra",
+   "release"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "State of AI, 2026",
+  "url": "https://openrouter.ai/state-of-ai/2026",
+  "source": "hackernews",
+  "upvotes": 414,
+  "comments": 146,
+  "published_at": 1796749216,
+  "discussion": "https://news.ycombinator.com/item?id=50810899",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openrouter.ai/state-of-ai/2026"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+  "link_status": "ok",
+  "ko_title": "AI 현황, 2026",
+  "summary": "OpenRouter는 2025년 12월 1일 주에 5.4조 토큰을 처리했으며, 2026년 11월 마지막 주에 250조 토큰을 기록했다. 2026년 초부터 에이전트가 인간보다 더 많은 토큰을 사용해, 11월에는 전체 토큰의 79%를 차지했다. 에이전트는 하나의 작업을 수행하기 위해 모델을 여러 차례 호출하고, 평균 요청 토큰 수가 인간 API 키보다 약 24배 많다.",
+  "why": "에이전트 호출 시 평균 요청 토큰이 인간 사용자의 24배에 달해 비용 구조가 달라졌다. 캐시된 입력 토큰 대비 미캐시 입력은 8배, 출력 토큰은 28배 비싸다. 에이전트 파이프라인 설계 시 컨텍스트 캐싱 전략을 우선 검토해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "datasette 1.0a48",
+  "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796795568.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/9/datasette/"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette 1.0a48",
+  "summary": "테이블 필터 폼에 외래키와 일반값 자동완성 검색이 추가되었습니다. 제한된 API 토큰 생성 UI가 크게 개선되었습니다. trust-query 권한을 가진 사용자는 웹 UI에서 신뢰된 저장 쿼리를 만들 수 있게 되었습니다. CSV·TSV·JSON 파일을 드래그 앤 드롭으로 데이터베이스나 테이블에 바로 가져올 수 있습니다.",
+  "why": "신뢰된 저장 쿼리는 이제 정적 설정 파일이 아닌 웹 UI에서 직접 만들 수 있습니다. 외래키와 일반값 자동완성이 테이블 필터에 들어갔습니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "Local LLM development is here?",
+  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+  "source": "hackernews",
+  "upvotes": 332,
+  "comments": 315,
+  "published_at": 1796730209,
+  "discussion": "https://news.ycombinator.com/item?id=50806994",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
+  "link_status": "ok",
+  "ko_title": "로컬 LLM 개발이 시작되다",
+  "summary": "최신 Qwen4 35B A3B 모델이 2026년 12월 4일에 출시되었다. 필자는 VSCode와 Copilot을 사용해 로컬에서 이 모델을 실행하고 비용을 절감하는 방법을 공유한다. 모델은 35억 파라미터 중 3억 파라미터만 활성화해 프롬프트당 효율을 높인다.",
+  "why": "로컬 실행 시 코드의 외부 전송을 막아 지적재산권 유출 위험을 줄인다. 토큰 비용 상승에 대비해 월 고정비 부담을 낮추는 대안이 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "dataelement / dsh-desktop",
+  "url": "https://github.com/dataelement/dsh-desktop",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 317,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/dataelement/dsh-desktop"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 317,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/dataelement/dsh-desktop",
+  "link_status": null,
+  "ko_title": "dataelement / dsh-desktop",
+  "summary": "DSH Desktop은 Dataelem 팀이 DeepSeek Harness 프레임워크를 기반으로 만든 데스크톱 에이전트 애플리케이션이다. 오픈소스 버전과 기업용 버전을 제공하며, 주요 모델 적응, Office 템플릿, 오류 복구, 작업대, 프리셋 마이그레이션 기능을 포함한다. macOS와 Windows 모두 지원하고 자동 업데이트와 그레이드 테스트를 제공한다.",
+  "why": "오픈소스 데스크톱 에이전트로서 DeepSeek Harness 기반의 오피스 문서 생성 기능을 제공한다. 백엔드 개발자가 로컬에서 에이전트 워크플로우를 실험할 때 유용한 도구다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "open-source"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+  "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796788889.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp",
+  "link_status": "ok",
+  "ko_title": "dbshare.town, AT 프로토콜과 Bluesky를 통해 SQLite 데이터베이스를 공개",
+  "summary": "dbshare.town은 Bluesky의 AT Protocol 기반 PDS에 SQLite 파일을 직접 저장·공유하는 서비스다. 공개 데이터베이스는 누구나 접근 가능하고, 새로 도입된 Spaces 베타를 이용해 비공개 데이터베이스도 관리할 수 있다. 파일은 CORS 헤더가 열려 있어 Datasette Lite 같은 웹 앱에서 바로 불러올 수 있다.",
+  "why": "CORS 헤더가 열려 있어 Datasette Lite 같은 웹 앱에서 SQLite 파일을 바로 불러올 수 있다. PDS 기반 저장 방식이라 데이터 호스팅의 법적 리스크를 서비스 운영자에게 떠넘길 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "google / anneal",
+  "url": "https://github.com/google/anneal",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 465,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/google/anneal"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 465,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/google/anneal",
+  "link_status": null,
+  "ko_title": "구글 / anneal",
+  "summary": "Anneal은 Rust 코드를 형식 검증하는 도구로, 프로그램, 사양, 증명을 입력받아 안전성 및 기타 정확성 속성을 검증한다. 안전 Rust만으로는 보장되지 않는 unsafe 코드의 메모리 안전성을 확인할 수 있다. 현재 알파 단계이며, 완전한 신뢰성은 없지만 버그 탐지에 유용하다.",
+  "why": "unsafe Rust 코드의 메모리 안전성을 형식 검증으로 확인하는 수단이 생겼다. 알파 단계라 완전한 신뢰성은 없지만 버그 탐지에 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796749200.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+  "link_status": "ok",
+  "ko_title": "2026년 실적을 확인하고 2027년을 계획하세요, Google Analytics의 Ask Advisor와 함께",
+  "summary": "Google Analytics에 Gemini 기반 대화형 에이전트인 Ask Advisor가 베타로 출시됐다. 사용자는 매출, 전환율 등 데이터를 질문하고 원인 분석까지 이어지는 대화를 할 수 있다. 영어 속성에만 현재 제공되며, 도움말 센터에 프롬프트 팁이 있다.",
+  "why": "영어 속성에서만 베타 제공되므로 다른 언어 환경에서는 아직 쓸 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data",
+   "industry"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "I blamed my ISP for a slow site. 40% of my Cloudflare cache misses were stalling.",
+  "url": "https://dev.to/rajan_nishad/i-blamed-my-isp-for-a-slow-site-40-of-my-cloudflare-cache-misses-were-stalling-5ah0",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 10,
+  "comments": 0,
+  "published_at": 1796788476.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/rajan_nishad/i-blamed-my-isp-for-a-slow-site-40-of-my-cloudflare-cache-misses-were-stalling-5ah0"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F01qnl400l46wtz2vckfq.png",
+  "link_status": "ok",
+  "ko_title": "내 ISP가 사이트 속도를 늦춘다고 비난했다. Cloudflare 캐시 미스의 40%가 지연",
+  "summary": "로그 분석을 통해 관리 패널이 20~40초 지연된 원인은 ISP가 아니라 Cloudflare와 원본 서버 사이의 캐시 미스 지연임을 확인했다. nginx 로그에서 전체 응답 시간(rt)과 애플리케이션 처리 시간(urt)의 차이가 크게 나타난 것이 핵심 증거다. 캐시 미스 요청은 약 1초 정도 지연됐으며, 이는 TCP 재전송 타이머와 일치한다. 다른 Cloudflare 사이트에서는 동일 연결에서도 지연이 없었다.",
+  "why": "nginx 로그의 rt와 urt 차이는 Cloudflare와 원본 서버 간 지연을 의미하므로 ISP 문제로 오인하기 쉽다. 캐시 미스 요청은 TCP 재전송 타이머와 일치하는 약 1초 지연이 발생한다. 관리 패널처럼 캐시되지 않는 경로에서는 이 지연이 반복되어 응답 시간이 크게 늘어난다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "devops-infra"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+  "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 3,
+  "comments": 7,
+  "published_at": 1796780681.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
+  "link_status": "ok",
+  "ko_title": "왜 내 개발자 에이전트는 테스트를 실행하지 않을까, 그리고 작업을 유지하는 규칙",
+  "summary": "이 글은 개발자 에이전트가 테스트를 직접 실행하지 않고 QA에게 넘기는 방식과 이를 제한하는 10개의 규칙 및 8개의 도구를 소개한다. 에이전트는 주어진 파일과 호출자만 수정 가능하며, 동일한 원인이 두 번 실패하거나 QA가 3번 이상 실패하면 차단된다. 에이전트는 Sonnet 5.5 환경에서 동작하고, 테스트 명령은 브리프에 포함되지만 실행되지 않는다.",
+  "why": "에이전트가 테스트를 직접 실행하지 못하도록 제한하면 실패에 맞춰 코드를 수정하는 습관이 사라진다. 동일한 원인으로 두 번 실패하거나 QA가 세 번 이상 실패하면 작업이 차단되므로 반복 수정을 막을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "The Web Is Changing Its Locks. Who Gets Left Outside?",
+  "url": "https://dev.to/kenielzep97/the-web-is-changing-its-locks-who-gets-left-outside-2f79",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 16,
+  "comments": 0,
+  "published_at": 1796788066.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kenielzep97/the-web-is-changing-its-locks-who-gets-left-outside-2f79"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6c92q4x94snrt4nmbhn0.jpg",
+  "link_status": "ok",
+  "ko_title": "웹 보안이 바뀌고 있다—누가 밖에 남을까?",
+  "summary": "웹사이트 인증서 유효기간이 크게 단축되고, 마이크로소프트는 2026년 9월부터 패스키를 기본 인증 방식으로 전환한다. 이러한 변화는 비전문가가 관리하는 백엔드 보안에 직접적인 영향을 미친다.",
+  "why": "2026년 3월 15일 이후 발급되는 공개 인증서의 유효기간이 200일로 줄어든다. 2027년 3월 15일부터는 100일, 2029년 3월 15일부터는 47일로 단축된다. 인증서 갱신 주기를 기존보다 크게 앞당겨 관리 프로세스를 재설계해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "Why Our Free Tier Had Zero Conversions (and Building an Offline Fuse-Bead Engine with CIEDE2000 + pdf-lib)",
+  "url": "https://dev.to/yifeiyan/why-our-free-tier-had-zero-conversions-and-building-an-offline-fuse-bead-engine-with-ciede2000--3cj3",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 0,
+  "comments": 6,
+  "published_at": 1796783145.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/yifeiyan/why-our-free-tier-had-zero-conversions-and-building-an-offline-fuse-bead-engine-with-ciede2000--3cj3"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5y6ttrtjb6zi809vrkq1.png",
+  "link_status": "ok",
+  "ko_title": "무료 티어가 전환이 없었던 이유와 오프라인 퍼즈 비드 엔진 구축",
+  "summary": "PureBead Studio는 백엔드 없이 브라우저에서 동작하는 퍼즈 비드 디자인 도구이다. 기존 RGB 기반 색상 양자화가 사진을 비드 색상으로 변환할 때 작은 JPEG 압축 차이로 인해 불필요한 색상 점이 생겨 사용자가 수작업으로 제거해야 하는 문제를 해결하기 위해 CIELAB 델타E00 기반 색상 매칭과 여러 클라이언트-사이드 전처리 기법을 도입했다. 또한 PDF-lib를 이용해 브라우저 메모리에서 직접 다중 페이지 A4 PDF 청사진을 생성한다. 무료 제공 방식에 대한 실수(워터마크 없는 PNG 제공, 코드 차트 무제한 접근 등)로 인해 유료 전환이 일어나지 않았다.",
+  "why": "무료 제공 방식에 숨은 누수가 매출 전환을 방해한다는 점을 확인하고, 유료 전환을 위해 접근 제한을 재설계해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "hardware",
+   "science"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1796716800.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Perplexity, Codex와 Daybreak로 AI 검색 구축 및 보안",
+  "summary": "Perplexity는 GPT-6 Astra·Sol 모델을 활용해 장기 작업을 지원하는 에이전트 플랫폼 “Computer”를 제공한다. 엔지니어링 팀은 Codex와 Daybreak를 사용해 소프트웨어 개발과 보안 검증을 자동화한다. 새롭게 출시된 GPT-6.1 Sol와 Ultrafast 모드가 성능과 비용 효율성을 높인다.",
+  "why": "Perplexity의 엔지니어링 팀은 코드 작성과 리뷰, 보안 검증까지 개발 전 과정을 코딩 에이전트에 위임하고 있다. 백엔드 개발자는 PR 보안 검토와 테스트 작성 단계에서 Codex와 같은 도구의 자동화 범위를 재점검할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "security"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "GameStop exits its entire Bitcoin position at below purchase price",
+  "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+  "source": "hackernews",
+  "upvotes": 234,
+  "comments": 130,
+  "published_at": 1796776334,
+  "discussion": "https://news.ycombinator.com/item?id=50816784",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "GameStop, 전체 비트코인 보유량을 매입가 이하로 매각",
+  "summary": "",
+  "why": "게임스탑의 비트코인 매각은 백엔드나 AI 개발 업무와 직접적인 연관성이 없다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "release",
+   "industry"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "Ask HN: I'm burned out",
+  "url": "https://news.ycombinator.com/item?id=50808749",
+  "source": "hackernews",
+  "upvotes": 806,
+  "comments": 444,
+  "published_at": 1796739902,
+  "discussion": "https://news.ycombinator.com/item?id=50808749",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50808749"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: 나는 번아웃이야",
+  "summary": "",
+  "why": "AI로 아이디어를 구현하는 속도는 빨라졌지만, 산출물을 배포하고 주목을 받는 일은 더 어려워졌다. 생성된 소프트웨어가 사용자에게 도달하지 못하면 개발 성과가 무의미해질 수 있다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "career-culture"
+  ],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
+  "title": "After the Lead Detonation in Iowa",
+  "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+  "source": "hackernews",
+  "upvotes": 333,
+  "comments": 214,
+  "published_at": 1796763512,
+  "discussion": "https://news.ycombinator.com/item?id=50814491",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "아이오와에서의 납 폭발 이후",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-09T16:00:06.017502+09:00",
+  "batch_label": "12월 9일 16:00"
+ },
+ {
   "title": "QwinkleTee / fastsh",
   "url": "https://github.com/QwinkleTee/fastsh",
   "source": "github",

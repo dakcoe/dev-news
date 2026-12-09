@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T16:00:34+09:00",
-   "total": 13,
-   "counts": {
-    "ok": 11,
-    "github": 2
-   },
-   "failures": []
-  },
-  {
    "at": "2026-11-30T00:00:29+09:00",
    "total": 12,
    "counts": {
@@ -493,6 +484,33 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-09T16:00:37+09:00",
+   "total": 16,
+   "counts": {
+    "short": 1,
+    "blocked": 2,
+    "ok": 11,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50808749",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+     "source": "hackernews",
+     "reason": "blocked"
+    }
+   ]
   }
  ]
 }
