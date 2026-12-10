@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T00:00:39+09:00",
-   "total": 16,
-   "counts": {
-    "short": 1,
-    "robots": 1,
-    "ok": 12,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50697631",
-     "source": "hackernews",
-     "reason": "short"
-    },
-    {
-     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-01T08:00:51+09:00",
    "total": 18,
    "counts": {
@@ -518,6 +496,15 @@
      "reason": "robots"
     }
    ]
+  },
+  {
+   "at": "2026-12-11T00:00:24+09:00",
+   "total": 20,
+   "counts": {
+    "ok": 14,
+    "github": 6
+   },
+   "failures": []
   }
  ]
 }
