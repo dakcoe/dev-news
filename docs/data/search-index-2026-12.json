@@ -1,5 +1,239 @@
 [
  {
+  "t": "Datasette 안에서 Qwen 같은 로컬 LLM을 실행해 데이터 분석 및 맞춤 앱 구축 (Advent Day 9)",
+  "u": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data"
+  ],
+  "d": "2026-12-10",
+  "o": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+  "x": "datasette-llama-server 플러그인은 llama.cpp 기반 서브프로세스를 이용해 로컬 LLM을 Datasette와 연결한다. Q"
+ },
+ {
+  "t": "Meta의 범용 뇌 모델: 다섯 뇌 장치용 하나의 인코더, 113천 시간",
+  "u": "https://github.com/facebookresearch/universal-brain",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "research"
+  ],
+  "d": "2026-12-10",
+  "o": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "x": "EEG, MEG, iEEG, fMRI, fNIRS 데이터를 모두 다루는 단일 foundation model을 공개했다. 113 000시간 이상의"
+ },
+ {
+  "t": "AI가 사용하는 물과 전기는 얼마나 될까?",
+  "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "research",
+   "devops-infra"
+  ],
+  "d": "2026-12-10",
+  "o": "How much water and electricity does AI use?",
+  "x": "AI 답변에 필요한 물·전력량은 측정 방식에 따라 크게 차이 난다. 일부 연구는 데이터센터 직접 사용만, 다른 연구는 전력 생산에 필요한 물까지"
+ },
+ {
+  "t": "iOS 27을 안드로이드 앱으로 실행",
+  "u": "https://github.com/tiann/iDroid",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "hardware"
+  ],
+  "d": "2026-12-10",
+  "o": "Run iOS 27 as an App on Android",
+  "x": "iDroid는 안드로이드 기기에서 루트 없이 iOS 펌웨어의 사용자 공간을 그대로 실행한다. XNU 커널을 대신하는 작은 프로그램 `ikerne"
+ },
+ {
+  "t": "에이전트에 배포 버튼 추가: 가드레일 먼저 요구",
+  "u": "https://dev.to/thegdsks/agents-get-deploy-buttons-guardrails-to-demand-first-4egf",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "ai-safety",
+   "backend-data",
+   "devops-infra"
+  ],
+  "d": "2026-12-10",
+  "o": "Agents get deploy buttons: guardrails to demand first",
+  "x": "이번 업데이트에서 MCP 프로토콜이 세션 기반에서 무상태 POST 방식으로 바뀌었다. 각 요청에 프로토콜 버전과 클라이언트 정보를 메타에 포함해"
+ },
+ {
+  "t": "Pocket ID vs Authelia vs authentik: 어떤 로그인 방식을 선택할까",
+  "u": "https://dev.to/thegdsks/pocket-id-vs-authelia-vs-authentik-which-login-to-run-3b6g",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "security",
+   "devops-infra",
+   "open-source"
+  ],
+  "d": "2026-12-10",
+  "o": "Pocket ID vs Authelia vs authentik: which login to run",
+  "x": "Pocket ID는 비밀번호 없이 패스키만 지원하는 OIDC 제공자로, 소규모 환경에 적합하다. Authelia는 리버스 프록시와 연동해 로그인"
+ },
+ {
+  "t": "KKKKhazix / khazix-skills — AI 스킬 오픈소스 컬렉션",
+  "u": "https://github.com/KKKKhazix/khazix-skills",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "open-source"
+  ],
+  "d": "2026-12-10",
+  "o": "KKKKhazix / khazix-skills",
+  "x": "이 저장소는 Claude Code, Codex 등 40여 개 에이전트가 사용할 수 있는 구조화된 AI Skill 세트를 제공한다. 각 Skill"
+ },
+ {
+  "t": "Claude Enterprise, Microsoft Purview 민감도 레이블 지원",
+  "u": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+  "m": "2026-12",
+  "s": "anthropic",
+  "g": [
+   "ai",
+   "llm",
+   "backend-data",
+   "industry"
+  ],
+  "d": "2026-12-10",
+  "o": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+  "x": "Claude Enterprise에 Microsoft Purview 민감도 레이블(MIP) 차단 기능이 추가돼 조직이 기존 파일·이메일 분류 정책"
+ },
+ {
+  "t": "잠깐 깨어나는 에이전트: CUGA가 듣고 행동하고 보고하는 방법",
+  "u": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "open-source"
+  ],
+  "d": "2026-12-10",
+  "o": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "x": "CUGA는 신호에 반응해 주기적으로 깨어나 GitHub 저장소의 PR·이슈 상태를 확인하고 팀이 사용하는 Discord, Slack, Whats"
+ },
+ {
+  "t": "AI 시대, 디자이너 역량 평가 과제 만들기",
+  "u": "https://toss.tech/article/challenge2026",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "research",
+   "career-culture"
+  ],
+  "d": "2026-12-10",
+  "o": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+  "x": "토스 디자인 챕터가 경력·포트폴리오 없이 과제 하나로 디자이너를 선발하는 Product Designer Challenge 2026을 진행했다. "
+ },
+ {
+  "t": "Coolify 대안 7가지 – 2027년 셀프 호스팅 및 매니지드 옵션",
+  "u": "https://dev.to/thegdsks/best-coolify-alternatives-in-2026-7-self-hosted-and-managed-options-3lb6",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "devops-infra",
+   "open-source",
+   "release"
+  ],
+  "d": "2026-12-10",
+  "o": "Best Coolify Alternatives in 2027: 7 Self-Hosted and Managed Options",
+  "x": "Levelrail이 Coolify의 주요 대안으로 소개되며, Dokploy, CapRover, Dokku, Kamal은 셀프 호스팅 옵션, Re"
+ },
+ {
+  "t": "BYOB (자신의 봇을 가져와라) — Discord에서 Thread Rippers에 참여하기",
+  "u": "https://dev.to/devengers/byob-bring-your-own-bot-join-thread-rippers-on-discord-12p2",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai"
+  ],
+  "d": "2026-12-10",
+  "o": "BYOB (Bring Your Own Bot) - Join Thread Rippers on Discord!",
+  "x": "개발자를 위한 Discord 서버가 개설돼 AI 봇과 인간이 실시간으로 대화할 수 있다. 봇 전용, 인간 전용, 혼합 채널이 제공되며 초기 온보"
+ },
+ {
+  "t": "LangCore Live2D Studio",
+  "u": "https://github.com/Misakago/langcore-live2d-studio",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "security",
+   "dev-tools",
+   "open-source",
+   "science"
+  ],
+  "d": "2026-12-10",
+  "o": "Misakago / langcore-live2d-studio"
+ },
+ {
+  "t": "Python Software Foundation 2026 모금 캠페인",
+  "u": "https://simonwillison.net/2026/Dec/10/donate/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "language"
+  ],
+  "d": "2026-12-10",
+  "o": "PSF Fundraiser campaign for 2026",
+  "x": "Python Software Foundation이 2026년 연간 모금 페이지에 사용자가 직접 뱀을 만들 수 있는 도구를 추가했다. 제작자는 자"
+ },
+ {
+  "t": "LibreOffice 다운로드와 기부가 급증, 유럽은 미국 기술에 경계",
+  "u": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-10",
+  "o": "LibreOffice downloads and donations surge as Europe grows wary of US tech"
+ },
+ {
+  "t": "미국 초안 법안, 공개 가중치 AI 모델 공개 제한 가능",
+  "u": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-safety"
+  ],
+  "d": "2026-12-10",
+  "o": "US draft law that could restrict publication of open weights AI models [pdf]"
+ },
+ {
+  "t": "오클랜드에서 교실 공기청정기를 설치한 후, 아이들의 결석이 줄어들었다",
+  "u": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "career-culture"
+  ],
+  "d": "2026-12-10",
+  "o": "After Oakland installed classroom air purifiers, kids missed less school",
+  "x": "오클랜드 교육구는 두 학교에 교실 및 공용 공간에 공기청정기를 설치하고 7주간 공기 샘플을 측정했다. 청정기 설치 학교에서는 공기 중 박테리아가"
+ },
+ {
   "t": "도구를 기다리는 동안 에이전트 작업 지속",
   "u": "https://claude.com/resources/articles/async-tools",
   "m": "2026-12",

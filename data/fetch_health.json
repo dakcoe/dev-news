@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T16:00:32+09:00",
-   "total": 14,
-   "counts": {
-    "ok": 9,
-    "blocked": 2,
-    "robots": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://radar.cloudflare.com/post-quantum",
-     "source": "hackernews",
-     "reason": "blocked"
-    },
-    {
-     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-     "source": "hackernews",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-12-01T00:00:39+09:00",
    "total": 16,
    "counts": {
@@ -519,6 +492,28 @@
     },
     {
      "url": "https://twitter.com/i/trending/2130681329087906197",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-10T16:00:29+09:00",
+   "total": 18,
+   "counts": {
+    "github": 4,
+    "empty": 1,
+    "ok": 12,
+    "robots": 1
+   },
+   "failures": [
+    {
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+     "source": "hackernews",
+     "reason": "empty"
+    },
+    {
+     "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
      "source": "hackernews",
      "reason": "robots"
     }
