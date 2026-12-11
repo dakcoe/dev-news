@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T00:00:37+09:00",
-   "total": 12,
-   "counts": {
-    "ok": 10,
-    "github": 2
-   },
-   "failures": []
-  },
-  {
    "at": "2026-12-02T08:00:32+09:00",
    "total": 17,
    "counts": {
@@ -498,6 +489,22 @@
      "url": "https://tech.kakao.com/posts/853",
      "source": "rss",
      "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-12T00:00:30+09:00",
+   "total": 20,
+   "counts": {
+    "ok": 14,
+    "empty": 1,
+    "github": 5
+   },
+   "failures": [
+    {
+     "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+     "source": "hackernews",
+     "reason": "empty"
     }
    ]
   }
