@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T16:00:38+09:00",
-   "total": 16,
-   "counts": {
-    "ok": 14,
-    "github": 2
-   },
-   "failures": []
-  },
-  {
    "at": "2026-12-02T00:00:37+09:00",
    "total": 12,
    "counts": {
@@ -487,6 +478,28 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-11T16:00:35+09:00",
+   "total": 18,
+   "counts": {
+    "robots": 1,
+    "ok": 14,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://tech.kakao.com/posts/853",
+     "source": "rss",
+     "reason": "short"
+    }
+   ]
   }
  ]
 }
