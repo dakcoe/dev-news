@@ -1,5 +1,460 @@
 [
  {
+  "title": "ACE-Music / ACE-Music-V1-Flash",
+  "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 229,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 229,
+  "score": 75,
+  "image": "https://opengraph.githubassets.com/1/ACE-Music/ACE-Music-V1-Flash",
+  "link_status": null,
+  "ko_title": "ACE Music V1 Flash — 로컬 추론용 고속 음악 생성 모델",
+  "summary": "ACE Music v1 Flash는 로컬에서 빠르게 추론하도록 훈련된 버전으로, Qwen3.5 2B 기반 루프 트랜스포머 구조를 사용한다. 기존 ACE Music v1보다 빠른 스트리밍으로 전체 곡을 실시간보다 빠르게 생성한다. 공개 모델로 Hugging Face와 ModelScope에서 제공된다.",
+  "why": "로컬 환경에서 실시간보다 빠르게 전체 곡을 생성할 수 있어 프로토타이핑 속도가 빨라진다. 공개 모델이므로 Hugging Face나 ModelScope에서 바로 내려받아 테스트할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "source": "hackernews",
+  "upvotes": 371,
+  "comments": 161,
+  "published_at": 1797023571,
+  "discussion": "https://news.ycombinator.com/item?id=50859326",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+  "link_status": "ok",
+  "ko_title": "GPT-6.3 Astra, Claude Fable 5.2보다 1점 뒤이며 작업당 비용은 약 4배 낮음",
+  "summary": "GPT-6.3 Astra가 인텔리전스 지수에서 2위에 올랐으며, Claude Fable 5.2와 1점 차이지만 작업당 비용이 약 4배 저렴하다. 272K 토큰 이하에서는 기존 가격과 동일하고, 그 이상에서는 계층형 가격이 적용된다. 새로운 지속적 추론 모드가 추가돼 최대 24시간 작업이 가능하다.",
+  "why": "GPT-6.3 Astra를 쓰면 Claude Fable 5.2 대비 작업당 비용을 약 4분의 1로 줄일 수 있다. 272K 토큰 초과 요청 시 전체 요청에 대해 2배 입력, 1.5배 출력 단가가 적용된다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "Cosmopolitan v5.0",
+  "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "source": "hackernews",
+  "upvotes": 240,
+  "comments": 50,
+  "published_at": 1797030641,
+  "discussion": "https://news.ycombinator.com/item?id=50860580",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0",
+  "link_status": "ok",
+  "ko_title": "Cosmopolitan v5.0",
+  "summary": "이번 v5.0 릴리스에서는 errno를 상수값으로 바꾸고, 스레드 확장 malloc/realloc, open_memstream, 완벽한 fscanf 구현, Windows 경로 처리 개선, vfork 구현, C11 threads API, clock_gettime BSD 호환, TLS 처리 방식 변경, Windows용 신뢰성 높은 fcntl 파일 잠금 등을 추가했다. 또한 GCC 16.2·LLVM 23 업그레이드와 DSP 오디오-MIDI 변환기, NetBSD·Windows용 fexecve 구현 등 여러 커밋이 포함된다.",
+  "why": "C11 스레드 API와 errno 상수화가 적용되어 기존 코드의 수정 없이 표준 C 환경에서 실행할 수 있다. Windows에서 fcntl 파일 잠금이 안정화되어 SQLite 기반 백엔드 배포 시 데이터 무결성 리스크가 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "Can Claude Code read your .env? What each guard stops, tested",
+  "url": "https://dev.to/fullstackschool/can-claude-code-read-your-env-what-each-guard-stops-tested-1fn",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1797043026.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/fullstackschool/can-claude-code-read-your-env-what-each-guard-stops-tested-1fn"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ffullstack.school%2Fdevto%2Fcover%2Fclaude-code-read-env.png",
+  "link_status": "ok",
+  "ko_title": "Claude Code가 .env 파일을 읽을 수 있나요? 각 가드가 차단하는 내용 테스트",
+  "summary": "Claude Code는 기본 설정에서 Read 도구와 cat .env 명령으로 .env 파일을 프롬프트 없이 읽는다. 특정 deny 규칙은 이 두 경우만 차단하고, 다른 명령어(예: sh -c, echo, source, grep, python3 -c, npm test)에서는 파일 읽기가 계속된다. 실험은 agent-secrets 스크립트를 사용해 동일한 도구 호출을 반복해 검증했다.",
+  "why": "Claude Code의 기본 deny 규칙은 sh -c나 python3 -c 같은 우회 명령을 막지 못한다. .env 파일에 민감한 키가 있다면 샌드박스를 fail closed 모드로 설정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "What Claude reads before it uses your tools: the 62,901 characters you never see",
+  "url": "https://dev.to/kanukkr/what-claude-reads-before-it-uses-your-tools-the-62901-characters-you-never-see-3p6d",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 0,
+  "comments": 4,
+  "published_at": 1797053623.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kanukkr/what-claude-reads-before-it-uses-your-tools-the-62901-characters-you-never-see-3p6d"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qor3d1tlk2zz71qoc0f.png",
+  "link_status": "ok",
+  "ko_title": "Claude가 도구를 사용하기 전에 읽는 62,901자 내용",
+  "summary": "Claude는 연결기가 제공하는 87개의 도구 목록(이름·설명·인자 규칙)을 62,901자 텍스트로 읽어 도구를 선택한다. 선택 과정은 사용자 화면에 나타나지 않으며, 실제 데이터는 서버가 검증 후 처리한다. 최근 Claude Code는 처음에 도구 이름만 로드하고 필요 시 상세 설명을 조회하도록 최적화했다.",
+  "why": "Claude Code는 도구 상세 설명을 지연 로드하는 방식으로 변경되어 토큰 소모가 줄었다. 기존 방식과 달리 초기 로딩 시 이름만 가져오므로 응답 속도가 달라진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "A ZIP file is not a photo album: saving every photo of a post from a web page to the phone's gallery",
+  "url": "https://dev.to/fgcui/a-zip-file-is-not-a-photo-album-saving-every-photo-of-a-post-from-a-web-page-to-the-phones-gallery-1g9n",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1797043303.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/fgcui/a-zip-file-is-not-a-photo-album-saving-every-photo-of-a-post-from-a-web-page-to-the-phones-gallery-1g9n"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3f082gp70a6sghro5x5i.png",
+  "link_status": "ok",
+  "ko_title": "ZIP 파일은 사진 앨범이 아니다: 웹 페이지 게시물의 모든 사진을 휴대폰 갤러리에 저장",
+  "summary": "Nabfox라는 웹 도구가 TikTok·Instagram·X 등에서 사진 슬라이드쇼와 캐러셀을 ZIP 대신 브라우저에서 직접 JPEG로 추출해 휴대폰 사진 앱에 저장하도록 구현했다. iOS·Android 기기별로 공유, 파일 저장, ZIP 중 최적 방식을 자동 선택한다. 구현 코드와 모바일 브라우저 quirks가 공개됐다.",
+  "why": "모바일 브라우저에서 ZIP 대신 JPEG를 직접 공유하는 로직을 구현할 때 참고할 수 있다. iPad와 Android WebView에서 발생하는 특수한 동작을 우회하는 코드가 공개됐다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "hardware"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "Tracing a Four-Agent ADK Course Creator Across Cloud Run With Sentry",
+  "url": "https://dev.to/xbill/tracing-a-four-agent-adk-course-creator-across-cloud-run-with-sentry-k3j",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 0,
+  "published_at": 1797034054.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/xbill/tracing-a-four-agent-adk-course-creator-across-cloud-run-with-sentry-k3j"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fmulti-agent-loop-sentry%2Fmain%2Farticle%2Fdevto-cover.ad6f888c.jpg",
+  "link_status": "ok",
+  "ko_title": "Sentry로 추적하는 네 에이전트 ADK 코스 생성기",
+  "summary": "이 프로젝트는 Google ADK와 Sentry를 연동해 네 개의 Cloud Run 서비스가 협업하는 코스 생성 시스템을 추적한다. 각 에이전트는 Gemini-3-Flash-Preview 모델을 사용해 주제를 조사·판단·작성하며, 전체 흐름이 하나의 Sentry 트레이스로 기록된다. GitHub 저장소에는 플러그인 구현과 데모 영상이 포함돼 있다.",
+  "why": "Sentry에 ADK 전용 연동이 없어 플러그인으로 에이전트 스팬을 직접 만들어야 한다. 로컬 호핑마다 12초 이상의 대기 시간이 발생해 병목 지점을 추적할 수 있다. 두 번째 판단 라운드가 전체 실행 비용의 30% 이상을 차지하는 것을 확인했다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "devops-infra",
+   "career-culture"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797033155.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Datasette에 GraphQL 지원 추가 및 Datasette Agent로 쿼리 조립 (Advent Day 11)",
+  "summary": "datasette-graphql 플러그인이 SQLite 데이터를 대상으로 GraphQL 엔드포인트를 제공한다. 최신 버전은 Datasette Agent와 연동돼 AI가 GraphQL 쿼리를 구성하도록 지원한다. 영상에서는 GPT-6.3 Astra가 비정규화된 펠리칸 데이터에 대한 창의적 우회 방법을 제시한다.",
+  "why": "SQLite 기반 백엔드에서 GraphQL API를 직접 구축할 때 플러그인 설치가 대안이 된다. Datasette Agent 연동으로 AI가 쿼리 문법을 대신 작성해 준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "datasette-graphql 3.2a0",
+  "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797023765.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-graphql 3.2a0",
+  "summary": "이번 릴리스에서는 Datasette Agent와 함께 설치할 경우 자동 GraphQL API 플러그인이 에이전트에 쿼리 작성·테스트 도구를 제공한다.",
+  "why": "Datasette Agent를 함께 설치하면 에이전트가 GraphQL 쿼리를 작성하고 테스트하는 도구를 얻는다. 에이전트를 통해 데이터베이스 질의를 자동화하는 워크플로우를 구축할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "51bodila / awesome-chatgpt-trading",
+  "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 360,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/51bodila/awesome-chatgpt-trading"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 360,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/51bodila/awesome-chatgpt-trading",
+  "link_status": null,
+  "ko_title": "Awesome ChatGPT 트레이딩",
+  "summary": "이 GitHub 저장소는 초보자를 위한 퀀트 트레이딩 학습 자료와 AI 에이전트·GPT-6.3 Astra 기반 자동 트레이딩을 동시에 제공한다. 전략·백테스트·프롬프트·코드가 각각 폴더로 정리돼 바로 실행할 수 있다.",
+  "why": "백엔드 개발자가 AI 에이전트 기반 트레이딩 시스템을 직접 구축할 때 참고할 프롬프트와 코드 구조를 제공한다. GPT-6.3 Astra를 핵심 엔진으로 사용하는 자동화 파이프라인 설계 방식을 확인할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "open-source"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "A Statement from Cryptography Researchers",
+  "url": "https://cryptography-letter.ai",
+  "source": "hackernews",
+  "upvotes": 407,
+  "comments": 119,
+  "published_at": 1796994814,
+  "discussion": "https://news.ycombinator.com/item?id=50852427",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://cryptography-letter.ai"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://cryptography-letter.ai/social-card.png",
+  "link_status": "ok",
+  "ko_title": "암호학 연구자들의 성명",
+  "summary": "Anthropic와 OpenAI가 암호학 보안 연구에 대한 모델 사용을 제한한다는 새로운 정책을 발표했다. 해당 연구자들은 방어적 연구를 위해 제한을 완화하고 모델 접근을 허용해줄 것을 요구하고 있다.",
+  "why": "방어적 보안 연구에 필수적인 최첨단 모델 접근이 제한되어 공격자 대비 방어자의 취약점 발견 능력이 저하된다. 공격자가 다른 모델을 통해 동일한 취약점을 탐색할 수 있으므로, 방어 연구만 막는 정책은 오히려 공격자에게 유리한 상황을 만든다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "Littlewick: the pixel town that lives behind my windows",
+  "url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 18,
+  "comments": 1,
+  "published_at": 1797031327.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp"
+  ],
+  "cross_source_count": 1,
+  "score": 35,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fres.cloudinary.com%2Fdarl1cllx%2Fimage%2Fupload%2Fv1797030909%2Flittlewick%2Fcover.png",
+  "link_status": "ok",
+  "ko_title": "Littlewick: 내 창 뒤에 살아있는 픽셀 마을",
+  "summary": "Littlewick은 CLOUDWERX OS 데스크톱의 한 셰이더로, QML·JavaScript 시뮬레이션과 GLSL 셰이더를 결합해 35명의 주민이 사는 픽셀 마을을 실시간으로 렌더링한다. 전체 코드는 약 8,000줄의 JavaScript·QML와 5,200줄의 Python으로 구성돼 있다.",
+  "why": "QML과 JavaScript로 시뮬레이션을 돌리고 GLSL 셰이더로 렌더링하는 구조를 보여준다. 단순 시각 효과를 넘어 복잡한 상태 관리를 셰이더 파이프라인에 통합하는 참고 사례다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "HashiCorp hasn't updated about the breach since 44 hours",
+  "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+  "source": "hackernews",
+  "upvotes": 389,
+  "comments": 136,
+  "published_at": 1796996643,
+  "discussion": "https://news.ycombinator.com/item?id=50852885",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "HashiCorp, 침해 사고에 대해 44시간째 업데이트 없음",
+  "summary": "",
+  "why": "HashiCorp 인프라를 쓰는 경우 44시간째 공백으로 사고 범위와 대응 상태를 알 수 없다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "release"
+  ],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
+  "title": "How Diplomats See the World",
+  "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+  "source": "hackernews",
+  "upvotes": 151,
+  "comments": 38,
+  "published_at": 1797037744,
+  "discussion": "https://news.ycombinator.com/item?id=50861500",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+  ],
+  "cross_source_count": 1,
+  "score": 15,
+  "image": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png",
+  "link_status": "ok",
+  "ko_title": "외교관이 보는 세계",
+  "summary": "",
+  "why": "외교관의 분석 방식은 드라마틱한 사건이 아닌 지루한 사실 확인에 최적화되어 있다. 이는 백엔드 시스템의 상태 모니터링이나 데이터 검증 로직 설계 시 참고할 수 있는 접근법이다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-12T16:00:06.794849+09:00",
+  "batch_label": "12월 12일 16:00"
+ },
+ {
   "title": "Introducing GPT‑6.3 Astra",
   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
   "source": "rss",

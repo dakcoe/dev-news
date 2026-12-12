@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T16:00:38+09:00",
-   "total": 14,
-   "counts": {
-    "ok": 12,
-    "github": 2
-   },
-   "failures": []
-  },
-  {
    "at": "2026-12-03T00:00:33+09:00",
    "total": 17,
    "counts": {
@@ -510,6 +501,22 @@
    "failures": [
     {
      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-12T16:00:35+09:00",
+   "total": 14,
+   "counts": {
+    "ok": 11,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
      "source": "hackernews",
      "reason": "robots"
     }
