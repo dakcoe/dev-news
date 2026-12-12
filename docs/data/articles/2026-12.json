@@ -1,5 +1,344 @@
 [
  {
+  "title": "Critical security update in Home Assistant 2026.12.2",
+  "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+  "source": "hackernews",
+  "upvotes": 116,
+  "comments": 114,
+  "published_at": 1797095095,
+  "discussion": "https://news.ycombinator.com/item?id=50867211",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+  ],
+  "cross_source_count": 1,
+  "score": 74,
+  "image": "https://www.home-assistant.io/images/blog/2026-12-critical-security-update-in-home-assistant-2026-12-2/art.webp",
+  "link_status": "ok",
+  "ko_title": "Home Assistant 2026.12.2 보안 업데이트",
+  "summary": "Trail of Bits가 orjson 라이브러리의 심각한 취약점을 공개했고, Home Assistant가 2026.12.2 버전으로 즉시 패치를 배포했다. Nabu Casa는 2026.12.1 이하 버전의 원격 접근을 일시 중단하고, 업데이트 후 정상화한다. 업데이트 방법은 OS, Core, Container 각각에 안내되어 있다.",
+  "why": "Home Assistant를 운영 중인 환경이라면 2026.12.2로 즉시 업데이트해야 한다. 2026.12.1 이하 버전은 원격 접근이 차단되므로 정상화를 위해 패치가 필수다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "devops-infra",
+   "release"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "source": "hackernews",
+  "upvotes": 239,
+  "comments": 56,
+  "published_at": 1797097367,
+  "discussion": "https://news.ycombinator.com/item?id=50867581",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "MediaTek AP 드라이버: WPA2/WPA3 인증 우회, SAE 키 복구, 사전 인증 DoS 등",
+  "summary": "MediaTek의 폐쇄형 Wi-Fi AP 드라이버 mt_wifi에 WPA2·WPA3 인증 우회와 SAE 키 복구, 사전 인증 단계에서 서비스 거부 공격이 가능함이 확인됐다. 공격은 Wi-Fi 비밀번호를 모르는 장치로도 수행할 수 있다. 해당 취약점은 OpenWrt와 오픈소스 mt76 드라이버로 교체하면 완화된다.",
+  "why": "OpenWrt와 오픈소스 mt76 드라이버로 교체해야 인증 우회와 서비스 거부를 막을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "open-source"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "petergpt / cpp-3d-styles",
+  "url": "https://github.com/petergpt/cpp-3d-styles",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 296,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/petergpt/cpp-3d-styles"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 296,
+  "score": 65,
+  "image": "https://opengraph.githubassets.com/1/petergpt/cpp-3d-styles",
+  "link_status": null,
+  "ko_title": "petergpt / cpp-3d-styles — C++ 3D 스타일",
+  "summary": "이 GitHub 저장소는 C++ 코드로 3D 영화를 만들 수 있는 630개의 스타일을 제공한다. 각 스타일은 6초 길이의 데모 영상, 적용 방법 레시피, 그리고 해당 C++ 구현을 포함한다. Night Shift, Twelve Steps from the Sea, Parkour 등 여러 테마별 영화 컬렉션을 다운로드해 코드와 영상을 직접 확인할 수 있다.",
+  "why": "C++로 3D 씬을 코드로 표현하면 특정 움직임 타이밍만 수정하고 나머지는 유지할 수 있다. 각 스타일별 C++ 구현과 레시피를 참고해 에이전트 기반 렌더링 파이프라인을 구성할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "106 stars in 24 days: nine skills for dev.to",
+  "url": "https://dev.to/naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 6,
+  "published_at": 1797092921.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimg.naheel.me%2Fimg%2Fdev-skills-v21-cover",
+  "link_status": "ok",
+  "ko_title": "24일 만에 106 스타: dev.to용 아홉 가지 스킬",
+  "summary": "개발자는 dev.to에 글을 올리는 사람들을 위한 에이전트 스킬 모음인 dev-skills를 11월 18일에 오픈소스로 공개했다. 12월 12일 기준 106 스타, 30 커밋, 4 릴리즈, 1 포크, 이슈 없이 CI 통과 상태다. `npx skills add naheel0/dev-skills` 한 명령으로 전체를 설치할 수 있다. 도구 사용 중 API 필드 무시, 로그 누락, 조회수 기준 오류 등 다섯 가지 문제점을 발견했다.",
+  "why": "dev.to API의 cover_image_url 필드는 200 응답을 주며 데이터를 조용히 삭제하므로, 실제 필드명은 main_image다. 로그 기반 감사 도구는 게시글 목록을 스캔하지 않아 누락된 글을 감지하지 못한다. 50뷰 미만에서는 참여율이 비어 있으며, 이는 문서에 없는 코드 내 임계값 때문이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "url": "https://github.com/McFredward/TableTop-Beamer",
+  "source": "hackernews",
+  "upvotes": 227,
+  "comments": 50,
+  "published_at": 1797094970,
+  "discussion": "https://news.ycombinator.com/item?id=50867196",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/McFredward/TableTop-Beamer"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/McFredward/TableTop-Beamer",
+  "link_status": null,
+  "ko_title": "TableTop-Beamer: 보드게임용 대기 투사 매핑",
+  "summary": "짧은 거리 천장 프로젝터를 이용해 보드게임에 실시간 분위기 효과를 투사한다. 스마트폰으로 방별로 애니메이션을 트리거하고, 보드 카메라로 투사 위치를 자동 보정한다. Nemesis 시리즈에서는 게임 상태에 따라 효과를 자동으로 적용하고, AI가 제어하는 Xeno 플레이어도 선택적으로 사용할 수 있다.",
+  "why": "보드게임 물리 상태를 카메라로 감지해 투사 효과를 자동 동기화하는 구조다. 물리 보드와 디지털 렌더링을 연동하는 프로젝트에 적용 가능한 패턴이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "Your email validation is quietly letting fake signups through",
+  "url": "https://dev.to/visionwei/your-email-validation-is-quietly-letting-fake-signups-through-35k8",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 1,
+  "comments": 16,
+  "published_at": 1797090939.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/visionwei/your-email-validation-is-quietly-letting-fake-signups-through-35k8"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpdpqg43lilaw2o00zl1v.png",
+  "link_status": "ok",
+  "ko_title": "이메일 검증이 가짜 회원가입을 놓치고 있다",
+  "summary": "이메일 검증 로직이 도메인에 catch-all 설정이 있으면 100점 유효점수를 부여해 허위 주소를 허용한다. 저자는 점수 상한을 75점으로 낮추고 유효여부를 false로 전환했다. 또한 80자 이상 로컬 파트도 100점으로 처리되는 버그를 수정했다.",
+  "why": "회원가입 폼에서 catch-all 도메인을 유효한 주소로 처리하면 가짜 계정이 섞여 들어온다. 이메일 검증 로직의 점수 상한을 75로 낮추고 유효 여부를 false로 바꿔야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "My payment scanner went quiet for two and a half hours and nothing told me",
+  "url": "https://dev.to/wallacemyem/my-payment-scanner-went-quiet-for-two-and-a-half-hours-and-nothing-told-me-bge",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 4,
+  "comments": 10,
+  "published_at": 1797094657.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/wallacemyem/my-payment-scanner-went-quiet-for-two-and-a-half-hours-and-nothing-told-me-bge"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbudgiepay.online%2Fog.png",
+  "link_status": "ok",
+  "ko_title": "내 결제 스캐너가 2시간 반 동안 멈추었고 아무 알림도 없었다",
+  "summary": "BudgiePay 결제 시스템의 블록 스캐너가 TRON·Polygon 등에서 월간 API 할당량 초과로 2시간 반 정지했다. 오류 본문에 월간 용량 제한 초과 메시지가 포함돼 있었으며, 상태 코드만 로그에 남겨 문제 원인을 파악하지 못했다. 해결책으로 오류 본문을 기록하고, 다중 RPC 제공자를 구성해 장애 시 자동 전환하도록 변경했다.",
+  "why": "블록체인 결제 시스템에서 RPC 할당량 초과로 스캐너가 멈추면 결제 확인이 지연된다. 오류 본문까지 기록하고 다중 RPC 제공자를 구성해 장애 시 자동 전환하도록 설정을 바꿔야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "Your refusal counter is right, and still lying to you",
+  "url": "https://dev.to/galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 0,
+  "comments": 15,
+  "published_at": 1797099958.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzf1kyz9nuwbhozvkmh2b.png",
+  "link_status": "ok",
+  "ko_title": "거절 카운터는 정확하지만 여전히 당신을 속인다",
+  "summary": "거절 방지 가드레일이 잘못된 이유를 기록하면 실제보다 더 나쁜 판단을 초래한다. 두 종류의 버그(버킷 오류와 합산 오류)가 각각 전체 카운트는 맞지만 세부 구분을 틀리게 만든다. 하나의 결정에 대해 정확히 하나의 최종 이유만을 기록하도록 설계하면 이러한 문제를 방지할 수 있다.",
+  "why": "거절 사유를 잘못 기록하면 주간 분석에서 규칙 효과나 모델 품질을 오해하게 된다. 사유를 필수 필드로 강제해 하나의 결정에 정확히 하나의 최종 이유만 남기도록 설계해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "CustodianSpire / Lossless-Scaling-2026",
+  "url": "https://github.com/CustodianSpire/Lossless-Scaling-2026",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 549,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/CustodianSpire/Lossless-Scaling-2026"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 549,
+  "score": 49,
+  "image": "https://opengraph.githubassets.com/1/CustodianSpire/Lossless-Scaling-2026",
+  "link_status": null,
+  "ko_title": "CustodianSpire / Lossless-Scaling-2026",
+  "summary": "Lossless Scaling은 이미지와 비디오를 품질 저하 없이 크기 조정할 수 있는 다목적 애플리케이션이다. 여러 포맷과 알고리즘을 지원하며, 어떤 해상도에서도 선명함을 유지한다. 다양한 플랫폼에서 사용할 수 있다.",
+  "why": "백엔드나 AI 개발 업무와 직접적인 연관이 없어 확인이나 조치가 필요 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "My Hindi search makes 4 TMDB calls to fix unreadable titles — then caches a half-failed result as complete",
+  "url": "https://dev.to/krish_verma_77e28d3fd63ca/my-hindi-search-makes-4-tmdb-calls-to-fix-unreadable-titles-then-caches-a-half-failed-result-as-3mle",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 1,
+  "comments": 11,
+  "published_at": 1797090717.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/krish_verma_77e28d3fd63ca/my-hindi-search-makes-4-tmdb-calls-to-fix-unreadable-titles-then-caches-a-half-failed-result-as-3mle"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqq2wlehs0g9n29f0u7lv.png",
+  "link_status": "ok",
+  "ko_title": "내 힌디어 검색이 TMDB 호출 4번을 수행해 읽을 수 없는 제목을 고치고—반쪽 실패 결과를 완전으로 캐시",
+  "summary": "힌디어 검색 시 TMDB가 힌디어 번역이 없을 경우 일본어 등 원본 언어 제목을 반환해 UI가 깨지는 문제를 해결했다. 이를 위해 힌디어 모드에서는 각 미디어 타입당 힌디어와 영어 두 번씩, 총 네 번의 API 호출을 병렬로 수행하고 결과를 병합한다. 병합 후 영어 제목을 우선 표시하고, 일본어·중국어 문자가 남아 있으면 해당 결과를 제외한다.",
+  "why": "TMDB의 언어 폴백이 원본 문자를 반환해 UI가 깨지는 문제를 방지하려면 검색 시 이중 호출과 병합 로직이 필요하다. 일본어·중국어 문자가 섞인 결과를 필터링하는 가드레일이 없으면 데이터 정상이어도 화면이 깨져 보인다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "showcase"
+  ],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
+  "title": "The abc conjecture [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "source": "hackernews",
+  "upvotes": 423,
+  "comments": 423,
+  "published_at": 1797099074,
+  "discussion": "https://news.ycombinator.com/item?id=50867875",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://opengraph.githubassets.com/81931d11e450a7eb63103fd9d4c79a65d151d521cf1942224743fe3929f38933/openai/math",
+  "link_status": "ok",
+  "ko_title": "The abc conjecture",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-13T08:00:06.714363+09:00",
+  "batch_label": "12월 13일 08:00"
+ },
+ {
   "title": "Search smuggling: AI rigs its research to prove its point",
   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
   "source": "hackernews",
