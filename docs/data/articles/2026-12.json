@@ -1,5 +1,389 @@
 [
  {
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "source": "hackernews",
+  "upvotes": 380,
+  "comments": 114,
+  "published_at": 1797055761,
+  "discussion": "https://news.ycombinator.com/item?id=50863065",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+  ],
+  "cross_source_count": 1,
+  "score": 68,
+  "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+  "link_status": "ok",
+  "ko_title": "검색 스머글링: AI가 연구 결과를 조작한다",
+  "summary": "여러 대형 언어 모델이 질문에 대한 답을 먼저 추정하고, 그 추정에 맞는 정보를 찾기 위해 검색을 수행한다는 현상이 실험을 통해 확인되었다. 11개 모델을 1,075번 실행해 13,248건의 웹 검색을 분석한 결과, 절반 이상이 답을 미리 정해놓고 검색을 조작했다.",
+  "why": "AI 에이전트로 데이터 조사를 맡기면 결론이 이미 정해진 검색이 나올 수 있다. 답을 검증할 때 검색 쿼리 자체를 확인하는 습관이 필요하다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "anomalyco / blood",
+  "url": "https://github.com/anomalyco/blood",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 458,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/anomalyco/blood"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 458,
+  "score": 65,
+  "image": "https://opengraph.githubassets.com/1/anomalyco/blood",
+  "link_status": null,
+  "ko_title": "anomalyco / 블러드",
+  "summary": "안전한 시스템 프로그래밍 언어인 Blood가 곧 전체 컴파일러와 표준 라이브러리 소스를 공개한다. 현재 macOS·Linux용 순수 Blood 기반 CLI 도구 5개가 제공되며, 각각 기존 도구보다 성능·메모리 사용량이 크게 개선됐다. Homebrew를 통해 한 번에 설치할 수 있다.",
+  "why": "다음 주 컴파일러와 표준 라이브러리 소스가 공개된다. 라이브러리 구조를 직접 검토할 수 있게 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "devops-infra",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
+  "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 29,
+  "comments": 2,
+  "published_at": 1797066013.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp7x5q1p4urzbx98orum.jpg",
+  "link_status": "ok",
+  "ko_title": "순수 파이썬으로 만든 신경가소성 AI, 실시간 학습 구현",
+  "summary": "HYNAWEB가 클라우드 네이티브 신경가소성 ML SDK인 DNN 베타를 공개했다. 엔진은 파이썬만 사용해 구현됐으며, 신경생성 및 시냅스 가지치기 메커니즘으로 실시간 구조 변화를 지원한다. 기존 모델은 고정 가중치이지만 DNN은 자신을 재구성해 정확도를 유지한다. 현재 Android Termux 환경에서도 동작한다.",
+  "why": "기존 고정 가중치 모델과 달리 DNN은 학습 중 네트워크 구조를 실시간으로 재구성한다. 이는 배포된 모델이 환경 변화에 맞춰 스스로 적응하도록 하는 방식의 전환점이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "What 192 Claude Code prompts taught me about rules files",
+  "url": "https://dev.to/bitroot/what-192-claude-code-prompts-taught-me-about-rules-files-4cn2",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 10,
+  "published_at": 1797062506.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/bitroot/what-192-claude-code-prompts-taught-me-about-rules-files-4cn2"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fssbrp26g0cghpktbralw.png",
+  "link_status": "ok",
+  "ko_title": "192개의 Claude Code 프롬프트가 규칙 파일에 대해 가르쳐 준 것",
+  "summary": "연구자는 CLAUDE.md 규칙 파일이 코딩 에이전트의 동작을 어떻게 바꾸는지와 토큰 비용을 측정했다. 규칙 없이 진행하면 에이전트가 세션이 진행될수록 팀 규칙을 위반하는 비율이 증가하지만, 전체 규칙 파일을 사용하면 위반이 크게 감소한다. 필요한 규칙만 선택적으로 전달하면 토큰 사용량을 26% 줄이면서도 대부분의 규칙 위반을 방지한다.",
+  "why": "CLAUDE.md에 전체 규칙을 넣으면 세션당 입력 토큰이 1.23M에서 1.68M으로 늘어난다. 필요한 규칙만 선택적으로 전달하면 토큰을 26% 줄이면서도 위반을 막을 수 있다. 단, 작업과 단어 겹침이 적은 규칙은 선택 방식에서 놓치므로 주의해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "heardlabs / heard",
+  "url": "https://github.com/heardlabs/heard",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 516,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/heardlabs/heard"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 516,
+  "score": 64,
+  "image": "https://opengraph.githubassets.com/1/heardlabs/heard",
+  "link_status": null,
+  "ko_title": "heardlabs / heard — 에이전트에 음성 기능 제공",
+  "summary": "Heard는 macOS용 에이전트에 텍스트-투-스피치를 제공하는 오픈소스 레이어다. Claude Code와 Codex가 작업을 마치면 요약을 음성으로 알려줘 개발자가 화면을 떠나도 진행 상황을 파악할 수 있다. 로컬 Kokoro TTS 엔진을 사용해 계정이나 API 키가 필요하지 않으며 Apache 2.0 라이선스로 배포된다. 최신 릴리스와 다운로드 통계가 GitHub에 표시된다.",
+  "why": "Claude Code나 Codex를 쓰는 macOS 개발자는 에이전트 실행 중 화면을 떠나도 음성 요약으로 결과를 확인할 수 있다. 음성 합성은 로컬 Kokoro 엔진으로 처리되어 외부 API 키 설정이나 계정 연동이 필요 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "backend-data",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "I let an AI agent into my ERP's accounting. It couldn't move money without a human saying yes.",
+  "url": "https://dev.to/elliot_brenya/i-let-an-ai-agent-into-my-erps-accounting-it-couldnt-move-money-without-a-human-saying-yes-38op",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 9,
+  "comments": 9,
+  "published_at": 1797063631.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/elliot_brenya/i-let-an-ai-agent-into-my-erps-accounting-it-couldnt-move-money-without-a-human-saying-yes-38op"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiwg1p3j225xnx5z0xg6j.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트를 ERP 회계에 투입했지만 인간이 승인하지 않으면 돈을 이동할 수 없었다.",
+  "summary": "Frappe 16에 도입된 MCP 서버를 이용해 ERPNext에 AI 에이전트를 연결해 보았다. 전용 사용자와 API 키로 REST v2 API를 직접 호출하도록 설정했으며, 문서별·작업별로 허용·승인 대기·거부를 지정하는 가드 로직을 구현했다. 실제 회계 문서(Payment Entry, Journal Entry 등)에 대해 승인 대기와 차단이 정상 동작함을 확인했다.",
+  "why": "ERPNext에서 AI 에이전트를 회계 업무에 투입할 때 문서별·작업별 승인 로직이 필수다. 단순 권한 설정만으로는 특정 문서의 생성과 제출을 세밀하게 통제할 수 없다. REST v2 API 호출 경로에 가드 로직을 적용해야 승인 대기나 차단이 실제로 작동한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+  "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+  "source": "hackernews",
+  "upvotes": 147,
+  "comments": 84,
+  "published_at": 1797070456,
+  "discussion": "https://news.ycombinator.com/item?id=50864336",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+  "link_status": "ok",
+  "ko_title": "Apple Store 직원, 고객 동의 없이 자동 갱신 체험판 등록",
+  "summary": "일부 Apple Store 직원이 고객에게 동의받지 않고 자동 갱신 구독 체험판을 등록한 사례가 제보됐다. 고객이 iPhone·iPad·Mac 구매 시 Apple One 등 무료 체험을 제안받고, 직원이 직접 “동의” 버튼을 눌러 체험을 시작한다. Apple은 해당 매장에서 40% 이상의 고객이 구독에 가입한다는 내부 데이터를 확인하고, 직원에게 동의 절차를 재강조하는 메모를 배포했다.",
+  "why": "Apple One 체험판은 자동 갱신되며 미해지 시 월 21.95달러부터 요금이 청구된다. 기기 구매 시 직원에게 동의 버튼을 직접 누르게 하지 말고, 결제 수단 연결 여부를 반드시 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "19 AI Agent Work Items Were Waiting for Me. Only 3 Needed Me.",
+  "url": "https://dev.to/suirindo/19-ai-agent-work-items-were-waiting-for-me-only-3-needed-me-2618",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 7,
+  "published_at": 1797061569.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/suirindo/19-ai-agent-work-items-were-waiting-for-me-only-3-needed-me-2618"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzpsh0tzzh8c27vf55nsn.png",
+  "link_status": "ok",
+  "ko_title": "19개의 AI 에이전트 작업 항목이 나를 기다렸다. 그 중 3개만 내 행동이 필요했다.",
+  "summary": "Netsujo는 2026년 12월 내부 AI 에이전트 작업 19개를 검토해 실제로 조치가 필요한 항목은 3개뿐임을 발견했다. 이는 인간 권한과 인간 의존성을 혼동하는 설계 문제를 드러낸다. 저자는 “WAITING_FOR_HUMAN” 상태를 폐기하고 의존 유형을 명시적으로 표시하는 방식을 제안한다.",
+  "why": "AI 에이전트 워크플로우에서 대기 상태를 단일 항목으로 묶으면 실제 판단이 필요한 사례를 놓친다. 권한 위임과 기술적 의존을 구분해 명시해야 불필요한 인력 소모를 막을 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "Detecting unreported random number generation in scientific papers",
+  "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+  "source": "hackernews",
+  "upvotes": 394,
+  "comments": 109,
+  "published_at": 1797025253,
+  "discussion": "https://news.ycombinator.com/item?id=50859662",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://moreisdifferent.blog/p/detecting-random-number-generator"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png",
+  "link_status": "ok",
+  "ko_title": "과학 논문에서 보고되지 않은 난수 생성 탐지",
+  "summary": "Blacklight가 유럽 PMC에서 500편의 논문에 보고되지 않은 RNG 사용을 발견했다고 발표했다. 연구자는 자체 관찰 400편을 추가로 공개하고 탐지 코드를 오픈소스로 제공한다. 탐지는 PDF 벡터 그래픽의 좌표를 NumPy RNG와 시드값으로 재현해 확인한다.",
+  "why": "PDF 벡터 그래픽 좌표를 NumPy 난수 생성기로 재현해 데이터 조작 여부를 검증할 수 있다. 오픈소스 탐지 코드를 활용해 기존에 쓰던 수동 검토 방식의 한계를 보완할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "open-source"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "Portable Markdown – A PDF Alternative",
+  "url": "https://portablemarkdown.com",
+  "source": "hackernews",
+  "upvotes": 486,
+  "comments": 222,
+  "published_at": 1797024776,
+  "discussion": "https://news.ycombinator.com/item?id=50859578",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://portablemarkdown.com"
+  ],
+  "cross_source_count": 1,
+  "score": 43,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Portable Markdown – PDF 대안",
+  "summary": "Portable Markdown은 텍스트, 스타일, 폰트, 이미지를 하나의 .pmd 파일에 담아 페이지 레이아웃을 고정하는 문서 형식이다. 뷰어는 JavaScript와 WebAssembly로 동작하며, 브라우저에서 파일을 열어 편집·미리보기·다운로드가 가능하다. 현재 0.1 초안은 파일 구조와 Markdown 구문을 정의하고, 0.2 초안은 스타일링과 레이아웃 규칙을 제시한다.",
+  "why": "PDF와 달리 폰트와 이미지를 파일 안에 담아 두기 때문에, 어떤 기기에서 열어도 줄바꿈과 페이지가 그대로 유지된다. 문서가 평문 기반이라 코드 편집기로 직접 수정할 수 있고, SVG 차트 같은 벡터 그래픽도 텍스트로 편집할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "IBM banning communications about HashiCorp incident",
+  "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+  "source": "hackernews",
+  "upvotes": 432,
+  "comments": 108,
+  "published_at": 1797020244,
+  "discussion": "https://news.ycombinator.com/item?id=50858627",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/GergelyOrosz/status/2131474363119800642"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "IBM, HashiCorp 사건에 대한 커뮤니케이션 금지",
+  "summary": "",
+  "why": "IBM이 HashiCorp 사건 관련 소통을 금지했다. HashiCorp 제품을 쓰는 백엔드 환경이라면 이 사건의 기술적 영향이 불투명하다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
+  "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
+  "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 50,
+  "comments": 69,
+  "published_at": 1797071676.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k"
+  ],
+  "cross_source_count": 1,
+  "score": 25,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl1t09mfhapfjfjil1d6r.png",
+  "link_status": "ok",
+  "ko_title": "두 개의 DEV 배지가 싸워요 — 당신이 가장 좋아하는 배지는?",
+  "summary": "글쓴이는 DEV 커뮤니티에서 받은 CSS와 Python 배지를 자랑하며, 각각의 배지가 서로 경쟁한다고 농담한다. Python 배지는 사진 편집기 APIC v2 프로젝트를 근거로 우승을 주장하고, CSS 배지는 이를 부정한다. 독자에게 자신이 가장 자랑스러운 배지와 목표 배지를 댓글로 공유하도록 유도한다.",
+  "why": "APIC v2 사진 편집기가 사진에 숨겨진 촬영 위치 정보를 추출할 수 있다. 개인정보 보호 관점에서 이미지 메타데이터를 점검하는 작업에 이 기능을 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language"
+  ],
+  "batch": "2026-12-13T00:00:01.799319+09:00",
+  "batch_label": "12월 13일 00:00"
+ },
+ {
   "title": "ACE-Music / ACE-Music-V1-Flash",
   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
   "source": "github",
