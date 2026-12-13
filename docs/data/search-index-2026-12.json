@@ -1,5 +1,172 @@
 [
  {
+  "t": "Bluesky 로그인 지원 Datasette, 그리고 Datasette 권한 소개 (Advent Day 12)",
+  "u": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "security",
+   "backend-data"
+  ],
+  "d": "2026-12-13",
+  "o": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "x": "새로 출시된 datasette-auth-atproto 플러그인은 AT Protocol 기반 신원을 이용해 Datasette에 바로 로그인할 수 "
+ },
+ {
+  "t": "erick-hj010 / vpngate-auto-sub (일본·한국 가정용 광대역 자동 구독)",
+  "u": "https://github.com/erick-hj010/vpngate-auto-sub",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "devops-infra",
+   "open-source"
+  ],
+  "d": "2026-12-13",
+  "o": "erick-hj010 / vpngate-auto-sub",
+  "x": "VPN Gate 공개 자원봉사 노드를 일본·한국 가정용 광대역 IP로 자동 전환해 장기 사용이 가능하도록 하는 스크립트와 템플릿 모음이다. Gi"
+ },
+ {
+  "t": "알츠하이머 논문에서 재사용된 이미지 발견",
+  "u": "https://science.caseyhandmer.com/alzheimers/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "research"
+  ],
+  "d": "2026-12-13",
+  "o": "I found re-used images in Alzheimer's papers",
+  "x": "저자는 100달러 이하의 토큰을 사용해 이미지 재사용을 탐지했으며, 인용 횟수가 높은 200개 연구 그룹 중 17곳에서 이미지가 재활용된 사례를"
+ },
+ {
+  "t": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+  "u": "https://math.mit.edu/~drew/erh/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "devops-infra"
+  ],
+  "d": "2026-12-13",
+  "o": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "x": "OpenAI가 수학 라이브러리 Mathlib 위에 1,081 모듈·199,784줄 코드로 구현한 확장 리만 가설 증명이 192코어 AWS 인스턴"
+ },
+ {
+  "t": "NeurIPS 2026: 시간을 투자할 가치가 있는 10편 논문 (그리고 회의가 실제로 의미한 바)",
+  "u": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "research"
+  ],
+  "d": "2026-12-13",
+  "o": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+  "x": "NeurIPS 2026이 시드니, 애틀랜타, 파리 3개 도시에서 동시에 개최됐으며, 논문 제출 수가 30,709건으로 사상 최대를 기록했다. 주"
+ },
+ {
+  "t": "PWA 설치가 훨씬 쉬워졌습니다",
+  "u": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "web",
+   "backend-data"
+  ],
+  "d": "2026-12-13",
+  "o": "Installing PWA just became way easier",
+  "x": "Microsoft Edge와 기타 Chromium 기반 브라우저에 Web Install API가 도입돼 웹 앱에 설치 버튼을 직접 제공한다. 개"
+ },
+ {
+  "t": "Seagate, 내년 HDD 공급 전량 매진·가격 인상으로 수요 테스트",
+  "u": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "devops-infra",
+   "industry"
+  ],
+  "d": "2026-12-13",
+  "o": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+  "x": "Seagate가 내년 전체 HDD 생산량을 미리 판매하고 가격을 지속적으로 올리며 수요를 확인하고 있다. 고객이 높은 가격을 받아들이면서도 14"
+ },
+ {
+  "t": "MCP 서버를 신뢰하기 전에, 빈 입력으로 도구를 실행하라",
+  "u": "https://dev.to/galagent/before-you-trust-an-mcp-server-run-its-tools-on-nothing-3298",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "d": "2026-12-13",
+  "o": "Before you trust an MCP server, run its tools on nothing",
+  "x": "MCP 서버는 에이전트에게 시스템 상태를 전달하는 증인 역할을 한다. 답변이 올바른지보다 빈 입력에 대한 서버의 동작을 테스트하는 것이 중요하다"
+ },
+ {
+  "t": "네트워크 뷰가 콜드 드로우 시 느렸음: 일시정지가 병렬로 실행되고 오래된 로그 라인이 파싱되지 않음",
+  "u": "https://dev.to/ilya_mozerov_867dbdd91feb/our-network-view-was-slow-on-a-cold-draw-the-pauses-ran-in-parallel-and-old-log-lines-stopped-56cl",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [],
+  "d": "2026-12-13",
+  "o": "Our network view was slow on a cold draw: the pauses ran in parallel and old log lines stopped being parsed",
+  "x": "페이지 로드 시 각 장치의 일시정지 여부를 확인하던 서브프로세스 호출을 순차적으로 수행하던 기존 로직을 최대 8개의 스레드로 병렬 처리하도록 변"
+ },
+ {
+  "t": "QA 에이전트가 테스트가 통과돼도 INVALID라고 말하는 이유와 포착한 내용",
+  "u": "https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent"
+  ],
+  "d": "2026-12-13",
+  "o": "Why my QA agent says INVALID when the tests pass, and what it caught",
+  "x": "QA 에이전트는 테스트 결과와 테스트 자체의 신뢰성을 동시에 판단한다. 테스트가 통과해도 어설픈 테스트(단언 없음, 모킹, 스킵) 때문에 INV"
+ },
+ {
+  "t": "페이싯",
+  "u": "https://github.com/huami1314/Facet",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "language",
+   "open-source",
+   "release"
+  ],
+  "d": "2026-12-13",
+  "o": "huami1314 / Facet",
+  "x": "iOS용 커스터마이징 유틸리티로 Wallet 카드 아트워크, 홈 화면 앱 아이콘, 상태 표시줄, 전역 환경설정, 통화 녹음 톤 등을 편집할 수 "
+ },
+ {
+  "t": "접근성 엔진 벤치마크: 7개 엔진이 209개 W3C 사례에 대해 발표",
+  "u": "https://dev.to/kinti/accessibility-engine-benchmark-7-engines-against-209-w3c-cases-published-1nk9",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "research",
+   "release"
+  ],
+  "d": "2026-12-13",
+  "o": "Accessibility engine benchmark: 7 engines against 209 W3C cases published",
+  "x": "2026년 12월에 7개의 자동화 접근성 엔진을 209개의 W3C 사례에 적용해 측정한 결과를 공개했다. 엔진별 설정 차이와 사전 선정된 샘플 "
+ },
+ {
+  "t": "Ask HN: 당신이 가장 좋아하는 틈새 책은 무엇인가요?",
+  "u": "https://news.ycombinator.com/item?id=50865757",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-13",
+  "o": "Ask HN: What are your favorite niche books?"
+ },
+ {
   "t": "Home Assistant 2026.12.2 보안 업데이트",
   "u": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
   "m": "2026-12",

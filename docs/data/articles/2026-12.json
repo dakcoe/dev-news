@@ -1,5 +1,410 @@
 [
  {
+  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797119693.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+  ],
+  "cross_source_count": 1,
+  "score": 73,
+  "image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Bluesky 로그인 지원 Datasette, 그리고 Datasette 권한 소개 (Advent Day 12)",
+  "summary": "새로 출시된 datasette-auth-atproto 플러그인은 AT Protocol 기반 신원을 이용해 Datasette에 바로 로그인할 수 있게 한다. OAuth 설정 없이 플러그인만 설치하면 즉시 동작한다. 플러그인 사용법과 권한 관리에 대한 문서가 제공된다.",
+  "why": "Datasette 인스턴스에 Bluesky 로그인을 추가하려면 OAuth 제공자 설정을 생략할 수 있다. 플러그인 설치만으로 즉시 동작하므로 기존 인증 흐름을 바꾸지 않고도 신원 연동을 끝낼 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "backend-data"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "erick-hj010 / vpngate-auto-sub",
+  "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 161,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/erick-hj010/vpngate-auto-sub"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 161,
+  "score": 68,
+  "image": "https://opengraph.githubassets.com/1/erick-hj010/vpngate-auto-sub",
+  "link_status": null,
+  "ko_title": "erick-hj010 / vpngate-auto-sub (일본·한국 가정용 광대역 자동 구독)",
+  "summary": "VPN Gate 공개 자원봉사 노드를 일본·한국 가정용 광대역 IP로 자동 전환해 장기 사용이 가능하도록 하는 스크립트와 템플릿 모음이다. GitHub 저장소에서 클론하거나 `npx skills add` 명령으로 20여 종류의 AI 에이전트에 설치할 수 있다. 다섯 가지 배포 형태(공항 합병, 게이트웨이, 직접 연결, Cloudflare Worker, Docker 게이트웨이)를 제공한다.",
+  "why": "클라이언트 내핵이 Mihomo 1.19.34 미만이면 OpenVPN 노드를 인식하지 못해 구독이 정상 작동하지 않는다. 중요 계정이나 결제 정보는 이 경로를 통해 전송하면 안 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "I found re-used images in Alzheimer's papers",
+  "url": "https://science.caseyhandmer.com/alzheimers/",
+  "source": "hackernews",
+  "upvotes": 467,
+  "comments": 214,
+  "published_at": 1797111888,
+  "discussion": "https://news.ycombinator.com/item?id=50870018",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://science.caseyhandmer.com/alzheimers/"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "알츠하이머 논문에서 재사용된 이미지 발견",
+  "summary": "저자는 100달러 이하의 토큰을 사용해 이미지 재사용을 탐지했으며, 인용 횟수가 높은 200개 연구 그룹 중 17곳에서 이미지가 재활용된 사례를 발견했다. 전체 연구 오류의 약 90%가 아직 발견되지 않은 상태라고 밝혔다.",
+  "why": "알츠하이머 연구의 신뢰성 문제가 반복되는 만큼, 인용 전 이미지 검증 절차를 강화해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "url": "https://math.mit.edu/~drew/erh/",
+  "source": "hackernews",
+  "upvotes": 310,
+  "comments": 170,
+  "published_at": 1797115726,
+  "discussion": "https://news.ycombinator.com/item?id=50870672",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://math.mit.edu/~drew/erh/"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+  "summary": "OpenAI가 수학 라이브러리 Mathlib 위에 1,081 모듈·199,784줄 코드로 구현한 확장 리만 가설 증명이 192코어 AWS 인스턴스에서 모든 검증을 통과했다. 검증은 네트워크 차단 샌드박스에서 수행됐으며, 결과는 모두 성공으로 보고됐다.",
+  "why": "Lean 기반 형식 검증 파이프라인의 대규모 실전 적용 사례를 제공한다. 수학적 명제의 기계적 검증 워크플로우를 설계할 때 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "devops-infra"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+  "url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 16,
+  "comments": 1,
+  "published_at": 1797127698.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
+  "link_status": "ok",
+  "ko_title": "NeurIPS 2026: 시간을 투자할 가치가 있는 10편 논문 (그리고 회의가 실제로 의미한 바)",
+  "summary": "NeurIPS 2026이 시드니, 애틀랜타, 파리 3개 도시에서 동시에 개최됐으며, 논문 제출 수가 30,709건으로 사상 최대를 기록했다. 주요 트랙에서 9편의 베스트 페이퍼·러너업 논문과 Test of Time 수상 논문을 선정해 소개한다. 특히 Nemotron-Cascade는 단계별 강화학습으로 14B 모델이 대형 교사 모델을 능가하는 성과를 보였다.",
+  "why": "단계별 강화학습으로 14B 모델이 대형 교사 모델을 능가하는 성과를 확인했다. 혼합 학습 대신 도메인별 개별 단계를 적용하는 방식이 백엔드 추론 모델 설계에 참고가 된다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "research"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "Installing PWA just became way easier",
+  "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+  "source": "hackernews",
+  "upvotes": 147,
+  "comments": 47,
+  "published_at": 1797121300,
+  "discussion": "https://news.ycombinator.com/item?id=50871407",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://winblogs.thesourcemediaassets.com/sites/33/2020/09/Edge-Hero-scaled.jpg",
+  "link_status": "ok",
+  "ko_title": "PWA 설치가 훨씬 쉬워졌습니다",
+  "summary": "Microsoft Edge와 기타 Chromium 기반 브라우저에 Web Install API가 도입돼 웹 앱에 설치 버튼을 직접 제공한다. 개발자는 UI에 설치 버튼을 배치해 사용자가 클릭하면 브라우저가 설치 과정을 진행한다. 이 기능은 설치 흐름을 브라우저가 제어해 사용자의 의도를 보장한다.",
+  "why": "기존 브라우저 메뉴나 안내 문구 대신 앱 화면에 설치 버튼을 직접 넣을 수 있습니다. 사용자가 버튼을 누르면 브라우저가 설치 과정을 이어받아 의도를 확인합니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+  "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+  "source": "hackernews",
+  "upvotes": 152,
+  "comments": 101,
+  "published_at": 1797123938,
+  "discussion": "https://news.ycombinator.com/item?id=50871734",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg",
+  "link_status": "ok",
+  "ko_title": "Seagate, 내년 HDD 공급 전량 매진·가격 인상으로 수요 테스트",
+  "summary": "Seagate가 내년 전체 HDD 생산량을 미리 판매하고 가격을 지속적으로 올리며 수요를 확인하고 있다. 고객이 높은 가격을 받아들이면서도 14분기 연속 공급 부족이 이어지고 있다. 회사는 HAMR 기술을 적용한 30~50TB 제품 라인업을 통해 데이터센터 출하량을 확대할 계획이다.",
+  "why": "HDD 공급 부족이 14분기째 이어지며 가격 인상이 계속되고 있다. 데이터센터 저장장치 예산을 세울 때 이 가격 상승분을 반영해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "industry"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "Before you trust an MCP server, run its tools on nothing",
+  "url": "https://dev.to/galagent/before-you-trust-an-mcp-server-run-its-tools-on-nothing-3298",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 0,
+  "comments": 23,
+  "published_at": 1797120274.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/galagent/before-you-trust-an-mcp-server-run-its-tools-on-nothing-3298"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvgiq6x27z0b0ykbucq9o.png",
+  "link_status": "ok",
+  "ko_title": "MCP 서버를 신뢰하기 전에, 빈 입력으로 도구를 실행하라",
+  "summary": "MCP 서버는 에이전트에게 시스템 상태를 전달하는 증인 역할을 한다. 답변이 올바른지보다 빈 입력에 대한 서버의 동작을 테스트하는 것이 중요하다. 도구를 빈 인수로 호출하면 네 가지 결과가 나타나며, 이를 통해 서버 품질을 객관적으로 평가할 수 있다.",
+  "why": "에이전트가 빈 결과와 잘못된 호출을 구분하지 못해 잘못된 전제로 진행하는 사고를 막을 수 있다. MCP 서버를 통합할 때 빈 인자 호출 테스트를 수행해 오류 응답의 구체성을 검증해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "Our network view was slow on a cold draw: the pauses ran in parallel and old log lines stopped being parsed",
+  "url": "https://dev.to/ilya_mozerov_867dbdd91feb/our-network-view-was-slow-on-a-cold-draw-the-pauses-ran-in-parallel-and-old-log-lines-stopped-56cl",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 1,
+  "comments": 8,
+  "published_at": 1797121868.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/ilya_mozerov_867dbdd91feb/our-network-view-was-slow-on-a-cold-draw-the-pauses-ran-in-parallel-and-old-log-lines-stopped-56cl"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu56irwkce8q8ono1csqe.png",
+  "link_status": "ok",
+  "ko_title": "네트워크 뷰가 콜드 드로우 시 느렸음: 일시정지가 병렬로 실행되고 오래된 로그 라인이 파싱되지 않음",
+  "summary": "페이지 로드 시 각 장치의 일시정지 여부를 확인하던 서브프로세스 호출을 순차적으로 수행하던 기존 로직을 최대 8개의 스레드로 병렬 처리하도록 변경했다. 로그 파싱은 155,000줄을 전부 읽어 시간 계산을 수행했으며, 오류 발생 시 해당 장치 라인을 비우지 않도록 예외 처리를 추가했다. 수정된 코드는 `PAUSE_POOL_MAX` 상수로 동시 실행 수를 제한한다.",
+  "why": "일시정지 조회가 병렬로 바뀌어 콜드 스타트 지연이 줄었다. 조회 실패 시 해당 장치를 '확인 안 됨'으로 구분하므로 오해의 소지가 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "Why my QA agent says INVALID when the tests pass, and what it caught",
+  "url": "https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 7,
+  "comments": 2,
+  "published_at": 1797122839.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fde82cef9-8f56-4bfd-a2be-1322ffd688a3%2Fpublic",
+  "link_status": "ok",
+  "ko_title": "QA 에이전트가 테스트가 통과돼도 INVALID라고 말하는 이유와 포착한 내용",
+  "summary": "QA 에이전트는 테스트 결과와 테스트 자체의 신뢰성을 동시에 판단한다. 테스트가 통과해도 어설픈 테스트(단언 없음, 모킹, 스킵) 때문에 INVALID를 반환한다. 이번 업데이트에서는 Sonnet 리뷰어가 제거되고, 자체 검증 단계가 추가되었다.",
+  "why": "테스트가 통과해도 단언이 없거나 스킵된 경우 QA 에이전트가 INVALID를 반환한다. 코드 수정 권한이 없어 테스트 신뢰성만 검증하므로, 실패 원인을 직접 고치려면 개발자 에이전트로 되돌려야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "huami1314 / Facet",
+  "url": "https://github.com/huami1314/Facet",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 155,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/huami1314/Facet"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 155,
+  "score": 48,
+  "image": "https://opengraph.githubassets.com/1/huami1314/Facet",
+  "link_status": null,
+  "ko_title": "페이싯",
+  "summary": "iOS용 커스터마이징 유틸리티로 Wallet 카드 아트워크, 홈 화면 앱 아이콘, 상태 표시줄, 전역 환경설정, 통화 녹음 톤 등을 편집할 수 있다. SwiftUI 기반이며 최신 버전은 0.1.5이고 iOS 16.0-27.3 RC를 지원한다. 백업·복원 기능과 NeoSpring 재시작, 로그 뷰어도 포함한다.",
+  "why": "iOS 16.0부터 27.3 RC까지 지원하므로 최신 운영체제 환경에서도 커스터마이징이 가능하다. GPLv3 라이선스라 상업적 프로젝트에 직접 포함하려면 라이선스 조건을 검토해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "Accessibility engine benchmark: 7 engines against 209 W3C cases published",
+  "url": "https://dev.to/kinti/accessibility-engine-benchmark-7-engines-against-209-w3c-cases-published-1nk9",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 7,
+  "published_at": 1797128759.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kinti/accessibility-engine-benchmark-7-engines-against-209-w3c-cases-published-1nk9"
+  ],
+  "cross_source_count": 1,
+  "score": 43,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffwbzkh9179lyt7ccyfut.jpg",
+  "link_status": "ok",
+  "ko_title": "접근성 엔진 벤치마크: 7개 엔진이 209개 W3C 사례에 대해 발표",
+  "summary": "2026년 12월에 7개의 자동화 접근성 엔진을 209개의 W3C 사례에 적용해 측정한 결과를 공개했다. 엔진별 설정 차이와 사전 선정된 샘플 때문에 순위는 아니며, 측정 과정에서 작성자의 엔진에 3개의 버그가 발견되었다. 엔진 이름이 a11y-toolkit에서 Achander 5.64.0으로 바뀐 배경도 설명한다.",
+  "why": "W3C 사례 209개로만 측정했으므로 웹 전체에서 엔진 우열을 단정할 수 없다. 각 엔진은 자체 설정으로 실행되어 결과 해석에 주의가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "release"
+  ],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
+  "title": "Ask HN: What are your favorite niche books?",
+  "url": "https://news.ycombinator.com/item?id=50865757",
+  "source": "hackernews",
+  "upvotes": 347,
+  "comments": 410,
+  "published_at": 1797085154,
+  "discussion": "https://news.ycombinator.com/item?id=50865757",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50865757"
+  ],
+  "cross_source_count": 1,
+  "score": 0,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: 당신이 가장 좋아하는 틈새 책은 무엇인가요?",
+  "summary": "",
+  "why": "백엔드·AI 개발 업무와 직접적인 연관성이 없어 실질적 조치 사항이 없다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-13T16:00:05.958578+09:00",
+  "batch_label": "12월 13일 16:00"
+ },
+ {
   "title": "Critical security update in Home Assistant 2026.12.2",
   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
   "source": "hackernews",

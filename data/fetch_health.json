@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T16:00:34+09:00",
-   "total": 18,
-   "counts": {
-    "ok": 15,
-    "robots": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-04T00:00:33+09:00",
    "total": 16,
    "counts": {
@@ -520,6 +504,22 @@
      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
      "source": "hackernews",
      "reason": "blocked"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-13T16:00:35+09:00",
+   "total": 14,
+   "counts": {
+    "short": 1,
+    "ok": 11,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50865757",
+     "source": "hackernews",
+     "reason": "short"
     }
    ]
   }
