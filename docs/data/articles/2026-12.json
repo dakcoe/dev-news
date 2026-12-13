@@ -1,5 +1,414 @@
 [
  {
+  "title": "wrong-nebula / sculta",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1537,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/wrong-nebula/sculta"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1537,
+  "score": 72,
+  "image": "https://opengraph.githubassets.com/1/wrong-nebula/sculta",
+  "link_status": null,
+  "ko_title": "wrong-nebula / sculta — AI 에이전트를 위한 순수 Rust 3D 모델링 엔진",
+  "summary": "Sculta는 순수 Rust로 구현된 1.7 MB(네이티브)·0.8 MB(WASM) 크기의 헤드리스 3D 폴리헤드럴 모델링 엔진이다. 헤드리스 Blender(953 MB) 대비 77-89배 빠른 콜드 스타트와 530배 작은 바이너리 크기를 제공한다. 토큰 사용량을 3.5배 줄이고, 모델링 성공률을 16 pp 이상 끌어올렸다. AI 에이전트용 선언형 파이프 언어와 GPU 없이 동작하는 스튜디오 렌더러를 포함한다.",
+  "why": "AI 에이전트가 3D 모델링을 수행할 때 기존 헤드리스 Blender 대신 Sculta를 쓰면 토큰 소모가 3.5배 줄고 성공률이 16 pp 이상 오른다. 바이너리가 530배 작아지고 콜드 스타트가 77~89배 빨라져 에이전트 파이프라인의 지연과 비용 부담이 크게 낮아진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "rokartur / rscode",
+  "url": "https://github.com/rokartur/rscode",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 43,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/rokartur/rscode"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 43,
+  "score": 71,
+  "image": "https://opengraph.githubassets.com/1/rokartur/rscode",
+  "link_status": null,
+  "ko_title": "RSCode — Rust로 재구축한 Visual Studio Code",
+  "summary": "RSCode는 VS Code 1.150.0을 Rust와 GPUI로 네이티브 앱으로 포팅한 프로젝트다. 벤치마크에서 공식 VS Code와 Zed보다 시작 시간·CPU·메모리 사용량이 크게 개선됐다. macOS·Linux·Windows용 바이너리를 제공한다.",
+  "why": "기존 VS Code 확장 생태계를 그대로 유지하면서 네이티브 앱으로 전환할 수 있다. 대형 저장소 작업 시 메모리 사용량이 크게 줄어 백엔드 개발 환경에 유리하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "hardware",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "How a Windows file explorer opens System32 in 12 ms",
+  "url": "https://dev.to/shadijhade/how-a-windows-file-explorer-opens-system32-in-12-ms-4icc",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 2,
+  "comments": 2,
+  "published_at": 1797157848.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shadijhade/how-a-windows-file-explorer-opens-system32-in-12-ms-4icc"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F531bnfl1ry0nb1nqeb1x.png",
+  "link_status": "ok",
+  "ko_title": "Windows 파일 탐색기가 System32를 12 ms에 여는 방법",
+  "summary": "Glint은 Windows용 무료 오픈소스 파일 탐색기로, 폴더 열기, 폴더 크기 계산, 검색을 한 번의 파일 조회와 NTFS MFT 직접 읽기로 최적화했다. 100 000개 파일 폴더를 11 ms에 열고, 전체 폴더 크기를 0.4 ms에 계산한다. 서비스가 USN 저널을 주기적으로 읽어 인덱스를 최신 상태로 유지한다.",
+  "why": "NTFS MFT를 직접 읽어 폴더 크기를 계산하는 방식은 기존 파일 탐색기의 순차 스캔과 다르다. 대용량 폴더에서 즉각적인 크기 확인이 필요한 작업 시 기존 도구 대비 체감 지연이 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "open-source"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "antoniaci / blackbird",
+  "url": "https://github.com/antoniaci/blackbird",
+  "source": "github",
+  "upvotes": 61,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/antoniaci/blackbird"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 61,
+  "score": 62,
+  "image": "https://opengraph.githubassets.com/1/antoniaci/blackbird",
+  "link_status": null,
+  "ko_title": "antoniaci / blackbird",
+  "summary": "Blackbird는 600개 이상의 플랫폼에서 사용자명·이메일을 빠르게 검색하고, 무료 AI 기반 프로파일링을 제공하는 OSINT CLI 도구다. 커뮤니티 프로젝트인 WhatsMyName을 활용해 오탐률을 낮추고 결과 품질을 높인다. 스마트 필터·PDF·CSV 내보내기·완전 자동 분석 기능을 하나의 명령줄 인터페이스에서 사용할 수 있다. 설치는 레포지토리 클론 후 파이썬 패키지 설치 또는 OTinstaller를 통한 자동 설치가 가능하다.",
+  "why": "OSINT 조사 시 600개 이상 플랫폼에서 사용자 정보를 수동으로 확인하던 절차를 단일 명령어로 대체할 수 있다. 무료 AI 프로파일링 기능은 민감한 정보 없이 사이트 이름만 전송해 사용자 행동 패턴을 분석한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "dev-tools",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "abhinavxd / libredesk",
+  "url": "https://github.com/abhinavxd/libredesk",
+  "source": "github",
+  "upvotes": 169,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/abhinavxd/libredesk"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 169,
+  "score": 60,
+  "image": "https://opengraph.githubassets.com/1/abhinavxd/libredesk",
+  "link_status": null,
+  "ko_title": "libredesk — 오픈소스 자체 호스팅 고객 지원 소프트웨어",
+  "summary": "libredesk는 이메일, 실시간 채팅, WhatsApp을 하나의 바이너리로 제공하는 오픈소스 고객 지원 솔루션이다. 공유 인박스, 팀 기반 조직, 자동화 규칙, AI 기반 답변 초안 및 지식베이스 검색 기능을 포함한다. 셀프 호스팅이 가능해 자체 인프라에 배포할 수 있다.",
+  "why": "이메일·채팅·WhatsApp을 단일 바이너리로 통합해 별도 인프라 없이 배포할 수 있다. AI가 지식베이스를 검색해 답변 초안을 작성하므로 백엔드 개발자가 직접 NLP 파이프라인을 구축할 필요가 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+  "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+  "source": "hackernews",
+  "upvotes": 71,
+  "comments": 41,
+  "published_at": 1797161443,
+  "discussion": "https://news.ycombinator.com/item?id=50875205",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://www.kaust.edu.sa/images/kaustlibraries/publishingimages/news/2026/cooling-textile-hero-image.tmb-th1200x600.png?Culture=en&sfvrsn=5f75bb42_1",
+  "link_status": "ok",
+  "ko_title": "엔지니어링 섬유가 극한 더위에서 피부를 최대 12°C까지 식힌다",
+  "summary": "KAUST 연구진이 전기 없이도 피부를 식히고 땀에 의한 박테리아 성장을 억제하는 폴리머 광섬유 기반 섬유 “Anti-B”를 개발했다. 이 섬유는 키토산과 폴리옥시메틸렌을 수소 결합으로 결합해 기존 냉각 섬유보다 땀에 강하고 항균성을 갖는다. 기존 냉각 섬유에 사용되던 금속산화물 나노입자와 금속-유기 골격체는 땀에 노출되면 성능이 저하되거나 건강 위험이 있을 수 있다.",
+  "why": "기존 냉각 섬유에 쓰이던 금속산화물 나노입자는 땀에 노출되면 성능이 떨어진다. 이 섬유는 전원이 필요 없고 땀에 강해 극한 더위 환경에서 착용 시 피부 온도를 낮춘다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "Keeping health check noise out of a Caddy access log",
+  "url": "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 8,
+  "comments": 3,
+  "published_at": 1797159600.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5moh8pemnwolrvgc1gni.png",
+  "link_status": "ok",
+  "ko_title": "Caddy 접근 로그에서 헬스 체크 소음 제거",
+  "summary": "Caddy 2.11.8에 새로 추가된 log_level 지시어가 헬스 체크 요청을 로그에서 제외시키는 것이 아니라, 기본 INFO 레벨 때문에 DEBUG 레벨 요청이 자동으로 필터링된다는 것을 확인했다. 로그 블록에 레벨을 DEBUG로 설정하면 헬스 체크도 함께 기록된다.",
+  "why": "Caddy 2.11.8의 log_level 지시어는 헬스 체크 요청을 숨기는 기능이 아니다. 로그 블록의 기본 레벨이 INFO이므로 DEBUG로 태그된 요청이 자동으로 필터링된다. 로그 블록에 DEBUG 레벨을 명시적으로 설정하면 헬스 체크 기록이 다시 나타난다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "WebRTC without the mystery: STUN, TURN, signaling and what production really costs",
+  "url": "https://dev.to/axel_michel_1e86c3b3aa48a/webrtc-without-the-mystery-stun-turn-signaling-and-what-production-really-costs-2icn",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 0,
+  "comments": 4,
+  "published_at": 1797163203.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/axel_michel_1e86c3b3aa48a/webrtc-without-the-mystery-stun-turn-signaling-and-what-production-really-costs-2icn"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd7ta5rkrgsff0kff68ej.png",
+  "link_status": "ok",
+  "ko_title": "WebRTC의 미스터리 해소: STUN, TURN, 시그널링 및 실제 운영 비용",
+  "summary": "이 가이드는 WebRTC 자체는 무료이지만 실제 서비스에서는 시그널링 서버, TURN 릴레이, 다자 통화용 미디어 서버가 필요함을 설명한다. 공개 STUN 서버는 무료지만 SLA가 없으며, TURN 사용량은 전체 세션의 10~25%를 차지해 비용이 발생한다. 4명 이상 참여 시 SFU가 필요하고, HTTPS와 인증된 시그널링 서버가 필수이다.",
+  "why": "공개 STUN 서버는 SLA가 없어 프로덕션에서 신뢰할 수 없다. TURN 트래픽이 전체 세션의 10~25%를 차지하므로 대역폭 비용을 미리 잡아야 한다. 4명 이상 통화 시 SFU 서버가 필수이므로 아키텍처를 재설계해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "OSS Potluck Party Winner Is... 🏆🐈",
+  "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 47,
+  "comments": 4,
+  "published_at": 1797167672.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/oss-potluck-party-winner-is-2i91"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb56wpxvi8bmfk8gvic7q.gif",
+  "link_status": "ok",
+  "ko_title": "OSS Potluck 파티 우승자는...",
+  "summary": "OSSvitals는 공개 데이터를 기반으로 GitHub 조직의 저장소 건강을 매일 점수화해 대시보드로 제공한다. 9가지 메트릭을 CHAOSS와 OpenSSF Scorecard와 연계해 점수를 산출하고, 추세 분석·변화 감지를 지원한다. 현재 Open edX·Moneta·Necoz 등 세 조직에 적용 중이며, 자동 PR 생성·복구 스니펫 등 자동화 기능을 포함한다.",
+  "why": "AGPL-3.0 라이선스이므로 기업 프로젝트에 직접 통합하려면 라이선스 검토가 필요하다. AI 에이전트가 저장소 상태를 읽을 수 있는 MCP 엔드포인트를 제공한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+  "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 30,
+  "comments": 0,
+  "published_at": 1797170579.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg",
+  "link_status": "ok",
+  "ko_title": "우리 Product Hunt 데모는 Blender와 Claude, 네 대의 노트북, 그리고 낯선 사람들의 렌더링 팜을 사용했습니다",
+  "summary": "LiveReview는 위험 점수를 시각화한 3D 데모 영상을 Product Hunt에 공개해 #2 제품으로 선정됐으며, 현재 AppSumo에서 평생 이용권을 $59에 제공한다. 영상 제작에 Blender와 AI 도구, 네 대의 노트북으로 구성된 렌더링 팜을 활용했으며, 기존 모션 그래픽 툴로는 차별화된 표현이 어려워 새로운 접근 방식을 시도했다.",
+  "why": "기존 모션 그래픽 툴로는 차별화된 3D 표현이 어렵다는 한계가 확인됐다. Blender와 AI 도구를 결합해 복잡한 3D 씬을 제작하는 방식이 대안이 될 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "industry"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+  "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+  "source": "hackernews",
+  "upvotes": 283,
+  "comments": 226,
+  "published_at": 1797167405,
+  "discussion": "https://news.ycombinator.com/item?id=50875995",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+  ],
+  "cross_source_count": 1,
+  "score": 52,
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
+  "link_status": "ok",
+  "ko_title": "의료비에 짓눌린 미국인, 의료 기업 CEO는 43억 달러 수령",
+  "summary": "2025 회계연도에 미국 상위 237개 의료 기업 CEO 평균 연봉이 1,430만 달러에서 1,700만 달러로 19% 상승했다. 최고 연봉자는 레너드 슐레퍼(Regeneron)로 5억 1,400만 달러를 받았다. 전체 350명 CEO가 합계 43억 달러를 벌어들였다.",
+  "why": "이 기사는 의료 산업 경영진의 보상 구조를 다루며, 백엔드나 AI 개발 업무와 직접적인 연관성이 없다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "industry"
+  ],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "Ask HN: What are you optimistic about?",
+  "url": "https://news.ycombinator.com/item?id=50872798",
+  "source": "hackernews",
+  "upvotes": 326,
+  "comments": 659,
+  "published_at": 1797135407,
+  "discussion": "https://news.ycombinator.com/item?id=50872798",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50872798"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: 당신은 무엇에 낙관하고 있나요",
+  "summary": "HN에 연례 질문 시리즈를 도입하려는 시도이며, edge.org의 “What are you optimistic about?” 질문을 링크로 제공한다.",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
+  "title": "Cat Petting Simulator",
+  "url": "https://pet-the-cat.pages.dev/",
+  "source": "hackernews",
+  "upvotes": 378,
+  "comments": 122,
+  "published_at": 1797106767,
+  "discussion": "https://news.ycombinator.com/item?id=50869171",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://pet-the-cat.pages.dev/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "고양이 쓰다듬기 시뮬레이터",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-14T00:00:01.776597+09:00",
+  "batch_label": "12월 14일 00:00"
+ },
+ {
   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
   "source": "rss",

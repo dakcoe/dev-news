@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T00:00:33+09:00",
-   "total": 16,
-   "counts": {
-    "blocked": 1,
-    "ok": 11,
-    "github": 3,
-    "robots": 1
-   },
-   "failures": [
-    {
-     "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-     "source": "hackernews",
-     "reason": "blocked"
-    },
-    {
-     "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-04T08:00:33+09:00",
    "total": 18,
    "counts": {
@@ -518,6 +496,27 @@
    "failures": [
     {
      "url": "https://news.ycombinator.com/item?id=50865757",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T00:00:28+09:00",
+   "total": 14,
+   "counts": {
+    "ok": 8,
+    "short": 2,
+    "github": 4
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50872798",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://pet-the-cat.pages.dev/",
      "source": "hackernews",
      "reason": "short"
     }
