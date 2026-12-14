@@ -1,5 +1,528 @@
 [
  {
+  "title": "4,000 commits for a weather app? Where the work actually went, compared with 7 open-source apps",
+  "url": "https://dev.to/rafalpienkowski/4000-commits-for-a-weather-app-where-the-work-actually-went-compared-with-7-open-source-apps-55bf",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 6,
+  "published_at": 1797278385.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/rafalpienkowski/4000-commits-for-a-weather-app-where-the-work-actually-went-compared-with-7-open-source-apps-55bf"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6l6byu5ztetj6cvch45y.png",
+  "link_status": "ok",
+  "ko_title": "날씨 앱에 4,000 커밋? 실제 작업 비중과 7개 오픈소스 앱 비교",
+  "summary": "Meteogram 앱은 4,011 커밋 중 53%가 테스트만 변경하고 32%는 코드와 테스트를 함께 수정했다. 테스트 라인은 앱 라인당 약 10배 규모이며, 비슷한 연령의 다른 앱에서도 유사한 비율이 나타났다. 기존 인간이 만든 오픈소스 iOS 날씨 앱들은 테스트 비중이 크게 낮았다.",
+  "why": "AI 에이전트가 만든 앱은 테스트 코드가 앱 코드의 10배에 달한다. 기존 오픈소스 앱의 테스트 비중이 훨씬 낮았던 것과 대비된다. AI 기반 개발 시 테스트 유지보수 비용이 커질 수 있음을 시사한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "open-source",
+   "science"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Tell Congress: No ID Checks for Open Models",
+  "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+  "source": "hackernews",
+  "upvotes": 366,
+  "comments": 68,
+  "published_at": 1797265937,
+  "discussion": "https://news.ycombinator.com/item?id=50892409",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://osaidefense.org/campaigns/stop-the-trace-act/"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://osaidefense.org/og/campaigns/stop-the-trace-act.png",
+  "link_status": "ok",
+  "ko_title": "의회에 알리세요: 오픈 모델에 신원 확인 금지",
+  "summary": "2026년 12월 9일, 미국 하원의원 조시 고트하이머와 존 물레나르가 H.R. 11301, TRACE 법안을 발의했다. 이 법안은 특정 오픈 AI 모델을 다운로드하려면 이름·국가·소속·인증 이메일·전화번호를 제공하도록 요구하고, 모델 업로드자는 정부 발급 신분증을 제출해야 한다. 적용 대상은 ‘우려되는 외국 실체’가 만든 모델과 그 파생 모델이며, 현재는 하원 에너지·상업 위원회에만 상정된 상태이다.",
+  "why": "파인튜닝이나 양자화만 해도 해당 모델로 간주되어 미국 개발자의 자체 버전까지 신원 확인 대상이 된다. 모델 다운로드 기록에 IP 주소와 일시까지 저장되며, 소규모 호스트도 동일한 의무를 진다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "I traced a docs agent with Sentry. It showed my bill 3.8x too high, and the cause was one missing field",
+  "url": "https://dev.to/anishisbusy/i-traced-a-docs-agent-with-sentry-it-showed-my-bill-38x-too-high-and-the-cause-was-one-missing-1c8d",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 7,
+  "comments": 2,
+  "published_at": 1797269178.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/anishisbusy/i-traced-a-docs-agent-with-sentry-it-showed-my-bill-38x-too-high-and-the-cause-was-one-missing-1c8d"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr0wxogxncjtr54mm44vc.png",
+  "link_status": "ok",
+  "ko_title": "Sentry로 추적한 Docs 에이전트, 누락된 필드 하나로 청구액 3.8배 상승",
+  "summary": "개발자가 Sentry, Stripe, Supabase, Cloudflare 문서 사이트에서 동작하는 Docs 에이전트를 만들고 Sentry Agent Tracing으로 성능을 측정했다. 20개의 스크립트 대화와 7번의 릴리즈를 통해 7개의 문제를 찾아 수정했으며, 누락된 필드 하나가 청구액을 3.8배 높인 원인으로 밝혀졌다. 프로젝트는 DeepSeek v4.1 Flash 모델과 Python 기반 툴링 루프를 사용한다.",
+  "why": "llms.txt 기반 문서 검색 에이전트를 만들 때 누락된 필드가 비용에 미치는 영향을 추적할 수 있다. Sentry Agent Tracing으로 릴리즈별 성능 변화를 비교하는 구조를 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "devops-infra",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Gemini Agent",
+  "url": "https://gemini.google/overview/agent/",
+  "source": "hackernews",
+  "upvotes": 340,
+  "comments": 179,
+  "published_at": 1797268351,
+  "discussion": "https://news.ycombinator.com/item?id=50893169",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://gemini.google/overview/agent/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+  "link_status": "ok",
+  "ko_title": "Gemini 에이전트",
+  "summary": "구글의 Gemini 에이전트는 대화형 인터페이스를 통해 일정 관리, 이메일 요약, 가격 비교 등 여러 작업을 자동으로 처리한다. 모바일에서 무료로 제공되며 70개 이상의 언어를 지원한다. 사용자는 대화를 이어가며 백그라운드 작업을 맡기고 필요 시 결과를 검토할 수 있다.",
+  "why": "모바일에서 무료로 쓸 수 있어 별도 비용 없이 에이전트 기반 워크플로우를 시험해 볼 수 있다. Gmail과 Calendar 연동으로 일정 충돌이나 미결제 고지 같은 이벤트를 능동적으로 알려주는 방식이 기존 수동 확인과 다르다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Approve the Exact Action Your AI Agent Will Execute",
+  "url": "https://dev.to/pavelespitia/approve-the-exact-action-your-ai-agent-will-execute-54h3",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 4,
+  "comments": 3,
+  "published_at": 1797265252.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/pavelespitia/approve-the-exact-action-your-ai-agent-will-execute-54h3"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsh9c5le4lp8mzqmhywe6.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트가 실행할 정확한 작업 승인",
+  "summary": "지원 에이전트가 티켓 상태를 변경 제안하고 검토자가 승인하지만, 승인 대기 중 다른 운영자가 티켓을 닫으면 원래 제안이 다시 적용될 위험이 있다. 이를 방지하기 위해 제안 시 현재 티켓 리비전과 변경 내용을 저장하고, 승인 시 해당 리비전이 일치하는지 확인한다. SQLite 메모리 DB 예제로 제안 저장·승인 흐름을 구현한다.",
+  "why": "AI 에이전트 승인 대기 중 상태가 바뀌면 원래 제안이 다시 적용될 수 있다. 리비전 매칭 로직을 적용해 승인 시점의 데이터 정합성을 확보해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "hardware"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "My RAG bot refused 10/10 out-of-scope questions — and 10 of 30 it should have answered",
+  "url": "https://dev.to/diyor-ai/my-rag-bot-refused-1010-out-of-scope-questions-and-10-of-30-it-should-have-answered-1bjh",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 10,
+  "comments": 6,
+  "published_at": 1797266587.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/diyor-ai/my-rag-bot-refused-1010-out-of-scope-questions-and-10-of-30-it-should-have-answered-1bjh"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft9dxpvbqdegu85yxgdob.png",
+  "link_status": "ok",
+  "ko_title": "내 RAG 봇이 범위 외 질문 10개를 거부했으며 답변해야 할 30개 중 10개를 거부",
+  "summary": "25개의 영문 도움말 페이지와 다국어 질문 세트를 사용해 만든 지원 챗봇을 평가한 결과, 문서에 없는 10개의 질문은 모두 거부했지만 답변 가능한 30개 질문 중 10개도 거부했다. 평가 파이프라인은 BM25와 multilingual-e5-base 기반 하이브리드 검색, Claude Haiku 생성 모델, 그리고 자동 정답 비교를 포함한다. 전체 코드와 결과는 GitHub 저장소에서 확인할 수 있다.",
+  "why": "RAG 시스템에서 정답을 거부하는 오거부율이 3분의 1에 달할 수 있음을 보여준다. 검색 정확도가 높아도 생성 모델이 문서를 근거로 답을 내지 못하면 서비스 품질이 떨어진다. 평가 시 정답 거부 사례를 반드시 포함해 오거부율을 함께 측정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "showcase"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797271200.0,
+  "merged_sources": [
+   "OpenAI",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/meet-skydive",
+   "https://openai.com/index/meet-skydive/"
+  ],
+  "cross_source_count": 2,
+  "score": 57,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Skydive 만나보기",
+  "summary": "Skydive는 macOS용 ChatGPT 데스크톱 앱에 새롭게 추가된 인터페이스로, 음성이나 텍스트 입력만으로 컴퓨터를 실시간으로 제어한다. 기존 ChatGPT 대비 10배 이상 빠른 속도로 화면 클릭, 타이핑, 앱 탐색 등을 수행한다. 현재 유럽 경제 지역·영국·스위스 제외 모든 Pro 사용자와 전 세계 Business Premium 사용자에게 제공된다.",
+  "why": "macOS에서 ChatGPT 데스크톱 앱을 쓰는 Pro 또는 Business Premium 사용자라면 지금 바로 음성이나 텍스트로 화면 조작을 지시할 수 있다. 기존 컴퓨터 사용 기능보다 10배 이상 빠르므로 반복적인 앱 탐색이나 타이핑 작업에 즉시 적용해 볼 만하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Command-Z: Undo for AI Agents on Google Cloud",
+  "url": "https://dev.to/googleai/command-z-undo-for-ai-agents-on-google-cloud-8h4",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 19,
+  "comments": 4,
+  "published_at": 1797263997.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/googleai/command-z-undo-for-ai-agents-on-google-cloud-8h4"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fcommand-z%2Fbanner-command-z.png",
+  "link_status": "ok",
+  "ko_title": "Command-Z: 구글 클라우드 AI 에이전트용 실행 취소",
+  "summary": "AI 에이전트가 주요 사용자로 떠오르면서 기존 클라우드 인프라의 되돌릴 수 없는 문제점이 부각된다. 저자는 실행 취소·복구 기능을 설계해야 한다고 주장하고, GitHub 저장소를 통해 구현 예시를 제공한다. 현재 시스템은 비결정적 에이전트 오류를 완전히 차단하지 못한다는 점을 지적한다.",
+  "why": "AI 에이전트가 시스템의 주요 사용자로 바뀌면서 기존 인프라의 되돌릴 수 없는 문제가 부각된다. 결정적 게이트와 샌드박스로 비결정적 오류를 완전히 막을 수 없으므로 실행 취소 기능을 설계해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Introducing a model router for Claude Enterprise",
+  "url": "https://claude.com/resources/articles/auto-model-router",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797206400.0,
+  "origin_url": "https://claude.com/blog/auto-model-router",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/auto-model-router",
+   "https://claude.com/resources/articles/auto-model-router"
+  ],
+  "cross_source_count": 1,
+  "score": 56,
+  "image": "https://claude.com/ko/resources/articles/auto-model-router/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Claude Enterprise용 모델 라우터 도입",
+  "summary": "베타 기능인 Auto가 관리자가 활성화하면 기본 모델 선택기를 자동으로 설정한다. 첫 메시지의 작업 유형을 분석해 Claude Haiku 5.5, Sonnet 5.5, Opus 5.5 중 적절한 모델을 선택해 비용과 성능을 균형 있게 관리한다.",
+  "why": "Claude Enterprise를 쓰는 조직이라면 관리자 설정에 따라 모델 선택이 자동화된다. 복잡한 작업은 Opus 5.5, 간단한 작업은 Haiku 5.5가 자동 배정되어 비용과 성능을 조절한다. 첫 메시지가 인사나 일반적인 질문이면 Sonnet 5.5로 시작한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "release",
+   "industry"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797284984.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/ibm-research/programmatic-inference"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+  "link_status": "ok",
+  "ko_title": "프로그램적 추론: 요청을 자체 검증 프로그램으로 컴파일",
+  "summary": "IBM Research가 제안한 프로그램적 추론(ProgInf)은 요청별 파이썬 프로그램을 생성하고, 그 프로그램이 모델 호출을 검증·재시도하도록 한다. 생성기는 경량 LoRA 어댑터로 학습하고, 실행기는 원본 Granite 모델을 그대로 사용한다. Mellea 라이브러리를 활용해 체크와 수정을 포함한 파이썬 코드를 자동 작성한다. 3B·8B 규모의 Granite 4.1에 적용해 7개 벤치마크에서 성능 향상을 보였다.",
+  "why": "응답 검증 로직을 앱 코드에서 분리해 요청별 파이썬 프로그램으로 자동화할 수 있다. LoRA 어댑터만 학습하고 실행기는 기존 모델을 그대로 쓰는 방식이라 도입 비용이 낮다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "language"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Introducing the reseller program for the Claude Partner Network",
+  "url": "https://claude.com/resources/articles/introducing-reseller-program",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797206400.0,
+  "origin_url": "https://claude.com/blog/introducing-reseller-program",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/introducing-reseller-program",
+   "https://claude.com/resources/articles/introducing-reseller-program"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://claude.com/ko/resources/articles/introducing-reseller-program/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Claude 파트너 네트워크 리셀러 프로그램 소개",
+  "summary": "Anthropic이 한국·일본 9개 파트너와 함께 리셀러 프로그램을 시작한다. 파트너는 현지 언어·통화로 Claude를 판매하고 도입 지원을 제공한다. 파트너는 Anthropic 교육·인증을 통해 전문 역량을 확보한다.",
+  "why": "삼성SDS, LG CNS 등 국내 4개사가 Claude 리셀러로 참여한다. 이들은 현지 통화로 Claude를 판매하고 도입을 지원한다. 기존 클라우드 약정 금액을 활용해 Claude를 재판매할 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "release",
+   "industry"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "shrincsnet / shrincs.review",
+  "url": "https://github.com/shrincsnet/shrincs.review",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 9,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/shrincsnet/shrincs.review"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 9,
+  "score": 44,
+  "image": "https://opengraph.githubassets.com/1/shrincsnet/shrincs.review",
+  "link_status": null,
+  "ko_title": "shrincsnet / shrincs.review",
+  "summary": "분산형 투명 보안 리뷰 프로젝트가 Bitcoin용 해시 기반 서명 스킴 SHRINCS 초안을 검토한다. AI 에이전트가 작업을 수행하고 결과를 공개 풀 리퀘스트로 제출한다. 프로토콜 버전 0.3.6과 서명 파일이 제공된다.",
+  "why": "AI 에이전트가 보안 리뷰를 수행하고 결과를 공개 풀 리퀘스트로 제출하는 방식이다. 백엔드 개발자는 에이전트 간 적대적 검증 구조를 참고해 자동화 파이프라인을 설계할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Permission received from Arm to keep running this site",
+  "url": "https://arm.jonpalmisc.com/?date=20261214",
+  "source": "hackernews",
+  "upvotes": 597,
+  "comments": 76,
+  "published_at": 1797272929,
+  "discussion": "https://news.ycombinator.com/item?id=50894458",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://arm.jonpalmisc.com/?date=20261214"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Arm으로부터 사이트 운영 허가 받음",
+  "summary": "커뮤니티의 강력한 반응으로 Arm에 연락해 사이트 운영 허가를 얻었다. 이제 Armv8-A·Armv9-A 문서 사이트가 지속된다.",
+  "why": "Armv8-A와 Armv9-A 문서 사이트가 삭제 통보 후에도 계속 운영된다. 해당 아키텍처의 명령어나 시스템 레지스터를 검색할 때 이 사이트를 안심하고 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "Ask HN: How do you deal with AI anxiety?",
+  "url": "https://news.ycombinator.com/item?id=50890747",
+  "source": "hackernews",
+  "upvotes": 481,
+  "comments": 608,
+  "published_at": 1797259812,
+  "discussion": "https://news.ycombinator.com/item?id=50890747",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50890747"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "AI 불안에 어떻게 대처하나요?",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry",
+   "career-culture"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "No home",
+  "url": "https://ethanmarcotte.com/wrote/no-home/",
+  "source": "hackernews",
+  "upvotes": 249,
+  "comments": 93,
+  "published_at": 1797272113,
+  "discussion": "https://news.ycombinator.com/item?id=50894248",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://ethanmarcotte.com/wrote/no-home/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://ethanmarcotte.com/opengraph/no-home-ca1c02374d9c47bb5475721f4446a1b7.png",
+  "link_status": "ok",
+  "ko_title": "No home",
+  "summary": "",
+  "why": "디자인 도구가 작업 중 마이크를 활성화한 채 모달을 띄우며 사용자 동의 없이 녹음할 수 있음을 시사한다. 클라이언트 프로젝트나 민감한 코드를 다루는 환경에서는 해당 도구의 오디오 수집 정책을 즉시 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "url": "https://openai.com/index/norad-tracks-santa-2026",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797278400.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/norad-tracks-santa-2026"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "OpenAI와 NORAD, ‘NORAD 트랙스 산타’에 휴일 마법을 더하다",
+  "summary": "OpenAI와 NORAD가 ChatGPT 내에 새로운 휴일 체험을 추가했다. 엘프 복장 디자인, 맞춤 장난감 만들기, 이야기 창작 등 세 가지 활동을 제공한다. 해당 체험은 www.NORADSanta.org의 ‘NORAD Holiday Workshop’에서 이용 가능하다.",
+  "why": "백엔드나 AI 개발 업무와 직접적인 연관성이 없어 기술적 조치나 설정 변경이 필요 없다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-15T08:00:06.755774+09:00",
+  "batch_label": "12월 15일 08:00"
+ },
+ {
   "title": "DeepSeek-v4.1-Flash-1214",
   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
   "source": "hackernews",
