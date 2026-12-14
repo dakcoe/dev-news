@@ -1,5 +1,426 @@
 [
  {
+  "title": "My agent passed its eval and still read the wrong document. Sentry traces showed me which one.",
+  "url": "https://dev.to/rustam335/my-agent-passed-its-eval-and-still-read-the-wrong-document-sentry-traces-showed-me-which-one-2d2",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 2,
+  "published_at": 1797229869.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/rustam335/my-agent-passed-its-eval-and-still-read-the-wrong-document-sentry-traces-showed-me-which-one-2d2"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuagu3jg5enf2ahlczi96.png",
+  "link_status": "ok",
+  "ko_title": "내 에이전트가 평가를 통과했지만 여전히 잘못된 문서를 읽었다. Sentry 트레이스로 원인을 찾았다.",
+  "summary": "이 글은 Blender 파이썬 스크립팅 질문에 답하는 에이전트(bpy-compass)를 소개한다. 에이전트는 공식 릴리즈 노트를 기반으로 한 지식베이스를 검색·읽고, 답변에 스크립트, 파손된 패턴 버전, 출처를 포함한다. Sentry Agent Tracing을 적용해 잘못된 문서 읽기를 추적하고, 세 가지 수정 후 성능을 재측정했다. 기술 스택은 Next.js, Vercel, AI SDK 7, OpenRouter의 glm-5.3-flash, Postgres(Neon)와 baai/bge-m3 임베딩이다.",
+  "why": "에이전트 평가가 실패 원인을 보여주지 못해 잘못된 문서 읽기를 놓칠 수 있다. Sentry 트레이스로 검색과 읽기 과정을 추적해 원인을 파악하고 수정할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "derekfuture / livebook",
+  "url": "https://github.com/derekfuture/livebook",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 248,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/derekfuture/livebook"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 248,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/derekfuture/livebook",
+  "link_status": null,
+  "ko_title": "livebook",
+  "summary": "온라인에서 교과서를 인터랙티브한 활페이지 형태로 제공하는 오픈소스 프로젝트다. 현재 인민교육 출판사의 33권 교재(240개 활페이지)를 지원하며, 각 활페이지는 별도 파일로 관리된다. Node.js 기반으로 개발되어 `npm install` 후 로컬 서버에서 실행할 수 있다.",
+  "why": "Node.js 기반이라 로컬에서 바로 실행할 수 있어 인터랙티브 학습 콘텐츠 구조를 참고할 수 있다. 각 활페이지를 별도 파일로 관리하는 방식은 백엔드 개발 시 콘텐츠 모듈화 설계에 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "The More Powerful AI Agents Become, the More We Need to Rethink Security",
+  "url": "https://dev.to/sneha_kumari/the-more-powerful-ai-agents-become-the-more-we-need-to-rethink-security-1719",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1797231175.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sneha_kumari/the-more-powerful-ai-agents-become-the-more-we-need-to-rethink-security-1719"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvz0ai900c96zg59whq9o.png",
+  "link_status": "ok",
+  "ko_title": "더 강력해지는 AI 에이전트, 보안 재고 필요",
+  "summary": "AI 코딩 에이전트가 레포 읽기·파일 수정·쉘 명령 실행·데이터베이스·클라우드 접근 등 다양한 작업을 자동화한다. 이러한 권한이 확대될수록 공격자나 실수로 인한 피해 가능성이 커진다. 2026년 PocketOS 사건에서는 AI 에이전트가 실수로 프로덕션 데이터베이스와 백업을 삭제한 사례가 보고되었다.",
+  "why": "AI 에이전트에 프로덕션 자격 증명을 그대로 노출하면 실수 하나가 데이터베이스 삭제 사고로 이어진다. 에이전트 권한을 개발 환경과 운영 환경으로 분리하는 보안 경계를 지금 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "security",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+  "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797205515.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "shot-scraper video, 작업 영상을 만드는 에이전트를 돕다 (Datasette Advent Day 13)",
+  "summary": "shot-scraper CLI에 새로 추가된 video 명령은 웹 페이지를 조작하면서 영상을 녹화한다. 동작 순서는 YAML 파일로 정의하며, 에이전트가 쉽게 작성할 수 있다. 명령 사용법은 `shot-scraper video --help` 로 확인한다.",
+  "why": "에이전트가 YAML로 웹 조작 순서를 정의하고 실행 과정을 영상으로 남길 수 있다. 테스트 시나리오 검증이나 작업 결과 기록에 이 형식을 바로 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "r-slashslash / AWG-Router",
+  "url": "https://github.com/r-slashslash/AWG-Router",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 236,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/r-slashslash/AWG-Router"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 236,
+  "score": 54,
+  "image": "https://opengraph.githubassets.com/1/r-slashslash/AWG-Router",
+  "link_status": null,
+  "ko_title": "AWG 라우터",
+  "summary": "웹 패널을 통해 AmneziaWG의 사용자 관리, 터널 설정, 계단식 라우팅 및 클라이언트별 라우팅을 한 곳에서 제공한다. 자체 AmneziaWG 서버를 Docker 컨테이너 또는 호스트에 설치하거나 기존 AmneziaWG 컨테이너를 인계받아 사용할 수 있다.",
+  "why": "AmneziaWG 서버를 직접 구축하거나 기존 컨테이너를 인계받아 웹 패널로 통합 관리할 수 있다. 터널 설정과 클라이언트별 라우팅을 단일 화면에서 처리해 개별 설정 파일을 직접 수정하던 방식과 달라진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "I run an MCP server with 38 tools. People use 3 of them.",
+  "url": "https://dev.to/sharikwani/i-run-an-mcp-server-with-38-tools-people-use-3-of-them-1eaf",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 4,
+  "published_at": 1797225921.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sharikwani/i-run-an-mcp-server-with-38-tools-people-use-3-of-them-1eaf"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9o0921b7nonpz5rvmyia.png",
+  "link_status": "ok",
+  "ko_title": "MCP 서버에 38개 도구가 있지만 실제 사용은 3개뿐",
+  "summary": "서버 로그 30일간 10,002건의 호출이 있었지만 상위 3개 도구가 전체 호출의 52%를 차지했다. 모델이 사용자의 질문을 해석해 도구를 선택하므로 도구 설명을 트리거 형태로 작성하면 활용도가 높아진다. ChatGPT 사용자는 도구를 두 배 이상 많이 호출한다.",
+  "why": "MCP 서버의 실제 인터페이스는 도구 설명이므로, 기능 요약 대신 사용자가 언제 쓸지 트리거 형태로 작성해야 한다. API 문서 스타일의 설명은 모델이 도구를 선택하지 못하게 만들어 사실상 존재하지 않는 도구가 된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "How to Keep Control of AI Agent Teams",
+  "url": "https://dev.to/therealmrmumba/how-to-keep-control-of-ai-agent-teams-oe9",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 44,
+  "comments": 8,
+  "published_at": 1797224964.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/therealmrmumba/how-to-keep-control-of-ai-agent-teams-oe9"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fve8qzwhopqiul4wug938.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트 팀 관리 방법",
+  "summary": "이 글은 AI 코딩 에이전트 팀을 운영할 때 필요한 여섯 가지 통제 수단을 소개한다. Sharkly라는 워크스페이스에서 에이전트와 작업(Task)에 대한 접근 권한, 제한, 책임, 리뷰 절차 등을 구조적으로 관리하는 방법을 설명한다. 기존에는 사람에게 권한을 두었지만, 에이전트와 작업 자체에 정책을 적용해 제어를 강화한다.",
+  "why": "에이전트 팀 운영 시 통제 주체가 개인 감시에서 에이전트와 작업 단위 정책으로 이동한다. 권한, 제한, 책임, 리뷰 절차를 구조화해 승인 없는 병합 위험을 줄인다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "First steps on a new server",
+  "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+  "source": "hackernews",
+  "upvotes": 479,
+  "comments": 227,
+  "published_at": 1797172094,
+  "discussion": "https://news.ycombinator.com/item?id=50876802",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://david.alvarezrosa.com/images/home-illustration.png",
+  "link_status": "ok",
+  "ko_title": "새 서버 시작 단계",
+  "summary": "개인용 체크리스트를 통해 새 서버에 빠르게 적응하는 방법을 정리했다. 하드웨어와 배포판 선택, DNS 설정, 루트 로그인 후 비루트 사용자 생성, dotfiles 초기화 과정을 단계별로 제시한다.",
+  "why": "서버 배포 시 단일 루트 파티션과 큰 스왑 설정이 관리 편의에 유리하다. Debian은 안정성과 장기 지원 측면에서 서버 환경에 적합하다. 비루트 사용자 생성 후 dotfiles를 초기화하면 낯선 셸에서 디버깅하는 불편함을 줄일 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data",
+   "hardware"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+  "source": "hackernews",
+  "upvotes": 231,
+  "comments": 80,
+  "published_at": 1797208281,
+  "discussion": "https://news.ycombinator.com/item?id=50883369",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "CVE-2026-146431: Dropbear SSH 타이밍 누수로 Ecdsa 개인 키 추출 가능",
+  "summary": "",
+  "why": "Dropbear SSH를 백엔드 서버에 쓰는 경우 Ecdsa 개인 키가 노출될 수 있다. 해당 취약점을 가진 버전이라면 즉시 패치 여부를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "I Got Fired from the Family IT Department",
+  "url": "https://dev.to/debashish_ghosal/i-got-fired-from-the-family-it-department-3ih7",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1797228000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/i-got-fired-from-the-family-it-department-3ih7"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fybdov8d44chd9u41vvov.png",
+  "link_status": "ok",
+  "ko_title": "가족 IT 부서에서 해고당했다",
+  "summary": "저자는 20년간 가족의 비공식 IT 지원을 해왔지만, 최근 어머니가 AI 챗봇을 이용해 라우터 재부팅 등 문제를 해결하면서 직접적인 도움 요청이 사라졌다.",
+  "why": "AI 챗봇이 단순한 기술 문제 해결을 넘어 언어 장벽까지 넘나드는 상담 역할을 수행한다. 가족 간 소통의 매개체였던 기술 지원 요청이 사라지면 관계 유지 방식이 바뀐다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry",
+   "career-culture"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+  "url": "https://vurt.org/articles/leaving-canonical/",
+  "source": "hackernews",
+  "upvotes": 284,
+  "comments": 55,
+  "published_at": 1797204679,
+  "discussion": "https://news.ycombinator.com/item?id=50882876",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://vurt.org/articles/leaving-canonical/"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "나는 Canonical을 떠나 나미비아에서 오픈소스 소프트웨어를 지원할 예정",
+  "summary": "저자는 2026년 12월 31일을 마지막으로 Canonical을 퇴사한다. 2021년 입사 이후 문서팀을 4명에서 40명으로 확대했으며, 퇴사 후 나미비아에서 오픈소스 지원 활동을 계획한다. 본문에 추가적인 상세 내용은 제공되지 않는다.",
+  "why": "Canonical 문서팀 리더의 퇴사는 특정 기술 스택의 변경이나 기능 업데이트를 의미하지 않는다. 따라서 백엔드나 AI 개발 환경에는 직접적인 조치 사항이 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "Ask HN: Best podcasts of 2026?",
+  "url": "https://news.ycombinator.com/item?id=50876124",
+  "source": "hackernews",
+  "upvotes": 299,
+  "comments": 367,
+  "published_at": 1797168142,
+  "discussion": "https://news.ycombinator.com/item?id=50876124",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50876124"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "2026년 최고의 팟캐스트는?",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
+  "title": "Young viewers are losing interest in AI-made content",
+  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+  "source": "hackernews",
+  "upvotes": 380,
+  "comments": 433,
+  "published_at": 1797212248,
+  "discussion": "https://news.ycombinator.com/item?id=50883914",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+  ],
+  "cross_source_count": 1,
+  "score": 0,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "젊은 시청자들이 AI 제작 콘텐츠에 흥미를 잃고 있다",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-14T16:00:05.490764+09:00",
+  "batch_label": "12월 14일 16:00"
+ },
+ {
   "title": "mikutyan4 / P-Accept",
   "url": "https://github.com/mikutyan4/P-Accept",
   "source": "github",
