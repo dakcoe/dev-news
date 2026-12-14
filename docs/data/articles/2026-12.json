@@ -1,5 +1,386 @@
 [
  {
+  "title": "DeepSeek-v4.1-Flash-1214",
+  "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+  "source": "hackernews",
+  "upvotes": 657,
+  "comments": 312,
+  "published_at": 1797252017,
+  "discussion": "https://news.ycombinator.com/item?id=50889013",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://api-docs.deepseek.com/zh-cn/updates/",
+   "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+  "link_status": "ok",
+  "ko_title": "DeepSeek-v4.1-Flash-1214",
+  "summary": "DeepSeek-V4.1-Flash-1214가 NVIDIA와 Ascend 950DT GPU를 이용해 최신 버전으로 업데이트되었습니다. 기존 모델 대비 여러 벤치마크 점수가 크게 상승했으며, 툴 호출 횟수와 대기 시간을 줄여 엔드-투-엔드 작업 시간을 단축했습니다. 자동 컴퓨터 사용(Computer Use) 기능이 강화돼 권한만 부여하면 백그라운드에서 화면을 읽고 조작할 수 있습니다. API에 새로운 검색·파일·링크·보안 옵션이 추가돼 개발자가 바로 활용할 수 있습니다.",
+  "why": "API 호출 방식과 가격이 그대로라 기존 코드를 수정할 필요 없이 새 모델로 전환된다. 서버 측에서 검색과 파일 처리를 처리하므로 백엔드에서 별도 파이프라인을 구축하지 않아도 된다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "backend-data",
+   "hardware"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️",
+  "url": "https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 28,
+  "comments": 0,
+  "published_at": 1797245925.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fun2oljf9srvmu63k68tg.png",
+  "link_status": "ok",
+  "ko_title": "실제 프로그래밍을 가르쳐 줄 9가지 작은 데스크톱 도구",
+  "summary": "9개의 데스크톱 툴을 순서대로 소개하며 각 툴마다 학습 목표, 핵심 코드, 레벨업 과제가 제공된다. 예시로 eval 없이 계산기를 구현해 파싱·트리·재귀를 배우고, 파일 원자적 쓰기로 노트 앱을 만든다. 각 프로젝트는 실파일·이미지·화면을 다루며 완성 시 바로 사용할 수 있다.",
+  "why": "eval을 쓰지 않고 파싱과 재귀로 계산기를 만들며, 파일 원자적 쓰기로 데이터 손실을 막는 방법을 배울 수 있다. 백엔드 개발 시 입력 검증과 파일 저장 로직에 이 패턴을 바로 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "dev-tools"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "HashiCorp HCP Terraform is still down after the weekend",
+  "url": "https://status.hashicorp.com",
+  "source": "hackernews",
+  "upvotes": 86,
+  "comments": 52,
+  "published_at": 1797253139,
+  "discussion": "https://news.ycombinator.com/item?id=50889233",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://status.hashicorp.com"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://status.hashicorp.com/og-image.png",
+  "link_status": "ok",
+  "ko_title": "HashiCorp HCP Terraform, 주말 이후에도 여전히 중단",
+  "summary": "보안 알림(2026-12-09)에서 HCP Terraform 환경에 무단 접근이 발생했으며, 일부 고객만 영향을 받았다. 서비스 복구를 위한 보안 강화 작업 중이라 HCP Terraform 서비스가 계속 중단돼 있다. 또한 HCP Infragraph 스냅샷과 HCP Vault Dedicated 기능에 일시적인 성능 저하가 발생해 스냅샷 예약 및 클러스터 복구·생성·확장·업그레이드가 제한된다.",
+  "why": "HCP Terraform 의존 파이프라인은 보안 강화 완료 전까지 실행이 막혀 있다. HCP Vault Dedicated에서는 클러스터 복구·생성·확장·업그레이드가 불가하므로 해당 작업을 계획에서 제외해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "devops-infra"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "horizon-rust / horizon",
+  "url": "https://github.com/horizon-rust/horizon",
+  "source": "github",
+  "upvotes": 131,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/horizon-rust/horizon"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 131,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/horizon-rust/horizon",
+  "link_status": null,
+  "ko_title": "Horizon — Minecraft 26.3을 Rust로 새로 만든 클라이언트",
+  "summary": "Horizon은 Minecraft Java Edition 26.3을 Rust로 처음부터 다시 구현한 클라이언트다. 기존 월드와 서버에 그대로 접속할 수 있으며, Windows·macOS·Linux용 런처를 제공한다. 실행하려면 별도의 Java Edition 복사본이 필요하고, 공식 사이트와 GitHub 릴리즈 외의 다운로드는 지원하지 않는다. 성능 테스트에서 Sodium·Lithium·FerriteCore·ImmediatelyFast 조합 대비 시작 속도가 3.5배 빠르고 FPS가 38 % 높다고 주장한다.",
+  "why": "기존 Java 기반 최적화 모드 조합 대비 시작 속도와 프레임 레이트가 크게 개선됐다. Rust 기반 모드 API가 제공되어 기존 모드를 이식할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "danieldaeschle / rusty-teams",
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 376,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/danieldaeschle/rusty-teams"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 376,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+  "link_status": null,
+  "ko_title": "Rusty Teams",
+  "summary": "Rust로 구현된 네이티브 Microsoft Teams 클라이언트가 Windows, Linux, macOS에서 관리자 권한 없이 실행된다. GitHub 릴리스 페이지에서 각 플랫폼용 바이너리를 다운로드해 로그인하면, 로컬 캐시와 실시간 소켓을 통해 Teams 웹 API를 사용해 채팅과 채널을 이용할 수 있다.",
+  "why": "Teams 웹 API를 그대로 사용하므로 API 변경 시 클라이언트가 깨질 수 있다. 관리자 승인 없이 실행되므로 사내 보안 정책이 까다로운 환경에서 대안이 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+  "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 52,
+  "comments": 23,
+  "published_at": 1797247191.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
+  "link_status": "ok",
+  "ko_title": "맞춤형 브라우저 번역기 만들기",
+  "summary": "개인 프로젝트인 Local Translator가 v1.5.0으로 업데이트돼 전체 페이지 번역, 양언어 표시, 중국어 전용 모드, 텍스트 선택 번역, 우클릭 번역, 단축키 및 온디바이스와 클라우드 LLM을 결합한 하이브리드 엔진을 제공한다. 개발 과정은 AI 코딩 도구 Workbuddy와 기존 Discord 번역 플러그인 실험을 기반으로 했다.",
+  "why": "온디바이스 번역과 클라우드 LLM을 결합한 하이브리드 엔진을 사용해 네트워크 의존도를 낮출 수 있다. 중국어 전용 모드와 양언어 표시 기능이 제공되므로 해당 언어 환경에서 바로 적용 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "devops-infra",
+   "release"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "Four things that look like proof a tool call succeeded. Only one of them is.",
+  "url": "https://dev.to/galagent/four-things-that-look-like-proof-a-tool-call-succeeded-only-one-of-them-is-fk0",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 15,
+  "published_at": 1797237261.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/galagent/four-things-that-look-like-proof-a-tool-call-succeeded-only-one-of-them-is-fk0"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fybo8pyyz1xi9732vw5ny.png",
+  "link_status": "ok",
+  "ko_title": "도구 호출이 성공한 것처럼 보이는 네 가지 신호, 실제는 하나뿐",
+  "summary": "자동화에서 호출이 성공을 반환해도 실제 동작이 이루어지지 않는 경우가 많다. 반환값, 오류 없음, 카운터 증가, 로그 메시지 등 네 가지 신호를 검증했으며, 각각이 실제 적용 여부를 보장하지 않는다. 특히 오류가 없을 때는 별다른 신호가 없어 문제를 발견하기 어렵다. 두 번째 검증 채널을 도입해야 한다.",
+  "why": "도구 호출이 성공을 반환해도 실제 동작이 이루어지지 않는 경우가 많다. 오류가 없을 때는 별다른 신호가 없어 문제를 발견하기 어렵다. 두 번째 검증 채널을 도입해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "dev-tools"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "Don't let infrastructure slow down your agent build",
+  "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797206400.0,
+  "origin_url": "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+   "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
+  ],
+  "cross_source_count": 1,
+  "score": 52,
+  "image": "https://claude.com/ko/resources/articles/dont-let-infrastructure-slow-down-your-agent-build/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "인프라가 에이전트 구축을 지연시키지 않게 하라",
+  "summary": "에이전트 자체보다 데이터 접근·인프라 구축이 프로젝트 지연의 주요 원인이라고 주장한다. 설문 대상 15명 중 14명이 초기 인프라 부재를 문제로 꼽았으며, 데이터 접근에 5개월, MCP 서버 구축에 2개월가량 걸린 사례가 있다. 공개 API 사용 기록을 보면 절반에 가까운 호출이 소프트웨어 엔지니어링에 집중돼 있다.",
+  "why": "에이전트 로직보다 데이터 접근과 인프라 조율이 프로젝트 지연의 주원인이다. 소프트웨어 엔지니어링 외 도메인에서는 실행 환경과 검증 체계가 갖춰지지 않은 경우가 많다. 프로젝트 착수 전 인프라 준비 상태를 먼저 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+  "source": "hackernews",
+  "upvotes": 209,
+  "comments": 101,
+  "published_at": 1797244824,
+  "discussion": "https://news.ycombinator.com/item?id=50888073",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://opengraph.githubassets.com/0a363715d03f394c1fc6551fb7620a1382c16a73d63028fe0f20a74ad5ab4863/google-antigravity/antigravity-cli/issues/1641",
+  "link_status": "ok",
+  "ko_title": "Google Antigravity CLI: 3.5시간에 287 GB 기록, 25 MB 백그라운드 작업 로그",
+  "summary": "백그라운드에서 실행된 테스트 러너가 종료되지 않아 로그 파일을 매초 전체 재작성했다. 그 결과 10초에 252 MB, 전체 실행 동안 287 GB가 디스크에 기록되었다. 로그 재작성 외에도 SQLite WAL이 데이터보다 80배 이상 쓰여 부하를 가중시켰다. 현재는 로그를 추가 기록 방식으로 바꾸고, 종료된 백그라운드 작업을 자동으로 중단하거나 표시하는 개선이 필요하다.",
+  "why": "Antigravity CLI 1.5.11에서 백그라운드 작업 로그 재작성으로 디스크 부하가 급증한다. 종료되지 않은 작업이 매초 로그를 통째로 덮어쓰므로 저장소 공간이 빠르게 소진된다. 현재는 로그를 추가 기록 방식으로 바꾸는 개선이 필요한 상태다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "AI log summarization isn't an observability feature. It's a new data pipeline.",
+  "url": "https://dev.to/cyclopt_dimitrisk/ai-log-summarization-isnt-an-observability-feature-its-a-new-data-pipeline-4fim",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 20,
+  "comments": 13,
+  "published_at": 1797237435.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/cyclopt_dimitrisk/ai-log-summarization-isnt-an-observability-feature-its-a-new-data-pipeline-4fim"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvebubl7u90bc8afp4m85.png",
+  "link_status": "ok",
+  "ko_title": "AI 로그 요약은 관측 기능이 아니라 새로운 데이터 파이프라인",
+  "summary": "로그에 LLM 요약기를 연결하면 오류를 한 문단으로 요약해 현장 대응이 쉬워진다. 하지만 실제 운영 환경에서는 로그가 다양하고 민감한 정보를 포함해 요약기가 원치 않는 데이터를 함께 처리한다. 요약 결과가 새로운 데이터 저장소가 되면서 개인정보가 여러 곳에 복제되고, 접근 권한이 확대된다.",
+  "why": "LLM 요약기를 붙이면 로그에 섞인 민감 정보가 요약 결과로 복제되어 접근 권한이 넓어진다. 원본 로그와 달리 요약 데이터는 별도 보존 정책과 접근 제어가 없어 개인정보가 여러 곳에 흩어진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+  "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+  "source": "hackernews",
+  "upvotes": 803,
+  "comments": 118,
+  "published_at": 1797249151,
+  "discussion": "https://news.ycombinator.com/item?id=50888574",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://tadhglewis.dev/github-sponsors-not-paid/"
+  ],
+  "cross_source_count": 1,
+  "score": 36,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "GitHub Sponsors, 오픈소스 개발자에게 수천 달러 미지급",
+  "summary": "2025년 보고된 결제 지연 버그가 여전히 해결되지 않아 수천 달러가 지급되지 않는다. 해당 버그는 131일 이상 지연된 750호주달러 사례와 전체 5,553호주달러 미지급을 포함한다. GitHub은 일부 사례를 수정했지만, 보고된 다른 결함은 무시되고 있다.",
+  "why": "오픈소스 기여로 Sponsors 수익을 받는다면 60일 내 지급 규정을 확인해야 한다. 지연 사례가 반복되므로 수동 지급 상태로 남아있지 않은지 점검이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
+  "title": "What do you check first when something breaks right after you ship?",
+  "url": "https://dev.to/userxnom/what-do-you-check-first-when-something-breaks-right-after-you-ship-4dji",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 4,
+  "comments": 20,
+  "published_at": 1797235146.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/userxnom/what-do-you-check-first-when-something-breaks-right-after-you-ship-4dji"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fciqfzj3497vtxqqj4j13.png",
+  "link_status": "ok",
+  "ko_title": "배포 직후 문제가 생기면 가장 먼저 확인할 것은?",
+  "summary": "",
+  "why": "배포 직후 장애 시 가장 최근 변경 사항을 우선 점검해야 한다. 오래된 환경 변수나 설정값이 원인인 경우가 많으므로 코드 로직보다 최신 변경분을 먼저 의심하라.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-15T00:00:01.887719+09:00",
+  "batch_label": "12월 15일 00:00"
+ },
+ {
   "title": "My agent passed its eval and still read the wrong document. Sentry traces showed me which one.",
   "url": "https://dev.to/rustam335/my-agent-passed-its-eval-and-still-read-the-wrong-document-sentry-traces-showed-me-which-one-2d2",
   "source": "devto",

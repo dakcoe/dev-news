@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-05T00:00:26+09:00",
-   "total": 16,
-   "counts": {
-    "ok": 11,
-    "github": 5
-   },
-   "failures": []
-  },
-  {
    "at": "2026-12-05T08:00:35+09:00",
    "total": 15,
    "counts": {
@@ -519,6 +510,22 @@
      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
      "source": "hackernews",
      "reason": "empty"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T00:01:39+09:00",
+   "total": 13,
+   "counts": {
+    "ok": 10,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+     "source": "hackernews",
+     "reason": "robots"
     }
    ]
   }
