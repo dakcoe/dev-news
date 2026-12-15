@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T08:00:32+09:00",
-   "total": 14,
-   "counts": {
-    "ok": 12,
-    "github": 2
-   },
-   "failures": []
-  },
-  {
    "at": "2026-12-06T16:00:36+09:00",
    "total": 14,
    "counts": {
@@ -510,6 +501,28 @@
    "failures": [
     {
      "url": "https://twitter.com/paulg/status/2132515722815316160",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T08:00:30+09:00",
+   "total": 21,
+   "counts": {
+    "github": 3,
+    "ok": 16,
+    "short": 1,
+    "robots": 1
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50908326",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
      "source": "hackernews",
      "reason": "robots"
     }
