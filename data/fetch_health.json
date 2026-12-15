@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T00:00:30+09:00",
-   "total": 15,
-   "counts": {
-    "ok": 10,
-    "blocked": 1,
-    "github": 4
-   },
-   "failures": [
-    {
-     "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-     "source": "hackernews",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-12-06T08:00:32+09:00",
    "total": 14,
    "counts": {
@@ -514,6 +498,22 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-16T00:00:51+09:00",
+   "total": 17,
+   "counts": {
+    "ok": 14,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/paulg/status/2132515722815316160",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
   }
  ]
 }
