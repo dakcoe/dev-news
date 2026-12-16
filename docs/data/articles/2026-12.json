@@ -1,5 +1,589 @@
 [
  {
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797349672.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+  ],
+  "cross_source_count": 1,
+  "score": 72,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+  "link_status": "ok",
+  "ko_title": "Ash가 8 GB Jetson에서 시뮬레이션으로 학습한 기술로 실제 로봇 팔을 제어",
+  "summary": "Ash-Droid 모델을 8 GB Jetson Orin Nano Super에 탑재해 저비용 오픈소스 로봇 팔 SO-101을 실시간으로 제어한다. 시뮬레이션에서 만든 전문가와 비디오 모델을 이용해 펜을 컵에 넣고 스낵바를 사람에게 건네는 작업을 클라우드 없이 온보드에서 수행한다. 모델 파라미터를 58 % 줄여 1.51 B로 압축했으며, TensorRT로 230 ms당 한 번의 결정(동작 시퀀스)을 내린다.",
+  "why": "8 GB Jetson에서 클라우드 없이 로봇 팔을 실시간 제어할 수 있는 기준이 제시됐다. 기존 3.62B 파라미터 모델은 해당 하드웨어에 탑재가 불가능했으나, 압축된 1.51B 모델로 해결됐다. 저비용 오픈소스 로봇 팔 SO-101을 대상으로 시뮬레이션 학습 후 실제 환경에 적용하는 방식이 검증됐다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "devops-infra",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797379200.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Deutsche Telekom, 대화를 연결로 바꾸다",
+  "summary": "독일 텔레콤이 OpenAI 모델과 Codex를 활용해 실시간 통화 번역 서비스를 출시했다. 네트워크에 직접 AI를 통합해 별도 앱이나 특수 기기 없이 전화 통화 중 음성을 실시간으로 번역한다. 서비스는 2026년 12월에 정식 가동되었다.",
+  "why": "네트워크에 AI를 직접 통합해 별도 앱 설치 없이 통화를 번역한다. 기존 번역 앱이나 특수 기기를 의존하던 방식에서 벗어나 기존 전화 환경 그대로 다국어 통화가 가능해진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding",
+   "hardware"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "Zaneris / passenger",
+  "url": "https://github.com/Zaneris/passenger",
+  "source": "github",
+  "upvotes": 521,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/Zaneris/passenger"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 521,
+  "score": 68,
+  "image": "https://opengraph.githubassets.com/1/Zaneris/passenger",
+  "link_status": null,
+  "ko_title": "Passenger IDE",
+  "summary": "무료 오픈소스 IDE인 Passenger는 .NET 11 기반으로 C# 15를 지원하며 디버거, 프로파일러, 핫 리로드 기능을 기본 제공한다. Windows, macOS, Linux에서 동작하고 다국어를 지원한다. 최신 0.5.7 릴리스에서는 런타임 비동기 스텝 실행과 데이터베이스 편집 기능이 강화되었다.",
+  "why": "백엔드 개발 시 .NET 11 기반 C# 15 코드를 무료로 디버깅할 수 있다. 런타임 비동기 스텝 실행으로 복잡한 비동기 로직의 실행 흐름을 추적할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "backend-data",
+   "hardware",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "url": "https://cloud-lab-lovis.vercel.app",
+  "source": "hackernews",
+  "upvotes": 273,
+  "comments": 49,
+  "published_at": 1797416061,
+  "discussion": "https://news.ycombinator.com/item?id=50917360",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://cloud-lab-lovis.vercel.app"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://cloud-lab-lovis.vercel.app/preview.jpg",
+  "link_status": "ok",
+  "ko_title": "WebGL 2 실시간 브라우저 렌더링 볼류메트릭 구름",
+  "summary": "이 프로젝트는 WebGL 2와 JavaScript를 이용해 브라우저에서 실시간으로 볼류메트릭 구름을 렌더링한다. 사용자는 마우스와 키보드로 구름을 회전·이동·조명·비행 등을 직접 제어할 수 있다. GitHub에 엔진 소스와 데모가 공개돼 자유롭게 다운로드·수정이 가능하다.",
+  "why": "브라우저 기반 3D 시뮬레이션 개발 시 WebGL 2 구름 렌더링 엔진을 직접 활용할 수 있다. GitHub에서 소스를 내려받아 프로젝트에 통합하거나 수정해 사용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "walidboulanouar / freefall",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 11823,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/walidboulanouar/freefall"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 11823,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+  "link_status": null,
+  "ko_title": "walidboulanouar / freefall — macOS용 음성·스크린 에이전트",
+  "summary": "Freefall은 macOS 14 이상에서 동작하는 오픈소스 음성·스크린 에이전트로, OpenAI, Anthropic, Google Gemini, OpenRouter 등 다양한 모델과 연동한다. 화면과 음성을 스트리밍하며 사용자가 말하는 동안 행동을 시작하고, 빠른 판단을 작은 모델에 맡겨 큰 모델의 계획 부담을 줄인다. macOS용 DMG 파일을 한 줄 명령으로 설치할 수 있으며, Windows와 Linux용 미리보기 빌드도 제공한다.",
+  "why": "macOS 14 이상 Apple silicon 환경에서 음성 명령으로 화면 조작을 자동화할 수 있다. 빠른 판단을 소형 모델에 위임해 대형 모델의 계획 부담을 줄이는 구조다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "open-source"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "AI was cheap until we couldn't work without it",
+  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "source": "hackernews",
+  "upvotes": 332,
+  "comments": 375,
+  "published_at": 1797371854,
+  "discussion": "https://news.ycombinator.com/item?id=50911359",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
+  "link_status": "ok",
+  "ko_title": "AI는 저렴했지만 이제는 없으면 일할 수 없다",
+  "summary": "OpenAI가 2026년 12월에 가장 빠른 설정으로 분당 최대 20달러가 드는 AI 어시스턴트를 출시했다. 월 500달러를 내는 사용자도 주당 약 2.7시간만 사용할 수 있다. 기존에는 사용량이 소진돼도 다른 작업에 계속 사용할 수 있었지만, 이제는 사용량 제한이 전체 서비스에 적용된다. ThePricer가 조사한 네 개 주요 AI 서비스는 고급 사용에 대한 주간 토큰 양을 명시하지 않는다.",
+  "why": "기존엔 한 작업에서 사용량이 소진돼도 다른 작업은 계속 쓸 수 있었지만, 이제는 제한이 전체 서비스에 묶인다. 월 500달러를 내도 주당 약 2.7시간만 쓸 수 있어, 같은 구독료로 처리 가능한 작업량이 줄었다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "Nobody Orders the Documentation ☕",
+  "url": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 45,
+  "comments": 3,
+  "published_at": 1797406302.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fggei0rqivr1tiirwenik.png",
+  "link_status": "ok",
+  "ko_title": "Nobody Orders the Documentation 커피",
+  "summary": "문서가 코드와 동일한 파이프라인에서 자동으로 생성·검증되어야 한다는 주장이다. 코드와 함께 문서가 저장소에 위치하고, 푸시마다 린트와 테스트가 실행돼 문서와 실제 동작이 일치하는지 확인한다. 잘못된 예시가 포함되면 빌드가 실패하도록 하여 문서를 관리 부담이 아닌 소유물로 만든다.",
+  "why": "문서 예시가 잘못되면 빌드가 실패하도록 파이프라인을 구성해야 한다. 코드 변경 시 문서가 자동으로 검증되며, 신뢰할 수 없는 문서가 남지 않는다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797357653.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+  "link_status": "ok",
+  "ko_title": "NVIDIA Kumo-Labs 표형 언어 예측 모델, LLM에 표형 인컨텍스트 학습 제공",
+  "summary": "새 모델은 표형 데이터를 설명과 함께 입력받아 대형 언어 모델이 예측하도록 한다. 합성 데이터만으로 사전학습했으며 Hugging Face와 GitHub에서 오픈소스로 제공된다. 설명을 추가하면 정확한 예측에 필요한 예시 행 수가 줄어든다.",
+  "why": "표형 데이터를 텍스트로 변환해 LLM에 넣는 기존 방식은 구조를 흐리고 컨텍스트를 많이 소모한다. 이 모델은 설명 텍스트와 함께 표를 입력받아 필요한 예시 행 수를 줄여준다. Hugging Face에서 오픈소스로 제공되므로 즉시 표형 예측 파이프라인에 적용해 볼 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "Hithink-Tech-Org / Financial-API",
+  "url": "https://github.com/Hithink-Tech-Org/Financial-API",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 520,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Hithink-Tech-Org/Financial-API"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 520,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/Hithink-Tech-Org/Financial-API",
+  "link_status": null,
+  "ko_title": "동화순 금융 데이터",
+  "summary": "동화순 공식 금융 데이터 서비스를 AI 에이전트, 양화 연구자, 애플리케이션 개발자를 위해 제공한다. Node.js·Python·CLI 클라이언트를 포함한 여러 언어·도구용 SDK와 REST API가 포함돼 있다. 데이터는 주식·지수·펀드·파생상품 등 다양한 분야를 커버한다.",
+  "why": "Node.js 22.13 이상 또는 24 이상, Python 3.11 이상 환경이 필요하다. AI 에이전트나 양적 연구 스크립트에 금융 데이터를 넣을 때 이 SDK를 쓰면 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research",
+   "dev-tools",
+   "backend-data",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+  "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 73,
+  "comments": 44,
+  "published_at": 1797410227.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png",
+  "link_status": "ok",
+  "ko_title": "MCP 앱이 웹을 없앨까? 직접 확인해보자",
+  "summary": "MCP Apps는 AI 대화 중에 인터랙티브 HTML 인터페이스를 제공하는 Model Context Protocol 확장이다. 글쓴이는 자체 MCP 서버와 데모 호텔 프로젝트를 공개했으며, 이를 ChatGPT 플러그인이나 다른 호스트에 연결해 사용할 수 있다. 데모는 Cloudflare Workers 무료 티어 제한이 있어 로컬 실행도 가능하도록 안내한다.",
+  "why": "AI 대화창 안에서 HTML 인터페이스가 서버와 양방향 통신하는 구조다. 기존 텍스트 응답만 의존하던 백엔드 연동 방식에서 UI 렌더링 로직을 MCP 서버로 이전할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "web",
+   "devops-infra"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "6 Best AI Observability Platforms",
+  "url": "https://dev.to/therealmrmumba/6-best-ai-observability-platforms-6jc",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 32,
+  "comments": 5,
+  "published_at": 1797406221.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/therealmrmumba/6-best-ai-observability-platforms-6jc"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgbicllq8v9bfu3o0odq4.png",
+  "link_status": "ok",
+  "ko_title": "6가지 AI 관측 플랫폼",
+  "summary": "AI 애플리케이션의 응답 내용·호출 모델·비용 등을 실시간으로 추적하는 관측 플랫폼을 여섯 개 소개한다. 각 플랫폼은 트레이스·입출력·사용량·품질 평가·알림·대시보드 기능을 제공한다. 관측을 통해 모델 응답 오류와 비용 폭증을 조기에 파악할 수 있다.",
+  "why": "기존 인프라 모니터링은 200 OK 응답 속의 잘못된 내용과 비용 폭증을 놓친다. 이 플랫폼들은 모델 호출과 입출력을 추적해 품질 저하를 조기에 잡아준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "vllm-project / vllm-ascend",
+  "url": "https://github.com/vllm-project/vllm-ascend",
+  "source": "github",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/vllm-project/vllm-ascend"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 6,
+  "score": 53,
+  "image": "https://opengraph.githubassets.com/1/vllm-project/vllm-ascend",
+  "link_status": null,
+  "ko_title": "vLLM Ascend 플러그인",
+  "summary": "이 GitHub 저장소는 vLLM을 Huawei Ascend AI 프로세서에서 실행할 수 있게 하는 플러그인을 제공한다. 플러그인 코드와 사용법이 포함된 문서가 함께 제공되며, 관련 블로그 링크도 포함돼 있다.",
+  "why": "Ascend 칩을 쓰는 환경이라면 vLLM을 그대로 돌릴 수 있다. 기존 GPU 전용 파이프라인을 수정할 필요 없이 플러그인만 설치하면 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "open-source"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
+  "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 47,
+  "comments": 9,
+  "published_at": 1797429367.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/is-kit-joins-standard-schema-5o4"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsx6rkw2iryg5xd54oe41.gif",
+  "link_status": "ok",
+  "ko_title": "is-kit, Standard Schema에 합류",
+  "summary": "is-kit이 공식 Standard Schema 웹사이트에 등재되었습니다. 이 라이브러리는 TypeScript 타입 가드를 경량·무의존성으로 제공하며, v1.17.0부터 Standard Schema를 지원합니다. 기존 검증 라이브러리와 달리 별도 스키마 프레임워크 없이 런타임 체크를 조합해 사용할 수 있습니다.",
+  "why": "is-kit은 스키마 프레임워크 없이 런타임 타입 가드를 조합해 사용할 수 있다. v1.17.0 이상 버전에서만 Standard Schema를 지원하므로 기존 프로젝트에서는 해당 버전으로 업데이트가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "datasette-secrets 0.3a1",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797373625.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-secrets 0.3a1",
+  "summary": "이 플러그인은 Datasette 인스턴스 내에서 API 키 등 비밀 정보를 암호화하여 internal.db에 저장한다. 0.3a1 버전에서는 사소한 버그가 수정되고 UI가 개선되었다.",
+  "why": "Datasette를 쓰는 환경이라면 API 키를 별도 관리 도구 없이 인스턴스 안에서 암호화 저장할 수 있다. 0.3a1은 사소한 버그 수정과 UI 개선만 포함하므로 기존 사용자는 즉시 업데이트할 필요는 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "Lessons I learned from building a Mac app for Colima!",
+  "url": "https://dev.to/necoz/lessons-i-learned-from-building-a-mac-app-for-colima-4id7",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 34,
+  "comments": 3,
+  "published_at": 1797405121.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/lessons-i-learned-from-building-a-mac-app-for-colima-4id7"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0i2nomz5xme1q0jzd2vc.png",
+  "link_status": "ok",
+  "ko_title": "Mac용 Colima 앱을 만들며 배운 교훈",
+  "summary": "Colima Desk은 별도 런타임 없이 기존 Colima 도구를 클라이언트로 사용한다. GUI와 CLI 사이에 공유 상태가 많아 Docker 컨텍스트가 자동으로 기본값으로 돌아가 잘못된 엔진을 가리키는 문제가 발생한다. 앱은 컨텍스트 변경을 자체 설정에 기록하고, 중단 시 컨텍스트를 재생성해 올바른 소켓에 연결한다. 또한 Colima 0.10.3부터 플래그가 자동 저장되므로, 앱에서 --save 옵션을 명시하지 않으면 설정이 예상과 다르게 유지될 수 있다.",
+  "why": "Colima 0.10.3부터 시작 플래그가 프로필에 자동 저장된다. 앱으로 기계를 시작할 때 --save 옵션을 명시하지 않으면 설정이 의도와 다르게 유지될 수 있다. 기존 CLI 사용 환경에서는 이 변경으로 컨텍스트 전환 동작이 달라질 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "devops-infra",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "I figured out how to handle cell phones in my classroom",
+  "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+  "source": "hackernews",
+  "upvotes": 494,
+  "comments": 383,
+  "published_at": 1797396840,
+  "discussion": "https://news.ycombinator.com/item?id=50915069",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+  ],
+  "cross_source_count": 1,
+  "score": 38,
+  "image": "https://substackcdn.com/image/fetch/$s_!TsQk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4937!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9006ee-aee8-4b13-87f7-2b70307edce2_2316x1853.jpeg",
+  "link_status": "ok",
+  "ko_title": "교실에서 휴대폰을 다루는 방법을 찾았다",
+  "summary": "교사는 학생들에게 휴대폰을 직접 보관하게 하지 않고, 교사 자신도 휴대폰을 보관함에 넣는 방식을 도입했다. 단순한 설교만으로는 효과가 없었으며, 교사의 행동이 핵심이었다.",
+  "why": "백엔드 개발 업무와 무관한 교육 현장 사례다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "career-culture"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+  "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+  "source": "hackernews",
+  "upvotes": 185,
+  "comments": 119,
+  "published_at": 1797412188,
+  "discussion": "https://news.ycombinator.com/item?id=50916849",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "2026년 전 세계 암호화폐 절도의 83%는 북한이 배후, 보고서",
+  "summary": "",
+  "why": "백엔드 개발자의 업무와 직접적인 기술적 연관성이 없어 확인이나 조치가 필요 없다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
+  "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+  "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+  "source": "hackernews",
+  "upvotes": 230,
+  "comments": 217,
+  "published_at": 1797424014,
+  "discussion": "https://news.ycombinator.com/item?id=50918608",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "루트닉, 지난해 한·미 정상회담 전 삼성 지분 15% 요구",
+  "summary": "",
+  "why": "백엔드 개발자의 코드나 인프라 설정에 직접 영향을 미치는 기술적 변화가 아니다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-17T00:00:01.699078+09:00",
+  "batch_label": "12월 17일 00:00"
+ },
+ {
   "title": "Way faster lossless compression with LLMs",
   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
   "source": "hackernews",

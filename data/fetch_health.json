@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T00:00:31+09:00",
-   "total": 12,
-   "counts": {
-    "ok": 8,
-    "unavailable": 1,
-    "github": 2,
-    "short": 1
-   },
-   "failures": [
-    {
-     "url": "https://blog.ovalerio.net/archives/3359",
-     "source": "hackernews",
-     "reason": "unavailable"
-    },
-    {
-     "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-07T08:00:35+09:00",
    "total": 14,
    "counts": {
@@ -527,6 +505,27 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-17T00:00:53+09:00",
+   "total": 19,
+   "counts": {
+    "github": 4,
+    "blocked": 2,
+    "ok": 13
+   },
+   "failures": [
+    {
+     "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+     "source": "hackernews",
+     "reason": "blocked"
+    }
+   ]
   }
  ]
 }
