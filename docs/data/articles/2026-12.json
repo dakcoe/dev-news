@@ -1,5 +1,570 @@
 [
  {
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797436800.0,
+  "merged_sources": [
+   "Google AI Blog",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  ],
+  "cross_source_count": 2,
+  "score": 70,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "Gemini Titanium로 최첨단 사이버 방어 강화",
+  "summary": "Google이 새로운 사이버 보안 모델 Gemini Titanium을 발표했다. Fairwind Beacon 등급을 통해 검증된 파트너에게만 제공되며, 기존 일반 모델 대비 5배 이상 검증된 취약점을 발견한다. Chrome 보안팀이 Chromium 코드베이스에 적용해 140개의 신규 취약점을 찾아냈다.",
+  "why": "Fairwind Beacon 등급 검증 파트너에게만 제공되므로 일반 개발자는 접근할 수 없다. Chromium 코드베이스에서 140개의 신규 취약점을 발견한 사례는 대규모 C++ 프로젝트 보안 테스트의 기준이 될 수 있다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "web",
+   "industry"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug",
+  "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 36,
+  "comments": 26,
+  "published_at": 1797438274.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faplvf4g3i0zqmx1ocv3l.png",
+  "link_status": "ok",
+  "ko_title": "60fps Three.js·Canvas 스튜디오로 14개 유튜브 쇼츠 제작—1만6천9백 조회·16명 구독",
+  "summary": "저자는 Vanilla JS, HTML5 Canvas, Three.js, Web Audio API, Python을 이용해 로컬 0-클라우드 1080×1920 @ 60fps 유튜브 쇼츠 렌더링 스튜디오를 만들었다. 14개의 쇼츠와 1개의 장편 영상을 자동화 파이프라인으로 제작·업로드했다. 해당 아키텍처와 해결한 핵심 기술 문제를 공개했다. 이 프로젝트는 데이터-드리븐 포뮬러 1 쇼츠 제작을 목표로 했다.",
+  "why": "브라우저를 결정론적 렌더러로 쓰는 구조는 NLE나 Blender 없이 로컬에서 영상 파이프라인을 돌리는 데 참고할 가치가 있다. 데이터 기반 콘텐츠 자동화 시 키프레이닝이나 외부 클라우드 의존도를 줄이는 아키텍처를 설계할 때 활용 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "lymvista / DeskDive",
+  "url": "https://github.com/lymvista/DeskDive",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 976,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/lymvista/DeskDive"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 976,
+  "score": 65,
+  "image": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
+  "link_status": null,
+  "ko_title": "DeskDive — 16.3 MB 네이티브 Rust 오픈소스 대안, OpenAI Skydive와 유사",
+  "summary": "DeskDive는 Electron 없이 16.3 MB 크기의 Rust 단일 바이너리로 제공되는 오픈소스 데스크톱 자동화 도구다. 1080p 화면 캡처를 6 ms 이하, 클릭 동작을 10-15 ms, 전체 제어 루프를 20 ~ 40 step/sec 속도로 처리한다. 현재 v0.2.0이 릴리스됐으며 Linux, macOS, Windows를 지원한다.",
+  "why": "Electron 기반 도구의 부피와 지연 문제를 피할 수 있다. 로컬 데스크톱 자동화에서 밀리초 단위 응답이 필요한 작업에 적용해 보자.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Rethinking Claude Code best practices",
+  "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+  "source": "anthropic",
+  "feed": "Claude 개발자 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797422400.0,
+  "merged_sources": [
+   "Claude 개발자 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
+  "link_status": "ok",
+  "ko_title": "Claude Code 모범 사례 재고",
+  "summary": "이번 글은 Claude Code 사용 시 프롬프트 중심에서 설정 중심으로 전환된 최신 모범 사례를 소개한다. 장시간 실행 세션을 안전하게 운영하고, 작업 목표를 유지하며, 검증을 통과하는 고품질 코드를 얻는 방법을 제시한다. 기존에는 짧은 버스트와 수동 승인 방식이었지만, 현재는 자동 모드와 클라우드 기반 다중 세션이 가능하다.",
+  "why": "프롬프트 작성보다 세션 설정 관리가 핵심이 됐다. 장시간 실행 시 보안과 검증 통과를 위해 자동 모드 환경을 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "security",
+   "devops-infra"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "future-agi / omega",
+  "url": "https://github.com/future-agi/omega",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 572,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/future-agi/omega"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 572,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/1/future-agi/omega",
+  "link_status": null,
+  "ko_title": "future-agi / omega — 장기 실행 에이전트 팀 프레임워크",
+  "summary": "Omega는 단일 요청·응답이 아닌, 시간에 걸쳐 지속되고 충돌 복구가 가능한 에이전트 팀을 위한 프레임워크다. Node 이상 22.18 기반이며 TypeScript 프레임워크와 Python 클라이언트를 제공한다. Docker-compose 환경에서도 바로 실행할 수 있다.",
+  "why": "기존의 단일 요청·응답 방식과 달리 충돌 복구와 세션 간 기억을 갖춘 에이전트 팀을 구성할 수 있다. Node 22.18 이상 환경에서 TypeScript 프레임워크와 Python 클라이언트를 함께 사용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "web",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Advancing Claude for Microsoft 365",
+  "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797379200.0,
+  "origin_url": "https://claude.com/blog/claude-for-microsoft-365-enterprise",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/claude-for-microsoft-365-enterprise",
+   "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://claude.com/ko/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Claude for Microsoft 365 업데이트",
+  "summary": "Claude가 Outlook, Word, PowerPoint에 새로운 기능을 추가했다. Outlook에서는 초안 스타일 피드백 저장과 반복 회의 지원이 가능하고, Word에서는 추적 변경을 한 곳에 모아 편집을 쉽게 확인한다. PowerPoint에서는 템플릿 준수와 차트 선택이 개선되고, 여러 슬라이드를 동시에 작업한다. 기업 플랜에서는 보안팀이 Compliance API와 OpenTelemetry로 세션을 검토하고, 고객 관리 키로 데이터를 암호화한다.",
+  "why": "Word에서 추적 변경이 한곳에 모이므로 계약서 검토 시 편집 이력을 개별 탐색할 필요가 없다. 기업 플랜이라면 Compliance API로 세션 로그를 수집해 보안 감사에 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "backend-data"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797379200.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Brex, Daybreak 테스트로 보안 검토 속도 향상",
+  "summary": "Brex는 OpenAI의 사이버보안 도구 모음인 Daybreak를 파일럿 테스트 중이다. 애플리케이션 보안에 먼저 적용해 코드 저장소의 알려진 이슈를 검증하고, AI가 제안한 수정 여부를 엔지니어가 판단한다. 테스트 결과, 경보의 정확도가 높아 허위 알림이 감소하고 숙련 엔지니어가 복잡한 조사에 더 많은 시간을 할애할 수 있었다.",
+  "why": "AI가 보안 경보의 허위 알림을 줄여주므로 숙련 엔지니어가 복잡한 조사에 시간을 쓸 수 있다. AI가 수정을 제안하고 엔지니어가 최종 판단하는 워크플로우를 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "source": "hackernews",
+  "upvotes": 375,
+  "comments": 286,
+  "published_at": 1797438123,
+  "discussion": "https://news.ycombinator.com/item?id=50921788",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.allstate.com/serviceupdate"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Allstate가 AI 도구에 거의 지속적으로 공격받음",
+  "summary": "최근 몇 주 동안 Allstate는 인공지능 기반 해킹 시도에 지속적으로 노출돼 시스템 운영에 차례로 중단을 겪었다. 회사는 사이버 방어를 강화하고 고객 서비스 유지와 청구 처리에 대비해 백업 플랜을 가동했으며, 연체료를 면제하고 만료된 정책을 복구했다. 또한 향후 AI 규제 마련을 촉구하고, 피해 고객에 대한 손실 보상을 약속했다.",
+  "why": "AI 기반 공격이 방어 체계의 연쇄 장애를 유발할 수 있음을 보여준다. 백엔드 운영 시 단일 장애점 제거와 백업 플랜 가동 절차를 재점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety",
+   "security",
+   "dev-tools"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+  "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 15,
+  "comments": 8,
+  "published_at": 1797435002.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fmulti-agent-loop-evals%2Fmain%2Farticle%2Fdevto-cover.af0edfe9.jpg",
+  "link_status": "ok",
+  "ko_title": "케이스당 20회 실행: ADK 연구 루프 에이전트 평가 with adk eval",
+  "summary": "이 글은 Google의 멀티에이전트 codelab을 adk eval로 평가하는 단계별 가이드를 제공한다. 연구자, 판사, 콘텐츠 빌더 세 에이전트가 gemini-3-flash-preview 모델로 실행되며, 각 케이스를 20번 반복해 안정성을 측정한다. GitHub 저장소에서 설치·클론·오프라인 검증 방법과 필요한 환경(Python 3.11, Gemini API 키 등)을 상세히 안내한다.",
+  "why": "멀티에이전트 시스템의 출력 안정성을 검증할 때 단일 실행 결과를 신뢰하지 말아야 한다. 케이스당 20회 반복 실행을 통해 판정 결과가 흔들리는 경계선 케이스를 식별할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "research",
+   "backend-data",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "source": "anthropic",
+  "feed": "Anthropic",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Anthropic"
+  ],
+  "merged_urls": [
+   "https://www.anthropic.com/news/model-hardware-standard-arm"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+  "link_status": "ok",
+  "ko_title": "모델 하드웨어 표준을 Arm과 함께 진전",
+  "summary": "모델 하드웨어 표준(MHS)이 연구 미리보기 단계에서 센서·로봇 등 다양한 장비에 적용 범위를 확대하고 있다. Arm은 표준의 네트워킹 기능을 구축하고, 하드웨어·클라우드 파트너와 협력해 대규모 장비군에서도 AI 에이전트가 안전하게 제어하도록 지원한다. Infineon·NXP, Universal Robots, AWS 등 주요 업체가 MHS를 자사 제품에 통합 중이다.",
+  "why": "MHS는 연구 미리보기 단계라 프로덕션 배포를 전제로 한 시스템 설계에 바로 반영할 수 없다. Arm의 네트워킹 기능 확대로 단일 인터페이스에서 다수의 이질적 장비를 제어하는 아키텍처가 가능해졌다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "devops-infra",
+   "hardware",
+   "industry"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Own Your Phone Initiative",
+  "url": "https://www.ownyourphone.org/",
+  "source": "hackernews",
+  "upvotes": 443,
+  "comments": 148,
+  "published_at": 1797451105,
+  "discussion": "https://news.ycombinator.com/item?id=50925154",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.ownyourphone.org/"
+  ],
+  "cross_source_count": 1,
+  "score": 54,
+  "image": "https://www.ownyourphone.org/hero-phone.png",
+  "link_status": "ok",
+  "ko_title": "Own Your Phone Initiative — 휴대폰 소유권 보장을 위한 움직임",
+  "summary": "휴대폰 부트로더를 제조사 허가 없이 무조건 언락·리락할 수 있는 국제 법적 보호를 추진한다. 이는 계획된 폐기 방지와 전자폐기물 감소, 대안 OS 및 독립 개발자 진입을 돕는다. EU 시장 경쟁력 강화와 필수 서비스 접근성 보장을 목표로 한다.",
+  "why": "대안 OS나 독립 개발자 환경 구축 시 부트로더 잠금으로 인한 진입 장벽이 낮아진다. 구글 플레이 인테그리티 등 하드웨어 인증에 의존하는 금융·공공 서비스 접근성도 개선된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Let users sign up and connect to your plugin with their Claude account",
+  "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797379200.0,
+  "origin_url": "https://claude.com/blog/connect-plugins-with-claude-account",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/connect-plugins-with-claude-account",
+   "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://claude.com/ko/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "사용자가 Claude 계정으로 플러그인에 가입하고 연결하도록 허용",
+  "summary": "Claude가 플러그인 로그인 옵션으로 제공돼 오늘부터 베타로 사용할 수 있다. 신규 사용자와 기존 사용자가 Claude 계정으로 플러그인에 바로 가입·연결할 수 있어 로그인 단계 이탈을 줄인다. 플러그인 외에도 자체 앱·웹사이트 로그인 페이지에 Claude 계정 연동을 추가할 수 있다.",
+  "why": "MCP 서버에 Claude 로그인 옵션을 추가해 가입 단계 이탈을 줄일 수 있다. 플러그인뿐 아니라 자체 앱이나 웹사이트 로그인 페이지에도 이 방식을 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "AI undermines decades of research on effective problem solving",
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "source": "hackernews",
+  "upvotes": 312,
+  "comments": 128,
+  "published_at": 1797438197,
+  "discussion": "https://news.ycombinator.com/item?id=50921804",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
+  "link_status": "ok",
+  "ko_title": "AI가 수십 년간의 효과적인 문제 해결 연구를 뒤흔든다",
+  "summary": "현재 AI 모델의 학습 및 활용 방식이 문제를 정의하고 해결하는 단계에 초점을 맞추어, 문제 자체를 찾고 정의하는 것이 가장 어려운 단계라는 기존 연구 결과와 상충한다는 내용이다. 1960년대 예술 교육 실험을 비롯한 다양한 분야의 연구들을 인용해 문제 발견 과정의 중요성을 강조한다.",
+  "why": "AI 모델은 명확히 정의된 문제를 입력받아 해결하는 구조로 학습된다. 하지만 기존 연구는 문제 해결보다 문제 자체를 찾는 과정이 가장 어렵다고 본다. 백엔드 개발 시 요구사항 정의 단계의 중요성을 재확인해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
+  "url": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 36,
+  "comments": 0,
+  "published_at": 1797451311.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsu9gqki0hb3tsmbg6k4c.png",
+  "link_status": "ok",
+  "ko_title": "OpenClaw 챌린지 라운드 2 참가하기 – 5,000달러 상당 Requesty 크레딧 및 NVIDIA DGX Spark 제공",
+  "summary": "OpenClaw은 자체 컴퓨터에서 실행 가능한 무료 오픈소스 AI 어시스턴트이며, Discord·Slack·Telegram 등 채팅 앱과 연동해 작업 자동화와 워크플로우 실행이 가능하다. 이번 챌린지는 12월 23일까지 진행되며, 세 가지 메인 트랙과 NVIDIA OpenShell 구현 부문에서 우수작을 선정해 총 5,000달러 상당 Requesty 크레딧과 NVIDIA DGX Spark를 수여한다. 심사는 OpenClaw 활용도·실용성·데모·설명 명료성을 기준으로 한다.",
+  "why": "12월 23일까지 OpenClaw로 채팅 앱 연동 자동화 워크플로우를 구축해 제출해야 한다. 단순 코드 작성 래퍼는 무효이므로 도구 호출과 상태 관리를 포함해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware",
+   "open-source",
+   "release",
+   "industry"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797423644.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+  "link_status": "ok",
+  "ko_title": "Hugging Face 메모 시리즈",
+  "summary": "Hugging Face가 정책·결정권자와 연구자를 위해 오픈소스 관점을 제공하는 메모 시리즈를 시작한다. 첫 번째 메모는 Hugging Face-OpenAI 사건 이후 보안 분야에서 오픈 모델과 클로즈드 모델의 장·단점을 비교한다. 시리즈는 정책 권고와 함께 오픈소스 인사이트를 담는다.",
+  "why": "오픈 모델과 클로즈드 모델의 보안 리스크가 비슷하므로 선택 기준이 달라진다. 모델 가중치 공개 여부와 배포 인프라가 보안 사고의 핵심 변수가 된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "open-source"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "source": "hackernews",
+  "upvotes": 526,
+  "comments": 210,
+  "published_at": 1797436499,
+  "discussion": "https://news.ycombinator.com/item?id=50921426",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+  ],
+  "cross_source_count": 1,
+  "score": 38,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Google, FTC 합의에서 10억 달러를 지급하고 학교가 AI 모드에서 탈퇴하도록 허용",
+  "summary": "",
+  "why": "학교가 AI 모드를 비활성화할 수 있는 선택권이 생겼다. 교육 현장의 데이터 처리 방식을 점검할 때 참고할 변화다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry"
+  ],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
+  "title": "The end of Anna's Archive",
+  "url": "https://annas-archive.gl/",
+  "source": "hackernews",
+  "upvotes": 1803,
+  "comments": 401,
+  "published_at": 1797447520,
+  "discussion": "https://news.ycombinator.com/item?id=50924202",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://annas-archive.gl/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anna's Archive의 종말",
+  "summary": "",
+  "why": "Anna's Archive의 서비스 종료로 해당 경로를 통한 자료 접근이 불가능해진다. 백엔드 개발 환경에서 이 소스를 의존하고 있다면 대체 경로를 즉시 확보해야 한다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-17T08:00:04.899929+09:00",
+  "batch_label": "12월 17일 08:00"
+ },
+ {
   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
   "source": "rss",
