@@ -1,5 +1,563 @@
 [
  {
+  "title": "Way faster lossless compression with LLMs",
+  "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "source": "hackernews",
+  "upvotes": 102,
+  "comments": 34,
+  "published_at": 1797385332,
+  "discussion": "https://news.ycombinator.com/item?id=50913660",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
+  "link_status": "ok",
+  "ko_title": "LLM으로 훨씬 빠른 무손실 압축",
+  "summary": "ilogs는 작은 언어 모델과 압축 엔진을 공동 최적화해 텍스트를 무손실 압축한다. 모델 프루닝·speculative unzipping 기법으로 기존 최고 성능(paq8px-8) 대비 26배 빠르고 1.4배 높은 압축률을 달성했다. Linux·Mac에서 동작하며 에이전트 로그·위키피디아 등 대규모 텍스트에 적용 가능하다.",
+  "why": "에이전트 로그 저장 비용이 급증하는 상황에서 기존 방식 대비 압축 속도와 효율을 크게 끌어올렸다. 대규모 텍스트를 다루는 백엔드 환경에서 로그 보관 문제를 해결할 실질적 대안이 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+  "url": "https://toss.tech/article/securities-ml-platform",
+  "source": "rss",
+  "feed": "토스 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797397620.0,
+  "merged_sources": [
+   "토스 기술블로그"
+  ],
+  "merged_urls": [
+   "https://toss.tech/article/securities-ml-platform"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://static.toss.im/disposables/contents/ml-platform-ep1-thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+  "summary": "토스증권은 모델을 직접 GPU에 배포할 수 없는 문제를 해결하기 위해 사내 ML 플랫폼인 MLHub를 도입했다. 기존에는 모델 서빙을 위해 플랫폼 엔지니어가 여러 단계를 거쳐야 했지만, MLHub는 사용자에게 권한을 부여하고 기본값·사전 검증·소유자 추적·조건부 회수 등 안전장치를 적용해 자체 배포를 가능하게 했다. 도입 후 사용자 주도 배포가 월 3건에서 94건으로 급증했으며, 플랫폼팀의 부담도 크게 감소했다.",
+  "why": "모델 서빙 배포 시 Kubernetes 설정 실수로 인한 대기 상태나 유휴 GPU 낭비를 사전 검증으로 막을 수 있다. 소유자 추적과 조건부 회수 장치를 적용해 서비스 출시 전 초기 모델이 GPU를 점유하는 문제를 해결한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety",
+   "hardware"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "allswebtech / hoprig",
+  "url": "https://github.com/allswebtech/hoprig",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 293,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/allswebtech/hoprig"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 293,
+  "score": 68,
+  "image": "https://opengraph.githubassets.com/1/allswebtech/hoprig",
+  "link_status": null,
+  "ko_title": "Hoprig",
+  "summary": "Hoprig은 한 줄 명령으로 Claude Code와 OpenCode를 사용할 수 있도록 컴퓨터를 설정하고, 모든 AI 채팅 세션을 하나의 대시보드에 통합한다. 세션이 사용량 한도에 도달하면 자동으로 다른 제공자나 계정으로 전환한다. 설정·규칙·AI 메모리를 Git에 저장해 다른 컴퓨터에서도 동일하게 복원할 수 있다.",
+  "why": "Claude Code와 OpenCode 세션을 단일 대시보드에서 관리할 수 있다. 사용량 한도 도달 시 다른 제공자나 계정으로 자동 전환된다. 설정과 AI 메모리를 Git에 저장해 새 컴퓨터에서 복원할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "AI attack tools are making margin calls on tech debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "source": "hackernews",
+  "upvotes": 132,
+  "comments": 85,
+  "published_at": 1797391599,
+  "discussion": "https://news.ycombinator.com/item?id=50914441",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "AI 공격 도구가 기술 부채에 경고를 보낸다",
+  "summary": "최근 AI 기반 사이버공격 플랫폼이 기업과 정부에 데이터 유출과 서비스 중단을 일으키고 있다. FBI와 보안 업체들은 2026년 7월 GitHub에 공개된 AI 자동 침투 테스트 도구 ARTEX가 급증한 자동화 공격의 원인이라고 경고했다. ARTEX는 코드가 삭제된 뒤에도 여러 포크 버전이 확산돼 낮은 기술 수준으로도 조직의 보안 허점을 빠르게 찾아 악용한다.",
+  "why": "ARTEX는 신규 취약점 대신 기존 미설정과 노출된 자격 증명을 조합해 침투하므로, 기술 부채가 곧바로 공격 벡터가 된다. 공격에 LLM API 연결만 필요해 전문성이 낮아졌으므로, 코드 공개 이력과 외부 파트너의 보안 상태를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "dev-tools"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real",
+  "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 4,
+  "comments": 2,
+  "published_at": 1797390000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Funfozg32ue20oeeoa173.webp",
+  "link_status": "ok",
+  "ko_title": "구인 공고는 가짜·면접관은 AI·사기는 현실",
+  "summary": "AI가 작성한 가짜 구인 공고와 AI 면접관을 이용한 사기가 급증하고 있다. 미국 연방거래위원회에 따르면 2020년 9천만 달러였던 구인·채용 사기 피해액이 2024년 5억 1천만 달러로 늘었으며, 신고 건수도 3배 증가했다. 2025년 FBI 인터넷 범죄 신고센터는 2만5천 건 이상의 고용 사기 신고와 3억 6천만 달러 이상의 손실을 기록했다. 최근에는 과제 사기가 가장 빠르게 늘고 있다.",
+  "why": "AI 면접관이 등장하면서 영상 통화 속 사기꾼을 육안으로 구별하기가 어려워졌다. 채용 플랫폼에서 연락이 오면 송금이나 개인정보 요구를 즉시 중단해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "career-culture"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "I built a web version of Gource to watch a repo's history grow",
+  "url": "https://dev.to/joe-byounghern-kim/i-built-a-web-version-of-gource-to-watch-a-repos-history-grow-2ncd",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 5,
+  "comments": 8,
+  "published_at": 1797393691.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/joe-byounghern-kim/i-built-a-web-version-of-gource-to-watch-a-repos-history-grow-2ncd"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb711hythc7vgaxrfxdam.png",
+  "link_status": "ok",
+  "ko_title": "Gource 웹 버전을 만들어 레포지토리 히스토리를 시각화",
+  "summary": "Gource Online는 GitHub·GitLab 공개 URL을 붙여 브라우저에서 히스토리를 재생하고, 속도 조절·짧은 MP4 내보내기를 지원한다. npx gource-online을 이용하면 로컬·프라이빗 레포도 git으로 읽어 플레이어를 열어 업로드 없이 사용할 수 있다. Claude 등 LLM에게 “레포 성장 보여줘” 등 명령을 전달하면 로컬 CLI가 실행돼 MP4를 저장한다. 현재 베타이며 MP4 내보내기는 데스크톱 Chrome·Edge에서만 테스트됐고, 150 k 커밋 이상 레포는 최신 부분만 표시한다.",
+  "why": "npx gource-online은 로컬에서 git을 읽어 프라이빗 레포도 업로드 없이 시각화한다. MP4 내보내기는 데스크톱 Chrome과 Edge에서만 테스트됐다. 커밋이 15만 개 이상이면 최신 부분만 표시되므로 전체 히스토리가 아니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "web",
+   "showcase"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797378847.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Datasette Agent용 Fly Sprites 샌드박스 코드 실행 환경 사용 (Advent Day 15)",
+  "summary": "Fly.io가 Sprites 2.0을 출시했다. 새로 만든 datasette-agent-sandbox-sprites 플러그인이 Sprites를 이용해 Datasette Agent에 샌드박스 코드 실행을 제공한다. 이 플러그인은 임의 데이터 가져오기와 SQL만으로는 구현하기 어려운 데이터 정리 작업을 지원한다.",
+  "why": "Datasette Agent에서 임의 데이터 가져오기와 SQL로 처리 불가능한 데이터 정리 작업을 수행할 수 있게 된다. datasette-agent-sandbox-sprites 플러그인을 설치해 해당 기능을 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step",
+  "url": "https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 10,
+  "comments": 2,
+  "published_at": 1797388719.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F38vzzsbi8hfglz6inqp3.png",
+  "link_status": "ok",
+  "ko_title": "Next.js 앱 라우터 첫 프로젝트 만들기: 라우트·레이아웃·동적 페이지 단계별 가이드",
+  "summary": "이 튜토리얼은 빈 프로젝트에서 폴더 기반 라우팅을 활용해 스니펫 라이브러리를 구축한다. 라우트 추가, 공유 레이아웃, 동적 페이지, PostgreSQL 쿼리, 오류 화면 구현 방법을 단계별로 제시한다. 예시는 TypeScript와 Next.js 15 이상을 사용하며, 서버와 클라이언트 코드 혼용 실수를 방지하는 팁을 제공한다.",
+  "why": "서버 컴포넌트가 기본이라 데이터베이스 접근과 시크릿 키 사용이 안전해진다. 클라이언트 지시어는 상태나 이벤트 핸들러가 필요할 때만 제한적으로 추가해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "datasette 1.0a49",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797399037.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/16/datasette/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette 1.0a49",
+  "summary": "이번 1.0a49 릴리스에서는 컬럼 추출 기능이 추가돼 테이블의 하나 이상의 컬럼을 별도 테이블로 이동하고 외래키로 연결할 수 있다. 새로운 API 탐색기와 권한 검사 추적·디버깅 시스템이 개선되었다. 권한 검사 중 실제 행동에 사용된 경우만 “used”로 표시하고, 플러그인은 request_permission_checks() 훅으로 해당 목록을 활용할 수 있다.",
+  "why": "컬럼 추출 기능으로 테이블 구조를 재설계할 때 수작업 스크립트 대신 외래키 연결이 가능한 UI를 활용할 수 있다. 권한 디버깅 시 실제 동작에 사용된 검사만 표시되므로 불필요한 로그를 걸러내는 작업이 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "We call upon Congress to protect open source and open-weight A.I.",
+  "url": "https://openintelligence.foundation/protect-open-models/",
+  "source": "hackernews",
+  "upvotes": 660,
+  "comments": 242,
+  "published_at": 1797381417,
+  "discussion": "https://news.ycombinator.com/item?id=50913048",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openintelligence.foundation/protect-open-models/"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "우리는 의회에 오픈소스와 오픈-웨이트 AI를 보호해 달라고 촉구한다",
+  "summary": "오픈 레터와 청원으로, 의회에 오픈소스·오픈-웨이트 인공지능을 보호하고 헌법적 자유를 지키며 미국 AI 생태계를 유지할 것을 요구한다. 최근 제안된 TRACE 법안(H.R. 11301)은 외국산 AI 모델 및 파생 모델을 다운로드하는 사용자에게 신원 정보를 수집·기록하도록 요구한다.",
+  "why": "TRACE 법안(H.R. 11301)이 통과되면 외국산 AI 모델 다운로드 시 신원 수집이 의무화된다. 이는 오픈-웨이트 모델 활용 환경에 직접적인 제약을 가하는 변화다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+  "url": "https://toss.tech/article/webrtc-video-verification",
+  "source": "rss",
+  "feed": "토스 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797382800.0,
+  "merged_sources": [
+   "토스 기술블로그"
+  ],
+  "merged_urls": [
+   "https://toss.tech/article/webrtc-video-verification"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://static.toss.im/disposables/contents/webrtc_thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+  "summary": "토스뱅크는 상담원 화면에 영상 인증을 통합하기 위해 WebRTC 기반 시스템을 직접 구축했다. P2P 방식으로는 녹화가 불가능해 SFU 미디어 서버를 도입했으며, 오픈소스 중 Kotlin 서버 SDK와 JavaScript 클라이언트 SDK를 제공하는 제품을 선택했다. 미디어 서버는 서비스 구간 VM에, 녹화기는 내부에 배치해 보안 검토와 방화벽 신청을 최소화했다.",
+  "why": "SFU 미디어 서버를 도입해야 녹화가 가능하므로 P2P 방식의 한계를 인지해야 한다. 오픈소스 서버 SDK를 선택해 운영 중 설정 원인을 코드로 직접 확인하는 것이 유리하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797321600.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/meesho-code-review-codex"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Meesho, AI로 저위험 풀 리퀘스트 자동 검토",
+  "summary": "Meesho는 GPT-6.1 Sol과 Codex SDK를 활용한 mReview 시스템을 도입해 저위험 풀 리퀘스트를 자동으로 검토한다. 시스템은 변경 전후 코드를 분석하고, 버그, 보안, 성능 이슈를 탐지해 인간 검토가 필요한 고위험 변경만 표시한다. 개발자들이 AI가 남긴 코멘트를 해결하는 비율을 신뢰 지표로 사용한다.",
+  "why": "AI가 코드 변경 주변의 의존성을 추적해 버그를 사전에 걸러내므로, 개발자는 고위험 변경에만 집중할 수 있다. AI 코멘트를 해결하는 비율이 도구 신뢰도를 가늠하는 지표로 쓰이므로, 팀 내 리뷰 프로세스의 기준이 바뀐다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "Add llms.txt and an AI-Aware robots.txt to Next.js in 25 Minutes (With a Test That Catches the Classic Mistake)",
+  "url": "https://dev.to/muhammadahmadsandhu01/add-llmstxt-and-an-ai-aware-robotstxt-to-nextjs-in-25-minutes-with-a-test-that-catches-the-42f9",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 1,
+  "comments": 9,
+  "published_at": 1797386069.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/muhammadahmadsandhu01/add-llmstxt-and-an-ai-aware-robotstxt-to-nextjs-in-25-minutes-with-a-test-that-catches-the-42f9"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4refx7blemrixar9ocok.png",
+  "link_status": "ok",
+  "ko_title": "Next.js에 llms.txt와 AI 인식 robots.txt를 25분 만에 추가 (클래식 실수를 잡는 테스트 포함)",
+  "summary": "이 튜토리얼은 Next.js App Router와 TypeScript만 사용해 /llms.txt와 선택적 /llms-full.txt를 UTF-8 텍스트로 제공하고, AI 검색 봇은 허용하고 학습 크롤러는 차단하는 robots.ts를 작성한다. 또한 robots.txt 규칙이나 llms.txt가 손상되면 빌드를 실패시키는 스크립트와 해당 실수를 검증하는 테스트를 포함한다. llms.txt는 표준이 아니며 검색 순위에 직접적인 영향을 주지 않지만, 개발자 문서와 API에 대한 청결한 인덱싱을 돕는다.",
+  "why": "llms.txt는 표준이 아니며 검색 순위에 직접적인 영향을 주지 않는다. 개발자 문서나 API 사이트에서 코딩 어시스턴트가 사이트를 분석할 때 유용하다. robots.txt 규칙은 접근 권한이 아니므로 민감한 경로는 반드시 코드 레벨에서 차단해야 한다.",
+  "relevance": "게재",
+  "kind": "튜토리얼",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "Why my documenter agent starts from the diff, then checks its own draft",
+  "url": "https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 9,
+  "comments": 18,
+  "published_at": 1797382037.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2F6e6ff9ee-bcdc-4ca7-be5c-196f699fe390%2Fpublic",
+  "link_status": "ok",
+  "ko_title": "문서작성 에이전트가 diff에서 시작해 자체 초안을 검증한다",
+  "summary": "에이전트는 티켓과 변경 파일을 읽고 현재 코드가 하는 일을 문서화한다. 초안을 코드와 비교해 자체 검증하고, Haiku 5.5 환경에서 5가지 도구만 사용한다. 티켓이 동작을 변경했을 때만 기술 리드가 PASS 검증 후 실행한다. 문서화는 코드 변경에만 국한되며, 다른 에이전트를 호출하거나 셸을 사용할 수 없다.",
+  "why": "동작 변경이 없는 리팩토링이나 테스트 수정만 있는 경우 문서화 에이전트가 실행되지 않는다. 에이전트가 코드와 초안을 직접 비교해 검증하지만 다음 변경 이후 문서 정확도는 보장되지 않는다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "release"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "MacKenzie Scott donates $1B to Feeding America",
+  "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+  "source": "hackernews",
+  "upvotes": 98,
+  "comments": 80,
+  "published_at": 1797392924,
+  "discussion": "https://news.ycombinator.com/item?id=50914597",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://i.abcnewsfe.com/a/e1941731-08cf-4886-bdad-45fc7916d683/MacKenzie-Scott-gty-sn-261215_1797372962436_hpMain_16x9.jpg?w=1600",
+  "link_status": "ok",
+  "ko_title": "맥켄지 스콧, 푸딩 아메리카에 10억 달러 기부",
+  "summary": "맥켄지 스콧이 푸딩 아메리카에 제한 없는 10억 달러와 추가 7500만 달러를 기부했다. 이번 기부는 해당 단체 사상 최대 규모이며, 지역 푸드뱅크와 장기 기아 퇴치 노력에 사용된다.",
+  "why": "",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "industry"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "PopostAI / popost",
+  "url": "https://github.com/PopostAI/popost",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1119,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/PopostAI/popost"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1119,
+  "score": 20,
+  "image": "https://opengraph.githubassets.com/1/PopostAI/popost",
+  "link_status": null,
+  "ko_title": "PopostAI / popost",
+  "summary": "",
+  "why": "소셜 링크를 붙여넣으면 영상과 이미지 포스트를 재제작하는 오픈소스 도구다. Higgsfield나 CapCut 대신 사용할 수 있다. 200개 이상의 템플릿을 제공해 콘텐츠 제작 워크플로에 바로 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "open-source"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "source": "hackernews",
+  "upvotes": 507,
+  "comments": 102,
+  "published_at": 1797380819,
+  "discussion": "https://news.ycombinator.com/item?id=50912948",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.youtube.com/watch?v=1Lka-hNXP74"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://i.ytimg.com/vi/1Lka-hNXP74/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Rtings, 테스트 중 부정 행위에 사용된 TV 펌웨어에서 자사 이름 발견",
+  "summary": "",
+  "why": "본문에 기술적 내용이 없어 독자의 작업에 영향을 주는 바를 확인할 수 없다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-16T16:00:05.935032+09:00",
+  "batch_label": "12월 16일 16:00"
+ },
+ {
   "title": "OpenPilot 1.0",
   "url": "https://blog.comma.ai/openpilot1.0/",
   "source": "hackernews",
