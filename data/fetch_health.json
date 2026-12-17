@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T16:00:33+09:00",
-   "total": 13,
-   "counts": {
-    "ok": 8,
-    "blocked": 1,
-    "empty": 1,
-    "robots": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-     "source": "hackernews",
-     "reason": "blocked"
-    },
-    {
-     "url": "https://chetaslua.github.io/pelican-ride/",
-     "source": "hackernews",
-     "reason": "empty"
-    },
-    {
-     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-08T00:00:29+09:00",
    "total": 14,
    "counts": {
@@ -524,6 +496,42 @@
      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
      "source": "hackernews",
      "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-17T16:00:34+09:00",
+   "total": 18,
+   "counts": {
+    "short": 5,
+    "ok": 11,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50927814",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=50927980",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://wisdomtable.ai/",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://tech.kakao.com/posts/856",
+     "source": "rss",
+     "reason": "short"
+    },
+    {
+     "url": "https://tech.kakao.com/posts/855",
+     "source": "rss",
+     "reason": "short"
     }
    ]
   }
