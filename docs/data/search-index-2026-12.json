@@ -1,5 +1,219 @@
 [
  {
+  "t": "iOS에서 “허용 안 함”을 눌러도 앱이 카메라에 접근할 수 있음",
+  "u": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "security"
+  ],
+  "d": "2026-12-18",
+  "o": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+  "x": "PoC 앱이 Measure 앱의 카메라 권한을 이용해 실시간 프레임을 받아냈다. 앱은 샌드박스이며 별도 권한이 없고, 권한 검증 로직이 소스 토"
+ },
+ {
+  "t": "견고하고 도메인에 맞춘 테이블형 기초 모델 구축",
+  "u": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "hardware"
+  ],
+  "d": "2026-12-18",
+  "o": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "x": "RAD-TFM이라는 새로운 프레임워크를 제시해 합성 데이터를 활용해 테이블형 기초 모델의 약점을 체계적으로 찾아내고 보완한다. 기존 모델 대비 "
+ },
+ {
+  "t": "google-gemini / gemini-skills — Gemini API용 스킬 라이브러리",
+  "u": "https://github.com/google-gemini/gemini-skills",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "open-source"
+  ],
+  "d": "2026-12-18",
+  "o": "google-gemini / gemini-skills",
+  "x": "Gemini API와 SDK와 상호작용하기 위한 스킬 모음이다. LLM의 고정된 지식과 최신 개발 환경 사이의 격차를 메우기 위해 설계되었다. "
+ },
+ {
+  "t": "온콜 에이전트 디버깅: Sentry 에이전트 추적으로 99% 토큰 폭증과 무음 재시도 루프 포착",
+  "u": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "language",
+   "showcase"
+  ],
+  "d": "2026-12-18",
+  "o": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+  "x": "IncidentLens는 SRE와 백엔드 엔지니어를 위해 만든 자동화 온콜 인시던트 트라이아지 에이전트다. Buggy v1과 Optimized "
+ },
+ {
+  "t": "MarkBase V2: 전체 기능 목록 및 V2.1을 위한 어려운 엔지니어링 선택",
+  "u": "https://dev.to/hynaweb/markbase-v2-the-complete-feature-list-and-the-hard-engineering-choices-for-v21-372e",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "security",
+   "dev-tools",
+   "release",
+   "science"
+  ],
+  "d": "2026-12-18",
+  "o": "MarkBase V2: The Complete Feature List and the Hard Engineering Choices for V2.1",
+  "x": "MarkBase는 프라이버시 우선·포스트-양자 보안을 갖춘 마크다운 편집기로, 최근 V2 버전의 전체 기능 목록을 공개했다. 주요 기능에는 순수"
+ },
+ {
+  "t": "Mac에서 Docker Desktop 없이 로컬 Kubernetes 실행",
+  "u": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "devops-infra"
+  ],
+  "d": "2026-12-18",
+  "o": "Local Kubernetes on your Mac, without Docker Desktop",
+  "x": "Colima가 k3s 기반 Kubernetes 클러스터를 제공한다. 터미널 명령 대신 무료 Mac 앱인 Colima Desk를 통해 5단계로 클"
+ },
+ {
+  "t": "2026년 창작 도구에 대해 예술가가 가르쳐 준 것",
+  "u": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "dev-tools"
+  ],
+  "d": "2026-12-18",
+  "o": "What artists taught us about creative tools in 2026",
+  "x": "예술가와 문화 기관이 생성형 도구를 활용하면서 저작권·유산·통제에 대한 핵심 질문을 제시한다. 구글은 영화 현장·포스트-프로덕션·스튜디오·갤러리"
+ },
+ {
+  "t": "PerfectTed, AI를 모두의 장점으로 만들다",
+  "u": "https://openai.com/business/customer-stories/perfectted",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools",
+   "backend-data",
+   "industry"
+  ],
+  "d": "2026-12-18",
+  "o": "PerfectTed is making AI everyone’s advantage",
+  "x": "PerfectTed은 OpenAI 기반 ChatGPT를 활용해 마케팅 캠페인 기획 시간을 주당에서 주간으로 단축하고, 2026년에 84,000건"
+ },
+ {
+  "t": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+  "u": "https://toss.tech/article/paper-zero-1",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [],
+  "d": "2026-12-18",
+  "x": "토스뱅크는 종이 서류를 자동으로 처리하기 위해 채널별 수집·OCR·업무 시스템 연동 흐름을 구축했다. 고객이 직접 입력하거나 앱으로 제출하도록 "
+ },
+ {
+  "t": "OpenAI 호환 API: 9개 LLM 제공자 간 호환성 문제",
+  "u": "https://dev.to/inozem/openai-compatible-apis-compatibility-issues-across-9-llm-providers-2ejn",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "backend-data"
+  ],
+  "d": "2026-12-18",
+  "o": "OpenAI-compatible APIs: compatibility issues across 9 LLM providers",
+  "x": "9개 LLM 제공자를 하나의 API 구현으로 통합하려 했지만, OpenAI 호환이라도 엔드포인트와 파라미터 차이로 개별 처리 필요함을 발견했다."
+ },
+ {
+  "t": "open-saas-directory / awesome-native-macosx-apps",
+  "u": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-18",
+  "x": "이 GitHub 저장소는 Swift·SwiftUI·AppKit으로 만든 고품질 macOS 네이티브 앱을 카테고리별로 정리한다. 각 앱은 빠르고 "
+ },
+ {
+  "t": "zlab-princeton-internal / writing-guide",
+  "u": "https://github.com/zlab-princeton-internal/writing-guide",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "research",
+   "open-source"
+  ],
+  "d": "2026-12-18",
+  "x": "이 저장소는 Zhuang Liu 연구실 구성원을 위한 논문 작성 가이드이다. 가이드는 독자를 중심으로 명확한 기여와 증거 제시를 강조하고, 초안"
+ },
+ {
+  "t": "코드 이해가 그 어느 때보다 중요해짐",
+  "u": "https://dev.to/wasp/understanding-your-code-matters-more-than-ever-4bl6",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "ai-coding"
+  ],
+  "d": "2026-12-18",
+  "o": "Understanding your code matters more than ever"
+ },
+ {
+  "t": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+  "u": "https://tech.kakao.com/posts/854",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai"
+  ],
+  "d": "2026-12-18"
+ },
+ {
+  "t": "크리스마스 기간 사이버 공격 급증이 우려되나요?",
+  "u": "https://news.ycombinator.com/item?id=50933620",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security"
+  ],
+  "d": "2026-12-18",
+  "o": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?"
+ },
+ {
+  "t": "Opus5.5, Huawei GPU와 로컬 모델 문의 시 트리거 보호",
+  "u": "https://news.ycombinator.com/item?id=50933107",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "research",
+   "hardware"
+  ],
+  "d": "2026-12-18",
+  "o": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
+ },
+ {
   "t": "Linux 권한 상승 취약점, v4.20부터 모든 커널에 영향",
   "u": "https://seclists.org/oss-sec/2026/q4/1214",
   "m": "2026-12",

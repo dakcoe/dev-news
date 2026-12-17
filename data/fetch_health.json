@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T00:00:29+09:00",
-   "total": 14,
-   "counts": {
-    "ok": 8,
-    "github": 5,
-    "robots": 1
-   },
-   "failures": [
-    {
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-08T08:00:46+09:00",
    "total": 16,
    "counts": {
@@ -530,6 +514,32 @@
     },
     {
      "url": "https://tech.kakao.com/posts/855",
+     "source": "rss",
+     "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-18T00:00:45+09:00",
+   "total": 18,
+   "counts": {
+    "short": 3,
+    "ok": 12,
+    "github": 3
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50933107",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=50933620",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://tech.kakao.com/posts/854",
      "source": "rss",
      "reason": "short"
     }

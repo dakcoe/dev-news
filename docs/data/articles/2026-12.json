@@ -1,5 +1,522 @@
 [
  {
+  "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+  "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "source": "hackernews",
+  "upvotes": 534,
+  "comments": 142,
+  "published_at": 1797448780,
+  "discussion": "https://news.ycombinator.com/item?id=50924548",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": "https://dbg.re/og/base_hu_1dbc2fedc377cce6.png",
+  "link_status": "ok",
+  "ko_title": "iOS에서 “허용 안 함”을 눌러도 앱이 카메라에 접근할 수 있음",
+  "summary": "PoC 앱이 Measure 앱의 카메라 권한을 이용해 실시간 프레임을 받아냈다. 앱은 샌드박스이며 별도 권한이 없고, 권한 검증 로직이 소스 토큰만 확인해 소유자를 확인하지 않는다. Apple은 2026-10-26에 CVE-2026-86990을 iOS·iPadOS·macOS·visionOS에 패치했다.",
+  "why": "iOS 27.2, 26.7.2, 18.7.11, macOS 27.2, 26.7.2, visionOS 27.2로 업데이트해야 한다. 이전 버전에서는 샌드박스 앱이 타 앱의 카메라 권한을 탈취할 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797347588.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/ibm-research/rad-tfm"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
+  "link_status": "ok",
+  "ko_title": "견고하고 도메인에 맞춘 테이블형 기초 모델 구축",
+  "summary": "RAD-TFM이라는 새로운 프레임워크를 제시해 합성 데이터를 활용해 테이블형 기초 모델의 약점을 체계적으로 찾아내고 보완한다. 기존 모델 대비 정규화 AUC를 최대 10.8 %p 향상시키면서 사전 학습 데이터 양을 0.1 % 이하로 줄였다. NVIDIA의 Kumo 모델에서도 결측 패턴 해석 약점을 합성 학습으로 강화했다.",
+  "why": "테이블형 기초 모델을 쓰는 백엔드 개발자는 합성 데이터로 모델의 결측 패턴 해석력을 강화할 수 있다. 사전 학습 데이터 양을 0.1% 이하로 줄이면서 성능을 높이는 방식이 적용 대상이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "google-gemini / gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "source": "github",
+  "upvotes": 242,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/google-gemini/gemini-skills"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 242,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+  "link_status": null,
+  "ko_title": "google-gemini / gemini-skills — Gemini API용 스킬 라이브러리",
+  "summary": "Gemini API와 SDK와 상호작용하기 위한 스킬 모음이다. LLM의 고정된 지식과 최신 개발 환경 사이의 격차를 메우기 위해 설계되었다. 평가 결과 Gemini 3 Flash에서는 API 코드 생성 정확도가 87%, Gemini 3.1 Pro에서는 96%로 향상되었다.",
+  "why": "Gemini API를 다루는 에이전트 코드를 만들 때 최신 SDK 변경사항을 반영해 정확도를 높인다. 버텍스 AI 개발 스킬은 클라우드 저장소로 이동했으므로 기존 경로를 참조하면 안 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+  "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 12,
+  "comments": 12,
+  "published_at": 1797493627.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FRobinaMirbahar%2Fincidentlens-sentry-agent%2Fmain%2Fassets%2Fincidentlens_visual_guide_banner.jpg",
+  "link_status": "ok",
+  "ko_title": "온콜 에이전트 디버깅: Sentry 에이전트 추적으로 99% 토큰 폭증과 무음 재시도 루프 포착",
+  "summary": "IncidentLens는 SRE와 백엔드 엔지니어를 위해 만든 자동화 온콜 인시던트 트라이아지 에이전트다. Buggy v1과 Optimized v2 토글을 통해 웹 UI와 CLI에서 두 버전을 비교할 수 있다. 공식 Python sentry-sdk와 OpenTelemetry-aligned GenAI 스팬을 이용해 토큰 사용량·지연·비용 급증을 실시간으로 포착한다. GitHub에 공개된 코드 레포지터리에서 전체 구현을 확인할 수 있다.",
+  "why": "에이전트 응답이 HTTP 200으로 정상 처리되어도 내부에서 토큰 비용이 급증할 수 있다. 기존 오류 모니터링만으로는 이런 무음 재시도 루프를 잡을 수 없다. Sentry 에이전트 추적을 적용해 지출을 실시간으로 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "MarkBase V2: The Complete Feature List and the Hard Engineering Choices for V2.1",
+  "url": "https://dev.to/hynaweb/markbase-v2-the-complete-feature-list-and-the-hard-engineering-choices-for-v21-372e",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 21,
+  "comments": 12,
+  "published_at": 1797508595.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/hynaweb/markbase-v2-the-complete-feature-list-and-the-hard-engineering-choices-for-v21-372e"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffiyoddlo4q6tt5ofjk5s.jpg",
+  "link_status": "ok",
+  "ko_title": "MarkBase V2: 전체 기능 목록 및 V2.1을 위한 어려운 엔지니어링 선택",
+  "summary": "MarkBase는 프라이버시 우선·포스트-양자 보안을 갖춘 마크다운 편집기로, 최근 V2 버전의 전체 기능 목록을 공개했다. 주요 기능에는 순수 마크다운 저장, AES-256-GCM 기반 종단 간 암호화, TLS 1.3 + X25519MLKEM768 하이브리드 전송, 모바일-퍼스트 UI 등이 포함된다. 또한 V2.1에서 고려 중인 엔지니어링 트레이드오프를 투명하게 제시한다.",
+  "why": "마크다운 파일만 저장하는 방식은 데이터 소유권이 명확해져 특정 플랫폼에 종속되지 않는다. AES-256-GCM 암호화로 서버가 평문을 볼 수 없어 민감한 코드를 다룰 때 보안 리스크가 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "dev-tools",
+   "release",
+   "science"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "Local Kubernetes on your Mac, without Docker Desktop",
+  "url": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 39,
+  "comments": 2,
+  "published_at": 1797498029.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1085wdip1erlcdrqew6x.png",
+  "link_status": "ok",
+  "ko_title": "Mac에서 Docker Desktop 없이 로컬 Kubernetes 실행",
+  "summary": "Colima가 k3s 기반 Kubernetes 클러스터를 제공한다. 터미널 명령 대신 무료 Mac 앱인 Colima Desk를 통해 5단계로 클러스터를 켜고 포드와 서비스를 확인할 수 있다. 초기 설정 시 머신 재시작과 k3s 다운로드가 자동으로 이루어진다.",
+  "why": "Docker Desktop을 대체한 Colima 환경에서 kubectl 명령 없이 GUI로 로컬 클러스터를 관리할 수 있다. 긴 빌드 중 재시작이 발생하므로 클러스터 활성화 시점을 주의해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "devops-infra"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "What artists taught us about creative tools in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797516000.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Carousel_2784x1566px_Cropped.width-1300.jpg",
+  "link_status": "ok",
+  "ko_title": "2026년 창작 도구에 대해 예술가가 가르쳐 준 것",
+  "summary": "예술가와 문화 기관이 생성형 도구를 활용하면서 저작권·유산·통제에 대한 핵심 질문을 제시한다. 구글은 영화 현장·포스트-프로덕션·스튜디오·갤러리 등에서 도구를 공동 개발해 “시도해볼까?”와 “결과물” 사이의 간극을 줄였다. 2026년에는 잃어버린 기억·역사를 시각화하는 프로젝트가 진행돼 이미지 복원·포즈 제어·비디오-투-비디오 기술이 적용됐다.",
+  "why": "생성형 도구가 이미지 복원과 포즈 제어에 적용되는 방식이 확인된다. 백엔드 개발자는 이러한 비전도-비전도 변환 파이프라인의 구조를 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797465600.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/perfectted"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "PerfectTed, AI를 모두의 장점으로 만들다",
+  "summary": "PerfectTed은 OpenAI 기반 ChatGPT를 활용해 마케팅 캠페인 기획 시간을 주당에서 주간으로 단축하고, 2026년에 84,000건 이상의 대화형 인터랙션을 기록했다. 3D 프린터와 음성 메모를 이용해 맞춤형 무대를 제작하는 등 제품 개발과 이벤트 준비에 AI를 적용하고 있다. 현재 90명 규모로 2026년 말까지 연간 매출 100억 달러 목표이며, 2027년 초 미국 슈퍼마켓·카페 진출을 준비 중이다.",
+  "why": "마케팅 기획 주기가 주 단위에서 월 단위로 줄어든 사례는 팀 규모가 90명 수준으로 커지는 시점에 참고할 만한 효율 지표다. 음성 메모로 3D 프린터 파일을 생성해 맞춤형 무대를 제작한 과정은 아이디어 구현 단계에서 AI를 활용하는 구체적 예시다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools",
+   "backend-data",
+   "industry"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+  "url": "https://toss.tech/article/paper-zero-1",
+  "source": "rss",
+  "feed": "토스 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797504840.0,
+  "merged_sources": [
+   "토스 기술블로그"
+  ],
+  "merged_urls": [
+   "https://toss.tech/article/paper-zero-1"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://static.toss.im/disposables/contents/paper-zero-1.png",
+  "link_status": "ok",
+  "ko_title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+  "summary": "토스뱅크는 종이 서류를 자동으로 처리하기 위해 채널별 수집·OCR·업무 시스템 연동 흐름을 구축했다. 고객이 직접 입력하거나 앱으로 제출하도록 바꾸고, 외부 기관 서류는 즉시 파일화해 OCR로 값을 추출한다. 추출된 데이터는 시스템에 미리 채워지고, 최종 검증만 사람이 수행한다.",
+  "why": "외부 기관의 비정형 문서를 처리할 때 OCR 추출값을 업무 시스템에 사전 입력하는 구조를 참고할 수 있다. 사람의 역할을 최종 검증으로 한정해 데이터 입력 오류와 처리 시간을 줄이는 방식이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "OpenAI-compatible APIs: compatibility issues across 9 LLM providers",
+  "url": "https://dev.to/inozem/openai-compatible-apis-compatibility-issues-across-9-llm-providers-2ejn",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 3,
+  "comments": 12,
+  "published_at": 1797502264.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/inozem/openai-compatible-apis-compatibility-issues-across-9-llm-providers-2ejn"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl638skcko8eerw0m3cyu.png",
+  "link_status": "ok",
+  "ko_title": "OpenAI 호환 API: 9개 LLM 제공자 간 호환성 문제",
+  "summary": "9개 LLM 제공자를 하나의 API 구현으로 통합하려 했지만, OpenAI 호환이라도 엔드포인트와 파라미터 차이로 개별 처리 필요함을 발견했다. 주요 차이점은 /v1/chat/completions와 /v1/responses 선택, 토큰 제한 파라미터, JSON 모드·스키마 지원 여부 등이다. 글은 전환 전 확인해야 할 항목들을 체크리스트 형태로 제공한다.",
+  "why": "LLM 제공자를 교체할 때 엔드포인트와 파라미터 차이를 무시하면 요청이 실패하거나 의도하지 않은 동작을 일으킨다. 특히 토큰 제한 파라미터가 유효성 검사를 통과해도 실제 모델 동작에 반영되지 않는 경우가 있다. 전환 전 체크리스트를 확인해 개별 제공자의 API 지원 범위를 검증해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "open-saas-directory / awesome-native-macosx-apps",
+  "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 558,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/open-saas-directory/awesome-native-macosx-apps"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 558,
+  "score": 38,
+  "image": "https://opengraph.githubassets.com/1/open-saas-directory/awesome-native-macosx-apps",
+  "link_status": null,
+  "ko_title": "open-saas-directory / awesome-native-macosx-apps",
+  "summary": "이 GitHub 저장소는 Swift·SwiftUI·AppKit으로 만든 고품질 macOS 네이티브 앱을 카테고리별로 정리한다. 각 앱은 빠르고 가벼우며, 웹 디렉터리와 뉴스레터 링크를 통해 추가 정보를 제공한다.",
+  "why": "macOS 네이티브 개발 도구나 유틸리티를 고를 때 웹 기반 앱과 혼동하지 않고 Swift로 만든 경량 앱을 바로 찾을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "zlab-princeton-internal / writing-guide",
+  "url": "https://github.com/zlab-princeton-internal/writing-guide",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 405,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/zlab-princeton-internal/writing-guide"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 405,
+  "score": 34,
+  "image": "https://opengraph.githubassets.com/1/zlab-princeton-internal/writing-guide",
+  "link_status": null,
+  "ko_title": "zlab-princeton-internal / writing-guide",
+  "summary": "이 저장소는 Zhuang Liu 연구실 구성원을 위한 논문 작성 가이드이다. 가이드는 독자를 중심으로 명확한 기여와 증거 제시를 강조하고, 초안 작성 후 최소 5일간의 전념 작업을 권장한다. 다른 연구자도 적용하거나 수정해 사용할 수 있다.",
+  "why": "논문 초안 완성 후 최소 5일간의 전념 작업이 필요하므로 마감일을 역산해 일정을 잡아야 한다. 새 용어 도입을 최소화하고 핵심 기여를 명시하는 규칙을 적용해 리뷰 피드백을 줄일 수 있다.",
+  "relevance": "게재",
+  "kind": "튜토리얼",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "open-source"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "Understanding your code matters more than ever",
+  "url": "https://dev.to/wasp/understanding-your-code-matters-more-than-ever-4bl6",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 20,
+  "comments": 2,
+  "published_at": 1797518395.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/wasp/understanding-your-code-matters-more-than-ever-4bl6"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fwasp.sh%2Fimg%2Fblog%2F2026-12-03-should-you-read-ai-code%2Fbanner.webp",
+  "link_status": "ok",
+  "ko_title": "코드 이해가 그 어느 때보다 중요해짐",
+  "summary": "",
+  "why": "코딩 에이전트가 코드 생성을 담당해도, 최종 산출물의 품질을 좌우하는 판단은 개발자의 코드 이해에서 나온다. 에이전트로 '충분한' 제품은 만들 수 있지만, 차별화된 '훌륭한' 제품은 직접 코드를 읽고 검증하는 과정에서만 만들어진다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+  "url": "https://tech.kakao.com/posts/854",
+  "source": "rss",
+  "feed": "카카오 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797260400.0,
+  "merged_sources": [
+   "카카오 기술블로그"
+  ],
+  "merged_urls": [
+   "https://tech.kakao.com/posts/854"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F77df703f01a200001.png",
+  "link_status": "ok",
+  "ko_title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+  "summary": "",
+  "why": "조직 내 AI 도입 전략을 수립할 때 참고할 수 있는 실무 관점이 제공된다. DBaaS 구축 조직장의 경험을 바탕으로 한 변화 관리 과정이 담겨 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+  "url": "https://news.ycombinator.com/item?id=50933620",
+  "source": "hackernews",
+  "upvotes": 145,
+  "comments": 191,
+  "published_at": 1797502790,
+  "discussion": "https://news.ycombinator.com/item?id=50933620",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50933620"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "크리스마스 기간 사이버 공격 급증이 우려되나요?",
+  "summary": "",
+  "why": "크리스마스 기간 보안 인력이 축소되어 공격에 취약한 상태가 된다. 연말 휴가 전 시스템 점검과 비상 대응 체계를 미리 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "url": "https://news.ycombinator.com/item?id=50933107",
+  "source": "hackernews",
+  "upvotes": 412,
+  "comments": 186,
+  "published_at": 1797499092,
+  "discussion": "https://news.ycombinator.com/item?id=50933107",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50933107"
+  ],
+  "cross_source_count": 1,
+  "score": 14,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Opus5.5, Huawei GPU와 로컬 모델 문의 시 트리거 보호",
+  "summary": "",
+  "why": "로컬 모델 실행을 위한 하드웨어 구성을 묻는 질문이 Frontier AI 보호 조치로 차단될 수 있다. Huawei GPU 관련 기술 문서를 생성할 때 이 제한을 고려해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "research",
+   "hardware"
+  ],
+  "batch": "2026-12-18T00:00:01.837573+09:00",
+  "batch_label": "12월 18일 00:00"
+ },
+ {
   "title": "Linux privilege escalation on every kernel from v4.20",
   "url": "https://seclists.org/oss-sec/2026/q4/1214",
   "source": "hackernews",
