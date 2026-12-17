@@ -1,5 +1,564 @@
 [
  {
+  "title": "Goodbye Electron: Native desktop and web on Rune",
+  "url": "https://opencode.ai/changelog/v2.6.0",
+  "source": "hackernews",
+  "upvotes": 742,
+  "comments": 419,
+  "published_at": 1797519666,
+  "discussion": "https://news.ycombinator.com/item?id=50936753",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://opencode.ai/changelog/v2.6.0"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
+  "link_status": "ok",
+  "ko_title": "Goodbye Electron: Native desktop and web on Rune",
+  "summary": "v2.6.0에서 Rune이 Electron 대신 Rust 기반으로 전환해 데스크톱 앱을 최대 100배 빠르게 실행하고 메모리 사용량을 크게 줄였다. 새로운 플러그인 시스템으로 순수 JavaScript(.js) 플러그인을 빌드 없이 추가할 수 있으며, 자동 마이그레이션과 동일한 웹 앱을 브라우저에서도 사용할 수 있다. 자동 압축, 서브에이전트 중첩 확대, 재구성된 사이드바·네비게이션 등 UI·UX 개선이 포함된다.",
+  "why": "Rust 전환으로 메모리 사용량이 크게 줄었으므로 기존 Electron 기반 환경 대비 자원 점유가 달라진다. 자동 압축 임계값이 Anthropic 기본값과 일치하도록 바뀌었으니 설정 변경 여부를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "web",
+   "hardware",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Mistral 5 Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "source": "hackernews",
+  "upvotes": 747,
+  "comments": 213,
+  "published_at": 1797532437,
+  "discussion": "https://news.ycombinator.com/item?id=50940325",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://mistral.ai/news/mistral-5/"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+  "link_status": "ok",
+  "ko_title": "Mistral 5 Nano와 Flash",
+  "summary": "Mistral AI가 NVIDIA와 협업해 초경량 오픈 모델인 Mistral 5 Nano(7B 활성 파라미터)와 Mistral 5 Flash(24B 활성 파라미터)를 공개했다. Nano는 평균 프론티어 모델 대비 1/10 크기로 사이버 방어와 악성 작업 거부율이 최고이며, 단일 Hopper GPU에서 실행 가능하다. Flash는 40.4점의 AA Intelligence Index 점수로 최신 DeepSeek·GLM·Qwen 모델과 동등한 성능을 더 작은 크기로 제공한다. 두 모델 모두 현재 프리뷰 단계이며 곧 개선될 예정이다.",
+  "why": "Nano는 단일 Hopper GPU에서 실행되므로 로컬 환경 구축 비용이 크게 줄어든다. Flash는 DeepSeek와 Qwen과 동등한 성능을 더 작은 크기로 제공한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "hardware"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797547863.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+  "link_status": "ok",
+  "ko_title": "NVIDIA Nemotron 3.5 Decision 파인튜닝으로 에이전트 모델 전환 최적화",
+  "summary": "Nemotron 3.5 Decision 모델을 파인튜닝해 코딩 에이전트가 작업을 효율적인 모델로 전환할 시점을 예측하도록 했다. Switchyard와 연동해 전환 시 API 비용을 Terminal-Bench 2.1에서 44.2%, DeepSWE 1.1에서 39.0% 절감했으며, 정확도 저하도 최소 수준에 머물렀다. 효율 모델은 최고 임계값에서 전체 요청의 72.9%를 처리하면서 API 비용은 15.4%만 차지했다.",
+  "why": "코딩 에이전트 운영 시 API 비용을 크게 줄일 수 있는 전환 시점 예측 기법이다. 강력한 모델과 효율적인 모델을 조합해 정확도 저하 없이 비용을 절감할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "backend-data",
+   "hardware"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+  "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797465600.0,
+  "origin_url": "https://claude.com/blog/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://claude.com/ko/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "엔터프라이즈 프론티어 보호로 고객에게 제로 데이터 보존 제공",
+  "summary": "Anthropic은 Claude 플랫폼에 엔터프라이즈 프론티어 보호(EFS)를 적용한 제로 데이터 보존(ZDR) 기능을 퍼블릭 베타로 공개했다. 이를 통해 고객은 Claude Fable 5.2 등 최신 모델을 데이터가 저장되지 않는 상태로 사용할 수 있다. 기존에는 기업 내부 사용에만 제한됐으나 이제 코딩 에이전트, 분석 도구 등 다양한 제품에 적용 가능하다.",
+  "why": "Claude 기반 코딩 에이전트나 분석 도구를 만들면 이제 고객에게 제로 데이터 보존을 제공할 수 있다. 기존엔 내부 사용만 가능했던 제로 데이터 보존이 외부 제품 적용으로 바뀌었다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "ai-safety",
+   "industry"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Talk instead of type with Claude in more apps and languages",
+  "url": "https://claude.com/resources/articles/talk-instead-of-type",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797465600.0,
+  "origin_url": "https://claude.com/blog/talk-instead-of-type",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/talk-instead-of-type",
+   "https://claude.com/resources/articles/talk-instead-of-type"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://claude.com/ko/resources/articles/talk-instead-of-type/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "Claude와 대화하며 타이핑 대신 사용하기, 더 많은 앱과 언어 지원",
+  "summary": "Claude 데스크톱 앱에 베타 기능인 퀵 라이트와 실시간 음성 번역을 추가했다. 퀵 라이트는 키보드 단축키를 눌러 말하면 거의 모든 앱에서 텍스트를 입력하고, Claude가 문장을 다듬어준다. 실시간 번역은 다른 언어 사용자의 말을 음성으로 번역한다.",
+  "why": "Claude 데스크톱 앱의 퀵 라이트 기능을 켜면 Mac, Windows, Linux에서 다른 앱의 텍스트 입력창에 음성으로 바로 글을 쓸 수 있다. 음성 인식 중에는 스크린샷을 찍지 않으며, 선택하지 않은 창 내 텍스트를 읽을 때는 사전 허락을 구한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797526800.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "EmbeddingGemma for Biomedicine 소개",
+  "summary": "EmbeddingGemma for Biomedicine은 의료 이미지, 임상 텍스트, 단일세포 유전자 발현 데이터를 하나의 임베딩 공간에 매핑하는 경량 멀티모달 임베딩 모델이다. 로컬 환경에서 검색·분류·클러스터링·RAG 등 다양한 작업을 지원한다. MedGemma 2와 결합해 온프레미스 RAG 워크플로우도 가능하다.",
+  "why": "의료 데이터가 병원 내부에 머물러야 하는 환경에서 로컬 RAG 워크플로우를 구성할 수 있다. 일반 임베딩 모델이 놓치던 임상 약어와 의료 이미지 특성을 하나의 공간에 매핑한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "release"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+  "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797542061.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://img.youtube.com/vi/tebWPfpDiNA/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "Datasette Paper, Datasette 내부 협업 마크다운 문서 (Datasette Advent Day 17)",
+  "summary": "플러그인은 여러 사용자가 동시에 마크다운 문서를 편집할 수 있게 한다. 문서 안에 Datasette 위젯, 필터링된 테이블, 슬래시 명령어로 SQL 쿼리를 삽입할 수 있다. 또한 지진 데이터 행을 Leaflet 기반 지도 뷰로 표시하는 커스텀 임베드 플러그인을 제공한다.",
+  "why": "Datasette Paper는 기존 Datasette 인스턴스에 협업 문서 기능을 추가한다. 필터링된 테이블 URL이나 슬래시 명령어 SQL을 문서에 바로 삽입할 수 있다. 지진 데이터 행을 Leaflet 지도로 표시하는 커스텀 임베드 플러그인도 함께 제공한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "security",
+   "backend-data"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "source": "hackernews",
+  "upvotes": 375,
+  "comments": 180,
+  "published_at": 1797525943,
+  "discussion": "https://news.ycombinator.com/item?id=50938539",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://canarics.com/blog/google-suspended-our-gcp-project"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://canarics.com/og-preview.jpg",
+  "link_status": "ok",
+  "ko_title": "Google이 Gemini 이용 위반 의심으로 전체 GCP 프로젝트를 정지시켰다",
+  "summary": "프로젝트 전체가 Gemini 서비스 이용 제한 위반으로 정지됐으며, 2시간 뒤 구글 담당자의 연락으로 복구되었다. 해당 팀은 발트해 지역 소규모 사업자를 위한 전화 기반 음성 에이전트를 운영 중이다. 정지된 서비스에는 Cloud Run, Firestore, Firebase Auth 등 모든 API가 포함된다.",
+  "why": "GCP 프로젝트 정지 시 Gemini뿐 아니라 Cloud Run, Firestore 등 모든 API가 동시에 중단된다. 음성 에이전트처럼 실시간 응답이 필수인 서비스라면 단일 프로젝트 의존도가 치명적 장애로 이어진다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "security",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "How to build a queue dashboard that tells you when to act",
+  "url": "https://dev.to/robertpaschal/how-to-build-a-queue-dashboard-that-tells-you-when-to-act-2ko6",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 6,
+  "comments": 11,
+  "published_at": 1797523200.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/robertpaschal/how-to-build-a-queue-dashboard-that-tells-you-when-to-act-2ko6"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fekd9olume5118ogwa0k2.png",
+  "link_status": "ok",
+  "ko_title": "행동 시점을 알려주는 큐 대시보드 구축 방법",
+  "summary": "큐의 대기 시간을 측정하고 약속된 처리 시간을 시각화하는 방법을 단계별로 제시한다. 가장 오래 대기 중인 작업의 대기 시간을 표시하고, 큐별 약속 차이를 라벨링한다. 담당 역할과 간단한 런북을 연결해 문제 발생 시 빠르게 대응하도록 한다. 대시보드가 정상·지연·빈 큐·데이터 없음 네 경우를 구분하도록 테스트한다.",
+  "why": "대기 작업의 실제 경과 시간과 약속 처리 시간을 분리 측정해야 한다. 큐 깊이가 얕아도 오래된 작업이 하나만 있어도 약속 위반이 될 수 있다. 정상·지연·빈 큐·데이터 없음 상태를 구분하는 테스트를 먼저 실행해야 한다.",
+  "relevance": "게재",
+  "kind": "튜토리얼",
+  "llm_done": true,
+  "tags": [
+   "career-culture"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "azakhary / humanoit",
+  "url": "https://github.com/azakhary/humanoit",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 567,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/azakhary/humanoit"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 567,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/azakhary/humanoit",
+  "link_status": null,
+  "ko_title": "Humanoit — 브라우저에서 3D 캐릭터를 만들고 애니메이션",
+  "summary": "Humanoit은 브라우저 기반 오픈소스 3D 에디터로, 얼굴·신체 조절, 머리카락 가닥 편집, 2D 패턴 기반 의상 디자인을 하나의 인터페이스에서 제공한다. MetaHuman Creator, Ornatrix, Marvelous Designer와 유사한 워크플로를 통합해 파일 이동 없이 캐릭터 비율과 의상 피팅을 반복 검증할 수 있다. Three.js와 Node.js 22.12+ 환경에서 실행 가능하며 GLB·OBJ 형식으로 내보낼 수 있다.",
+  "why": "기존 워크플로에서 파일 이동을 반복하던 과정이 사라진다. 캐릭터 비율 변경 후 의상 피팅을 같은 화면에서 바로 검증할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797526800.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784x1566_1.max-1440x810.png",
+  "link_status": "ok",
+  "ko_title": "새로운 Google Finance 앱(iOS)으로 실시간 시장 데이터와 즉각적인 인사이트 제공",
+  "summary": "Google Finance 앱이 iOS에 전 세계 출시돼 Android 이후 모바일에서 실시간 주가와 맞춤형 감시목록을 제공한다. 포트폴리오를 생성·수정하고 자산 배분과 위험을 한눈에 볼 수 있으며, AI 기반 질의응답으로 시장 흐름과 주식 비교 정보를 얻는다.",
+  "why": "iOS 환경에서 실시간 주가와 포트폴리오 데이터를 모바일로 확인하는 방식이 바뀐다. AI 기반 질의응답으로 시장 흐름과 주식 비교 정보를 즉시 얻을 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "The Page Had Instructions I Couldn't See. Would Your Agent Read Them?",
+  "url": "https://dev.to/deavgprime/the-page-had-instructions-i-couldnt-see-would-your-agent-read-them-39ai",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 18,
+  "comments": 9,
+  "published_at": 1797537627.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/deavgprime/the-page-had-instructions-i-couldnt-see-would-your-agent-read-them-39ai"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faton794i9g0y3g70m6wa.png",
+  "link_status": "ok",
+  "ko_title": "페이지에 보이지 않는 지시문이 있었다. 에이전트가 읽을 수 있을까?",
+  "summary": "GitLab이 19.2 버전부터 모든 이슈 페이지에 CSS 클래스로 숨긴 AI 에이전트용 텍스트 블록을 삽입했다가 19.7 버전에서 기본 비활성화했다. 이 블록은 GitLab CLI를 요구했으며, 그룹 소유자가 2,000자까지 추가할 수 있었다. 해당 변경은 해커 뉴스에 소개된 뒤 하루 만에 수정되었다.",
+  "why": "GitLab 19.7에서 숨겨진 AI 지시 블록이 기본 비활성화되어 기존 동작이 바뀐다. 19.4부터 19.6까지의 최신 릴리스에는 해당 변경이 아직 반영되지 않았다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797526800.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/global-post-election-report"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "글로벌 선거 후 보고서",
+  "summary": "OpenAI가 2026년 전 세계 선거를 지원하며 얻은 교훈을 정리한 보고서를 발표했다. 보고서는 ChatGPT의 정확성·중립성 확보, 악용 방지 시스템 강화, 선거 방어자 지원을 위한 세 가지 목표를 제시한다. 이를 위해 새로운 데이터 파트너십, 안전장치 도입, 이해관계자와의 심층 협력이 진행되었다.",
+  "why": "ChatGPT의 선거 관련 응답이 정확하고 중립적이며 추적 가능하도록 기본 설정이 바뀌었다. 악용 방지 시스템이 강화되어 기존과 다른 안전장치와 정책 집행이 적용된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "industry"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "The Test Was Green. Production Disagreed.",
+  "url": "https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 12,
+  "comments": 3,
+  "published_at": 1797523200.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl2f3k4vg3c3ljdfbk5kv.png",
+  "link_status": "ok",
+  "ko_title": "테스트는 성공했지만 실제 운영은 실패했다",
+  "summary": "테스트 스위트는 논리적 가정을 만족해 통과했지만, 실제 운영 환경에서는 동일한 빌드가 같은 아침에 오류를 일으켰다. 테스트와 운영 사이의 가정 차이(인증·시간·디스크·네트워크·설정 등)가 버그의 주요 원인이며, 이를 발견하기 위한 별도 현장 테스트 보고서를 유지한다.",
+  "why": "에이전트 개발 시 인증·타이밍·디스크 상태 등 운영 환경의 변수를 고려해야 한다. 단순 로직 검증만으로는 이러한 불일치를 잡아내지 못한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "zlab-princeton-internal / figure-guide",
+  "url": "https://github.com/zlab-princeton-internal/figure-guide",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 619,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/zlab-princeton-internal/figure-guide"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 619,
+  "score": 42,
+  "image": "https://opengraph.githubassets.com/1/zlab-princeton-internal/figure-guide",
+  "link_status": null,
+  "ko_title": "zlab-princeton-internal / figure-guide — 그림·표 작성 가이드",
+  "summary": "이 GitHub 저장소는 논문 작성 시 핵심 그림·표를 명확히 전달하기 위한 가이드라인을 제공한다. Arial(헬베티카) 등 비세리프 폰트를 사용하고, 캡션과 텍스트 크기를 적절히 맞추는 것이 핵심 권고사항이다. 가이드 내용은 연구 그룹뿐 아니라 외부 사용자도 적용·수정해 사용할 수 있다.",
+  "why": "논문 그림에 세리프 폰트를 쓰거나 텍스트 크기를 작게 맞추는 습관이 있다면 바로 고쳐야 한다. 캡션만 봐도 핵심 결론이 드러나지 않는다면 그림 자체를 다시 설계해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "open-source"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "source": "hackernews",
+  "upvotes": 414,
+  "comments": 238,
+  "published_at": 1797527134,
+  "discussion": "https://news.ycombinator.com/item?id=50938868",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.anthropic.com/conjectures"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+  "link_status": "ok",
+  "ko_title": "Claude 추측",
+  "summary": "과학자들이 Claude와 협업해 공개된 유전체 데이터를 분석해 수만 건의 후보 발견을 도출했다. 이 중 몇 백 개를 선정해 ‘Claude 추측’이라는 공개 카탈로그로 제공한다. 또한 선정된 추측을 연구할 과학자에게 최대 1억 달러 규모의 지원금을 제공한다.",
+  "why": "AI 에이전트가 공개 유전체 데이터를 분석해 도출한 후보 발견 카탈로그를 직접 검토할 수 있다. 신규 연구 주제를 탐색하거나 검증 대상 후보를 선별하는 데 활용할 수 있다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
+  "title": "Bill C-22's passage is a generational mistake",
+  "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+  "source": "hackernews",
+  "upvotes": 1141,
+  "comments": 319,
+  "published_at": 1797517492,
+  "discussion": "https://news.ycombinator.com/item?id=50936183",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://openmedia.org/images/jcogs_img/cache/1200x630_pressreleaseogimage_openmedia_-_28de80_-_140842e447488cfd9106ffdd9899088888b0e7ea.png",
+  "link_status": "ok",
+  "ko_title": "Bill C-22 통과는 세대적 실수",
+  "summary": "",
+  "why": "캐나다 내 서비스 제공업체라면 사용자 위치와 활동 기록을 저장하고 영구 비밀 명령을 따를 법적 의무가 생긴다. 암호화를 약화시키는 명령을 금지하는 조항이 삭제되어 보안 설계에 직접적인 영향을 준다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-18T08:00:06.260934+09:00",
+  "batch_label": "12월 18일 08:00"
+ },
+ {
   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
   "source": "hackernews",

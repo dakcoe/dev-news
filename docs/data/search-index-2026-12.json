@@ -1,5 +1,245 @@
 [
  {
+  "t": "Goodbye Electron: Native desktop and web on Rune",
+  "u": "https://opencode.ai/changelog/v2.6.0",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "ai-agent",
+   "web",
+   "hardware",
+   "language",
+   "release"
+  ],
+  "d": "2026-12-18",
+  "x": "v2.6.0에서 Rune이 Electron 대신 Rust 기반으로 전환해 데스크톱 앱을 최대 100배 빠르게 실행하고 메모리 사용량을 크게 줄였"
+ },
+ {
+  "t": "Mistral 5 Nano와 Flash",
+  "u": "https://mistral.ai/news/mistral-5/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "security",
+   "hardware"
+  ],
+  "d": "2026-12-18",
+  "o": "Mistral 5 Nano and Flash",
+  "x": "Mistral AI가 NVIDIA와 협업해 초경량 오픈 모델인 Mistral 5 Nano(7B 활성 파라미터)와 Mistral 5 Flash(2"
+ },
+ {
+  "t": "NVIDIA Nemotron 3.5 Decision 파인튜닝으로 에이전트 모델 전환 최적화",
+  "u": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "backend-data",
+   "hardware"
+  ],
+  "d": "2026-12-18",
+  "o": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "x": "Nemotron 3.5 Decision 모델을 파인튜닝해 코딩 에이전트가 작업을 효율적인 모델로 전환할 시점을 예측하도록 했다. Switchya"
+ },
+ {
+  "t": "엔터프라이즈 프론티어 보호로 고객에게 제로 데이터 보존 제공",
+  "u": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+  "m": "2026-12",
+  "s": "anthropic",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "ai-safety",
+   "industry"
+  ],
+  "d": "2026-12-18",
+  "o": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+  "x": "Anthropic은 Claude 플랫폼에 엔터프라이즈 프론티어 보호(EFS)를 적용한 제로 데이터 보존(ZDR) 기능을 퍼블릭 베타로 공개했다."
+ },
+ {
+  "t": "Claude와 대화하며 타이핑 대신 사용하기, 더 많은 앱과 언어 지원",
+  "u": "https://claude.com/resources/articles/talk-instead-of-type",
+  "m": "2026-12",
+  "s": "anthropic",
+  "g": [
+   "ai",
+   "llm"
+  ],
+  "d": "2026-12-18",
+  "o": "Talk instead of type with Claude in more apps and languages",
+  "x": "Claude 데스크톱 앱에 베타 기능인 퀵 라이트와 실시간 음성 번역을 추가했다. 퀵 라이트는 키보드 단축키를 눌러 말하면 거의 모든 앱에서 텍"
+ },
+ {
+  "t": "EmbeddingGemma for Biomedicine 소개",
+  "u": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "release"
+  ],
+  "d": "2026-12-18",
+  "o": "Introducing EmbeddingGemma for Biomedicine",
+  "x": "EmbeddingGemma for Biomedicine은 의료 이미지, 임상 텍스트, 단일세포 유전자 발현 데이터를 하나의 임베딩 공간에 매핑하"
+ },
+ {
+  "t": "Datasette Paper, Datasette 내부 협업 마크다운 문서 (Datasette Advent Day 17)",
+  "u": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "research",
+   "security",
+   "backend-data"
+  ],
+  "d": "2026-12-18",
+  "o": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+  "x": "플러그인은 여러 사용자가 동시에 마크다운 문서를 편집할 수 있게 한다. 문서 안에 Datasette 위젯, 필터링된 테이블, 슬래시 명령어로 S"
+ },
+ {
+  "t": "Google이 Gemini 이용 위반 의심으로 전체 GCP 프로젝트를 정지시켰다",
+  "u": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "security",
+   "backend-data",
+   "devops-infra"
+  ],
+  "d": "2026-12-18",
+  "o": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "x": "프로젝트 전체가 Gemini 서비스 이용 제한 위반으로 정지됐으며, 2시간 뒤 구글 담당자의 연락으로 복구되었다. 해당 팀은 발트해 지역 소규모"
+ },
+ {
+  "t": "행동 시점을 알려주는 큐 대시보드 구축 방법",
+  "u": "https://dev.to/robertpaschal/how-to-build-a-queue-dashboard-that-tells-you-when-to-act-2ko6",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "career-culture"
+  ],
+  "d": "2026-12-18",
+  "o": "How to build a queue dashboard that tells you when to act",
+  "x": "큐의 대기 시간을 측정하고 약속된 처리 시간을 시각화하는 방법을 단계별로 제시한다. 가장 오래 대기 중인 작업의 대기 시간을 표시하고, 큐별 약"
+ },
+ {
+  "t": "Humanoit — 브라우저에서 3D 캐릭터를 만들고 애니메이션",
+  "u": "https://github.com/azakhary/humanoit",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "dev-tools",
+   "web",
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-18",
+  "o": "azakhary / humanoit",
+  "x": "Humanoit은 브라우저 기반 오픈소스 3D 에디터로, 얼굴·신체 조절, 머리카락 가닥 편집, 2D 패턴 기반 의상 디자인을 하나의 인터페이스"
+ },
+ {
+  "t": "새로운 Google Finance 앱(iOS)으로 실시간 시장 데이터와 즉각적인 인사이트 제공",
+  "u": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "industry"
+  ],
+  "d": "2026-12-18",
+  "o": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "x": "Google Finance 앱이 iOS에 전 세계 출시돼 Android 이후 모바일에서 실시간 주가와 맞춤형 감시목록을 제공한다. 포트폴리오를 "
+ },
+ {
+  "t": "페이지에 보이지 않는 지시문이 있었다. 에이전트가 읽을 수 있을까?",
+  "u": "https://dev.to/deavgprime/the-page-had-instructions-i-couldnt-see-would-your-agent-read-them-39ai",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web"
+  ],
+  "d": "2026-12-18",
+  "o": "The Page Had Instructions I Couldn't See. Would Your Agent Read Them?",
+  "x": "GitLab이 19.2 버전부터 모든 이슈 페이지에 CSS 클래스로 숨긴 AI 에이전트용 텍스트 블록을 삽입했다가 19.7 버전에서 기본 비활성"
+ },
+ {
+  "t": "글로벌 선거 후 보고서",
+  "u": "https://openai.com/index/global-post-election-report",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "industry"
+  ],
+  "d": "2026-12-18",
+  "o": "Global post-election report",
+  "x": "OpenAI가 2026년 전 세계 선거를 지원하며 얻은 교훈을 정리한 보고서를 발표했다. 보고서는 ChatGPT의 정확성·중립성 확보, 악용 방"
+ },
+ {
+  "t": "테스트는 성공했지만 실제 운영은 실패했다",
+  "u": "https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [],
+  "d": "2026-12-18",
+  "o": "The Test Was Green. Production Disagreed.",
+  "x": "테스트 스위트는 논리적 가정을 만족해 통과했지만, 실제 운영 환경에서는 동일한 빌드가 같은 아침에 오류를 일으켰다. 테스트와 운영 사이의 가정 "
+ },
+ {
+  "t": "zlab-princeton-internal / figure-guide — 그림·표 작성 가이드",
+  "u": "https://github.com/zlab-princeton-internal/figure-guide",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "research",
+   "open-source"
+  ],
+  "d": "2026-12-18",
+  "o": "zlab-princeton-internal / figure-guide",
+  "x": "이 GitHub 저장소는 논문 작성 시 핵심 그림·표를 명확히 전달하기 위한 가이드라인을 제공한다. Arial(헬베티카) 등 비세리프 폰트를 사"
+ },
+ {
+  "t": "Claude 추측",
+  "u": "https://www.anthropic.com/conjectures",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm"
+  ],
+  "d": "2026-12-18",
+  "o": "Claude Conjectures",
+  "x": "과학자들이 Claude와 협업해 공개된 유전체 데이터를 분석해 수만 건의 후보 발견을 도출했다. 이 중 몇 백 개를 선정해 ‘Claude 추측’"
+ },
+ {
+  "t": "Bill C-22 통과는 세대적 실수",
+  "u": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security"
+  ],
+  "d": "2026-12-18",
+  "o": "Bill C-22's passage is a generational mistake"
+ },
+ {
   "t": "iOS에서 “허용 안 함”을 눌러도 앱이 카메라에 접근할 수 있음",
   "u": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
   "m": "2026-12",

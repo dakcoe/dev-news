@@ -1,27 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T08:00:46+09:00",
-   "total": 16,
-   "counts": {
-    "ok": 12,
-    "short": 2,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50798828",
-     "source": "hackernews",
-     "reason": "short"
-    },
-    {
-     "url": "https://news.ycombinator.com/item?id=50797973",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-08T16:00:32+09:00",
    "total": 14,
    "counts": {
@@ -544,6 +523,15 @@
      "reason": "short"
     }
    ]
+  },
+  {
+   "at": "2026-12-18T08:00:32+09:00",
+   "total": 19,
+   "counts": {
+    "ok": 17,
+    "github": 2
+   },
+   "failures": []
   }
  ]
 }
