@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T00:00:35+09:00",
-   "total": 18,
-   "counts": {
-    "short": 2,
-    "ok": 10,
-    "robots": 1,
-    "github": 5
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50805617",
-     "source": "hackernews",
-     "reason": "short"
-    },
-    {
-     "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://news.ycombinator.com/item?id=50796504",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-09T08:00:35+09:00",
    "total": 21,
    "counts": {
@@ -520,6 +493,15 @@
      "reason": "short"
     }
    ]
+  },
+  {
+   "at": "2026-12-19T00:00:30+09:00",
+   "total": 20,
+   "counts": {
+    "ok": 15,
+    "github": 5
+   },
+   "failures": []
   }
  ]
 }

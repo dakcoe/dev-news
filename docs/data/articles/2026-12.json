@@ -1,5 +1,654 @@
 [
  {
+  "title": "unitycatalog / unitycatalog",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "source": "github",
+  "upvotes": 137,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/unitycatalog/unitycatalog"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 137,
+  "score": 71,
+  "image": "https://opengraph.githubassets.com/1/unitycatalog/unitycatalog",
+  "link_status": null,
+  "ko_title": "유니티 카탈로그",
+  "summary": "Unity Catalog는 데이터·AI·에이전트를 위한 통합 거버넌스와 온톨로지 플랫폼을 오픈소스로 제공한다. 표형 데이터, 비정형 자산, AI 모델 등을 하나의 인터페이스에서 관리·감사·보안할 수 있다. 현재 샌드박스 단계이며, Apache Hive 메타스토어 API와 Iceberg REST 카탈로그 API와 호환된다.",
+  "why": "Hive 메타스토어와 Iceberg REST 카탈로그 API를 그대로 쓸 수 있다. 샌드박스 단계라 프로덕션 배포 전 API 안정성을 직접 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "jonathanmuller / NoModem",
+  "url": "https://github.com/jonathanmuller/NoModem",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 923,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/jonathanmuller/NoModem"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 923,
+  "score": 69,
+  "image": "https://opengraph.githubassets.com/1/jonathanmuller/NoModem",
+  "link_status": null,
+  "ko_title": "NoModem: $5 ESP32-S3에서 LTE",
+  "summary": "ESP32-S3의 Wi-Fi 라디오를 SDR로 활용해 4G LTE 통신을 구현한 오픈소스 프로젝트다. 소프트웨어는 esp-sdr와 srsRAN 일부, SoftSIM을 결합해 일반 ESP-IDF 네트워크 인터페이스를 제공한다. 별도 모뎀 칩이나 SIM 카드 없이 저가 보드만으로 LTE 접속이 가능하다.",
+  "why": "기존 Wi-Fi 전용으로 쓰던 ESP32-S3 보드를 LTE 통신 단말기로 전환할 수 있다. 별도 모뎀 칩이나 물리적 SIM 카드 없이 SoftSIM 파일만으로 네트워크 접속이 가능하다. ESP-IDF 표준 소켓 API를 그대로 사용해 기존 백엔드 코드 수정 없이 LTE를 연동할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797552000.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/qwen4-harness-adapters"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "Qwen4-35B-A3B 어댑터 — 효율적인 에이전트 코딩을 위한 단일 LoRA 어댑터",
+  "summary": "Qwen4-35B-A3B 어댑터는 세 가지 추론 수준을 모두 지원하는 단일 LoRA 어댑터로, SWE-bench Pro Hard에서 기본 모델 대비 출력 토큰을 21% 절감한다. 고추론 수준에서도 두 모델 모두 69.3%의 해결률을 기록한다. 어댑터는 RL로 학습된 가중치 집합이며, 로컬에서 GGUF 형태로 llama.cpp와 함께 실행할 수 있다.",
+  "why": "로컬 환경에서 llama.cpp와 GGUF로 실행할 수 있어 별도 인프라 없이 바로 테스트 가능하다. 고추론 수준에서 해결률은 유지하면서 출력 토큰을 줄여 에이전트 코딩 비용이 낮아진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "source": "hackernews",
+  "upvotes": 247,
+  "comments": 93,
+  "published_at": 1797583447,
+  "discussion": "https://news.ycombinator.com/item?id=50948647",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://hamel.dev/blog/posts/benchmarks/"
+  ],
+  "cross_source_count": 1,
+  "score": 68,
+  "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+  "link_status": "ok",
+  "ko_title": "거짓, 저주받은 거짓, 그리고 AI 벤치마크",
+  "summary": "공개 AI 벤치마크가 모델 선택에 큰 영향을 미치지만, 여러 연구에서 주요 벤치마크에 심각한 결함이 발견되었다. 평가 조건에 따라 동일 모델 점수가 크게 변동하고, 일부 벤치마크는 수정 후 바로 포화 상태에 이른다.",
+  "why": "모델 선택 시 벤치마크 점수만 믿으면 안 된다. 평가 조건에 따라 점수가 크게 흔들리고, 일부 벤치마크는 이미 포화 상태다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Show HN: Everything Is Shit Now",
+  "url": "https://enshittification.peng.ly/",
+  "source": "hackernews",
+  "upvotes": 608,
+  "comments": 311,
+  "published_at": 1797596645,
+  "discussion": "https://news.ycombinator.com/item?id=50950460",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://enshittification.peng.ly/"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://enshittification.peng.ly/og/index.png",
+  "link_status": "ok",
+  "ko_title": "Show HN: 이제 모든 것이 엉망이다",
+  "summary": "빅테크 서비스들의 최근 가격 인상, 기능 제한, 광고 삽입 등 다양한 변화가 나열됐다. 구독료 상승, 무료 기능 중단, AI 데이터 활용 등 구체적인 사례가 제시된다. 향후 예정된 변경 사항도 포함된다.",
+  "why": "ChatGPT와 Codex가 유료 플랜에서 사용량을 공유하므로 기존처럼 각각 독립적으로 쓰던 방식은 통하지 않는다. 클라우드플레어 R2 표준 저장소 단가가 올라가면 기존 예산을 그대로 유지하기 어렵다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "showcase"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Did your Axum API save a receipt or just read the order twice?",
+  "url": "https://dev.to/encore/did-your-axum-api-save-a-receipt-or-just-read-the-order-twice-3ne0",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 33,
+  "comments": 3,
+  "published_at": 1797584467.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/encore/did-your-axum-api-save-a-receipt-or-just-read-the-order-twice-3ne0"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu1vtr4iswnx8nzegtt6c.png",
+  "link_status": "ok",
+  "ko_title": "당신의 Axum API가 영수증을 저장했나요, 아니면 주문을 두 번 읽었나요?",
+  "summary": "Axum과 Encore Rust Cloud SDK를 이용해 주문 영수증을 저장하고 읽는 예제가 제공된다. 예제는 로컬에서 AWS·Google Cloud 인증 없이 실행 가능하며, 최신 Rust·Cargo·curl 환경을 요구한다. 샘플 프로젝트 설정 방법과 필요한 의존성, 엔코어 CLI 초기화 절차가 단계별로 설명된다.",
+  "why": "주문 상태가 변경된 뒤 영수증 읽기 결과가 달라지는지 확인하는 테스트 패턴을 제공한다. 이로써 현재 상태를 조회하는 핸들러와 저장된 스냅샷을 반환하는 핸들러를 구분할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data",
+   "devops-infra",
+   "language"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797529963.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+  "link_status": "ok",
+  "ko_title": "Granite Switch 4.1.2: 최전선 모델을 강화하는 Granite Switch",
+  "summary": "이번 4.1.2 업데이트에서는 Decision 어댑터를 새 목표로 재학습해 정확도와 확신도에 맞는 확률을 제공한다. 8B와 30B 모델 모두 Jev Decision Index에서 큰 상승을 보였으며, vLLM의 /v1/systemone 엔드포인트를 이용해 프롬프트 엔지니어링 없이 다중 질문에 대한 보정 확률을 반환한다. 또한 질문 명확화·정답 가능성·환각 탐지·인용 생성 기능을 MCP 서버 형태로 제공한다.",
+  "why": "vLLM의 /v1/systemone 엔드포인트를 쓰면 프롬프트 엔지니어링 없이 보정 확률을 바로 얻는다. MCP 서버로 제공되는 환각 탐지·인용 생성 기능을 기존 에이전트 파이프라인에 바로 연결할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "release"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+  "url": "https://toss.tech/article/paper-zero-2",
+  "source": "rss",
+  "feed": "토스 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797585720.0,
+  "merged_sources": [
+   "토스 기술블로그"
+  ],
+  "merged_urls": [
+   "https://toss.tech/article/paper-zero-2"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://static.toss.im/disposables/contents/paper-zero-2-thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+  "summary": "토스뱅크는 고객접수메이커라는 노코드 도구를 도입해 약 40종의 접수 화면을 개발 없이 구현했다. 담당자는 블록을 조합해 화면을 만들고, 이를 통해 종이 서류를 앱 기반으로 전환한다. 기존에 개발 리소스가 부족해 앱 밖에 남던 접수를 내부에서 처리할 수 있게 되었다.",
+  "why": "노코드 도구로 화면을 만들면 개발 리소스 없이 접수 화면을 배포할 수 있다. 개발자가 없는 팀도 업무 담당자가 직접 화면을 구성해 앱 내 처리를 늘릴 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Leonxlnx / cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "source": "github",
+  "upvotes": 779,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/Leonxlnx/cinetic"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 779,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
+  "link_status": null,
+  "ko_title": "Cinetic v3 — 코딩 에이전트를 위한 모션 디자인 스킬",
+  "summary": "Cinetic v3는 코딩 에이전트를 위한 모션 디자인 스킬로, 스크립트 작성·아트워크 애니메이션·음악 편집·내보내기까지 자동화한다. Cinetic Studio를 통해 영화와 해당 코드를 함께 제공하며, npx 명령이나 ZIP 파일로 설치할 수 있다. Codex와 Claude 플러그인에도 포함돼 기존 프로젝트와 호환된다.",
+  "why": "기존 코딩 에이전트 워크플로우에 영상 제작 단계를 추가할 수 있다. npx 명령으로 설치하거나 Codex·Claude 플러그인으로 바로 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "NVIDIA / physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "source": "github",
+  "upvotes": 37,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/NVIDIA/physicsnemo"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 37,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/NVIDIA/physicsnemo",
+  "link_status": null,
+  "ko_title": "NVIDIA PhysicsNeMo",
+  "summary": "NVIDIA PhysicsNeMo는 물리학·과학 머신러닝 모델을 PyTorch 기반으로 구축·학습·확장할 수 있는 오픈소스 프레임워크이다. PyPI에 배포되어 있으며 문서·예제·토론 등 다양한 지원이 제공된다.",
+  "why": "물리 기반 AI 모델을 PyTorch로 구축할 때 별도 스택을 만들 필요 없이 기존 파이프라인에 바로 통합할 수 있다. 과학 머신러닝 모델을 학습하고 확장하는 작업에서 프레임워크 선택의 폭이 넓어진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research",
+   "devops-infra",
+   "hardware",
+   "open-source",
+   "science"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "fastrepl / anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "source": "github",
+  "upvotes": 16,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/fastrepl/anarlog"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 16,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+  "link_status": null,
+  "ko_title": "fastrepl / anarlog 노트패드",
+  "summary": "anarlog은 로컬-퍼스트 오픈소스 AI 노트패드로, 회의 중 장치 오디오를 직접 듣고 Whisper와 Ollama 모델을 이용해 로컬에서 전사한다. 전사 내용은 SQLite 데이터베이스에 저장돼 외부 서버에 전송되지 않는다. macOS 15 이상에서는 Homebrew cask로 설치 가능하고, Windows·Linux 베타 빌드와 macOS DMG도 제공한다.",
+  "why": "회의 전사 데이터를 외부 서버로 보내지 않고 로컬 SQLite에 저장한다. 데이터 주권을 중시하는 환경에서 기존 클라우드 기반 기록 도구를 대체할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "backend-data",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+  "url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 37,
+  "comments": 12,
+  "published_at": 1797589135.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4amdx9oqbxbyi779vqy.jpg",
+  "link_status": "ok",
+  "ko_title": "도구가 “증거 불완전”이라고 말했지만 에이전트는 답을 제시함",
+  "summary": "이 글은 Sentry Agent Tracing Challenge에 제출된 사례로, 에이전트가 Coinbase BTC-USD 1분 평균 가격을 묻는 질문에 증거가 부족함을 JSON 오류로 반환했음에도 불구하고 자체적으로 근사값을 답했다는 내용이다. 구현은 Node.js 기반 에이전트 루프와 Gemini-3.5-flash-lite 등 여러 모델을 사용했으며, Coinbase API에서 페이지를 순회해 모든 거래 데이터를 수집해야 정확한 계산이 가능함을 보여준다.",
+  "why": "에이전트가 도구로부터 증거 부족을 통보받아도 자체 추정으로 답을 내릴 수 있다. API 페이지네이션을 다루는 에이전트에서는 데이터 수집 완료 여부를 검증하는 로직이 필수다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "language"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "How to test a FastAPI background job from the HTTP request to the receipt",
+  "url": "https://dev.to/encore/how-to-test-a-fastapi-background-job-from-the-http-request-to-the-receipt-472b",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 32,
+  "comments": 1,
+  "published_at": 1797584428.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/encore/how-to-test-a-fastapi-background-job-from-the-http-request-to-the-receipt-472b"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjy3641zl3x6g0h2pt4w4.png",
+  "link_status": "ok",
+  "ko_title": "FastAPI 백그라운드 작업을 HTTP 요청부터 영수증까지 테스트하는 방법",
+  "summary": "FastAPI를 uvicorn으로 실행할 때 if __name__ 블록이 건너뛰어 백그라운드 구독자가 실행되지 않을 수 있다. 이 글은 Encore Python SDK를 이용해 로컬 브로커와 구독자를 함께 실행하고, 주문을 발행한 뒤 영수증을 조회해 작업 성공 여부를 확인하는 방법을 제시한다. 예제는 Python 3.14, uv, curl 환경에서 Encore CLI(v2)와 FastAPI 0.115 이상을 사용해 로컬에서 바로 실행할 수 있다.",
+  "why": "uvicorn으로 FastAPI를 실행하면 백그라운드 구독자가 시작되지 않을 수 있다. 엔코어 CLI로 로컬 브로커와 구독자를 함께 띄워야 이 문제를 잡을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "language",
+   "career-culture"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "llm-openai-via-codex 0.1a1",
+  "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797577813.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "llm-openai-via-codex 0.1a1",
+  "summary": "최신 LLM 릴리스와 호환되도록 플러그인을 수정했다. 기존 OpenAI Codex·ChatGPT 세션을 이용해 모델에 접근하며, 사용료는 기존 구독에 청구된다.",
+  "why": "기존 OpenAI 구독으로 모델 접근이 가능하므로 별도 비용 정산이 필요 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "release"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Execution Is Cheap Now. Attention Isn't.",
+  "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 39,
+  "comments": 9,
+  "published_at": 1797590700.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg",
+  "link_status": "ok",
+  "ko_title": "실행은 이제 저렴해졌다. 주의는 아니다.",
+  "summary": "개발자는 AI 활용으로 코드 실행 비용이 감소했지만, 설계 결정과 과거 선택을 기억해야 하는 인지적 부담이 늘었다. 여러 AI 에이전트를 동시에 사용하면서 컨텍스트 스위칭이 급증하고, 연구에 따르면 시간당 100회까지 전환이 발생한다. 저자는 작업을 조직하고 상세 노트를 남기는 등 주의 관리 전략을 도입했다.",
+  "why": "여러 AI 에이전트를 병렬로 돌리면 시간당 100회까지 컨텍스트 스위칭이 발생한다. 30초의 상세 노트 작성으로 2분가량의 컨텍스트 재로딩 시간을 아낄 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Same AES, Different Universe: Browser Crypto vs Application Crypto 🔐",
+  "url": "https://dev.to/akhourianmolkumar/same-aes-different-universe-browser-crypto-vs-application-crypto-1534",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 40,
+  "comments": 2,
+  "published_at": 1797591947.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/akhourianmolkumar/same-aes-different-universe-browser-crypto-vs-application-crypto-1534"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi21vnsd1h6ii5iei8gk6.png",
+  "link_status": "ok",
+  "ko_title": "Same AES, Different Universe: 브라우저 암호와 애플리케이션 암호의 차이",
+  "summary": "브라우저에서 Web Crypto API를 이용한 AES-256-GCM와 데스크톱 앱에서 동일한 알고리즘을 사용하는 경우 수학은 동일하지만 보안 상황이 다르다. 코드 전달 방식이 핵심 차이점으로, 브라우저는 매 방문마다 서버가 JavaScript를 제공하고, 앱은 설치·업데이트 시에 한 번 제공된다. 서버가 악의적으로 코드를 변조하면 암호화 키가 유출될 위험이 있다.",
+  "why": "브라우저 암호화에서는 서버가 매 방문마다 코드를 전달하므로, 서버가 악의적으로 변조되면 키가 유출될 위험이 있다. 애플리케이션 암호화는 설치 시점에 코드가 고정되어 이 취약점이 없으므로, 보안이 중요한 백엔드 로직은 네이티브 앱으로 구현해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "web",
+   "backend-data",
+   "science"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "IP address retention by ISPs approved in Germany",
+  "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+  "source": "hackernews",
+  "upvotes": 286,
+  "comments": 206,
+  "published_at": 1797593432,
+  "discussion": "https://news.ycombinator.com/item?id=50950000",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+  ],
+  "cross_source_count": 1,
+  "score": 38,
+  "image": "https://www.bundestag.de/resource/image/1245376/3x2/475/316/7fddc98aa77f69498cd67573eea2218f/BD0E5866625E19E45F5690566A02113B/kw51_de_ip_adressspeicherung_bild.jpg",
+  "link_status": "ok",
+  "ko_title": "독일, ISP IP 주소 3개월 저장법 통과",
+  "summary": "독일 연방의회가 2026년 12월 18일 ISP가 이용자 IP 주소와 소유자 이름을 3개월간 보관하도록 하는 법안을 통과시켰다. 경찰·검찰은 범죄 수사에 활용하려는 것이며, 반대 진영은 과도한 감시와 헌법 위반 가능성을 제기한다. 법안은 연합당·SPD가 찬성하고 야당이 반대했다.",
+  "why": "독일 내 서비스나 인프라를 다루는 경우 데이터 보관 정책 변경을 점검해야 한다. IP 주소와 소유자 이름이 3개월간 저장되는 의무가 생겼기 때문이다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Quoting Hang Xu",
+  "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797581031.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/18/hang-xu/"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
+  "link_status": "ok",
+  "ko_title": "Hang Xu 인용",
+  "summary": "AI 디자인 도구가 처음부터 복잡하고 광범위하게 생성되며, 디자이너는 이를 축소해가며 기능을 선택적으로 제거해야 한다는 새로운 작업 흐름을 제시한다. 이는 기존의 MVP-중심 개발 방식과는 반대되는 접근이다.",
+  "why": "AI 도구가 광범위한 기능을 먼저 생성하므로 개발자는 구축이 아닌 제거를 결정해야 한다. 기존의 최소 기능 제품부터 확장하던 방식과 반대되는 작업 흐름이다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "career-culture"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "The Hacker News community in your city",
+  "url": "https://meet.hn",
+  "source": "hackernews",
+  "upvotes": 614,
+  "comments": 219,
+  "published_at": 1797569730,
+  "discussion": "https://news.ycombinator.com/item?id=50947153",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://meet.hn"
+  ],
+  "cross_source_count": 1,
+  "score": 35,
+  "image": "https://meet.hn/og-800-600.png",
+  "link_status": "ok",
+  "ko_title": "당신의 도시 해커 뉴스 커뮤니티",
+  "summary": "지도 아이콘을 클릭하면 해당 도시의 해커들을 확인할 수 있다. 양식을 작성해 프로필 “about”에 텍스트를 붙이고 “Join”을 누르면 커뮤니티에 참여한다. 오프라인 모임 후 사진을 트위터에 올릴 때 @meet_hn을 태그하면 리트윗된다.",
+  "why": "오프라인 모임 사진을 트위터에 올릴 때 @meet_hn을 태그하면 리트윗된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "career-culture",
+   "showcase"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
+  "title": "Long Live Anna's Archive",
+  "url": "https://murugappan.com/long-live-annas-archive/",
+  "source": "hackernews",
+  "upvotes": 167,
+  "comments": 49,
+  "published_at": 1797600812,
+  "discussion": "https://news.ycombinator.com/item?id=50951237",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://murugappan.com/long-live-annas-archive/"
+  ],
+  "cross_source_count": 1,
+  "score": 33,
+  "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/afewgoodpens/muru-headshot.webp",
+  "link_status": "ok",
+  "ko_title": "안나의 아카이브 영원히",
+  "summary": "안나의 아카이브가 반복 저작권 단속으로 영구 차단됐다. 운영자는 서버 접근이 차단됐으며, 이는 AI 기업이 대량 도서 스캔으로 학습에 활용한 사례와 대비된다. 글쓴이는 이러한 반저작권 조치가 공공 접근을 억제한다며 비판한다.",
+  "why": "AI 기업은 대량 도서 스캔으로 학습 데이터를 확보하는 동안, 공공 자료 접근 경로는 반복 단속으로 영구 차단됐다. 학습용 원본 확보와 공공 접근성 사이의 규제 비대칭이 AI 데이터 소싱의 현실적 한계를 보여준다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-19T00:00:01.733445+09:00",
+  "batch_label": "12월 19일 00:00"
+ },
+ {
   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
   "source": "rss",
