@@ -1,5 +1,508 @@
 [
  {
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797570013.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+  "link_status": "ok",
+  "ko_title": "NVIDIA Nemotron 3.5 Transcribe를 이용한 아랍어 음성 인식 – 프롬프트 언어가 중요한 이유",
+  "summary": "아랍어 음성 인식에서 프롬프트를 영어가 아닌 아랍어로 제공하면 오류율이 19.9% 감소한다는 실험 결과가 발표되었다. 동일한 오디오에 대해 영어 프롬프트는 타밀 문자로 전사된 반면, 아랍어 프롬프트는 정규화 후 기준 전사와 일치했다. 여섯 개의 Open Universal Arabic ASR Leaderboard 테스트 세트에서도 아랍어 프롬프트가 전반적으로 낮은 오류율을 보였다.",
+  "why": "아랍어 음성 인식 파이프라인을 구축 중이라면 프롬프트 언어를 아랍어로 설정해야 한다. 영어 프롬프트 사용 시 타밀 문자로 전사되는 오류가 발생할 수 있다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+  "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 5,
+  "comments": 2,
+  "published_at": 1797561044.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe3ir6x42g5zvnrgu27sp.png",
+  "link_status": "ok",
+  "ko_title": "관리형 Kafka 재해 복구, 지역 간: 하나의 주소, 하나의 승인, 모든 확인된 메시지 전달",
+  "summary": "이 글은 Google Cloud의 Managed Service for Apache Kafka와 스키마 레지스트리를 europe-west1과 europe-west4 두 지역에 두고, 활성-수동(active-passive) 방식으로 재해 복구를 구현한 방법을 다룬다. 단일 DNS 이름과 수동 승인 절차를 통해 클라이언트 재구성 없이 클러스터 전환이 가능하도록 설계했으며, 합성 프로듀서·컨슈머를 이용해 성능을 측정하고 튜닝 과정을 공개한다.",
+  "why": "클라이언트 재구성 없이 단일 DNS 주소로 클러스터 전환이 가능해진다. 전환 시 메시지 중복이나 분실 위험을 피하려면 수동 승인 절차를 거쳐야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "1Password autofill leaked name, email and partial card numbers",
+  "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+  "source": "hackernews",
+  "upvotes": 426,
+  "comments": 211,
+  "published_at": 1797529422,
+  "discussion": "https://news.ycombinator.com/item?id=50939439",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.terra.security/blog/1leak-1password-autofill-leak"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png",
+  "link_status": "ok",
+  "ko_title": "1Password 자동입력, 이름·이메일·카드 일부 번호 유출",
+  "summary": "1Password 자동입력 메뉴가 잠금 해제된 금고에서 이름, 이메일 주소, 카드 앞뒤 4자리 숫자를 방문한 모든 웹 페이지에 유출한다. 버전 8.12.48.25에서 카드 번호 유출이, 8.12.50.20에서 이름 유출이 수정됐지만 기본 설정에서는 이메일이 여전히 유출된다. 확장 프로그램을 최신 버전으로 업데이트하고 설정에서 이메일·사용자명 표시를 끄면 위험을 줄일 수 있다.",
+  "why": "보안 업데이트가 적용됐어도 기본 설정에서는 이메일이 여전히 유출되므로 즉시 표시 옵션을 꺼야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "release"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "51bodila / 101-percent-of-astra-6.3",
+  "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 326,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/51bodila/101-percent-of-astra-6.3"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 326,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/51bodila/101-percent-of-astra-6.3",
+  "link_status": null,
+  "ko_title": "Astra 6.3 101% 설정",
+  "summary": "이 GitHub 저장소는 OpenAI 문서와 엔지니어가 권장하는 방식대로 GPT-6.3 Astra 모델을 설정하는 스크립트를 제공한다. 16개의 Codex 에이전트 스킬을 포함하고 Windows, Linux, macOS에서 테스트되었다. 설치는 단일 붙여넣기로 가능하며 MIT 라이선스로 배포된다.",
+  "why": "GPT-6.3 Astra를 OpenAI 권장대로 설정하려면 이 스크립트를 붙여넣기만 하면 된다. 16개의 Codex 에이전트 스킬이 포함되어 있어 별도 튜닝 없이 바로 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "open-source"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "jd-opensource / AnyDive",
+  "url": "https://github.com/jd-opensource/AnyDive",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 224,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/jd-opensource/AnyDive"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 224,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/jd-opensource/AnyDive",
+  "link_status": null,
+  "ko_title": "AnyDive",
+  "summary": "AnyDive는 Joy Future Academy가 만든 실시간 음성 제어 프레임워크로, 모든 운영체제와 디바이스에서 컴퓨터와 로봇을 제어한다. macOS와 Windows용 프리뷰 빌드를 제공하며, 로봇 데모와 커뮤니티 채팅방을 운영한다.",
+  "why": "음성 명령으로 컴퓨터와 로봇을 제어하는 통합 프레임워크다. 기존 방식과 달리 실행 중 언제든 중단하거나 수정할 수 있다. macOS와 Windows용 프리뷰 빌드를 내려받아 바로 테스트할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "How to evaluate new models: four best practices from six teams",
+  "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797465600.0,
+  "origin_url": "https://claude.com/blog/how-teams-evaluate-new-models",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/how-teams-evaluate-new-models",
+   "https://claude.com/resources/articles/how-teams-evaluate-new-models"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://claude.com/ko/resources/articles/how-teams-evaluate-new-models/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "새로운 모델 평가 방법: 여섯 팀이 제시한 네 가지 모범 사례",
+  "summary": "여섯 개 조직(옵티버, 로고, 딜로이트, 월리아이 캐피털, 팩토리, 박스)이 실제 업무 기반 평가를 구축하고, 정확도 외에 속도·비용·일관성을 함께 측정하는 방식을 공유한다. 평가에 도메인 전문가와 실제 과제를 활용해 기준을 설정하고, 지속적으로 평가 자체를 검증한다.",
+  "why": "공개 벤치마크 점수만으로는 모델 선택이 어렵다. 실제 업무 과제로 평가 체계를 구축해야 한다. 정확도 외에 속도·비용·일관성까지 함께 측정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "My AI assistant can't spoil the surprise party, because nobody tells it there is one",
+  "url": "https://dev.to/kakeroth/my-ai-assistant-cant-spoil-the-surprise-party-because-nobody-tells-it-there-is-one-2amo",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 21,
+  "comments": 3,
+  "published_at": 1797557847.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kakeroth/my-ai-assistant-cant-spoil-the-surprise-party-because-nobody-tells-it-there-is-one-2amo"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FLabreo%2Fhush%2Fmain%2Fdocs%2Fpost%2Fimg%2Fcover.png",
+  "link_status": "ok",
+  "ko_title": "내 AI 비서는 깜짝 파티를 망칠 수 없다, 아무도 파티가 있다는 걸 알려주지 않으니까",
+  "summary": "하나의 AI 비서가 같은 집 안 여러 사람에게 서비스를 제공한다. 한 사람이 깜짝 파티를 계획하면 비서는 해당 정보를 비밀로 유지하면서 다른 사람들의 요청을 처리한다. 파티 정보를 숨기기 위해 비서는 요청자를 식별하고, 파티가 없는 경우와 동일한 응답을 생성한다. 실험을 통해 비밀 유지가 성공적으로 검증되었다.",
+  "why": "공유 AI 비서 환경에서 특정 사용자에게 정보를 은닉하려면 프롬프트 지시보다 응답 생성 시 입력 데이터를 원천 차단하는 방식이 필요하다. 지시 기반 접근은 간접 질문에서 비밀이 노출될 위험이 있으므로, 독자의 멀티테넌트 시스템 설계 시 이 격리 원칙을 적용해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "The path to an AI-native SDLC: where and how to start",
+  "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+  "source": "anthropic",
+  "feed": "Claude 블로그",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797465600.0,
+  "origin_url": "https://claude.com/blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+  "merged_sources": [
+   "Claude 블로그"
+  ],
+  "merged_urls": [
+   "https://claude.com/blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+   "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://claude.com/ko/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og",
+  "link_status": "ok",
+  "ko_title": "AI-네이티브 SDLC로 가는 길: 어디서 어떻게 시작할까",
+  "summary": "AI가 전 단계에 적용된 소프트웨어 개발 라이프사이클(계획·설계·구축·테스트·배포·유지) 청사진을 제시한다. 시작 전제조건과 목표 설정, 가장 큰 병목 찾기, 한 팀으로 해결하는 3단계를 안내한다. 최근 Claude Ship 출시와 Claude Security 업데이트가 적용 범위를 확대했다.",
+  "why": "AI 코딩으로 작업량이 늘면 코드 리뷰와 릴리스 증거 단계에서 병목이 생긴다. 전체 프로세스를 한 번에 바꾸지 말고 가장 오래 대기하는 단계 하나를 골라 개선해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "My webcam thought my raised eyebrows were \"neutral\", so I taught it my face. Now my typed words come out in my tone of voice.",
+  "url": "https://dev.to/kakeroth/my-webcam-thought-my-raised-eyebrows-were-neutral-so-i-taught-it-my-face-now-my-typed-words-3a96",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 20,
+  "comments": 1,
+  "published_at": 1797557845.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kakeroth/my-webcam-thought-my-raised-eyebrows-were-neutral-so-i-taught-it-my-face-now-my-typed-words-3a96"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FLabreo%2Ftone%2Fmain%2Fdocs%2Fpost%2Ffigures%2Fcover.png",
+  "link_status": "ok",
+  "ko_title": "내 웹캠이 눈썹 올림을 “중립”으로 인식해… 얼굴을 가르쳐 톤을 입히다",
+  "summary": "Presage SmartSpectra SDK를 활용해 웹캠으로 얼굴 표정과 호흡을 측정하고, 입력 텍스트를 사용자의 표정에 맞는 억양으로 읽어주는 시스템을 만들었다. 기존 라벨과 음성 수, 호흡 피크 추출 방식을 개선해 표정 인식 정확도와 억양 구분도를 크게 높였다.",
+  "why": "표정 라벨이 개인마다 달라 SDK 기본값을 그대로 쓰면 억양이 어긋난다. 사용자 얼굴을 학습시켜야 표정 인식 정확도가 올라간다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "showcase"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+  "url": "https://news.ycombinator.com/item?id=50936177",
+  "source": "hackernews",
+  "upvotes": 684,
+  "comments": 268,
+  "published_at": 1797517481,
+  "discussion": "https://news.ycombinator.com/item?id=50936177",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50936177"
+  ],
+  "cross_source_count": 1,
+  "score": 46,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: Google이 내 회사 청구 메일을 갑자기 비활성화",
+  "summary": "사용자는 Google이 청구 이메일을 갑자기 차단해 모든 구독 및 청구서를 받을 수 없게 되었다고 주장한다. SMS 인증 루프 문제로 계정에 로그인하지 못해 복구 절차를 진행할 수 없으며, 비용이 많이 드는 구독을 취소하지 못하고 있다. 여러 계정이 영향을 받아 지속적인 과금이 발생하고 있어 해결 방안을 찾고 있다.",
+  "why": "Google 계정 차단으로 OAuth 연동 서비스 접근이 끊기면 구독 취소가 막혀 과금이 이어진다. 개인 계정을 업무용으로 쓰는 경우 복구 실패 시 이런 리스크가 현실화된다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797535458.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/allenai/molmo3-vllm"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+  "link_status": "ok",
+  "ko_title": "vLLM에 세분화와 텍스트 없는 포인팅 추가 – Molmo 3",
+  "summary": "Molmo 3는 기존 Molmo 2에 비해 3D와 그라운딩 작업을 지원하도록 설계된 비전-언어 모델이다. 이 모델은 주의 기반 포인팅과 세분화 헤드를 도입해 좌표를 텍스트로 출력하는 대신 마스크와 포인트를 직접 생성한다. 작성자는 이러한 새로운 구조를 vLLM 추론 엔진에 통합하기 위해 여러 해킹을 적용했으며, 코드 인프라가 모델 설계에 미치는 영향을 논의한다.",
+  "why": "vLLM이 Molmo 3의 세분화 헤드를 지원하지 않아 직접 코드를 수정해야 한다. 기존 텍스트 좌표 방식과 달리 마스크를 직접 생성하는 구조라 기존 파이프라인에 그대로 넣을 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "devops-infra"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "Mathocalypse Tracker",
+  "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+  "source": "hackernews",
+  "upvotes": 127,
+  "comments": 90,
+  "published_at": 1797554019,
+  "discussion": "https://news.ycombinator.com/item?id=50945279",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://defensesindepth.bio/mathocalypse-tracker/"
+  ],
+  "cross_source_count": 1,
+  "score": 43,
+  "image": "https://defensesindepth.bio/mathocalypse-tracker/preview.png",
+  "link_status": "ok",
+  "ko_title": "수학 종말 트래커",
+  "summary": "이 트래커는 2026년 1월 기준으로 가장 많이 연구된 100개의 수학 미해결 문제를 최신 버전으로 제공한다. 1996-2025년 사이에 zbMATH 데이터베이스에 등재된 논문 수(최근 논문에 가중치)를 기준으로 순위를 매기며, 이름이 없는 네 문제는 AI가 초록을 분석해 포함한다. 문제의 해결 여부와 AI·인간 기여 형태를 표시하고, 매주 업데이트된다.",
+  "why": "수학 미해결 문제의 연구 동향을 매주 업데이트된 데이터로 추적할 수 있다. AI가 증명에 기여한 형태를 인간 단독과 구분해 표시하므로, AI 활용 현황을 객관적으로 파악하는 데 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+  "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+  "source": "hackernews",
+  "upvotes": 334,
+  "comments": 353,
+  "published_at": 1797509521,
+  "discussion": "https://news.ycombinator.com/item?id=50934614",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2d64/live/d7ac1ab0-faae-11f1-b462-6bbda1ac84cb.jpg",
+  "link_status": "ok",
+  "ko_title": "영국 상원, 번햄 10년 계획에 따라 폐지 예정",
+  "summary": "영국 총리 번햄이 상원을 국가·지역 대표 의회인 상원으로 교체한다는 10년 계획을 발표했다. 이 계획은 왕실의 기존 제도 보호 요청을 받았으며, 번햄은 생활비 문제를 최우선 과제로 강조했다. 보수당 지도부는 세금 인상 우려를 제기했다.",
+  "why": "영국 정치 구조 개편은 백엔드 개발자의 코드나 인프라에 직접적인 영향을 주지 않는다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "Quoting Gilad Edelman",
+  "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797553647.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Gilad Edelman 인용",
+  "summary": "AI가 만든 문장이 작가의 창작 기회를 빼앗고, 독자의 신뢰를 약화시키며, 문학계 자체의 신뢰성을 위협한다는 내용이다.",
+  "why": "AI 생성 텍스트가 문학계의 신뢰를 훼손한다는 비판은 백엔드 개발자의 업무와 직접적인 연관성이 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "career-culture"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "Frontend JavaScript: Hello World",
+  "url": "https://dev.to/steve45/frontend-javascript-hello-world-53m5",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 10,
+  "comments": 2,
+  "published_at": 1797573043.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/steve45/frontend-javascript-hello-world-53m5"
+  ],
+  "cross_source_count": 1,
+  "score": 16,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi79il59eouca71bpjii7.png",
+  "link_status": "ok",
+  "ko_title": "Frontend JavaScript: Hello World",
+  "summary": "HTML 파일이 없으면 브라우저에서 JavaScript를 실행할 수 없으며, 예제는 index.html에 script 태그로 index.js를 연결한다. index.js는 alert 함수를 호출해 “Hello World Pal!” 팝업을 표시한다.",
+  "why": "브라우저는 HTML 파일이 먼저 로드되어야 연결된 JavaScript를 실행한다. 스크립트 태그를 본문 하단에 배치하면 HTML 로드가 끝난 뒤에만 코드가 동작한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
+  "title": "Internet Friends",
+  "url": "https://xkcd.com/3338/",
+  "source": "hackernews",
+  "upvotes": 2480,
+  "comments": 512,
+  "published_at": 1797447227,
+  "discussion": "https://news.ycombinator.com/item?id=50924121",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://xkcd.com/3338/"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": "https://imgs.xkcd.com/internet_friends_crop.png",
+  "link_status": "ok",
+  "ko_title": "인터넷 친구",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-18T16:00:05.843562+09:00",
+  "batch_label": "12월 18일 16:00"
+ },
+ {
   "title": "Goodbye Electron: Native desktop and web on Rune",
   "url": "https://opencode.ai/changelog/v2.6.0",
   "source": "hackernews",

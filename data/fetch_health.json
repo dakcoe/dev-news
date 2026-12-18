@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T16:00:32+09:00",
-   "total": 14,
-   "counts": {
-    "blocked": 1,
-    "ok": 9,
-    "empty": 1,
-    "short": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-     "source": "hackernews",
-     "reason": "blocked"
-    },
-    {
-     "url": "https://www.materia-ui.com/",
-     "source": "hackernews",
-     "reason": "empty"
-    },
-    {
-     "url": "https://news.ycombinator.com/item?id=50795410",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-09T00:00:35+09:00",
    "total": 18,
    "counts": {
@@ -532,6 +504,22 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-18T16:00:32+09:00",
+   "total": 18,
+   "counts": {
+    "ok": 15,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50936177",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
   }
  ]
 }
