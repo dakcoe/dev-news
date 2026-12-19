@@ -1,28 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T00:00:27+09:00",
-   "total": 19,
-   "counts": {
-    "robots": 1,
-    "ok": 12,
-    "short": 1,
-    "github": 5
-   },
-   "failures": [
-    {
-     "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://tech.kakao.com/posts/852",
-     "source": "rss",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-10T08:00:32+09:00",
    "total": 19,
    "counts": {
@@ -491,6 +469,22 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-20T00:00:32+09:00",
+   "total": 20,
+   "counts": {
+    "short": 1,
+    "ok": 14,
+    "github": 5
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50962809",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
   }
  ]
 }

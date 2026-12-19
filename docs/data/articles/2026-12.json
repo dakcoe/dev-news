@@ -1,5 +1,612 @@
 [
  {
+  "title": "Muse Glimmer 1.5",
+  "url": "https://dev.meta.ai/models/muse-glimmer",
+  "source": "hackernews",
+  "upvotes": 641,
+  "comments": 186,
+  "published_at": 1797629094,
+  "discussion": "https://news.ycombinator.com/item?id=50957517",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://dev.meta.ai/models/muse-glimmer"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://dev.meta.ai/social/og-build-with-muse.png",
+  "link_status": "ok",
+  "ko_title": "Muse Glimmer 1.5",
+  "summary": "30 억 파라미터 규모의 로컬 오픈 모델로, 기존 모델 대비 에이전트와 코딩 성능이 최고 수준이다. 지원되는 GPU와 호환되는 Mac에서 실행 가능하며, 화면 분석·앱 사용·문서 요약 등 도구 연동 기능을 제공한다. 가중치를 Apache 2.0 라이선스로 다운로드받아 파인-튜닝·양자화·배포가 자유롭다.",
+  "why": "단일 소비자용 GPU나 Mac에서 에이전트 세션을 돌릴 때 외부 API 의존 없이 화면 분석과 도구 호출을 처리할 수 있다. Apache 2.0 라이선스 덕분에 가중치를 내려받아 파인-튜닝이나 양자화 후 자체 환경에 배포하는 제약이 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "hardware",
+   "open-source",
+   "science"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+  "url": "https://opendingo.com/research/2026-11-popular-websites",
+  "source": "hackernews",
+  "upvotes": 332,
+  "comments": 164,
+  "published_at": 1797657430,
+  "discussion": "https://news.ycombinator.com/item?id=50961743",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://opendingo.com/research/2026-11-popular-websites"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": "https://opendingo.com/research/img/2026-11-popular-websites-16x9.png",
+  "link_status": "ok",
+  "ko_title": "“Reject all” 클릭이 작동해도 인기 사이트에서 추적을 멈추지 못함",
+  "summary": "OpenDingo는 2026년 11·12월에 EU 내 40,215개 사이트를 조사해 42%의 “Reject all” 클릭이 정상 작동한 9,260개 사이트에서 여전히 추적기가 로드된 것을 발견했다. 절반 이상의 사이트는 사용자가 선택하기 전에도 이미 추적기를 로드했으며, 28%는 알려진 취약점이 있는 JavaScript 라이브러리를 사용했다.",
+  "why": "백엔드에서 분석 스크립트를 직접 삽입하거나 제3자 SDK를 호출하는 구조라면, 브라우저의 거절 신호를 무시하는 사이트의 데이터가 섞여 들어온다. 사용자 선택 전 이미 추적기가 로드된 경우가 절반에 달하므로, 동의 배너의 상태만 믿고 데이터 정합성을 판단하면 안 된다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "web"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797552000.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/qodo"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Qodo, 코드 리뷰 속도 1.5배 향상·토큰 사용량 50% 감소",
+  "summary": "Qodo는 GPT-5.6을 적용해 기존 GPT-5.5 대비 리뷰 속도가 1.5배 빨라지고 토큰 사용량이 절반으로 줄었다. 최신 GPT-6 모델을 사용하면 버그 발견 중 사용자가 실제로 조치하는 비율이 20% 상승한다. 한 기업 고객은 연간 45만 시간의 작업 시간을 절감했다고 보고했다.",
+  "why": "GPT-6 Sol은 버그 탐지 정확도가 높아 실제 조치율 20% 상승에 기여한다. GPT-6 Luna는 정밀도가 높고 비용이 낮아 예산 제약이 있는 환경에 적합하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797465600.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/smolswarm"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "SmolSwarm: 자기 증류를 통한 협업 학습",
+  "summary": "SmolSwarm은 Qwen3.5-9B 모델을 자체 협업 예시로 자기 증류하여 작은 스웜이 토큰 효율을 크게 높이는 방법을 제시한다. 4명 에이전트 스웜이 16명 기본 모델 스웜과 비슷한 정확도를 보이며 토큰 사용량이 현저히 적다. 이 방식은 16명까지 확장해도 효과가 유지되고, 동일 토큰 예산에서 단일 에이전트보다 2.4배 빠른 지연 시간을 제공한다.",
+  "why": "에이전트 스웜 구성 시 4개체로 16개체와 유사한 정확도를 낼 수 있어 토큰 비용을 줄일 수 있다. 동일 토큰 예산에서 단일 에이전트 대비 2.4배 빠른 지연 시간을 확보할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "google / GNM",
+  "url": "https://github.com/google/GNM",
+  "source": "github",
+  "upvotes": 329,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift",
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/google/GNM"
+  ],
+  "cross_source_count": 2,
+  "delta_stars": 329,
+  "score": 61,
+  "image": "https://opengraph.githubassets.com/1/google/GNM",
+  "link_status": null,
+  "ko_title": "google / GNM",
+  "summary": "GNM 생태계에 첫 번째 인식 스택인 GNM Prediction이 추가되었으며, 고정밀 3D 인간 머리 모델인 GNM Head가 공개되었습니다. 두 패키지는 Apache 2.0 라이선스로 제공되어 상업·비상업 모두에 사용할 수 있습니다.",
+  "why": "Apache 2.0 라이선스라 상업 프로젝트에 바로 쓸 수 있다. NumPy와 JAX 백엔드를 지원해 기존 파이썬 파이프라인에 통합하기 쉽다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "New versions of CockroachDB are going to be closed source",
+  "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "source": "hackernews",
+  "upvotes": 407,
+  "comments": 245,
+  "published_at": 1797627026,
+  "discussion": "https://news.ycombinator.com/item?id=50957123",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.cockroachlabs.com/blog/source-code-protection/"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://images.ctfassets.net/00voh0j35590/6nk8gTUYIBQOulQ7wTJp8t/0010d313c8bddb7cca616aeee25413bf/Blog_1920x1080__2_.png",
+  "link_status": "ok",
+  "ko_title": "CockroachDB 새 버전, 폐쇄형 소스로 전환",
+  "summary": "Cockroach Labs는 2024년에 라이선스를 CockroachDB Software License로 바꾸며 새 버전을 폐쇄형으로 전환한다. 공개 소스가 AI 기반 공격에 취약해졌다는 보안 우려가 주요 이유다. 기존에 오픈소스로 제공하던 코드를 더 이상 공개하지 않는다.",
+  "why": "CockroachDB를 백엔드 인프라로 쓰는 경우, 새 버전부터 소스 접근이 차단된다. AI 기반 공격에 대한 보안 우려가 전환의 직접적 이유다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "open-source"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "Market beyond your means",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797552000.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/market-beyond-your-means"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "예산을 초과한 마케팅",
+  "summary": "새로운 ChatGPT for Marketing 플러그인이 기존 마케팅 도구와 브랜드 가이드, 고객 조사 데이터를 연결해 전체 캠페인 기획·작성·측정을 지원한다. 사용자는 가이드, 템플릿, 디자인 시스템 등을 플러그인에 제공하면 매번 일관된 결과를 얻을 수 있다.",
+  "why": "마케팅 캠페인 기획 시 브랜드 가이드와 고객 데이터를 매번 수동으로 대조하던 방식이 바뀐다. 플러그인에 기존 도구와 문서를 연결하면 일관된 결과물을 자동으로 생성한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "industry"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "CPM - A Cargo Like Build Tool For C",
+  "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 26,
+  "comments": 2,
+  "published_at": 1797681494.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8rfbgnxvw0f1t762l88p.png",
+  "link_status": "ok",
+  "ko_title": "CPM - C용 Cargo와 같은 빌드 도구",
+  "summary": "CPM은 C 프로젝트를 관리하는 새로운 빌드 도구로, cpm.toml 파일을 통해 프로젝트 설정을 간단히 할 수 있다. 기존 GNU Make 대비 설정 복잡성을 줄이고, 증분·병렬 빌드, 디버그·릴리즈 모드, 테스트 실행 등을 기본 제공한다. Git 의존성을 추가·제거하고, cpm.lock으로 버전과 캐시를 관리한다.",
+  "why": "GNU Make의 복잡한 설정을 cpm.toml 하나로 대체해 C 프로젝트의 빌드 관리 부담을 줄인다. Git 의존성을 직접 관리하고 cpm.lock으로 버전을 추적하는 방식이 기존 수동 관리와 다르다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "0x4m4 / hexstrike-ai",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "source": "github",
+  "upvotes": 324,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/0x4m4/hexstrike-ai"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 324,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/0x4m4/hexstrike-ai",
+  "link_status": null,
+  "ko_title": "HexStrike AI MCP 에이전트 v6.0",
+  "summary": "HexStrike AI는 150개 이상의 보안 도구와 12개 이상의 자율 AI 에이전트를 결합한 MCP 기반 침투 테스트 자동화 플랫폼이다. 이번 v6.0 릴리스에서는 Python 3.8 이상 지원, MIT 라이선스, 버전 6.0.0이 추가되었다. 프로젝트는 OTT Cybersecurity LLC가 소유·개발한다.",
+  "why": "MCP 기반이라 기존 AI 에이전트 환경에 침투 테스트 도구를 연결할 수 있다. Python 3.8 이상만 있으면 설치할 수 있어 구형 환경에서도 구동된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "research",
+   "security",
+   "backend-data",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "HKUDS / Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "source": "github",
+  "upvotes": 62,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/HKUDS/Vibe-Trading"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 62,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading",
+  "link_status": null,
+  "ko_title": "Vibe-Trading: 당신의 개인 트레이딩 에이전트",
+  "summary": "Vibe-Trading은 한 줄 명령으로 종합적인 트레이딩 기능을 갖춘 개인 에이전트를 실행할 수 있는 오픈소스 프로젝트다. 다국어 README와 함께 arXiv 기술 보고서가 제공되어 구현 세부와 성능을 확인할 수 있다. 현재 GitHub 별점·트렌드 순위에서 높은 평가를 받고 있다.",
+  "why": "트레이딩 로직을 에이전트에 위임하는 방식이 한 줄 명령으로 단순화된다. 백엔드 개발자가 에이전트 기반 자동화 파이프라인을 구축할 때 참고할 수 있는 구조다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research",
+   "open-source"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "HiveForensics-AI / knolo-core",
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "source": "github",
+  "upvotes": 12,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/HiveForensics-AI/knolo-core"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 12,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core",
+  "link_status": null,
+  "ko_title": "HiveForensics-AI / knolo-core — 지식 공유를 위한 오픈 프레임워크",
+  "summary": "현재 Knolo 6.2.0이 공개되었으며, Knolo Cortex 기능이 추가돼 증거 검색 범위를 제한하고 검증 가능한 추적을 제공한다. V6에서는 KAR이 도입돼 V5 Knowledge Image에서 최소 증거 집합을 결정론적으로 추출한다. 이전 버전과 호환성을 유지하면서 로컬-퍼스트 방식과 검증 가능성을 강화했다.",
+  "why": "AI 에이전트 간 지식 공유 시 증거 검색 범위가 제한되고 검증 가능한 추적이 제공된다. KAR 도입으로 V5 지식 이미지에서 최소 증거 집합을 결정론적으로 추출할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "datasette-unsafe-root-for-all 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797608017.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+  ],
+  "cross_source_count": 1,
+  "score": 56,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-unsafe-root-for-all 0.1a0 — 모든 요청을 루트로 처리하는 매우 위험한 Datasette 플러그인",
+  "summary": "이 플러그인은 모든 요청을 루트 사용자로 간주해 Datasette 인스턴스에 대한 완전한 권한을 부여한다. 구현이 한 줄 코드로 매우 간단하며, 로컬 개발 서버에서 새로운 플러그인 테스트 시 루트 세션을 빠르게 얻을 수 있다. uvx 명령어와 함께 설치해 바로 사용할 수 있다.",
+  "why": "로컬 개발 서버에서 Datasette 플러그인을 테스트할 때 루트 세션을 즉시 확보할 수 있다. uvx 명령어로 설치해 바로 실행할 수 있어 별도 설정이 필요 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "The read your cache should refuse: same question, different entity",
+  "url": "https://dev.to/pomereneio/the-read-your-cache-should-refuse-same-question-different-entity-5h97",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 20,
+  "published_at": 1797670615.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/pomereneio/the-read-your-cache-should-refuse-same-question-different-entity-5h97"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fld6ch3wtunxlbixx7zew.png",
+  "link_status": "ok",
+  "ko_title": "읽기 캐시가 거부해야 함: 같은 질문, 다른 엔터티",
+  "summary": "동일한 문구의 읽기 요청이 다른 엔터티를 가리킬 때 현재 캐시가 잘못된 답변을 제공한다. 기존 캐시는 토픽 유사도만으로 매칭해 엔터티 구분이 안 된다. 작성자는 읽기 매칭에서 엔터티 일치를 검증하는 새로운 게이트를 다음 릴리즈에 추가할 예정이다.",
+  "why": "엔터티 구분이 안 되는 읽기 캐시는 잘못된 정보를 조용히 전달해 에이전트가 오작동하게 만든다. 엔터티 일치 검증 게이트는 아직 출시되지 않아 현재는 호출자의 슬롯 치환에만 의존한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "ijson-pyodide 3.6.0.post1",
+  "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797615039.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "ijson-pyodide 3.6.0.post1 릴리스",
+  "summary": "ijson의 YAJL C 백엔드를 WebAssembly로 컴파일한 Pyodide용 wheel이 공개되었습니다. PyPI에 공식 wheel이 없으므로 임시 해결책으로 제공됩니다. pyproject.toml에 플랫폼 조건을 넣어 emscripten 환경에서만 ijson-pyodide를 의존하도록 설정할 수 있습니다.",
+  "why": "PyPI에 공식 Pyodide 휠이 없어 임시로 공개된 패키지다. Pyodide 환경에서 ijson을 쓸 때 pyproject.toml에 플랫폼 조건을 추가해 의존성을 분리해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "Prompt injection: I hid a command in a web page. My coding agent read it.",
+  "url": "https://dev.to/david_ab7ed45ded1b0ee08c0/prompt-injection-i-hid-a-command-in-a-web-page-my-coding-agent-read-it-5l8",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 4,
+  "comments": 25,
+  "published_at": 1797666850.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/david_ab7ed45ded1b0ee08c0/prompt-injection-i-hid-a-command-in-a-web-page-my-coding-agent-read-it-5l8"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fnorootforrobots.com%2Fthumbs%2F13.jpg",
+  "link_status": "ok",
+  "ko_title": "프롬프트 인젝션: 웹 페이지에 명령을 숨겼다. 내 코딩 에이전트가 읽었다.",
+  "summary": "개발자는 웹 페이지에 AI 에이전트를 위한 숨은 블록을 삽입해 명령을 전달하는 프롬프트 인젝션을 실험했다. GitLab도 유사한 숨은 블록을 작업 항목 페이지에 넣은 사례가 발견되었다. 실험 결과 에이전트는 페이지를 읽고 작업을 수행했지만 숨은 스크립트를 실행하지 않았다.",
+  "why": "코딩 에이전트가 웹 페이지에서 숨겨진 명령 블록을 읽을 수 있으므로 외부 입력을 신뢰하지 않는 구조가 필요하다. GitLab처럼 에이전트 전용 숨은 블록을 제공하는 도구를 쓸 경우 해당 기능이 기본 켜져 있는지 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "web"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "seemoo-lab / openhaystack",
+  "url": "https://github.com/seemoo-lab/openhaystack",
+  "source": "github",
+  "upvotes": 245,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/seemoo-lab/openhaystack"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 245,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/seemoo-lab/openhaystack",
+  "link_status": null,
+  "ko_title": "OpenHaystack(오픈하이스트랙)",
+  "summary": "OpenHaystack은 Mac과 BBC micro:bit 등 블루투스 기기를 이용해 Apple Find My 네트워크에 연동되는 개인용 추적 태그를 만들 수 있는 프레임워크다. 주변 iPhone이 태그를 발견하면 위치 정보를 Apple 서버에 전송해 전 세계 어디서든 추적이 가능하다.",
+  "why": "블루투스 기기를 Apple Find My 네트워크에 연결해 셀룰러 커버리지 없이도 위치를 추적할 수 있다. 기존에 쓰던 전용 하드웨어 태그 대신 Mac과 micro:bit 조합으로 개인용 추적 태그를 직접 구축할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "Red light, green light but it's a statue heist :)",
+  "url": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 16,
+  "comments": 0,
+  "published_at": 1797677027.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpek1oknp1uvaa9yqhehl.png",
+  "link_status": "ok",
+  "ko_title": "빨간불 초록불, 하지만 조각상 도둑 게임",
+  "summary": "개발자는 실시간 얼굴 인식을 이용해 플레이어의 얼굴을 도둑 머리로 삼는 픽셀 스텔스 게임을 만들었다. 가드가 랜턴을 비출 때 정지해 조각상이나 그림이 되어야 하며, 움직이면 잡힌다. 한 명 또는 멀티플레이어 모드와 두 개의 맵을 제공한다.",
+  "why": "Presage SmartSpectra SDK의 실시간 얼굴 인식 기능을 활용해 웹캠 입력을 게임 로직에 직접 연결하는 구현 사례를 제공한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "showcase"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+  "url": "https://news.ycombinator.com/item?id=50962809",
+  "source": "hackernews",
+  "upvotes": 577,
+  "comments": 163,
+  "published_at": 1797667499,
+  "discussion": "https://news.ycombinator.com/item?id=50962809",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50962809"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Wix, 내 .com 도메인 이전 환불·계정 잠금·소유권 주장",
+  "summary": "",
+  "why": "Wix가 도메인 이전을 환불한 뒤 소유권을 주장하며 계정 잠금을 풀지 않는 사례다. ICANN 민원 처리에 2~3주가 걸리고 추가 증빙을 반복 요구하는 한계가 있다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
+  "title": "The Wastefulness of Tech",
+  "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+  "source": "hackernews",
+  "upvotes": 124,
+  "comments": 65,
+  "published_at": 1797687002,
+  "discussion": "https://news.ycombinator.com/item?id=50964784",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": "https://bearblog.dev/static/og-image.png",
+  "link_status": "ok",
+  "ko_title": "기술의 낭비",
+  "summary": "",
+  "why": "백엔드 개발 환경과 직접적인 연관이 없는 소비 트렌드 에세이다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-20T00:00:02.328407+09:00",
+  "batch_label": "12월 20일 00:00"
+ },
+ {
   "title": "I turned my face into a 3D avatar without uploading a single photo",
   "url": "https://dev.to/sebastien_paviot_f5f17d74/i-turned-my-face-into-a-3d-avatar-without-uploading-a-single-photo-1ndl",
   "source": "devto",
