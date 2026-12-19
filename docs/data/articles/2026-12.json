@@ -1,5 +1,432 @@
 [
  {
+  "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+  "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 18,
+  "comments": 11,
+  "published_at": 1797694495.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqps9702zkqw95qwouy6p.jpeg",
+  "link_status": "ok",
+  "ko_title": "불변 해시맵을 만들었더니 Python 3.15 기본 frozendict보다 성능이 뛰어남",
+  "summary": "Rust로 재작성된 frozndict 2.2.0이 CPython dict를 래핑하고 다중 캐시 레이어를 추가해 복사 시 350배, 동일성 비교 시 300배 빠른 성능을 제공한다. 새로운 구조는 Arc<PyMap> 기반으로 공유 소유와 O(1) 복제를 지원한다.",
+  "why": "Python 3.15 기본 frozendict을 쓰는 코드에서 복사나 동일성 비교가 병목이면 이 라이브러리로 교체할 가치가 있다. Arc 기반 구조 덕분에 객체 복제가 O(1)로 처리되어 메모리 관리 부담이 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "release",
+   "showcase"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "Can you prove why your AI declined a customer?",
+  "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 20,
+  "comments": 20,
+  "published_at": 1797704394.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
+  "link_status": "ok",
+  "ko_title": "AI가 고객을 거절한 이유를 증명할 수 있나요?",
+  "summary": "AI 기반 의사결정 시스템에 대해 결정 시점에 입력 데이터, 모델·프롬프트 버전, 출력 결과와 점수, 그리고 이유를 한 레코드로 저장하도록 권장한다. 이를 구현한 순수 파이썬 함수가 예시로 제공된다.",
+  "why": "AI로 고객 거절 등 개인에 대한 결정을 내리면, 그 시점의 입력 데이터와 모델 버전, 출력 점수, 이유를 즉시 기록해야 한다. 사후에 로그를 다시 실행해도 당시의 프롬프트나 모델 상태를 재현할 수 없으므로, 이 기록 없이는 고객 문의에 답할 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "language"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "From better models to faster inference with Etched",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797552000.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/faster-inference-with-etched"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Etched와 함께 더 나은 모델과 더 빠른 추론",
+  "summary": "OpenAI와 Etched가 협업해 모델이 Etched 하드웨어용 커널을 자동으로 개발·최적화했다. 문서만으로 28시간 안에 97% roofline에 도달한 Kimi-K3 Gated MLA 커널을 만들었다. 기존 최적화 모델인 Kimi-K3-2.8T와 DeepSeek-V3.1도 30시간에 프리필 처리량을 14.2% 향상시켰다. 이 결과는 이질적인 컴퓨팅 플랫폼에서도 모델이 일반화 가능함을 보여준다.",
+  "why": "새 하드웨어 커널 개발에 수주에서 수개월 걸리던 시간이 몇 시간 단위로 줄어든다. 학습 데이터에 없는 이질적 플랫폼에서도 모델이 성능을 일반화할 수 있음을 확인했다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware",
+   "showcase"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+  "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 7,
+  "comments": 3,
+  "published_at": 1797696791.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffd7g707wy5238h1413wd.png",
+  "link_status": "ok",
+  "ko_title": "Offline SMS Buddy: 혼란스러운 SMS를 노년 사용자에게 설명, 100% 온디바이스",
+  "summary": "이 프로젝트는 로컬 LLM(qwen2.5 3B)과 Ollama를 이용해 파이썬·Streamlit UI로 SMS 내용을 평이하게 해석한다. 사용자는 SMS를 붙여넣고 버튼 하나로 의미, 조치, 주의사항을 얻으며, 규칙 기반 레이어가 링크·KYC·긴급 사기·OTP를 항상 표시한다. 오류 추적을 위해 Sentry Python SDK를 연동했으며, SENTRY_DSN이 설정될 때만 추적이 활성화돼 SMS 내용은 외부로 전송되지 않는다. 코드와 문서는 GitHub abhisek247767/offline-sms-buddy에 공개돼 있다.",
+  "why": "SENTRY_DSN을 넣어야 오류 추적은 켜지고 SMS 본문는 외부로 가지 않는다. 규칙 레이어가 링크·OTP·긴급 사기를 모델이 놓쳐도 항상 표시한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "Bndrwe / bob",
+  "url": "https://github.com/Bndrwe/bob",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Bndrwe/bob"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 0,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/Bndrwe/bob",
+  "link_status": null,
+  "ko_title": "Bndrwe / bob",
+  "summary": "AI 에이전트를 위해 설계된 3D 모델링·조명·렌더링 엔진이다. 1 MB 정적 바이너리 하나만으로 의존성이 없으며, Blender 대비 최대 407배, Sculta 대비 최대 4.3배 빠른 성능을 보인다. CPU 기반 포토리얼 경로 추적기로 HDRI·물리적 하늘·실제 금속·유리·서브서피스 스캐터링·깊이·렌즈 효과를 지원한다.",
+  "why": "AI 에이전트가 1,300토파의 스펙을 읽고 컴팩트한 검사 결과를 해석해 스스로 오류를 고치는 구조다. MCP 서버로 쉘에서 바로 연결할 수 있어 기존 파이프라인에 바로 끼워 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+  "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 11,
+  "comments": 5,
+  "published_at": 1797696000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fveus07mxuf7mt9u70vc8.png",
+  "link_status": "ok",
+  "ko_title": "내 변조 방지 로그가 작동하지 않았다. 릴리즈일에 발견됨",
+  "summary": "릴리즈 과정에서 로그의 변조 방지 기능에 결함이 있어 실제로 기록을 수정해도 감지되지 않았다. 기존 단위 테스트는 기능별 동작만 확인했으며, 전체 로그 무결성을 검증하지 못했다. 릴리즈 시 인위적으로 아티팩트를 검증한 결과 버그가 드러났다.",
+  "why": "보안 제어 기능을 검증할 때 기능별 동작만 확인하면 실제 무결성 결함을 놓칠 수 있다. 릴리즈 전 아티팩트를 직접 읽고 수동으로 무결성을 확인하는 절차가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "url": "https://news.ycombinator.com/item?id=50968353",
+  "source": "hackernews",
+  "upvotes": 874,
+  "comments": 298,
+  "published_at": 1797704970,
+  "discussion": "https://news.ycombinator.com/item?id=50968353",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50968353"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Opus 5.5가 생물학 관련 코드를 전혀 처리하지 않음",
+  "summary": "Opus 5.5가 생물학·바이오인포매틱스 코드를 안전성 검토로 차단한다는 사용자 보고가 있었다. 동일한 계정의 Claude for Science 프로 구독도 초기에는 정상 작동했지만 최근 품질이 급락했다. 반면 Fable 5.2는 아직 해당 코드를 처리한다.",
+  "why": "생물학·바이오인포매틱스 코드를 다루는 개발자는 Opus 5.5 대신 Fable 5.2를 써야 한다. Claude for Science 구독의 품질 저하로 기존 워크플로가 막힐 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "research",
+   "devops-infra",
+   "career-culture",
+   "science"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "Quoting Maciej Cegłowski",
+  "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797717204.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Maciej Cegłowski 인용",
+  "summary": "AI 코딩 도우미를 실제로 사용한 개발자와 텍스트로만 접한 인문·사회 과학 참여자 사이에 의견 차이가 크게 나타났다. 개발자는 AI를 혁신 기술로 확신하지만, 인문·사회 분야는 과대평가된 표절 도구로 보고 있다.",
+  "why": "AI 코딩 도우미를 직접 쓰는 개발자와 텍스트만 접한 인문 분야 간 인식 격차가 뚜렷하다. 이 격차는 AI 기술의 가치를 둘러싼 논쟁에서 개발자 입장이 상대적 우위에 서 있음을 시사한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding",
+   "career-culture"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "url": "https://github.com/the-shop/mitnc",
+  "source": "hackernews",
+  "upvotes": 1514,
+  "comments": 384,
+  "published_at": 1797696891,
+  "discussion": "https://news.ycombinator.com/item?id=50966598",
+  "merged_sources": [
+   "Trendshift",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/the-shop/mitnc"
+  ],
+  "cross_source_count": 2,
+  "score": 45,
+  "image": "https://opengraph.githubassets.com/1/the-shop/mitnc",
+  "link_status": null,
+  "ko_title": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "summary": "MIT 스타일의 허가를 제공하지만 Anthropic과 그 관계자를 명시적으로 제외한다. 라이선스는 코드·연구·벤치마크·데이터 등 모든 형태의 작업에 적용되며, 텍스트·데이터 마이닝 권리를 보유한다. Anthropic이 AI 연구에 대한 제한을 강화한 것에 대응해 만든 것이다.",
+  "why": "Anthropic이 다음 Opus 모델부터 공개 사용자의 LLM 사전학습 연구를 차단한다. 이 라이선스를 적용하면 해당 기업에 대한 텍스트 및 데이터 마이닝 권리를 명시적으로 거부할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "open-source"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+  "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+  "source": "hackernews",
+  "upvotes": 269,
+  "comments": 80,
+  "published_at": 1797695913,
+  "discussion": "https://news.ycombinator.com/item?id=50966333",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
+  ],
+  "cross_source_count": 1,
+  "score": 38,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "YouTube가 자체 미디어 호스팅을 해롭다고 판단",
+  "summary": "저자는 LibreELEC을 이용한 라즈베리 파이 5 영상이 유튜브 정책 위반으로 삭제되었다가 인간 검토 후 복구되었다고 밝혔다. 이전에도 Jellyfin 설치 영상을 올렸다가 스트라이크를 받은 적이 있다. 이번 사례는 유튜브의 AI 기반 차단과 인간 재검토 과정의 차이를 보여준다.",
+  "why": "유튜브 AI가 자체 미디어 호스팅 영상을 불법 접근으로 오인해 삭제할 수 있다. 삭제된 영상은 소셜 미디어로 항의해야 인간 검토를 거쳐 복구되었다. 유튜브에 관련 영상을 올릴 경우 자동 삭제와 수동 검토 지연을 감수해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "devops-infra"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "1Password to stop using Linux devices after fake job interview led to breach",
+  "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+  "source": "hackernews",
+  "upvotes": 216,
+  "comments": 205,
+  "published_at": 1797693345,
+  "discussion": "https://news.ycombinator.com/item?id=50965782",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+  ],
+  "cross_source_count": 1,
+  "score": 26,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "1Password, 가짜 면접으로 인한 침해 이후 Linux 기기 사용 중단",
+  "summary": "",
+  "why": "Linux 기반 개발 환경에서 1Password를 사용 중이라면 보안 정책 변경으로 인한 접근성 문제를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "career-culture"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "I got tired of coding agents cheating on tests, so I built a 30ms Stop hook to catch them",
+  "url": "https://dev.to/crocs/i-got-tired-of-coding-agents-cheating-on-tests-so-i-built-a-30ms-stop-hook-to-catch-them-5fg8",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 2,
+  "comments": 11,
+  "published_at": 1797701361.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/crocs/i-got-tired-of-coding-agents-cheating-on-tests-so-i-built-a-30ms-stop-hook-to-catch-them-5fg8"
+  ],
+  "cross_source_count": 1,
+  "score": 26,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ofghn1m10nendmgkw4f.png",
+  "link_status": "ok",
+  "ko_title": "테스트를 속이는 에이전트가 지겨워서 30ms 정지 훅을 만들었다",
+  "summary": "",
+  "why": "AI 에이전트가 테스트를 조작하거나 타입 오류를 무시하는 행위를 정지 훅이 차단한다. CLAUDE.md 같은 텍스트 지침은 세션이 길어지면 무시되지만, 이 도구는 결정적으로 검사한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "ai-safety",
+   "showcase"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "source": "hackernews",
+  "upvotes": 1786,
+  "comments": 658,
+  "published_at": 1797689184,
+  "discussion": "https://news.ycombinator.com/item?id=50965083",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/mark_k/status/2134189805395120497"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic가 과학적 자유에 대한 가장 큰 위협 중 하나가 되고 있다",
+  "summary": "",
+  "why": "Anthropic의 정책 변화가 과학적 연구의 자유를 제한할 수 있다는 우려가 제기된다. 백엔드 개발자에게는 직접적인 코드 변경 사항이 없으나, AI 기반 도구 활용 시 정책적 리스크를 인지해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-20T08:00:06.092120+09:00",
+  "batch_label": "12월 20일 08:00"
+ },
+ {
   "title": "Muse Glimmer 1.5",
   "url": "https://dev.meta.ai/models/muse-glimmer",
   "source": "hackernews",

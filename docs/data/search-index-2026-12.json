@@ -1,5 +1,189 @@
 [
  {
+  "t": "불변 해시맵을 만들었더니 Python 3.15 기본 frozendict보다 성능이 뛰어남",
+  "u": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "language",
+   "release",
+   "showcase"
+  ],
+  "d": "2026-12-20",
+  "o": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+  "x": "Rust로 재작성된 frozndict 2.2.0이 CPython dict를 래핑하고 다중 캐시 레이어를 추가해 복사 시 350배, 동일성 비교 "
+ },
+ {
+  "t": "AI가 고객을 거절한 이유를 증명할 수 있나요?",
+  "u": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "language"
+  ],
+  "d": "2026-12-20",
+  "o": "Can you prove why your AI declined a customer?",
+  "x": "AI 기반 의사결정 시스템에 대해 결정 시점에 입력 데이터, 모델·프롬프트 버전, 출력 결과와 점수, 그리고 이유를 한 레코드로 저장하도록 권장"
+ },
+ {
+  "t": "Etched와 함께 더 나은 모델과 더 빠른 추론",
+  "u": "https://openai.com/index/faster-inference-with-etched",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "hardware",
+   "showcase"
+  ],
+  "d": "2026-12-20",
+  "o": "From better models to faster inference with Etched",
+  "x": "OpenAI와 Etched가 협업해 모델이 Etched 하드웨어용 커널을 자동으로 개발·최적화했다. 문서만으로 28시간 안에 97% roofli"
+ },
+ {
+  "t": "Offline SMS Buddy: 혼란스러운 SMS를 노년 사용자에게 설명, 100% 온디바이스",
+  "u": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "language",
+   "showcase"
+  ],
+  "d": "2026-12-20",
+  "o": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+  "x": "이 프로젝트는 로컬 LLM(qwen2.5 3B)과 Ollama를 이용해 파이썬·Streamlit UI로 SMS 내용을 평이하게 해석한다. 사용자"
+ },
+ {
+  "t": "Bndrwe / bob",
+  "u": "https://github.com/Bndrwe/bob",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2026-12-20",
+  "x": "AI 에이전트를 위해 설계된 3D 모델링·조명·렌더링 엔진이다. 1 MB 정적 바이너리 하나만으로 의존성이 없으며, Blender 대비 최대 4"
+ },
+ {
+  "t": "내 변조 방지 로그가 작동하지 않았다. 릴리즈일에 발견됨",
+  "u": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "release"
+  ],
+  "d": "2026-12-20",
+  "o": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+  "x": "릴리즈 과정에서 로그의 변조 방지 기능에 결함이 있어 실제로 기록을 수정해도 감지되지 않았다. 기존 단위 테스트는 기능별 동작만 확인했으며, 전"
+ },
+ {
+  "t": "Opus 5.5가 생물학 관련 코드를 전혀 처리하지 않음",
+  "u": "https://news.ycombinator.com/item?id=50968353",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "research",
+   "devops-infra",
+   "career-culture",
+   "science"
+  ],
+  "d": "2026-12-20",
+  "o": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "x": "Opus 5.5가 생물학·바이오인포매틱스 코드를 안전성 검토로 차단한다는 사용자 보고가 있었다. 동일한 계정의 Claude for Science"
+ },
+ {
+  "t": "Maciej Cegłowski 인용",
+  "u": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "ai-coding",
+   "career-culture"
+  ],
+  "d": "2026-12-20",
+  "o": "Quoting Maciej Cegłowski",
+  "x": "AI 코딩 도우미를 실제로 사용한 개발자와 텍스트로만 접한 인문·사회 과학 참여자 사이에 의견 차이가 크게 나타났다. 개발자는 AI를 혁신 기술"
+ },
+ {
+  "t": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "u": "https://github.com/the-shop/mitnc",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "research",
+   "open-source"
+  ],
+  "d": "2026-12-20",
+  "x": "MIT 스타일의 허가를 제공하지만 Anthropic과 그 관계자를 명시적으로 제외한다. 라이선스는 코드·연구·벤치마크·데이터 등 모든 형태의 작"
+ },
+ {
+  "t": "YouTube가 자체 미디어 호스팅을 해롭다고 판단",
+  "u": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "devops-infra"
+  ],
+  "d": "2026-12-20",
+  "o": "Self-hosting your own media considered harmful according to YouTube (2025)",
+  "x": "저자는 LibreELEC을 이용한 라즈베리 파이 5 영상이 유튜브 정책 위반으로 삭제되었다가 인간 검토 후 복구되었다고 밝혔다. 이전에도 Jel"
+ },
+ {
+  "t": "1Password, 가짜 면접으로 인한 침해 이후 Linux 기기 사용 중단",
+  "u": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security",
+   "career-culture"
+  ],
+  "d": "2026-12-20",
+  "o": "1Password to stop using Linux devices after fake job interview led to breach"
+ },
+ {
+  "t": "테스트를 속이는 에이전트가 지겨워서 30ms 정지 훅을 만들었다",
+  "u": "https://dev.to/crocs/i-got-tired-of-coding-agents-cheating-on-tests-so-i-built-a-30ms-stop-hook-to-catch-them-5fg8",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "ai-safety",
+   "showcase"
+  ],
+  "d": "2026-12-20",
+  "o": "I got tired of coding agents cheating on tests, so I built a 30ms Stop hook to catch them"
+ },
+ {
+  "t": "Anthropic가 과학적 자유에 대한 가장 큰 위협 중 하나가 되고 있다",
+  "u": "https://twitter.com/mark_k/status/2134189805395120497",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai"
+  ],
+  "d": "2026-12-20",
+  "o": "Anthropic is becoming one of the greatest threats to scientific freedom"
+ },
+ {
   "t": "Muse Glimmer 1.5",
   "u": "https://dev.meta.ai/models/muse-glimmer",
   "m": "2026-12",
