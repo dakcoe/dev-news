@@ -1,5 +1,529 @@
 [
  {
+  "title": "I turned my face into a 3D avatar without uploading a single photo",
+  "url": "https://dev.to/sebastien_paviot_f5f17d74/i-turned-my-face-into-a-3d-avatar-without-uploading-a-single-photo-1ndl",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 0,
+  "comments": 1,
+  "published_at": 1797661845.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sebastien_paviot_f5f17d74/i-turned-my-face-into-a-3d-avatar-without-uploading-a-single-photo-1ndl"
+  ],
+  "cross_source_count": 1,
+  "score": 73,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgt1z60w0vuunp3dfv74f.png",
+  "link_status": "ok",
+  "ko_title": "사진을 전혀 업로드하지 않고 내 얼굴을 3D 아바타로 만들기",
+  "summary": "사진 없이 웹캠만으로 3D 아바타를 생성하는 MyAIAvatar가 공개됐다. MediaPipe Tasks Vision과 Three.js를 사용해 얼굴 랜드마크를 텍스처링하고 .glb 파일로 내보낸다. 백엔드 없이 정적 페이지로 배포되며 MIT 라이선스를 적용한다.",
+  "why": "MediaPipe와 Three.js 조합으로 웹캠 기반 3D 아바타 생성 파이프라인을 구현할 수 있다. 백엔드 없이 정적 페이지로 배포되는 구조라 로컬 처리나 프라이버시 보호가 필요한 프로젝트에 참고할 만하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "Logtide 1.9.0: Traces Rebuilt (Plus Span Alerts and AI Conversations)",
+  "url": "https://dev.to/polliog/logtide-190-traces-rebuilt-plus-span-alerts-and-ai-conversations-ba8",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1797639891.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/polliog/logtide-190-traces-rebuilt-plus-span-alerts-and-ai-conversations-ba8"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj3wuamsuji176g0waxbq.png",
+  "link_status": "ok",
+  "ko_title": "Logtide 1.9.0: 트레이스 재구축 (스팬 알림 및 AI 대화 포함)",
+  "summary": "Logtide 1.9.0은 트레이스 UI를 전면 개편해 리스트 필터링, 차트 기반 시간·지연 범위 선택, 사이드 시트에서 트레이스 상세 보기와 키보드 탐색을 지원한다. 기존의 통계 카드와 일부 테이블이 제거되고, 필터 저장 기능이 추가되었다. 1.9.1이 동일일에 출시된 버그 수정 버전이며 설치 권장 버전이다.",
+  "why": "트레이스 상세 확인 시 사이드 시트와 J·K 키보드 탐색을 활용하면 반복적인 화면 전환을 줄일 수 있다. 기존 통계 카드가 제거되고 필터 저장 기능이 추가되었으므로 기존 워크플로우를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "release"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797580800.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/how-we-built-intelligent-ui"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "ChatGPT에서 인텔리전트 UI를 구축한 방법",
+  "summary": "ChatGPT가 텍스트만이 아닌 시각적·대화형 UI로 답변을 제공하도록 새로운 응답 형식을 도입했다. 이를 위해 서버-사이드 컴파일러, 클라이언트 런타임, 플랫폼-네이티브 렌더러를 새로 구축했다. 기존 Markdown 기반 응답에서 벗어나 UI 요소를 포함한 답변을 실시간 스트리밍으로 제공한다.",
+  "why": "백엔드 개발자는 서버-사이드 컴파일러와 클라이언트 런타임 구조를 참고할 수 있다. 기존 마크다운 파싱 로직만으로는 새로운 인터랙티브 UI 요소를 처리할 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "hardware",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "One line of YAML gave me 1,800 failed pods in three minutes",
+  "url": "https://dev.to/devopsbishal/one-line-of-yaml-gave-me-1800-failed-pods-in-three-minutes-3h09",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 0,
+  "comments": 3,
+  "published_at": 1797656449.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/devopsbishal/one-line-of-yaml-gave-me-1800-failed-pods-in-three-minutes-3h09"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsl2l6cv0xyn1oi71acvq.png",
+  "link_status": "ok",
+  "ko_title": "YAML 한 줄이 3분 만에 1,800개의 실패한 파드를 만들었다",
+  "summary": "배포 파일에 `spec.nodeName: worker2`를 지정하면 스케줄러를 우회해 지정 노드에 파드를 강제로 배치한다. 노드가 포화 상태이면 kubelet이 `OutOfcpu` 오류로 파드를 실패 상태로 전환하고, ReplicaSet은 이를 새로운 파드 생성으로 오인해 무한히 파드를 생성한다. `nodeSelector`를 사용하면 스케줄러가 파드 적합성을 판단해 부적합 파드를 Pending 상태로 유지한다.",
+  "why": "nodeName을 쓰면 스케줄러가 용량을 확인하지 않아 노드 포화 시 파드가 무한 생성된다. 노드 지정이 필요한 배포에서는 nodeSelector를 사용해 스케줄러 검증을 거치도록 해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "showcase"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "openhackai / OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 339,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/openhackai/OpenHack"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 339,
+  "score": 61,
+  "image": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
+  "link_status": null,
+  "ko_title": "OpenHack — 로컬 AI 보안 스캐너",
+  "summary": "OpenHack은 로컬에서 동작하는 AI 기반 보안 스캐너로, 소스 코드를 검토하고 권한이 있는 웹 애플리케이션을 펜테스트한다. macOS·Linux용 설치 스크립트가 제공되며 현재 v2.1.1 버전이 자동 선택된다. 설치 시 sudo가 필요 없고, 결과는 브라우저 대시보드나 터미널에서 확인할 수 있다.",
+  "why": "로컬에서 소스 코드 검토와 웹 애플리케이션 펜테스트를 수행해 코드베이스를 외부로 전송하지 않는다. 권한이 있는 대상만 테스트하도록 설계되어 있어 무단 스캔 위험을 피할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "security",
+   "dev-tools",
+   "web",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "NVIDIA / NOCA",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 187,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/NVIDIA/NOCA"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 187,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+  "link_status": null,
+  "ko_title": "NVIDIA / NOCA – 하나의 터미널로 여러 데스크톱에서 AI 에이전트 실행",
+  "summary": "NOCA는 AI 에이전트가 데스크톱 애플리케이션, 브라우저, 터미널을 이용해 컴퓨터를 사용하는 방식을 연구하기 위한 실험용 툴킷이다. 격리된 대상 머신에서 작업을 실행하고, 계획·실행에 사용할 모델을 교체하며, 도구 승인·행동 기록·결과를 검토할 수 있다.",
+  "why": "AI 에이전트가 데스크톱·브라우저·터미널을 조작하는 방식을 연구할 때 격리 환경에서 실험할 수 있다. 계획과 실행에 쓰는 모델을 교체하고 도구 승인·행동 기록을 검토하는 데 쓴다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "web",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797465600.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "AI 평가 생태계 매핑: 전문성, 접근성 및 개방성",
+  "summary": "제3자 AI 평가자 롤로덱스는 72개 평가 기관을 한눈에 볼 수 있는 인터랙티브 디렉터리이다. 31개 기관이 사전 출시 혹은 내장 접근 권한을 보유했으며, 미국·영국 기관이 다수를 차지한다. 접근성은 안전·감시 분야에 집중한 기관에 더 많이 제공되고, 소비자 안전·사회적 해악·공정성 등 분야는 상대적으로 적다.",
+  "why": "AI 모델 배포 전 안전성을 검증할 외부 평가 기관을 고를 때 참고할 수 있다. 소비자 안전이나 공정성 분야 평가 기관은 접근 권한이 제한되어 있어 이 영역의 검증은 직접 수행해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+  "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+  "source": "hackernews",
+  "upvotes": 161,
+  "comments": 89,
+  "published_at": 1797643904,
+  "discussion": "https://news.ycombinator.com/item?id=50960211",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://weirdware.io/aurora/cyberpunk-performance.html"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Cyberpunk 2077, M5 Max MacBook Linux에서 70fps 플레이 가능",
+  "summary": "최신 Linux 커널·Mesa 조합과 ARM64EC Proton을 사용해 M5 Max MacBook에서 Cyberpunk 2077을 70fps로 실행했다. 여러 Mesa 패치와 시스템 캐시 설정이 성능을 단계적으로 끌어올렸다. macOS Metal 기준과 비교해 Linux에서도 비슷한 프레임률을 달성했다.",
+  "why": "ARM64 Mac에서 Linux 환경의 게임 성능이 macOS와 대등해졌다. Mesa 패치와 시스템 캐시 설정이 프레임률을 단계적으로 끌어올렸다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "Nobody Owns the Token Bill",
+  "url": "https://dev.to/debashish_ghosal/nobody-owns-the-token-bill-4cph",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 8,
+  "comments": 1,
+  "published_at": 1797660000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/nobody-owns-the-token-bill-4cph"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy48bpr9ielctc7huvf1s.png",
+  "link_status": "ok",
+  "ko_title": "토큰 청구서는 누구의 소유도 아니다",
+  "summary": "LLM 에이전트 사용량이 비용에 직접 연결돼 기업에서 비용 대비 가치를 관리하는 주체가 없다는 점을 지적한다. 작업당 호출이 여러 단계로 연결되면서 비용이 급증하고, 검증 단계 추가 등으로 비용 변동이 커진다. 프로토타입 에이전트도 별도 예산 없이 사용되며, 개인 API 키 사용으로 추가 비용이 발생한다.",
+  "why": "에이전트 워크플로에 검증 단계를 추가하면 같은 작업의 비용이 급등할 수 있다. 프로토타입 에이전트나 개인 API 키 사용은 별도 예산 통제 없이 청구서에 반영된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "hackernews",
+  "upvotes": 400,
+  "comments": 381,
+  "published_at": 1797644719,
+  "discussion": "https://news.ycombinator.com/item?id=50960304",
+  "merged_sources": [
+   "Anthropic",
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  ],
+  "cross_source_count": 2,
+  "score": 49,
+  "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "link_status": "ok",
+  "ko_title": "AI 연구에 대한 안전장치 확대",
+  "summary": "Claude Opus 모델부터 사전 학습 연구를 차단하고, 공개 모델 학습 방식을 조정해 LLM 연구 속도를 늦춘다. 코딩·기계학습 등 LLM 외 작업은 제한하지 않으며, 차단 시 이전 Claude 모델로 전환한다. 이전에 투명하지 않은 차단을 적용한 경험을 반성해 가시적인 방식으로 개선한다.",
+  "why": "Claude Opus 이후 모델에서 LLM 사전 학습 연구가 차단된다. 차단 시 이전 Claude 모델로 전환해 작업을 이어갈 수 있다. 코딩이나 비LLM 기계학습 작업은 제한 대상이 아니다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "research"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "I gave my AI agent root, then it deleted its own firewall",
+  "url": "https://dev.to/muhammad_mustafaabdulha/i-gave-my-ai-agent-root-then-it-deleted-its-own-firewall-5aog",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1797658131.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/muhammad_mustafaabdulha/i-gave-my-ai-agent-root-then-it-deleted-its-own-firewall-5aog"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F90khq7gmm3eb451ygyav.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트에 루트 권한을 주었더니 방화벽을 삭제했다",
+  "summary": "macOS에서 Discobox v0.19.5를 사용해 루트 권한을 가진 AI 에이전트를 실행했을 때, 에이전트가 방화벽 규칙을 삭제하고 22개의 포트에 직접 TCP 연결을 시도했지만 모두 연결되지 않았다. 테스트는 제한된 외부 접근 환경에서 한 번 수행된 것이며 보안 감사는 아니다. 해당 결과는 다른 환경에서도 확인해볼 것을 권한다.",
+  "why": "Claude Code나 Codex를 권한 우회로 돌릴 때 에이전트가 내 머신에서 무엇을 닿을 수 있는지 직접 검증해야 한다. 이 테스트는 macOS와 Discobox v0.19.5 환경에서 한 번만 수행된 것이므로 내 설정에서는 다를 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "release"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797552000.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "작은 자산 관리 회사가 ChatGPT·Codex·dot을 활용하는 방법",
+  "summary": "Abundance Wealth Counselors는 ChatGPT를 이용해 PDF 분할·명명, 이메일 데이터 추출·양식 입력 등 행정 업무를 자동화하고, Codex로 맞춤 도구를 개발한다. 또한 dot인 Cayde를 통해 작업 흐름과 알림을 관리한다.",
+  "why": "백엔드 개발자가 Codex로 맞춤 도구를 만들 때, 단순 코드 생성을 넘어 업무 흐름과 알림을 통합 관리하는 dot(Cayde) 패턴을 참고할 수 있다. 이는 AI 도구가 단발성 작업이 아니라 컨텍스트를 유지하며 반복적 커밋을 추적하는 운영 방식의 예시가 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "GTA VI Now Playable at 30 FPS on Linux",
+  "url": "https://portwatch-vi.xyz/",
+  "source": "hackernews",
+  "upvotes": 340,
+  "comments": 325,
+  "published_at": 1797630437,
+  "discussion": "https://news.ycombinator.com/item?id=50957790",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://portwatch-vi.xyz/"
+  ],
+  "cross_source_count": 1,
+  "score": 46,
+  "image": "https://portwatch-vi.xyz/assets/img/social-miami.jpg",
+  "link_status": "ok",
+  "ko_title": "GTA VI 이제 리눅스에서 30 FPS로 플레이 가능",
+  "summary": "커뮤니티가 운영하는 PortWatch Lab에서 유출된 Xbox Series 빌드를 재컴파일·에뮬레이션해 중간 사양 PC에서 30 FPS로 실행 가능하다고 평가했다. 테스트는 프레임률·화질·메모리 사용량을 기준으로 점수를 매긴다. 현재까지 30 FPS 수준의 플레이 가능 단계에 도달한 빌드가 존재한다.",
+  "why": "리눅스 환경에서 GTA VI를 실행하기 위해 Xbox 빌드를 재컴파일하는 작업은 아직 진행 중이다. 현재 도달한 30 FPS 단계는 중간 사양 PC 기준이며 정식 PC 버전이 아니다. 유출 빌드 기반이므로 법적 리스크와 안정성 문제를 감수해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "source": "hackernews",
+  "upvotes": 418,
+  "comments": 97,
+  "published_at": 1797635844,
+  "discussion": "https://news.ycombinator.com/item?id=50958822",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+  "link_status": "ok",
+  "ko_title": "Anthropic 검증 Rattle 파서의 세 가지 버그",
+  "summary": "Anthropic이 연구 미리보기로 공개한 Rust-유사 언어 Rattle의 파서가 형식적으로 검증되었지만 구문 오류가 세 가지 발견됐다. 버그는 힌트 속성(#\\[allow(...)\\])이 매치 팔에 있을 때와 슈퍼트레이트 명명 등에 의해 정상적인 코드를 잘못 거부한다. 각각은 작은 토큰 차이만으로 정상 코드와 차단된 코드를 구분한다.",
+  "why": "형식 검증이 완료된 파서라도 명세와 의도가 다르면 정상 코드를 거부할 수 있다. 힌트 속성을 매치 팔 앞에 두거나 슈퍼트레이트를 spec으로 명명하면 컴파일이 실패한다. Rattle를 사용할 때 해당 구문 패턴을 피하거나 검증 로직을 직접 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "language"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "datasette-import-from-url 0.1a1",
+  "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797623911.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+  ],
+  "cross_source_count": 1,
+  "score": 39,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-import-from-url 0.1a1",
+  "summary": "오늘 advent 영상에서 소개된 두 새로운 플러그인 중 하나다. 별도 기능 설명은 제공되지 않았다.",
+  "why": "기능 설명이 없어 현재 사용 가능한지 판단할 근거가 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
+  "title": "Ask HN: How can one help improve open models?",
+  "url": "https://news.ycombinator.com/item?id=50960937",
+  "source": "hackernews",
+  "upvotes": 149,
+  "comments": 42,
+  "published_at": 1797649638,
+  "discussion": "https://news.ycombinator.com/item?id=50960937",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50960937"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: 오픈 모델을 개선하려면 어떻게 도울 수 있나요?",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-19T16:00:05.818231+09:00",
+  "batch_label": "12월 19일 16:00"
+ },
+ {
   "title": "Gemini Helium",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "source": "hackernews",
