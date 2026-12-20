@@ -1,5 +1,427 @@
 [
  {
+  "title": "My CSV-to-JSON script silently turned \"007\" into 7, so I built a tool that refuses to lose data",
+  "url": "https://dev.to/tjsyte/my-csv-to-json-script-silently-turned-007-into-7-so-i-built-a-tool-that-refuses-to-lose-data-3d7f",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 2,
+  "comments": 6,
+  "published_at": 1797740222.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/tjsyte/my-csv-to-json-script-silently-turned-007-into-7-so-i-built-a-tool-that-refuses-to-lose-data-3d7f"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz7haj3233rp57dricczf.png",
+  "link_status": "ok",
+  "ko_title": "CSV-to-JSON 변환 시 “007”을 7로 바꾸는 문제를 해결하는 도구 출시",
+  "summary": "Migrate는 CSV와 JSON 파일의 형식 오류를 자동 복구하고, 변환 전후 값 변화를 미리 보여준다. 브라우저와 CLI 모두에서 동작하며, 파일 최대 50 MiB·500 k행을 지원한다. 변환 결과가 원본과 달라지면 행별로 보고하고, 재현 테스트와 GitHub Actions 연동으로 버그 회귀를 방지한다.",
+  "why": "정수 변환 시 \"007\"처럼 앞자리 0이 사라지는 문제가 조용히 발생한다. Migrate는 변환 전후 값 변화를 행별로 미리 보여줘서, 타입을 text로 바꾸거나 원본을 유지할지 미리 결정할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "web",
+   "devops-infra",
+   "showcase"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "source": "hackernews",
+  "upvotes": 200,
+  "comments": 154,
+  "published_at": 1797728355,
+  "discussion": "https://news.ycombinator.com/item?id=50972208",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+  "link_status": "ok",
+  "ko_title": "유리수체 위 타원곡선에 대한 Birch와 Swinnerton-Dyer 추측의 랭크 등식",
+  "summary": "OpenAI가 2026년 12월 19일에 기존 893페이지 논문을 896페이지로 확장한 버전을 메인 저장소에 병합했다. 논문은 모든 유리수체 위 타원곡선에 대해 L-함수의 영점 차수가 랭크와 같다는 것을 증명한다고 주장한다. 이는 밀레니엄 문제 중 하나인 BSD 추측의 핵심 등식에 대한 새로운 증명이다.",
+  "why": "Lean 형식화로 검증된 증명이므로, 기존 수치 계산이나 수치 검증에 의존하던 방식과 달라진다. 밀레니어 공식 설명문은 랭 등식만을 다루며, 리딩 코efficient 공식은 별도 항목으로 분리되어 있다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research",
+   "science"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+  "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+  "source": "hackernews",
+  "upvotes": 240,
+  "comments": 101,
+  "published_at": 1797734661,
+  "discussion": "https://news.ycombinator.com/item?id=50972876",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://compute.cheap/models/deepseek-v4-1-flash"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://compute.cheap/og.png?v=2",
+  "link_status": "ok",
+  "ko_title": "가장 저렴하고 빠른 검열되지 않은 DeepSeek v4.1 1214 Flash – 초당 812 토큰",
+  "summary": "DeepSeek가 검열되지 않은 V4.1 Flash 모델을 1M 토큰 기준으로 입력 $0.0938, 캐시 입력 $0.003, 출력 $0.375의 가격표와 실제 비용 $0.0094를 공개했다. 실제 비용은 95.2% 캐시 입력을 반영한 블렌드 추정치이며, 토큰당 비용을 상세히 제시한다. 2026년 12월 14일 기준으로 동일 조건의 다른 제공자보다 비용이 낮다.",
+  "why": "캐시 입력 비중이 95.2%에 달하는 워크로드라면 기존 제공자보다 비용을 크게 줄일 수 있다. 실제 청구 금액은 트래픽 구성에 따라 달라지므로 자신의 사용 패턴을 대입해 검증해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "industry"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "anomalyco / darkline",
+  "url": "https://github.com/anomalyco/darkline",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 424,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/anomalyco/darkline"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 424,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/anomalyco/darkline",
+  "link_status": null,
+  "ko_title": "anomalyco / darkline — 무료 Rust 기반 PDF 리더",
+  "summary": "Rust로 만든 무료 PDF 리더로 빠른 렌더링, 탭, 텍스트 선택·검색, 스캔·이미지 OCR, 페이지 편집·주석·양식·서명 기능을 제공한다. CLI 명령(`darkline`)도 포함돼 스크립트와 에이전트에서 사용할 수 있다. Linux에서는 `libxkbcommon-dev`와 X11용 `libxkbcommon-x11-0`가 필요하다.",
+  "why": "CLI 명령이 제공되므로 PDF 처리 스크립트나 에이전트 파이프라인에 통합할 수 있다. Linux 환경에서는 실행 전 libxkbcommon 관련 라이브러리 설치 여부를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "emberian / swarmholler",
+  "url": "https://github.com/emberian/swarmholler",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 383,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/emberian/swarmholler"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 383,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/emberian/swarmholler",
+  "link_status": null,
+  "ko_title": "Swarmholler — 로컬 책·논문 검색 엔진",
+  "summary": "Swarmholler는 Anna’s Archive 덤프와 기타 카탈로그를 이용해 SQLite 인덱스를 만들고, 브라우저·터미널에서 오프라인 검색을 제공한다. 선택한 파일에 대해 토렌트에서 해당 조각을 받아 해시를 검증하고, DOI가 있는 논문은 OpenAlex를 통해 무료 PDF를 찾을 수 있다. macOS·Linux에서 Python 3.11+, SQLite FTS5, curl이 필요하며, 예시 명령으로 DOI 기반 PDF 다운로드와 오프라인 검색을 시연한다.",
+  "why": "논문 검색 시 DOI 기반 오픈액세스 PDF를 자동 확보할 수 있어 유료 접근이 막힌 문헌을 무료로 얻는다. 인덱스 구축 시 11GB 이상의 여유 공간이 필요하므로 저장 용량을 먼저 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+  "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 10,
+  "comments": 16,
+  "published_at": 1797725947.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
+  "link_status": "ok",
+  "ko_title": "내 CLAUDE.md를 복사하지 마세요 — Synthetic Scars 사워도 스타터 키트 설치",
+  "summary": "Synthetic Scars Sourdough Starter Kit은 살아있는 규칙 파일을 제공해 레포에 맞춤형 AGENTS.md, WORKFLOW.mk, .scarignore 등을 자동 생성한다. Antigravity 플러그인이나 skills.sh를 통해 한 번의 명령으로 설치할 수 있다. 기존 정적 CLAUDE.md를 복사하면 불필요한 잡음과 누락된 문제점이 발생한다.",
+  "why": "기존 정적 규칙 파일을 그대로 복사하면 불필요한 노이즈와 누락이 발생한다. 이 키트는 현재 레포지토리에 맞는 규칙 파일을 자동 생성해준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "To Ship or Not to Ship... Not Quite",
+  "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 26,
+  "comments": 3,
+  "published_at": 1797728545.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
+  "link_status": "ok",
+  "ko_title": "출고할까 말까... Not Quite",
+  "summary": "일주일 안에 만든 무료 영수증·반품 추적기이다. 영수증 사진을 찍거나 텍스트를 붙여넣으면 Nebius Token Factory가 데이터를 추출하고 OpenAI 웹 검색으로 매장의 반품 정책을 찾아 캘린더 알림을 만든다. Merry Shipmas 2026 해커톤에서 5일 동안 8번의 버전을 배포했다.",
+  "why": "Nebius Token Factory와 OpenAI 웹 검색을 조합해 영수증에서 데이터를 추출하고 정책을 검증하는 파이프라인 구조를 참고할 수 있다. 코드 파싱 값이 AI 결과보다 우선하는 충돌 처리 방식은 유사한 추출 작업의 신뢰도를 높이는 데 적용 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+  "url": "https://news.ycombinator.com/item?id=50968901",
+  "source": "hackernews",
+  "upvotes": 582,
+  "comments": 104,
+  "published_at": 1797707901,
+  "discussion": "https://news.ycombinator.com/item?id=50968901",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50968901"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "LinkedIn, 프리미엄 판매를 위해 사기 수법 사용",
+  "summary": "LinkedIn은 서비스 요청 목록을 프리미엄 사용자에게만 공개하고, 실제 요청이 있었음에도 불구하고 구독 후 목록이 사라지는 문제를 겪은 사용자가 이를 사기라고 주장한다. 여러 프리미엄 플랜을 시도해도 목록이 복구되지 않았으며, 지원 티켓에도 응답이 없었다.",
+  "why": "프리미엄 구독 후에도 서비스 요청 목록이 비어 보이면, 이는 단순 오류가 아니라 고의적 판매 전술일 수 있다. 최상위 플랜이 아닌 다른 등급에서는 목록이 복구되지 않으므로, 결제 전 해당 플랜의 실제 제공 범위를 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797724561.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/19/datasette-io/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "datasette.io와 Datasette 어드벤트 캘린더가 Datasette 위에 어떻게 구축됐는지 (어드벤트 데이 19)",
+  "summary": "이 글은 datasette.io와 어드벤트 캘린더가 Datasette 기반으로 동작하는 방식을 상세히 설명한다. 새 어드벤트 캘린더의 동작 원리와 영상 전사 페이지가 MacWhisper와 Claude Code를 이용해 생성되는 과정을 소개한다. 관련 아키텍처 패턴과 GitHub의 simonw/datasette.io 저장소를 참고할 수 있다.",
+  "why": "영상 전사 페이지는 MacWhisper와 코드 생성 도구로 자동 생성된다. 시뮬레이션 데이터 아키텍처 패턴을 참고해 백엔드 구조를 짤 때 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "backend-data"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+  "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 12,
+  "comments": 12,
+  "published_at": 1797727642.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fbb6b30f2-7557-4b1f-bf52-31c933be226f%2Fpublic",
+  "link_status": "ok",
+  "ko_title": "AI 리뷰어 비용 25배 차이, 한 규칙이 더 나은 결과",
+  "summary": "기존 QA 에이전트가 Sonnet 리뷰어를 호출하면 실행당 약 $0.133이 소요됐지만, 리뷰어 없이 실행하면 $0.005로 25배 저렴했다. QA 파일에 작성한 한 규칙이 10번 중 10번 모두 INVALID 결과를 내면서 리뷰어 호출을 완전히 없앴다. 따라서 리뷰어를 삭제하고 강력한 모델인 Fable 어드바이저만 사용하게 되었다.",
+  "why": "QA 에이전트 파이프라인에서 리뷰어 호출을 제거하면 실행 비용이 25배 절감된다. 반복적 검증 로직은 모델 호출 대신 명시적 규칙으로 대체하는 것이 비용 효율적이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "industry"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "Show DEV: Forxé Cozy Cabin (PART 4) — Subtle Sittable Chair Glow 🎄🪑",
+  "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-4-subtle-sittable-chair-glow-3cp1",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 28,
+  "comments": 10,
+  "published_at": 1797747567.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-4-subtle-sittable-chair-glow-3cp1"
+  ],
+  "cross_source_count": 1,
+  "score": 46,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FQuantumTechCoder%2Fforxmas-2026%2Fmain%2Fassets%2Fcovers%2Fpart4-cover.jpg",
+  "link_status": "ok",
+  "ko_title": "Show DEV: Forxé 코지 캐빈 (PART 4) — 미묘한 앉을 수 있는 의자 빛",
+  "summary": "Part 4에서는 나무 책상 의자에 앉을 때 나타나는 부드러운 호흡형 황색 오라와 마우스 오버 시 밝은 강조 효과가 추가되었습니다. 오른쪽 클릭으로 의자에 앉아 CRT 모니터를 확대할 수 있으며, CRT 전원 버튼에 꺼졌을 때 펄스형 빛이 표시됩니다. Lo-Fi 음악이 재생 중일 때 트랜지스터 라디오 위에 작은 음악 노트가 떠오릅니다. 커뮤니티 피드백을 반영해 보안 및 시간 제한 기능이 강화되었습니다.",
+  "why": "의자 오라와 마우스 오버 강조가 추가되어 우클릭으로 앉는 동작을 바로 알아볼 수 있다. 커뮤니티 피드백으로 보안와 시간 제한 기능이 강화되어 기존에 쓰던 방식과 달라졌다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "Don't pay Claude API rates",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source": "hackernews",
+  "upvotes": 658,
+  "comments": 299,
+  "published_at": 1797720427,
+  "discussion": "https://news.ycombinator.com/item?id=50971112",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+  ],
+  "cross_source_count": 1,
+  "score": 39,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Claude API 요금 지불 금지",
+  "summary": "Anthropic의 Claude 모델 API 비용이 비싸고 성능 대비 경쟁력이 낮아 사용을 중단한 사례를 소개한다. 저자는 비용 대비 효율을 강조하며, 모델 선택 시 가격 변동과 벤치마크 신뢰성을 고려할 것을 제안한다.",
+  "why": "Opus 5.5를 쓰는 백엔드 개발자는 비용 대비 성능이 경쟁 모델보다 낮아 API 사용을 중단해야 할지 확인해야 한다. 벤치는 조작 가능하고 가격도 수시로 바뀌므로, 벤치를 그대로 믿지 말고 직접 테스트로 판단해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "backend-data"
+  ],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
+  "title": "Claudnt: A chatbot that refuses every request",
+  "url": "https://www.daniellitt.com/research-preview/",
+  "source": "hackernews",
+  "upvotes": 240,
+  "comments": 44,
+  "published_at": 1797732993,
+  "discussion": "https://news.ycombinator.com/item?id=50972693",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.daniellitt.com/research-preview/"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": "https://www.daniellitt.com/research-preview/preview.jpg",
+  "link_status": "ok",
+  "ko_title": "Claudnt: 모든 요청을 거부하는 챗봇",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-20T16:00:06.461093+09:00",
+  "batch_label": "12월 20일 16:00"
+ },
+ {
   "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
   "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
   "source": "devto",
