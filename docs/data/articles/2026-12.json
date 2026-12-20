@@ -1,5 +1,435 @@
 [
  {
+  "title": "TypeScript's new Content Mapper API is a big deal",
+  "url": "https://colinhacks.com/essays/typescript-content-mappers",
+  "source": "hackernews",
+  "upvotes": 309,
+  "comments": 80,
+  "published_at": 1797752929,
+  "discussion": "https://news.ycombinator.com/item?id=50974454",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://colinhacks.com/essays/typescript-content-mappers"
+  ],
+  "cross_source_count": 1,
+  "score": 75,
+  "image": "https://colinhacks.com/content-mappers/prism.png",
+  "link_status": "ok",
+  "ko_title": "TypeScript 새 Content Mapper API는 큰 의미가 있다",
+  "summary": "TypeScript 7.1에 첫 번째 파티 플러그인 시스템인 Content Mapper가 추가됐다. 이를 통해 .sql, .toml 등 다양한 파일을 직접 TypeScript에서 import 할 수 있다. 기존 LSP 기반 연동 없이도 개발 도구와 TypeScript 프로젝트를 손쉽게 연결한다.",
+  "why": "TypeScript 7.1부터 .sql과 .toml 파일을 기존 LSP 연동 없이 직접 import할 수 있다. 백엔드 개발 시 외부 데이터 파일의 타입 추론을 위해 별도 설정을 하지 않아도 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "ZigZagBoi1 / V14.00-v14.23-Research",
+  "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+  "source": "github",
+  "upvotes": 42,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/ZigZagBoi1/V14.00-v14.23-Research"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 42,
+  "score": 70,
+  "image": "https://opengraph.githubassets.com/1/ZigZagBoi1/V14.00-v14.23-Research",
+  "link_status": null,
+  "ko_title": "ZigZagBoi1 / V14.00-v14.23 연구",
+  "summary": "PS5 펌웨어 14.00-14.23에 대한 테더드 탈옥 연구를 공개한다. WebKit 사용자 영역 익스플로잇, 커널 공격면 분석, 증거 기반 워크플로를 제공한다. 소매용 14.00 커널 읽기·쓰기와 ELF 실행이 실제 콘솔에서 입증되었다.",
+  "why": "PS5 탈옥 연구가 백엔드 개발자의 업무 범위와 무관하다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety",
+   "research",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+  "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 24,
+  "comments": 0,
+  "published_at": 1797770501.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flocalwrite-mcp.pages.dev%2Fscreenshots%2F00-cover.jpg",
+  "link_status": "ok",
+  "ko_title": "제로 지식 MCP 브리지로 Claude.ai가 로컬 코드베이스를 안전하게 편집하도록 만들었습니다",
+  "summary": "로컬 파일을 클라우드에 전달하지 않고 Claude.ai 웹에서 파일을 읽고, 차이점을 확인하고, 패치할 수 있도록 하는 npx 명령어 LocalWriteAgent-MCP가 소개되었습니다. 이 도구는 Remote MCP를 제로 지식 WebSocket 터널로 연결하고, 중간 릴레이는 파일 내용을 저장하지 않으며, 터미널에서 색상 차이 검토를 제공합니다. 설정은 약 30초면 완료됩니다.",
+  "why": "claude.ai 웹에서 로컬 파일을 다루려면 기존처럼 파일을 수동으로 복사 붙여넣기할 필요가 없습니다. 중간 릴레이가 파일 내용을 저장하지 않아 코드베이스가 외부 서버에 유출되는 위험을 줄입니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "web",
+   "devops-infra",
+   "showcase"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "KrisWuli006 / k-graph-saas",
+  "url": "https://github.com/KrisWuli006/k-graph-saas",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 422,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/KrisWuli006/k-graph-saas"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 422,
+  "score": 67,
+  "image": "https://opengraph.githubassets.com/1/KrisWuli006/k-graph-saas",
+  "link_status": null,
+  "ko_title": "k-graph-saas — 팀을 위한 다중 테넌트 지식 그래프 SaaS",
+  "summary": "k-graph-saas는 문서를 업로드하면 LLM으로 엔터티와 관계를 추출해 Neo4j에 저장하고, 벡터 검색(Milvus)으로 질의·시각화를 제공한다. 다중 테넌트 구조로 각 팀이 독립적인 지식베이스와 권한 경계를 갖으며, 프라이빗 배포가 가능하다. Python 3.12/3.13 백엔드와 Vue 3 프런트엔드로 구성된 Docker 이미지가 제공된다.",
+  "why": "문서 검색이 단편적 키워드 매칭에서 벗어나 LLM 기반 관계 추론으로 확장된다. Neo4j와 Milvus를 직접 구축하던 팀은 Docker 이미지로 배포 단계를 줄일 수 있다. 프라이빗 배포가 가능해 데이터 주권을 유지하면서 팀별 권한 경계를 설정할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "web",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
+  "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 11,
+  "comments": 2,
+  "published_at": 1797763223.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffbvhwmfdbivnvjk74npa.png",
+  "link_status": "ok",
+  "ko_title": "DigitalOcean 새 할당량 엔드포인트에 요청 폭발 테스트",
+  "summary": "새 GET /v2/account/resource_limits API가 계정의 리소스 제한을 반환한다. 저자는 도메인 제한 15개를 테스트해 한 번에 생성하면 15개까지 성공하고 16번째는 422 오류가 발생함을 확인했다. 제한은 도메인 삭제 즉시 업데이트되어 즉시 새로운 도메인 생성이 가능하다.",
+  "why": "테스트 스크립트가 리소스 생성 전 할당량 확인을 위해 이 엔드포인트를 호출하도록 수정해야 한다. 제한에 걸리면 즉시 삭제 후 재시도하는 로직이 유효하며 별도 대기 시간이 필요 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly",
+  "url": "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 31,
+  "comments": 4,
+  "published_at": 1797770693.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9wtoqpfkrs9rcxhb9o9c.png",
+  "link_status": "ok",
+  "ko_title": "ReptClip 6.1: AI 도구가 이제 프로젝트에서 직접 작업 가능",
+  "summary": "ReptClip 6.1에 선택적 MCP 서버가 추가돼 AI가 프로젝트 파일 목록을 조회하고, 필요 파일을 읽으며, 텍스트를 검색할 수 있다. 파일 변경은 기본적으로 비활성화돼 사용자가 승인해야 저장된다. MCP는 표준 프로토콜이라 여러 AI 도구와 동일 설정으로 사용할 수 있다. 기존 클립보드 방식은 그대로 유지된다.",
+  "why": "MCP 서버를 켜면 AI가 프로젝트 파일을 직접 조회하고 검색할 수 있어 수동 복사 붙여넣기 단계를 줄인다. 파일 수정은 기본적으로 꺼져 있어 승인 시에만 저장되며 기존 클립보드 방식도 그대로 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+  "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 53,
+  "comments": 3,
+  "published_at": 1797774681.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg",
+  "link_status": "ok",
+  "ko_title": "AI 챗봇이 프로젝트에 대해 너무 많이 알거나 너무 적게 알 때 지침",
+  "summary": "ReptClip은 VS Code 확장으로 챗봇이 파일을 읽고 쓸 수 있게 한다. v6.0.0에서 새로 추가된 “Lazy” 모드와 “Strict” 모드가 도입돼 파일 읽기 라운드를 조절한다. “Lazy”는 한두 번의 붙여넣기로 작업을 완료하고, “Strict”는 필요한 부분만 단계적으로 읽는다.",
+  "why": "기존의 반복적 파일 읽기 대신 Lazy 또는 Strict 모드를 선택해 라운드 수를 직접 통제할 수 있다. 대형 파일을 다룰 때 Strict 모드는 불필요한 읽기를 줄여 정확도를 높인다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "release"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "1jehuang / jcode",
+  "url": "https://github.com/1jehuang/jcode",
+  "source": "github",
+  "upvotes": 180,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/1jehuang/jcode"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 180,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/1jehuang/jcode",
+  "link_status": null,
+  "ko_title": "jcode",
+  "summary": "고성능 코딩 에이전트를 제공한다. 여러 에이전트를 동시에 실행해도 메모리 사용량이 적고 지연이 없다. Y Combinator 지원 스타트업이며 GitHub에서 별과 다운로드 수가 표시된다.",
+  "why": "여러 코딩 에이전트를 병렬로 돌릴 때 메모리 부담과 지연이 줄어든다. 대규모 에이전트 오케스트레이션을 백엔드 워크플로에 넣을 때 기존 방식보다 자원 효율이 달라진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "hardware",
+   "language",
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "khanhduytran0 / 3uFPSync",
+  "url": "https://github.com/khanhduytran0/3uFPSync",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 544,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/khanhduytran0/3uFPSync"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 544,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/khanhduytran0/3uFPSync",
+  "link_status": null,
+  "ko_title": "khanhduytran0 / 3uFPSync — 3uTools 디바이스 등록·AirFair 동기화 서비스 재사용 도구",
+  "summary": "3uFPSync은 3uTools의 디바이스 등록·AirFair 동기화 서비스를 활용해 삭제된 앱을 영구 서명하여 iOS에 설치할 수 있게 한다. Python 3.10 이상 환경에서 실행되며, 재개인화된 테스트 IPA와 필요한 의존성을 포함한다. 사용자는 UDID를 지정해 USB 혹은 네트워크 연결된 기기에 동기화할 수 있다.",
+  "why": "3uTools의 등록 서비스를 재사용해 앱 리버스 엔지니어링 없이 삭제된 앱을 영구 서명할 수 있다. Python 3.10 이상 환경에서 재개인화된 IPA를 USB 또는 네트워크로 연결된 기기에 동기화한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "source": "hackernews",
+  "upvotes": 497,
+  "comments": 241,
+  "published_at": 1797770243,
+  "discussion": "https://news.ycombinator.com/item?id=50976255",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/LEXUGE/robotic"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/LEXUGE/robotic",
+  "link_status": null,
+  "ko_title": "웹사이트에서 Anthropic 트래픽 차단",
+  "summary": "nftables 또는 Cloudflare WAF를 이용해 알려진 Anthropic 네트워크 주소를 차단하는 방법을 제공한다. GitHub 저장소에 nft 규칙 파일과 Cloudflare 규칙 템플릿이 포함돼 있어 바로 적용할 수 있다.",
+  "why": "nftables 규칙은 포워딩 트래픽을 걸러내지 않으므로 해당 경로가 열려 있다면 차단이 실패한다. 적용 전 기존 테이블을 백업해 롤백 경로를 확보해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "devops-infra"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "url": "https://news.ycombinator.com/item?id=50975131",
+  "source": "hackernews",
+  "upvotes": 168,
+  "comments": 88,
+  "published_at": 1797760206,
+  "discussion": "https://news.ycombinator.com/item?id=50975131",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50975131"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Show HN: 깊은 탐색을 위한 웹 브라우저",
+  "summary": "Canvas Browser는 무한 캔버스 위에 웹 페이지를 배치해 링크를 옵션+클릭으로 인접 페이지로 열 수 있다. 페이지 이동·크기 조절·전체 확대·포커스 모드 등 새로운 탐색 UI를 제공한다. 현재 macOS 15+ Apple silicon 전용이며, Swift와 Rust, Chromium으로 구현된 초기 버전이다.",
+  "why": "macOS 15 이상 Apple silicon 환경에서만 사용할 수 있다. 깊은 탐색 시 탭이 아닌 캔버스 배치로 출처 맥락을 유지할 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "web",
+   "hardware",
+   "language",
+   "science",
+   "showcase"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "Two weeks, 391 pull requests, and the bot factory I shut down",
+  "url": "https://dev.to/maximeshr/two-weeks-391-pull-requests-and-the-bot-factory-i-shut-down-3fg",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 3,
+  "comments": 5,
+  "published_at": 1797753094.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/maximeshr/two-weeks-391-pull-requests-and-the-bot-factory-i-shut-down-3fg"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcc1ldg9enfk6azu28q6l.jpg",
+  "link_status": "ok",
+  "ko_title": "두 주, 391개의 풀 리퀘스트, 그리고 내가 종료한 봇 팩토리",
+  "summary": "개발자는 2주간 7개의 AI 에이전트가 코드 작성·검토·머지를 수행한 봇 팩토리를 운영했다가 비용 문제로 종료했다. 해당 프로젝트는 84,519줄의 소스와 97,948줄의 테스트 코드, 4,553개의 유닛 테스트를 포함한다. Ergy는 홈 로잉 머신용 실내 로잉 앱으로, 블루투스로 장비와 심박수 스트랩을 연결한다.",
+  "why": "AI 에이전트가 코드 작성과 검증을 수행하되, 최종 병합 권한은 개발자가 쥐어야 한다. 무제한 자동 병합은 CI 리소스와 API 할당량을 빠르게 소진한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
+  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "source": "hackernews",
+  "upvotes": 244,
+  "comments": 134,
+  "published_at": 1797765195,
+  "discussion": "https://news.ycombinator.com/item?id=50975635",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+  ],
+  "cross_source_count": 1,
+  "score": 15,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Cloudflare, 지문 추적 회피 시도 사용자 차단",
+  "summary": "",
+  "why": "브라우저 지문 분석을 우회하려는 시도를 감지해 차단한다. 프록시나 스푸핑 도구를 사용해 Cloudflare 보호 사이트를 접근할 때 차단될 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "devops-infra"
+  ],
+  "batch": "2026-12-21T00:00:01.747709+09:00",
+  "batch_label": "12월 21일 00:00"
+ },
+ {
   "title": "My CSV-to-JSON script silently turned \"007\" into 7, so I built a tool that refuses to lose data",
   "url": "https://dev.to/tjsyte/my-csv-to-json-script-silently-turned-007-into-7-so-i-built-a-tool-that-refuses-to-lose-data-3d7f",
   "source": "devto",
