@@ -1,5 +1,418 @@
 [
  {
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "source": "hackernews",
+  "upvotes": 225,
+  "comments": 63,
+  "published_at": 1797796325,
+  "discussion": "https://news.ycombinator.com/item?id=50980867",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://paul.koeck.dev/writeups/gemini-chat-titles"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+  "link_status": "ok",
+  "ko_title": "모두의 Gemini 채팅 제목을 실시간으로 받아보기",
+  "summary": "Gemini의 실시간 업데이트 서비스인 Punctual을 이용해 IDOR 검증을 수행한 결과, 인증 여부와 관계없이 모든 사용자의 채팅 제목을 구독할 수 있음을 확인했다. 브라우저가 요청한 구독 경로에 사용자 ID가 포함돼 있어, 필터를 제거하면 다른 사용자의 채팅 업데이트도 스트리밍된다. 이 현상은 로그인 상태가 아니어도 동일하게 재현된다.",
+  "why": "Punctual 구독 경로에서 사용자 ID 필터를 제거하면 인증 없이도 타인의 채팅 제목을 실시간으로 수신할 수 있다. 이는 Gemini 기반 백엔드 서비스의 실시간 업데이트 계층에서 IDOR 취약점이 존재함을 의미한다. 유사한 실시간 스트리밍 아키텍처를 구축할 때 구독 범위 검증 로직을 반드시 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "How I Built a Browser-Forgiving, Offline Desktop Terminal in Rust + Tauri v2",
+  "url": "https://dev.to/localhost-server/how-i-built-a-browser-forgiving-offline-desktop-terminal-in-rust-tauri-v2-3b8a",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 2,
+  "comments": 4,
+  "published_at": 1797781013.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/localhost-server/how-i-built-a-browser-forgiving-offline-desktop-terminal-in-rust-tauri-v2-3b8a"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn6pri9266onukydk24g6.png",
+  "link_status": "ok",
+  "ko_title": "Rust와 Tauri v2로 브라우저 실수 복구 가능한 오프라인 데스크톱 터미널 만들기",
+  "summary": "Termon은 Rust, Tauri v2, SQLite, xterm.js를 이용해 완전 오프라인 데스크톱 터미널을 구현한 오픈소스 프로젝트다. PTY를 GUI 프로세스와 분리해 백그라운드 데몬(termond)과 프론트엔드(termon) 두 바이너리로 구성한다. 두 프로세스는 Unix 도메인 소켓이나 Windows 파이프를 통해 JSON 제어 메시지와 PTY 바이트 스트림을 하나의 프레임 레이어로 멀티플렉싱한다.",
+  "why": "PTY를 백그라운드 데몬으로 분리해 GUI 창을 닫아도 셸 세션이 유지된다. 개발 서버나 AI CLI 세션이 실수로 닫혀도 복구할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "language",
+   "open-source",
+   "showcase"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "3FS: High Performance Distributed Filesystem",
+  "url": "https://github.com/deepseek-ai/3fs",
+  "source": "hackernews",
+  "upvotes": 224,
+  "comments": 46,
+  "published_at": 1797790976,
+  "discussion": "https://news.ycombinator.com/item?id=50979897",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/deepseek-ai/3fs"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/1/deepseek-ai/3fs",
+  "link_status": null,
+  "ko_title": "3FS: 고성능 분산 파일 시스템",
+  "summary": "이번 vnext 브랜치는 erasure coding 지원과 전용 KVCache 클라이언트를 추가했다. 3FS는 최신 SSD와 RDMA 네트워크를 활용해 AI 학습·추론 워크로드에 최적화된 공유 스토리지를 제공한다. 강력한 일관성을 위해 CRAQ 체인 복제를 사용하고, FUSE·USRBIO·네이티브 클라이언트 등 다양한 I/O 인터페이스를 지원한다.",
+  "why": "KVCache 접근 방식이 일반 파일 저장에서 chunk API를 통한 직접 접근으로 바뀌었다. 기존 파일 기반 접근을 쓰던 AI 워크로드에서는 이 변경 사항을 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+  "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797807017.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "<datasette-lite> 웹 컴포넌트",
+  "summary": "datasette-lite npm 패키지를 공개해 Datasette Lite를 웹 컴포넌트로 제공한다. npm 설치 또는 CDN 로드로 손쉽게 사용 가능하며, UI 기반 설정 도구가 포함돼 HTML 코드 복사로 애플리케이션에 삽입할 수 있다.",
+  "why": "기존에 문서화되지 않고 복잡했던 Datasette Lite 자체 호스팅 과정을 단순화한다. npm 설치 또는 CDN 로드로 웹 컴포넌트를 삽입해 브라우저에서 데이터를 직접 조회할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data",
+   "devops-infra",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "A fake December inbox hid $1,116.98 in money-back deadlines. A plain AI agent missed $349 of it, 10 times out of 10.",
+  "url": "https://dev.to/ritamgit_alt/a-fake-december-inbox-hid-111698-in-money-back-deadlines-a-plain-ai-agent-missed-349-of-it-10-3iia",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 17,
+  "published_at": 1797785403.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/ritamgit_alt/a-fake-december-inbox-hid-111698-in-money-back-deadlines-a-plain-ai-agent-missed-349-of-it-10-3iia"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdd5v6pjprj0hvzlukdjd.png",
+  "link_status": "ok",
+  "ko_title": "가짜 12월 인박스가 $1,116.98의 환불 마감일을 숨겼다. 일반 AI 에이전트가 $349를 10번 중 10번 놓쳤다",
+  "summary": "OpenClaw용 에이전트인 Clawback은 영수증 사진이나 전체 메일함을 분석해 환불·반품·리베이트 등 금전 회수 마감일을 추출한다. 추출된 마감일을 저장하고 텔레그램으로 7일·2일·당일에 알림을 보내며, 알림에 미리 작성된 이메일 초안을 포함한다. 사용자는 회수 성공·가능·손실을 통계로 확인할 수 있다.",
+  "why": "Clawback은 환불 마감일을 자동 추적해 텔레그램으로 알림을 보내므로, 수동으로 메일함을 확인하던 방식에서 벗어날 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "industry"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "What If npm install Gave You a Receipt?",
+  "url": "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 26,
+  "comments": 9,
+  "published_at": 1797794285.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fub6tbstx09rgdc426it6.png",
+  "link_status": "ok",
+  "ko_title": "npm 설치에 영수증이 있다면?",
+  "summary": "BootTax라는 도구는 npm·PyPI·MCP 패키지를 일회용 Luxor Linux 마이크로VM에 설치하고 실제 디스크에 기록된 내용을 열람 가능한 영수증 형태로 출력한다. 도구는 설치된 패키지의 정확한 버전과 의존성을 표시하고, 854개의 패키지를 기반으로 대체 후보를 제시해 디스크 사용량을 줄이는 추천 엔진을 제공한다. 영수증 UI는 모바일 화면에 맞게 높이를 59% 줄였으며, ASI:One에서도 바로 사용할 수 있다.",
+  "why": "의존성 설치 시 디스크에 실제로 기록되는 내용과 정확한 버전이 달라질 수 있다. 설치 전 리뷰와 버전 비교 기능을 통해 이 불일치를 사전에 차단할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "showcase"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "stencil-hq / tern",
+  "url": "https://github.com/stencil-hq/tern",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 750,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/stencil-hq/tern"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 750,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/stencil-hq/tern",
+  "link_status": null,
+  "ko_title": "Tern: Electron에 지친 사람들을 위한 네오터미널",
+  "summary": "Rust 기반 네이티브 워크스페이스인 Tern은 자체 UI 스택을 사용해 웹 뷰나 Chromium 없이 터미널을 제공한다. 멀티플렉싱 기능으로 세션이 창을 떠나도 유지되며, 화면을 옮겨도 지속된다. 현재 GitHub에서 CI·문서·다운로드 링크가 제공된다.",
+  "why": "Electron 기반 터미널의 메모리 부담을 피하고 싶다면 Rust 네이티브 렌더링이 대안이다. 세션이 창을 넘어 화면 간에 유지되어 멀티 디스플레이 작업 흐름이 달라진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+  "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+  "source": "hackernews",
+  "upvotes": 174,
+  "comments": 66,
+  "published_at": 1797785870,
+  "discussion": "https://news.ycombinator.com/item?id=50978800",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://www.kumc.edu/images/neurology/news/news-blueberries-brain-health.jpeg",
+  "link_status": "ok",
+  "ko_title": "블루베리 섭취가 인지와 관련된 뇌 부위 혈류 증가",
+  "summary": "65세 이상 성인 60명을 대상으로 3개월간 건조 블루베리 파우더를 매일 섭취하게 한 임상시험에서 인지 기능과 연관된 뇌 부위의 혈류가 증가한 것으로 나타났다. 대조군은 위약 파우더를 섭취했으며, 연구는 이중 맹검 방식으로 진행되었다. MRI를 이용해 시험 전후 뇌 혈류 변화를 정량적으로 측정했다.",
+  "why": "백엔드와 AI 개발 업무에 직접적인 기술적 변화나 조치 사항이 없다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "How I Reduced 2.7 Million Database Queries to 1,386 Without Changing a Single Decision",
+  "url": "https://dev.to/sneha_kumari/how-i-reduced-27-million-database-queries-to-1386-without-changing-a-single-decision-1eg4",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 13,
+  "comments": 5,
+  "published_at": 1797789825.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sneha_kumari/how-i-reduced-27-million-database-queries-to-1386-without-changing-a-single-decision-1eg4"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F54xorti341l26he0nc74.png",
+  "link_status": "ok",
+  "ko_title": "단일 결정은 변경하지 않고 270만 개 DB 쿼리를 1,386개로 줄인 방법",
+  "summary": "기존 머신러닝 모델과 캐시, 데이터베이스 교체 없이 영수증 엔진의 영속성 계층을 재구성해 SQL 실행 횟수를 2,718,543개에서 1,386개로 감소시켰다. 주요 원인은 증거와 감사 레코드 삽입이 비효율적으로 이루어졌던 점이며, 대량 삽입을 실제 배치 실행으로 전환함으로써 크게 개선했다.",
+  "why": "영속성 계층의 배치 실행 구조를 점검해야 한다. 단건 삽입이 누적되면 DB 부하가 급증하지만 모델 로직은 무관하다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "backend-data"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "Our guard hook didn't run 365 times. Nothing failed",
+  "url": "https://dev.to/masahirokurokawa/our-guard-hook-didnt-run-365-times-nothing-failed-3poe",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 14,
+  "published_at": 1797780587.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/masahirokurokawa/our-guard-hook-didnt-run-365-times-nothing-failed-3poe"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv081ptjtmgdnj9x7tg13.png",
+  "link_status": "ok",
+  "ko_title": "우리 가드 훅이 365번 실행되지 않았다. 실패는 없었다",
+  "summary": "AI 에이전트 루프에서 커밋 전 검증을 담당하던 Git 훅이 트리거 이름 변경으로 365번의 커밋 동안 실행되지 않았다. 검증이 누락된 채 리뷰·CI·머지 등이 정상 진행됐으며, 오류나 경고 메시지는 나타나지 않았다.",
+  "why": "AI 에이전트 파이프라인에서 Git 훅 트리거 이름이 바뀌면 검증이 365회 누락될 수 있다. 이 경우 오류나 경고 없이 커밋과 CI가 정상 통과하므로 트리거 매칭 상태를 직접 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "industry"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "It's already too late",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+  "source": "hackernews",
+  "upvotes": 655,
+  "comments": 633,
+  "published_at": 1797784860,
+  "discussion": "https://news.ycombinator.com/item?id=50978627",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+  ],
+  "cross_source_count": 1,
+  "score": 29,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "이미 너무 늦었다",
+  "summary": "",
+  "why": "오픈소스 모델이 기존 폐쇄형 모델을 성능에서 추월했으므로, 비용과 접근성 측면에서 오픈소스 스택 전환을 검토해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "TiElixir / blender-anything",
+  "url": "https://github.com/TiElixir/blender-anything",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 556,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/TiElixir/blender-anything"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 556,
+  "score": 20,
+  "image": "https://opengraph.githubassets.com/1/TiElixir/blender-anything",
+  "link_status": null,
+  "ko_title": "TiElixir / blender-anything",
+  "summary": "",
+  "why": "블렌더 5와 파이썬 3.10 이상 환경에서만 동작한다. 실제 장소 영상을 코딩 에이전트에 주면 카메라 위치와 장면을 측정해 블렌더로 재구성한다. 측정값과 추측값을 구분해 알려주므로 결과물의 신뢰도를 직접 검증할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
+  "title": "Ask HN: What are your predictions for 2027?",
+  "url": "https://news.ycombinator.com/item?id=50977627",
+  "source": "hackernews",
+  "upvotes": 293,
+  "comments": 700,
+  "published_at": 1797779161,
+  "discussion": "https://news.ycombinator.com/item?id=50977627",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=50977627"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "2027년 예측을 묻는 Ask HN",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-21T08:00:06.672237+09:00",
+  "batch_label": "12월 21일 08:00"
+ },
+ {
   "title": "TypeScript's new Content Mapper API is a big deal",
   "url": "https://colinhacks.com/essays/typescript-content-mappers",
   "source": "hackernews",
