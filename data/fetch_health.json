@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T00:00:30+09:00",
-   "total": 20,
-   "counts": {
-    "ok": 14,
-    "empty": 1,
-    "github": 5
-   },
-   "failures": [
-    {
-     "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-     "source": "hackernews",
-     "reason": "empty"
-    }
-   ]
-  },
-  {
    "at": "2026-12-12T08:00:32+09:00",
    "total": 18,
    "counts": {
@@ -500,6 +484,22 @@
    "failures": [
     {
      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-22T00:00:35+09:00",
+   "total": 19,
+   "counts": {
+    "robots": 1,
+    "ok": 13,
+    "github": 5
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
      "source": "hackernews",
      "reason": "robots"
     }
