@@ -1,5 +1,390 @@
 [
  {
+  "title": "A fake coding test got into 1Password. Here's how I open a stranger's repo now.",
+  "url": "https://dev.to/manthanbhatt/a-fake-coding-test-got-into-1password-heres-how-i-open-a-strangers-repo-now-2731",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 3,
+  "comments": 7,
+  "published_at": 1797828623.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/manthanbhatt/a-fake-coding-test-got-into-1password-heres-how-i-open-a-strangers-repo-now-2731"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmanthanbhatt.dev%2Fimages%2Fblog%2Ffake-coding-test-1password-open-a-strangers-repo.jpg",
+  "link_status": "ok",
+  "ko_title": "가짜 코딩 테스트가 1Password에 침투했다. 이제 나는 낯선 사람의 레포를 이렇게 연다",
+  "summary": "1Password는 11월 보안 사고가 가짜 코딩 챌린지를 통해 시작됐다고 발표했다. 공격자는 리크된 SSH 연결로 개발자의 개인 PC에서 사내 Linux 장비로 이동해 GitHub CLI 토큰을 탈취하고, 악성 코드를 포함한 릴리즈 태그를 푸시해 자동 배포를 일으켰다. FBI도 같은 수법을 이용한 가짜 기업 CITA Lab의 경고를 발표했다. 저자는 이후 낯선 레포를 열 때 따르는 체크리스트와 기업이 적용할 보안 방안을 제시한다.",
+  "why": "SSH 연결로 개인 PC에서 사내 장비로 이동하는 수법이 확인됐다. 개인 기기와 업무 장비 간 네트워크 격리를 점검해야 한다. 릴리즈 태그 푸시만으로 자동 배포가 실행되는 파이프라인을 재검토하라.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "dev-tools"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "Sudhendra / pretrain-index",
+  "url": "https://github.com/Sudhendra/pretrain-index",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 423,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Sudhendra/pretrain-index"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 423,
+  "score": 65,
+  "image": "https://opengraph.githubassets.com/1/Sudhendra/pretrain-index",
+  "link_status": null,
+  "ko_title": "Sudhendra / 사전학습 인덱스",
+  "summary": "이 GitHub 저장소는 마크다운 기반의 에이전트 최적화 인덱스로, 8개의 핵심 분야와 9가지 모달리티에 걸친 354개의 사전학습 기법을 정리한다. 각 기법은 코드-논문 차이점, 하이퍼파라미터, 100단계 스모크 테스트 등과 함께 749개의 관찰을 인용한다. 또한 1,450개의 라이트-그래프 엣지를 제공해 기법 간 관계를 시각화한다. 데이터셋은 Hugging Face와 Codeberg에 미러링되어 있다.",
+  "why": "사전학습 기법 선택 시 코드와 논문의 차이점 및 스모크 테스트 기준을 즉시 참조할 수 있다. 기법 간 시너지나 충돌 관계를 그래프 데이터로 확인해 실험 설계를 검증할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+  "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "source": "hackernews",
+  "upvotes": 213,
+  "comments": 97,
+  "published_at": 1797818311,
+  "discussion": "https://news.ycombinator.com/item?id=50984235",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+  "link_status": "ok",
+  "ko_title": "EY 연구: 58% 직원, AI 에이전트 결과 확인에 더 많은 노력 필요",
+  "summary": "EY가 2026년 조사한 21,500명 직원 대상 설문에서 95%가 직장에서 AI를 사용하고 일일 사용률은 2024년 23%에서 68%로 거의 세 배 증가했지만, 업무 흐름을 AI와 함께 재설계한 직원은 35%에 불과했다. 응답자의 63%는 조직이 AI의 가치를 온전히 실현하려면 업무 재설계가 필요하다고 답했으며, AI 활용을 적극 지원받는 직원은 성과가 8배 높았다.",
+  "why": "AI 에이전트 결과 검증에 드는 노력이 업무 효율을 떨어뜨리는 주된 원인이므로, 백엔드 로직 검증 프로세스를 재설계해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "research"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "getcheap-dev / get-cheap-claude",
+  "url": "https://github.com/getcheap-dev/get-cheap-claude",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 277,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/getcheap-dev/get-cheap-claude"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 277,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/1/getcheap-dev/get-cheap-claude",
+  "link_status": null,
+  "ko_title": "getcheap-dev / get-cheap-claude — Claude 중계 사이트 성능 비교와 API 비용 안내",
+  "summary": "이 GitHub 저장소는 Claude 모델의 여러 중계 사이트를 실측 데이터로 비교한다. 사이트별 가용률, 안정성, 탐침 일치율, 데이터 보안 등급 및 토큰당 비용을 표로 제공한다. 데이터는 2026-12-20 기준 6개 모델, 15개 중계 사이트에서 수집되었다.",
+  "why": "중계 사이트 선택 시 가용률과 비용만 보던 관행에서 벗어나, 응답 품질과 데이터 보안 등급까지 실측 데이터로 검증할 수 있게 된다. 이는 프로덕션 환경에서 안정성과 보안 요건을 동시에 충족하는 API 경로를 고르는 기준을 명확히 해준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "source": "hackernews",
+  "upvotes": 400,
+  "comments": 75,
+  "published_at": 1797816652,
+  "discussion": "https://news.ycombinator.com/item?id=50984048",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+  "link_status": "ok",
+  "ko_title": "Anthropic, Claude가 새로운 AI 모델 사전학습에 사용되는 것을 차단",
+  "summary": "Anthropic은 자사의 Claude 모델이 새로운 AI 모델을 사전학습하는 데 사용되는 것을 금지한다는 정책을 발표했다. 향후 Opus 모델부터는 사전학습 데이터, 토크나이저, 모델 구조, 최적화 기법 등을 모두 차단한다. 금융, 추천, 사기 방지 등 특정 분야의 연구는 허용한다.",
+  "why": "Claude를 활용해 LLM 사전학습 데이터나 모델 구조를 다루는 작업은 더 이상 수행할 수 없다. 금융이나 사기 방지 등 특정 분야의 연구는 예외적으로 허용되므로 해당 영역이 아니면 기존 워크플로우를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "Five security bugs my self-review found that your app probably has too",
+  "url": "https://dev.to/maritonx/five-security-bugs-my-self-review-found-that-your-app-probably-has-too-29kp",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 8,
+  "comments": 2,
+  "published_at": 1797824904.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/maritonx/five-security-bugs-my-self-review-found-that-your-app-probably-has-too-29kp"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft9k5wbos1vp5d1lh0os3.png",
+  "link_status": "ok",
+  "ko_title": "내 자체 검토가 발견한 다섯 가지 보안 버그, 여러분의 앱에도 있을 가능성",
+  "summary": "작성자는 Easy CMS(버전 0.47.2)를 OWASP ASVS 5.0 Level 1 기준으로 검토해 로그인 속도 제한, 요청 크기 제한, SSRF 방어, 파일 유형 검사, 일회성 링크 등 다섯 가지 보안 패턴이 제대로 동작하지 않음을 발견했다. 각각의 결함을 테스트로 재현하고 0.47.3-0.48.0 버전에서 수정했으며, 추가적인 저위험 항목은 추후에 처리한다.",
+  "why": "로그인 속도 제한 키에 X-Forwarded-For 헤더의 첫 항목을 쓰면 공격자가 IP를 위조해 무제한으로 비밀번호를 추측할 수 있다. 프록시 뒤에서 클라이언트 IP를 추출할 때 헤더의 마지막 항목을 사용하도록 코드를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "release"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "source": "hackernews",
+  "upvotes": 517,
+  "comments": 176,
+  "published_at": 1797813677,
+  "discussion": "https://news.ycombinator.com/item?id=50983657",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Anthropic의 최종 목표: 법으로 강제되는 AI 가드레일, 암호학으로 검증",
+  "summary": "Anthropic은 최근 발표들을 통해 외부 감사와 법적 규제, 그리고 암호학을 활용해 AI 안전성을 검증하는 시스템을 구축하고 있다. 핵심 기술인 FlashProve는 제로 지식 증명을 이용해 모델 운영과 안전 검증 과정을 외부에 공개하지 않고 증명한다. 이 접근 방식은 규제 기관이 기업의 AI 개발 과정을 신뢰할 수 있게 만든다.",
+  "why": "제로 지식 증명으로 모델 운영과 안전 검증을 외부에 공개하지 않고 증명할 수 있다. 기존처럼 규제 당국이 기업 진술만 믿어야 하는 구조가 바뀐다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-safety"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "AI Avatar v32 (Anki Flashcards, Voxel Avatar, Image Generation, Avatar Run)🤩",
+  "url": "https://dev.to/webdeveloperhyper/ai-avatar-v32-anki-flashcards-voxel-avatar-image-generation-avatar-run-m7o",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 21,
+  "comments": 4,
+  "published_at": 1797811269.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/webdeveloperhyper/ai-avatar-v32-anki-flashcards-voxel-avatar-image-generation-avatar-run-m7o"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9815q1h8rva7scn7zm6v.png",
+  "link_status": "ok",
+  "ko_title": "AI Avatar v32 — AI 아바타 무료 앱 업데이트",
+  "summary": "AI Avatar가 VS Code 사이드바와 브라우저 패널에 통합돼 클릭·Enter 키에 반응한다. 새 기능으로 Anki와 연동한 플래시카드, 밤 시간대 보셀 아바타, 이미지 생성, 눈 내리는 러닝 모드가 추가됐다. GPT-6.3 Astra 모델을 사용해 기능을 빠르게 구현했다.",
+  "why": "VS Code 사이드바에서 AI 코딩 도구를 쓰며 아바타가 반응하는 방식이 유지된다. Anki 연동으로 플래시카드 학습 시 아바타가 동기화되어 응원 메시지를 띄운다. GPT-6.3 Astra 모델로 기능을 구현해 재작업이 줄어든 점이 개발 프로세스에 참고가 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "gen-media",
+   "web"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "The Model Had a Hunch. I Had an If Statement.",
+  "url": "https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 7,
+  "comments": 2,
+  "published_at": 1797810654.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqnpmnnimqnzitl5otq93.png",
+  "link_status": "ok",
+  "ko_title": "모델은 직감을 가졌고 나는 if 문을 가졌다",
+  "summary": "이 글은 언어 모델의 신뢰도 임계값을 조정하면서 티켓 라우팅 규칙이 어떻게 변하는지를 설명한다. 예시 파이썬 코드와 synthetic 티켓을 통해 0.925와 0.90 임계값 차이가 라우팅 결과에 미치는 영향을 보여준다. 사용자는 CSV 파일로 라우팅 결과를 분석하려 할 때 기존 답변을 잃어버린 문제를 제기한다.",
+  "why": "신뢰도 임계값 비교 시 엄소수 조건을 잘못 쓰면 라우팅 결과가 달라진다. 기존 답변을 보존하지 않으면 규칙 변경 전후의 차이를 추적할 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+  "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 17,
+  "comments": 2,
+  "published_at": 1797824641.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b"
+  ],
+  "cross_source_count": 1,
+  "score": 33,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6zswzs6s0vausjx7e66t.png",
+  "link_status": "ok",
+  "ko_title": "임베딩 설명: LLM 내부 구조부터 벡터 데이터베이스와 RAG까지",
+  "summary": "LLM을 활용하면 임베딩, 벡터 데이터베이스, RAG가 함께 등장한다는 점을 하나의 흐름으로 설명한다. 임베딩이 텍스트·이미지 등을 고차원 숫자 벡터로 변환해 의미 유사성을 측정하는 방법을 소개하고, LLM 내부에서 어떻게 활용되는지와 벡터 데이터베이스·RAG에 적용되는 원리를 다룬다. 또한 주요 임베딩 모델들의 제공처와 오픈·프로프라이어터리 여부를 정리한다.",
+  "why": "임베딩 모델의 오픈소스 여부가 RAG 파이프라인의 구축 비용과 배포 방식을 결정한다. 프로프라이어터리 모델은 성능을 보장하지만, 오픈 모델은 자체 인프라에서 직접 실행할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "Anthropic's developer backlash has officially broken a GitHub record",
+  "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+  "source": "hackernews",
+  "upvotes": 439,
+  "comments": 199,
+  "published_at": 1797814208,
+  "discussion": "https://news.ycombinator.com/item?id=50983734",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/hanoverr56/status/2134663585133412667"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic 개발자 반발이 공식적으로 GitHub 기록을 깨다",
+  "summary": "",
+  "why": "Anthropic 개발자 반발이 GitHub 기록을 경신했다는 사실만으로는 백엔드나 AI 개발 환경에 즉각적인 변경 사항이 없다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
+  "title": "Goodbye, Anthropic",
+  "url": "https://verne.sh/goodbye-anthropic/",
+  "source": "hackernews",
+  "upvotes": 1091,
+  "comments": 522,
+  "published_at": 1797810636,
+  "discussion": "https://news.ycombinator.com/item?id=50983207",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://verne.sh/goodbye-anthropic/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://verne.sh/goodbye-anthropic/og.png",
+  "link_status": "ok",
+  "ko_title": "Goodbye, Anthropic",
+  "summary": "",
+  "why": "Claude Ultra 구독을 해지하고 데이터를 내보내는 사례가 나왔다. 프론트엔드 디자인 작업에서 Fable을 대체할 대안을 찾아야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-21T16:00:06.066842+09:00",
+  "batch_label": "12월 21일 16:00"
+ },
+ {
   "title": "I got a live feed of everyone's Gemini chat titles",
   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
   "source": "hackernews",
