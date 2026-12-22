@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T08:00:32+09:00",
-   "total": 12,
-   "counts": {
-    "ok": 8,
-    "blocked": 1,
-    "github": 3
-   },
-   "failures": [
-    {
-     "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-     "source": "hackernews",
-     "reason": "blocked"
-    }
-   ]
-  },
-  {
    "at": "2026-12-13T16:00:35+09:00",
    "total": 14,
    "counts": {
@@ -500,6 +484,22 @@
    "failures": [
     {
      "url": "https://news.ycombinator.com/item?id=51002896",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T08:00:31+09:00",
+   "total": 14,
+   "counts": {
+    "ok": 11,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=51010756",
      "source": "hackernews",
      "reason": "short"
     }
