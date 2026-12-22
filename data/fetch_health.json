@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T00:00:28+09:00",
-   "total": 12,
-   "counts": {
-    "ok": 9,
-    "robots": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-13T08:00:32+09:00",
    "total": 12,
    "counts": {
@@ -502,6 +486,22 @@
      "url": "https://twitter.com/littmath/status/2135122318204526837",
      "source": "hackernews",
      "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T00:01:31+09:00",
+   "total": 15,
+   "counts": {
+    "ok": 10,
+    "short": 1,
+    "github": 4
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=51002896",
+     "source": "hackernews",
+     "reason": "short"
     }
    ]
   }
