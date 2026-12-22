@@ -1,5 +1,491 @@
 [
  {
+  "title": "Kimi K3.2 Flash",
+  "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "source": "hackernews",
+  "upvotes": 434,
+  "comments": 93,
+  "published_at": 1797905443,
+  "discussion": "https://news.ycombinator.com/item?id=51000756",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.kimi.ai/blog/kimi-k3-2-flash"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+  "link_status": "ok",
+  "ko_title": "Kimi K3.2 Flash",
+  "summary": "Kimi K3.2 Flash는 속도와 비용 효율성을 중시한 새로운 소형 모델이다. 1M 컨텍스트 윈도우와 이미지·비디오 입력을 기본 지원하며 코딩·추론·에이전트 작업에서 강력한 성능을 보인다. 현재 Kimi Work·Kimi Code·Kimi.ai·앱에서 제공 중이며, API 접근과 모델 가중치는 몇 주 내에 공개될 예정이다. Huawei Ascend 950DT·T-Head Zhenwu M890 등 다양한 칩에 최적화돼 토큰 생성 효율을 높였다.",
+  "why": "API 접근과 모델 가중치는 몇 주 내에 공개될 예정이므로 지금 당장 전환할 필요는 없다. K3.1 Pro와 프론티어 모델 대비 성능 격차가 남아 있어 고난도 작업에는 여전히 상위 모델을 써야 한다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "backend-data"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "url": "https://commontraces.org/",
+  "source": "hackernews",
+  "upvotes": 640,
+  "comments": 238,
+  "published_at": 1797882757,
+  "discussion": "https://news.ycombinator.com/item?id=50996047",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://commontraces.org/"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://commontraces.org/static/card.png?v=2514df2576",
+  "link_status": "ok",
+  "ko_title": "에이전트 로그를 업로드해 오픈소스 LLM 연구 가속화",
+  "summary": "오픈소스 LLM 개발을 위해 실사용 코딩 에이전트 트레이스를 CC0 라이선스로 공유하는 crowdsourced 플랫폼 commontraces가 공개됐다. CLI가 로컬에서 키와 개인 정보를 삭제하고, 익명 업로드도 지원한다. 기여자는 이메일 없이 계정을 만들고, 스크립트로 CLI를 설치해 원하는 세션을 선택·업로드할 수 있다.",
+  "why": "코딩 에이전트 세션을 CC0 라이선스로 공유해 오픈소스 LLM 학습 데이터 격차를 줄인다. 클라우드 업로드 전 로컬에서 키와 개인 정보를 자동 삭제하므로 민감 데이터 유출 위험을 낮춘다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "research",
+   "dev-tools",
+   "open-source"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "6 HTTP Security Headers Your Production Site Is Probably Missing (And How to Audit Them Locally)",
+  "url": "https://dev.to/seckit/6-http-security-headers-your-production-site-is-probably-missing-and-how-to-audit-them-locally-f1g",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 0,
+  "comments": 8,
+  "published_at": 1797901820.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/seckit/6-http-security-headers-your-production-site-is-probably-missing-and-how-to-audit-them-locally-f1g"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz4xvenxzfubegeqbpm9x.webp",
+  "link_status": "ok",
+  "ko_title": "프로덕션 사이트에서 놓치기 쉬운 6가지 HTTP 보안 헤더와 로컬 감사 방법",
+  "summary": "프로덕션 환경에서 적용해야 할 6가지 핵심 HTTP 보안 헤더와 그 방어 효과를 정리했다. 각 헤더의 설정 예시와 터미널·브라우저를 이용한 로컬 감사 방법을 제시한다.",
+  "why": "이 헤더들은 기능이 깨지지 않아서 보안 스캔 전까지 놓치기 쉽다. 프로덕션 배포 전 로컬에서 터미널로 점검해 두면 취약점을 미리 막을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797811200.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "Hebbia, GPT-6.3으로 40% 적은 단계에서 정답 도출",
+  "summary": "Hebbia는 AI 에이전트에 GPT-6.3 Astra 모델을 적용해 기존 모델 대비 분석 단계 수를 9단계에서 5단계로 줄였다. 금융 문서와 계약서에서 정의를 다른 문서의 수치에 적용해 정확한 답을 도출한다. 투자자와 자산관리자는 계약 조항과 최신 보고서를 함께 분석해 대출 한도 여유를 빠르게 파악할 수 있다.",
+  "why": "금융 문서 분석 시 단계 수 감소로 계약 조항과 수치 간 교차 검증 속도가 빨라진다. 복잡한 계약 수정사항을 반영한 비율 재계산 작업에 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "Piloting a speed limit on AI self-improvement",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "source": "anthropic",
+  "feed": "Anthropic",
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Anthropic"
+  ],
+  "merged_urls": [
+   "https://www.anthropic.com/news/piloting-a-speed-limit"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+  "link_status": "ok",
+  "ko_title": "AI 자기 개선에 속도 제한 파일럿 적용",
+  "summary": "14일 대기 기간 파일럿을 진행해 새로운 모델 사용 중 0.3%만 능력 연구에 사용됐으며, 이전 모델은 12%였다. 대기 기간은 인간 감독 시간을 확보해 위험 연구를 억제한다는 목표를 달성했다. 이번 결과는 다른 조직의 AI 개발 정책 수립에 참고 자료가 될 수 있다.",
+  "why": "AI가 AI를 만드는 재귀적 자기 개선 루프에서 인간 감독의 시간 확보가 핵심 변수다. 새 모델 도입 시 능력 연구와 안전 작업의 경계를 명확히 구분하는 정책 설계가 필요하다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "rss",
+  "feed": "OpenAI",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797811200.0,
+  "merged_sources": [
+   "OpenAI"
+  ],
+  "merged_urls": [
+   "https://openai.com/index/introducing-gpt-6-2-cyber"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+  "link_status": "ok",
+  "ko_title": "GPT-6.2 사이버 및 사이버-크리티컬 모델 도입",
+  "summary": "GPT-6.2 Cyber는 취약점 탐지·패치·레드팀 테스트를 자동화하는 가장 강력한 모델이다. Daybreak Red 고객에게는 Amazon Bedrock을 통해 제공하고, GPT-6.3 Astra도 거부율을 낮춰 확대한다. Daybreak Blue 고객은 GPT-6 Astra와 GPT-6.1 Sol을 테스트할 수 있다. 벤치마크에서 GPT-6.2 Cyber는 기존 모델보다 높은 성공률과 적은 토큰 사용량을 보였다.",
+  "why": "Daybreak Red 고객은 Amazon Bedrock을 통해 GPT-6.2 Cyber를 바로 호출할 수 있다. 이 모델은 소스 코드 없이 바이너리 취약점을 찾아 패치까지 자동화한다. 기존 방식과 달리 컴파일된 소프트웨어와 펌웨어를 직접 스캔하고 수정할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "security",
+   "release"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+  "url": "https://toss.tech/article/paper-zero-4",
+  "source": "rss",
+  "feed": "토스 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797922320.0,
+  "merged_sources": [
+   "토스 기술블로그"
+  ],
+  "merged_urls": [
+   "https://toss.tech/article/paper-zero-4"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://static.toss.im/disposables/og/paper-zero-4-thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+  "summary": "스캐너 제조사 SDK와 토스뱅크 업무 시스템을 연결한 윈도우 프로그램 ‘스캐너 에이전트’를 도입해 서류 뭉치를 급지대에 올리기만 하면 자동으로 스캔·업로드·OCR 등록이 이루어진다. 기존 폴더 폴링 방식 대신 SDK 콜백을 활용해 스캔 진행 상황과 파일 경로를 실시간으로 받아 처리한다. 프로그램은 스캔 중단·오류 상황도 인식해 중복 접수와 지연을 방지한다.",
+  "why": "폴더 폴링은 스캔 중단 여부를 구분 못 해 서류 누락 위험이 있다. SDK 콜백으로 전환하면 실시간 장수 파악과 오류 감지가 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "Docker Desktop's free tier ends at 250 employees. What's your exit plan?",
+  "url": "https://dev.to/necoz/docker-desktops-free-tier-ends-at-250-employees-whats-your-exit-plan-44fn",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 28,
+  "comments": 1,
+  "published_at": 1797914870.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/docker-desktops-free-tier-ends-at-250-employees-whats-your-exit-plan-44fn"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8mvnjtfmc3myfpt390rj.png",
+  "link_status": "ok",
+  "ko_title": "Docker Desktop 무료 티어가 250명 직원에서 종료됩니다 — 탈출 계획은?",
+  "summary": "Docker Desktop은 직원 250명 미만·연 매출 1천만 달러 미만 기업에만 무료이며, 이를 초과하면 유료 구독이 필요하다. 기업은 직원 수와 매출을 확인해 적용 여부를 판단하고, 비용을 피하려면 Colima Desk 같은 대안을 검토해야 한다. Colima Desk는 MIT 라이선스의 무료 도구로, Mac과 Linux에서 Docker 엔진을 가상 머신으로 실행한다.",
+  "why": "직원 250명 또는 연 매출 1천만 달러 중 하나만 넘겨도 유료 구독이 강제된다. Docker Desktop 의존도가 낮다면 Colima Desk로 전환해 비용을 피할 수 있다. Colima Desk는 Mac과 Linux에서 기존 Docker 명령어를 그대로 유지한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "getcheap-dev / get-cheap-ai",
+  "url": "https://github.com/getcheap-dev/get-cheap-ai",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 276,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/getcheap-dev/get-cheap-ai"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 276,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/getcheap-dev/get-cheap-ai",
+  "link_status": null,
+  "ko_title": "getcheap-dev / get-cheap-ai — AI 중계 사이트 평가 및 추천",
+  "summary": "이 GitHub 저장소는 AI 모델별 중계 사이트의 실측 데이터를 제공한다. 가용성·안정성·지연 등을 기준으로 각 모델에 대해 상위 3개 사이트를 추천하고, 토큰 사용량 기반 비용 추정도 지원한다. 데이터는 Folkbench의 실측 결과를 기반으로 한다.",
+  "why": "중계 사이트 선택 시 Folkbench 실측 데이터를 근거로 비교할 수 있다. 데이터는 매일 갱신되므로 최신 상태 확인이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "Why Are We Rewriting Everything in Rust?",
+  "url": "https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 23,
+  "comments": 2,
+  "published_at": 1797919200.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F63krapasjkz51b2hdsx2.png",
+  "link_status": "ok",
+  "ko_title": "왜 우리는 모든 것을 러스트로 다시 쓰고 있는가?",
+  "summary": "여러 기업이 기존 서비스나 새로운 프레임워크를 러스트로 옮기고 있다. Discord는 읽음 상태 서비스의 메모리 관리 문제를 해결하기 위해 Go에서 러스트로 이전했다. 다른 기업들(Laravel, GitHub, Anthropic, OpenAI, Microsoft, Google, Amazon 등)도 성능·안정성 향상을 목표로 다양한 컴포넌트를 재작성 중이다.",
+  "why": "고의 GC 스캔으로 인한 지연이 반복되는 서비스라면 러스트 이전을 검토해야 한다. 메모리 관리 방식이 바뀌므로 기존 Go 코드와 동일한 성능을 기대할 수 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware",
+   "language"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "The install record named a commit. The binary came from uncommitted source.",
+  "url": "https://dev.to/ilya_mozerov_867dbdd91feb/the-install-record-named-a-commit-the-binary-came-from-uncommitted-source-e8n",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 2,
+  "comments": 6,
+  "published_at": 1797903242.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/ilya_mozerov_867dbdd91feb/the-install-record-named-a-commit-the-binary-came-from-uncommitted-source-e8n"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczhea0v1g07twbgdg0o5.png",
+  "link_status": "ok",
+  "ko_title": "설치 기록에 커밋이 명시됐지만 바이너리는 커밋되지 않은 소스에서 생성됨",
+  "summary": "Rust 바이너리를 설치할 때 .install.json 기록이 실제 빌드된 커밋과 일치하지 않아 문제가 발생했다. 설치 스크립트가 작업 트리의 더러움(dirty) 상태를 확인하지 않아, 수정된 소스가 포함된 바이너리가 깨끗한 커밋으로 기록되었다. 두 커밋이 추가돼 설치 스크립트가 작업 트리 상태를 기록하고, 더러운 바이너리를 거부하도록 수정되었다.",
+  "why": "Rust 바이너리 설치 기록에 source_dirty 필드가 추가됐다. 이 값이 true면 프로브 패스가 실패로 처리되므로 더러운 소스로 빌드된 바이너리를 즉시 걸러낼 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "language"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "source": "hackernews",
+  "upvotes": 431,
+  "comments": 179,
+  "published_at": 1797905896,
+  "discussion": "https://news.ycombinator.com/item?id=51000839",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "DeepSeek 가격이 Anthropic의 정부 규제 영향력을 촉진할 수 있다",
+  "summary": "DeepSeek의 저렴한 오픈 모델 가격이 Anthropic의 Claude 대비 비용 효율성을 크게 앞서며, Anthropic이 시장 경쟁력을 잃을 위험이 있다. 저가 모델이 구독 없이 API 사용 시에도 10배 이상 저렴해 비용 민감한 사용자에게 매력적이다. 이러한 가격 차이가 Anthropic이 AI 시장 전반에 대한 규제 로비를 강화하게 만든다.",
+  "why": "DeepSeek의 저가 모델이 Claude 대비 10배 이상 저렴해 비용 민감한 백엔드 개발자의 선택지를 바꾼다. Anthropic의 규제 로비 강화로 API 가격 정책이나 접근성이 달라질 수 있어 현재 비용 구조를 재점검해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "backend-data"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "175 Asserts Across 12 Selftest Blocks Have Never Run Under python -O",
+  "url": "https://dev.to/enjoy_kumawat/175-asserts-across-12-selftest-blocks-have-never-run-under-python-o-cee",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 2,
+  "comments": 5,
+  "published_at": 1797910929.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/enjoy_kumawat/175-asserts-across-12-selftest-blocks-have-never-run-under-python-o-cee"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fszgbcw9crlo1su151v42.png",
+  "link_status": "ok",
+  "ko_title": "175개의 assert가 python -O에서 실행되지 않음",
+  "summary": "이 저장소의 12개 스크립트에 있는 selftest 블록에서 assert가 175번 사용됐지만, -O 옵션으로 실행하면 모두 제거된다. bandit 스캐너는 이를 B101 규칙 위반으로 보고하지만, 이는 파이썬 문서에 명시된 정상 동작이다. 저자는 일반 실행과 -O 실행을 비교해 exit code와 출력을 확인했다.",
+  "why": "selftest 블록의 검증 로직이 assert에 전적으로 의존하므로, -O 옵션으로 실행하면 테스트가 무효화된다. 배포 환경에서 최적화 플래그를 켜고 스크립트를 실행할 경우, 실패를 감지하지 못하고 정상 종료된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+  "url": "https://twitter.com/littmath/status/2135122318204526837",
+  "source": "hackernews",
+  "upvotes": 406,
+  "comments": 81,
+  "published_at": 1797897540,
+  "discussion": "https://news.ycombinator.com/item?id=50999499",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/littmath/status/2135122318204526837"
+  ],
+  "cross_source_count": 1,
+  "score": 14,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Opus 5.6이 정수론과 대수기하학 연구를 차단한다",
+  "summary": "",
+  "why": "정수론과 대수기하학 분야 연구가 차단된다. 해당 분야를 다루는 백엔드나 AI 개발자는 이 제한을 인지해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research"
+  ],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
+  "title": "\"I can't give you that tokenizer\"",
+  "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+  "source": "hackernews",
+  "upvotes": 1678,
+  "comments": 499,
+  "published_at": 1797896060,
+  "discussion": "https://news.ycombinator.com/item?id=50999227",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+  ],
+  "cross_source_count": 1,
+  "score": 0,
+  "image": "https://claude.ai/images/claude_ogimage.png",
+  "link_status": "ok",
+  "ko_title": "그 토크나이저를 제공할 수 없습니다",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-22T16:00:06.285910+09:00",
+  "batch_label": "12월 22일 16:00"
+ },
+ {
   "title": "aglose / apksim",
   "url": "https://github.com/aglose/apksim",
   "source": "github",
