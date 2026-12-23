@@ -1,5 +1,447 @@
 [
  {
+  "title": "JavaScript `RegExp.escape()` Lands in V8: Finally Sanitizing Dynamic Patterns Without a Utility Function",
+  "url": "https://dev.to/jsmanifest/javascript-regexpescape-lands-in-v8-finally-sanitizing-dynamic-patterns-without-a-utility-15ah",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 3,
+  "comments": 1,
+  "published_at": 1798006104.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/jsmanifest/javascript-regexpescape-lands-in-v8-finally-sanitizing-dynamic-patterns-without-a-utility-15ah"
+  ],
+  "cross_source_count": 1,
+  "score": 71,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Fregexp-escape-javascript-dynamic-patterns%2Fthumbnail.png",
+  "link_status": "ok",
+  "ko_title": "JavaScript RegExp.escape() V8에 도입",
+  "summary": "ECMAScript 2026에 새로 추가된 정적 메서드 RegExp.escape()가 V8 13.6 및 Node.js 24에 포함돼 문자열을 정규식 패턴으로 안전하게 변환한다. 기존에 사용하던 escape-string-regexp npm 패키지와 직접 구현한 헬퍼 함수를 대체한다. 이 메서드는 앞자리 숫자, 특수 구분자, 고립된 서러게이트, 유니코드 줄 구분자 등 복잡한 경우도 처리한다.",
+  "why": "Node.js 24 환경에서는 기존 escape-string-regexp 패키지를 제거하고 RegExp.escape()로 교체할 수 있다. 이 메서드는 앞자리 숫자와 고립된 서러게이트 등 수작업 구현이 놓치기 쉬운 경계 사례를 처리한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "5,800 tools behind 5: an MCP gateway that keeps AI clients small and safe",
+  "url": "https://dev.to/tarleaks/5800-tools-behind-5-an-mcp-gateway-that-keeps-ai-clients-small-and-safe-4be8",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1798003808.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/tarleaks/5800-tools-behind-5-an-mcp-gateway-that-keeps-ai-clients-small-and-safe-4be8"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftarleaks.tarleaks.com%2Fapi%2Fpublic%2Fdocuments%2FRLXZXTtBj99_vElkVdoXbjiSeAnO1pGMw1TqBLAzMqU%2Fstream",
+  "link_status": "ok",
+  "ko_title": "5,800개의 도구 뒤에 숨은 MCP 게이트웨이 – AI 클라이언트를 작게 안전하게 유지",
+  "summary": "ERP 시스템이 모든 기능을 MCP 도구로 노출했으나 도구 수가 5,800개에 달해 클라이언트가 전체 목록을 로드하면서 토큰 제한을 초과했다. 이를 해결하기 위해 5개의 고정 메타 도구만 반환하고 나머지는 검색 기반으로 제공하는 게이트웨이를 구축했다. 새로운 접근 방식은 목록 로드 비용을 크게 줄이고, 모델이 중복 도구 중에서 더 나은 선택을 할 수 있게 한다.",
+  "why": "MCP 도구 수가 수천 개에 달하면 클라이언트가 목록을 잘라내어 도구 누락이 발생한다. 이 경우 모델이 존재하는 도구를 없다고 판단하는 오류가 생길 수 있다. 검색 기반 게이트웨이로 전환하면 토큰 한계 문제를 해결할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "uumit-ai / dsh-uumit-remote",
+  "url": "https://github.com/uumit-ai/dsh-uumit-remote",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 657,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/uumit-ai/dsh-uumit-remote"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 657,
+  "score": 61,
+  "image": "https://opengraph.githubassets.com/1/uumit-ai/dsh-uumit-remote",
+  "link_status": null,
+  "ko_title": "uumit-ai / dsh-uumit-remote — UUMit 원격 접속 플러그인",
+  "summary": "이 플러그인은 DeepSeek Harness(DSH)에 UUMit을 연동해 별도 클라이언트 설치 없이 모바일이나 다른 컴퓨터에서 DSH를 원격으로 사용할 수 있게 한다. Web·데스크톱 버전 모두 지원하며 Node.js 22.19 이상과 UUMit 계정만 있으면 된다. 플러그인은 DSH 프로세스 내부에서 직접 UUMit 채널을 사용해 포트를 열지 않고 동작한다.",
+  "why": "DSH 프로세스 내부에서 UUMit 채널을 직접 사용해 별도 클라이언트 설치나 포트 개방이 필요 없다. 모바일이나 다른 컴퓨터에서 DSH의 대화, 터미널, 파일, 설정을 그대로 원격으로 사용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "Two Days, One Developer, One Cloudflare Worker: Shipping a Pre-launch Website",
+  "url": "https://dev.to/toviszsolt/two-days-one-developer-one-cloudflare-worker-shipping-a-pre-launch-website-2j91",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 5,
+  "comments": 2,
+  "published_at": 1797998438.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/toviszsolt/two-days-one-developer-one-cloudflare-worker-shipping-a-pre-launch-website-2j91"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F45uk97vhxwti0nts55d2.webp",
+  "link_status": "ok",
+  "ko_title": "두 날, 한 개발자, 한 Cloudflare Worker: 사전 출시 웹사이트 배포",
+  "summary": "개발자는 Pawille 앱을 혼자 개발하던 중 2일 안에 사전 출시 웹사이트를 만들었다. Cloudflare Workers와 전 세계 배포 인프라를 활용해 정적 자산과 폼 처리 기능을 구현했다. 최소 운영 오버헤드와 빠른 성능을 목표로 설계했다.",
+  "why": "솔로 개발자가 서버 프로비저닝 없이 Cloudflare Workers로 폼 처리까지 구현했다. 마케팅 사이트 배포 시 별도 인프라 유지보수 부담을 줄이는 대안이 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "release",
+   "showcase"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "OpenRouter Introduces \"Verified ZDR\"",
+  "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+  "source": "hackernews",
+  "upvotes": 439,
+  "comments": 198,
+  "published_at": 1797971611,
+  "discussion": "https://news.ycombinator.com/item?id=51012951",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://openrouter.ai/blog/announcements/verified-zdr/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://openrouter.ai/blog/images/verified-zdr.png",
+  "link_status": "ok",
+  "ko_title": "OpenRouter, 검증된 ZDR 도입",
+  "summary": "OpenRouter가 기존 ZDR보다 높은 기준을 적용한 검증된 ZDR(Zero Data Retention) 티어를 출시했다. 검증된 제공자는 독립 감사와 Stripe 보안 평가를 통과해야 하며, 첫 번째 제공자는 Modal이다. 출시 첫날부터 127개의 모델에 적용된다.",
+  "why": "기존 ZDR 계약만으로는 로그나 캐시 등 시스템 사고로 데이터가 남을 수 있다. 검증된 ZDR은 독립 감사와 Stripe 보안 평가를 통과한 제공자로만 요청을 보낸다. 데이터 유출 위험을 줄이려면 이 티어를 활성화해 제공자를 제한해야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797983907.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "OpenTelemetry 트레이스를 활용한 Datasette의 느린 SQL 해결",
+  "summary": "Alex Garcia가 만든 OpenTelemetry 플러그인들을 이용해 7백만 건 항공 데이터 대시보드에서 느린 SQL 쿼리를 추적하고 인덱스로 성능을 개선했다. 플러그인에는 로컬 디버깅용 viewer, OTLP 전송용 exporter, JSON·Parquet·S3 내보내기용 exporter가 포함된다.",
+  "why": "Datasette 기반 대시보드를 운영 중이라면 느린 쿼리 원인을 추적하는 데 이 플러그인 세트를 적용할 수 있다. 로컬 디버깅용 viewer와 OTLP 전송용 exporter가 제공되어 기존 모니터링 파이프라인에 바로 연결할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "I gave OpenClaw a broken checkout and took away its shell",
+  "url": "https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 12,
+  "comments": 1,
+  "published_at": 1797991630.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9l8g2fxk7h0p90g2uh27.png",
+  "link_status": "ok",
+  "ko_title": "OpenClaw에 깨진 체크아웃을 주고 셸을 빼앗았다",
+  "summary": "ClawDrill이라는 사고 대응 시뮬레이터를 만들어 AI 에이전트가 제한된 권한만으로 운영 복구 결정을 내릴 수 있음을 검증했다. OpenClaw와 로컬 Qwen 2.5 3B 모델을 사용해 타임아웃 원인을 진단하고, 롤백 제안을 JSON 형태로 반환한다. 제안은 TypeScript 호스트가 스키마와 증거를 검증한 뒤 Docker 워커가 실행한다.",
+  "why": "AI 에이전트에 셸 접근 권한을 주지 않고도 운영 복구 결정을 내릴 수 있음을 확인한 사례다. 결정, 승인, 실행, 검증 단계를 분리하는 구조를 참고해 에이전트 권한 범위를 설계할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "web",
+   "devops-infra"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "datasette-export-database 0.3a3",
+  "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1797983840.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-export-database 0.3a3",
+  "summary": "악성 파일명으로 데이터베이스를 내보낼 때 코드 실행이 발생하던 버그를 수정했습니다. 해당 버그는 Claude Opus 5.6이 발견했습니다.",
+  "why": "datasette-export-database를 쓰는 백엔드 환경이라면 0.3a3로 업데이트해야 한다. 악성 파일명이 코드 실행을 유발하던 보안 취약점이 해결되었기 때문이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "I run four agents from four files. Here is every line of the setup.",
+  "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 6,
+  "comments": 5,
+  "published_at": 1797986844.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fe3a5db24-3c8f-416a-a725-d4a0395df842%2Fpublic",
+  "link_status": "ok",
+  "ko_title": "네 개 파일에서 네 개 에이전트를 실행합니다 – 설정 전체",
+  "summary": "이 글은 Claude 에이전트 팀을 구성하는 네 개의 Markdown 파일과 설치 명령을 제공한다. 각 파일은 tech-lead, developer, qa, documenter 역할을 정의하고, 사용 모델과 도구 목록을 명시한다. 파일들을 저장하고 `claude --agent tech-lead --advisor fable` 명령으로 티켓을 입력하면 자동으로 루프가 실행된다. qa 에이전트에서 Edit 도구를 제거한 것이 결과에 가장 큰 영향을 미쳤다.",
+  "why": "QA 에이전트에 Edit 도구를 제거한 설정이 결과에 가장 큰 영향을 미쳤다. 도구 목록 제한이 프롬프트보다 더 큰 효과를 낸다는 점을 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "RxinnotRstar / Rxinns-video-museum",
+  "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 345,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/RxinnotRstar/Rxinns-video-museum"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 345,
+  "score": 42,
+  "image": "https://opengraph.githubassets.com/1/RxinnotRstar/Rxinns-video-museum",
+  "link_status": null,
+  "ko_title": "RxinnotRstar / Rxinns-video-museum — 영상 박물관",
+  "summary": "이 저장소는 소실된 영상을 수집해 제공한다. 대용량 파일은 분할 압축으로 업로드되며, 전체 파일을 다운로드해 하나의 파트를 풀면 나머지가 자동 해제된다. GitHub 접근이 차단된 경우 FastGit 미러를 사용할 수 있다.",
+  "why": "대용량 영상 파일을 분할 압축으로 관리하는 구조를 참고할 수 있다. 전체 파일을 받아 한 파트만 해제하면 나머지가 자동 풀리는 방식을 적용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "url": "https://news.ycombinator.com/item?id=51016411",
+  "source": "hackernews",
+  "upvotes": 385,
+  "comments": 40,
+  "published_at": 1797985683,
+  "discussion": "https://news.ycombinator.com/item?id=51016411",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51016411"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Cloudflare의 Responsible AI 페이지, 고객 데이터로 LLM 학습한다는 문구 삭제",
+  "summary": "12월 8일 페이지에 고객 데이터가 LLM 학습에 사용되지 않는다며 명시했지만, 12월 15일 스냅샷에서는 해당 문장이 사라졌다. 현재 Cloudflare가 고객 데이터를 어떤 LLM에 학습시키는지에 대한 정보는 제공되지 않는다.",
+  "why": "Cloudflare가 고객 데이터를 LLM 학습에 쓰지 않는다는 명시적 보장을 철회했다. 현재 어떤 모델에 데이터가 학습되는지 확인하는 방법이 없다. 데이터 처리 정책 변경 여부를 직접 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "web",
+   "devops-infra"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "Ask HN: Best book you read in 2026?",
+  "url": "https://news.ycombinator.com/item?id=51008021",
+  "source": "hackernews",
+  "upvotes": 328,
+  "comments": 470,
+  "published_at": 1797953093,
+  "discussion": "https://news.ycombinator.com/item?id=51008021",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51008021"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "2026년에 읽은 최고의 책은?",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "Tell HN: Upvote interesting stories on /newest",
+  "url": "https://news.ycombinator.com/item?id=51008888",
+  "source": "hackernews",
+  "upvotes": 708,
+  "comments": 81,
+  "published_at": 1797956161,
+  "discussion": "https://news.ycombinator.com/item?id=51008888",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51008888"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "HN에 알림: /newest에서 흥미로운 스토리를 올려주세요",
+  "summary": "HN 프론트페이지에 보이는 이야기를 사용자가 투표로 조정할 수 있다. /newest 페이지에서 새 이야기를 먼저 확인하고, 마음에 드는 스토리에 삼각형 ‘upvote’ 버튼을 눌러 점수를 올린다. 다운투표는 없으며, 흥미로운 이야기가 없을 경우 /submit에 직접 올리라는 안내이다.",
+  "why": "HN 프론트페이지 노출은 사용자 투표에 의해 결정된다. /newest에서 새 글을 먼저 보고 업보팅으로 직접 큐레이션할 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
+  "title": "I do not consent to be governed by AI corporations",
+  "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+  "source": "hackernews",
+  "upvotes": 437,
+  "comments": 208,
+  "published_at": 1797967688,
+  "discussion": "https://news.ycombinator.com/item?id=51011848",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://bearblog.dev/static/og-image.png",
+  "link_status": "ok",
+  "ko_title": "AI 기업에 의해 통치되는 것에 동의하지 않음",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-23T16:00:05.277199+09:00",
+  "batch_label": "12월 23일 16:00"
+ },
+ {
   "title": "An update on OpenAI’s approach to safety cases",
   "url": "https://openai.com/index/openai-safety-cases-update",
   "source": "rss",
