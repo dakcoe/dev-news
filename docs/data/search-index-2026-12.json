@@ -1,5 +1,173 @@
 [
  {
+  "t": "일반 Rust로 최적화된 CUDA 능가",
+  "u": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "devops-infra",
+   "hardware",
+   "language"
+  ],
+  "d": "2026-12-24",
+  "o": "Beating optimized CUDA with ordinary Rust",
+  "x": "Rust 코드를 GPU에서 실행했을 때, 안전 Rust 구현이 최신 CUDA 라이브러리보다 높은 성능을 보였다. VectorWare는 GPU-네"
+ },
+ {
+  "t": "Logtide 1.10.0: 매치 불가능 규칙과 정규식 검색 추가",
+  "u": "https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "backend-data",
+   "release"
+  ],
+  "d": "2026-12-24",
+  "o": "Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)",
+  "x": "이번 1.10.0 릴리스에서는 Sigma 규칙이 실제 로그와 매치되는지 확인하는 상태 표시가 추가되었습니다. “Cannot match”와 “Ca"
+ },
+ {
+  "t": "usb-rea",
+  "u": "https://github.com/emirmrkaljevic/usb-rea",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-24",
+  "o": "emirmrkaljevic / usb-rea",
+  "x": "usb-rea는 USB 캡처(pcap/pcapng)를 분석해 명령·프로토콜 구조를 추론하고, 마크다운 보고서와 독립 실행형 pyusb 드라이버를"
+ },
+ {
+  "t": "Rust, 메모리 절감 및 속도 향상",
+  "u": "https://dev.to/gde/rust-saves-you-memory-speed-is-driven-by-the-underlying-model-1o19",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "hardware",
+   "language"
+  ],
+  "d": "2026-12-24",
+  "o": "Rust Saves You Memory. Speed Is Driven by the Underlying Model",
+  "x": "Rust로 ADK 앱을 재작성해 메모리를 1,953 MB에서 63 MB로 줄였으며, 실행 시간은 Python과 거의 동일했다. GPU가 모델 속"
+ },
+ {
+  "t": "Forge Neo Remi — 이미지 생성 웹 UI",
+  "u": "https://github.com/beautifulrem/forge-neo-remi",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "gen-media",
+   "web",
+   "backend-data",
+   "open-source"
+  ],
+  "d": "2026-12-24",
+  "o": "beautifulrem / forge-neo-remi",
+  "x": "Forge Neo Remi는 Forge Neo를 기반으로 한 이미지 생성 웹 UI로, Gradio 대신 FastAPI 서버와 React 프론트엔"
+ },
+ {
+  "t": "CloudWatch가 OpenTelemetry를 지원합니다. 이제 Collector가 필요 없을 수도 있습니다",
+  "u": "https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "devops-infra",
+   "career-culture"
+  ],
+  "d": "2026-12-24",
+  "o": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+  "x": "AWS는 CloudWatch Logs 구독 필터가 OTLP 형식으로 직접 OpenTelemetry 엔드포인트에 로그와 트레이스를 전송하도록 업데"
+ },
+ {
+  "t": "Tell HN: OpenAI도 모델을 약화시키고 있다, Daybreak 사용 시에도",
+  "u": "https://news.ycombinator.com/item?id=51027707",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "security",
+   "industry"
+  ],
+  "d": "2026-12-24",
+  "o": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "x": "OpenAI의 Daybreak 6.1-Sol 모델은 XOR “암호화” 문제를 풀지 못하고 즉시 중단한다. 동일 모델은 Go 바이너리에서 암호학적"
+ },
+ {
+  "t": "asgi-gzip 0.4",
+  "u": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "backend-data",
+   "release"
+  ],
+  "d": "2026-12-24",
+  "x": "이번 릴리스는 Starlette 최신 gzip 구현을 그대로 따라잡았다. 큰 응답에 대해 스레드에서 압축 작업을 수행하도록 추가했으며, Pyod"
+ },
+ {
+  "t": "Shellvetica",
+  "u": "https://eieio.games/shellvetica/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "web"
+  ],
+  "d": "2026-12-24",
+  "x": "Shellvetica는 TrueType 글꼴 안에서 실행되는 현대적인 Unix-like 운영체제로, 기본 데이터 처리와 텍스트 편집 명령을 지원"
+ },
+ {
+  "t": "입증될 때까지 유죄: 당신 어깨 위의 고객",
+  "u": "https://dev.to/tony_smith/guilty-until-proven-innocent-the-customer-over-your-shoulder-2jap",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-safety"
+  ],
+  "d": "2026-12-24",
+  "o": "Guilty Until Proven Innocent: The Customer Over Your Shoulder",
+  "x": "영국의 원칙 기반 금융 규제는 사후 진단식이며, AI 시스템이 검증을 견디도록 설계해야 한다는 점을 강조한다. 규제 목표가 연도마다 바뀌어 과거"
+ },
+ {
+  "t": "HN 감성 추적: AI 연구소와 모델별 평점",
+  "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "security",
+   "showcase"
+  ],
+  "d": "2026-12-24",
+  "o": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "x": "Hacker News 사용자들이 22,066개의 댓글로 다양한 AI 모델에 대한 긍정·부정 비율을 평가한 결과를 시각화했다. 모델별로 초기 45"
+ },
+ {
+  "t": "is-kit 300 스타 달성 — 1개월에 100개 이상 스타 획득",
+  "u": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "web",
+   "language"
+  ],
+  "d": "2026-12-24",
+  "o": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+  "x": "is-kit이 GitHub에서 300 스타를 넘어섰으며, 최근 한 달 동안 100개 이상의 스타를 추가로 받았다. 이 도구는 TypeScript"
+ },
+ {
   "t": "30초 대기하는 Compose가 이미 정상인 컨테이너를 기다리게 함",
   "u": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
   "m": "2026-12",
