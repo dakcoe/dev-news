@@ -1,5 +1,200 @@
 [
  {
+  "t": "30초 대기하는 Compose가 이미 정상인 컨테이너를 기다리게 함",
+  "u": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "devops-infra",
+   "industry"
+  ],
+  "d": "2026-12-24",
+  "o": "The 30 seconds Compose made me wait for an already-fine container",
+  "x": "depends_on에 condition: service_healthy를 사용하면 컨테이너가 첫 번째 healthcheck에서 성공해도 기본 in"
+ },
+ {
+  "t": "마크다운 변형이 깨지는 이유와 이를 해결하는 변환기·웹 편집기",
+  "u": "https://dev.to/amalb1883/why-markdown-flavors-break-and-how-i-built-a-converter-web-editor-to-fix-it-4gk7",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "web",
+   "release",
+   "showcase"
+  ],
+  "d": "2026-12-24",
+  "o": "Why Markdown Flavors Break (And How I Built a Converter + Web Editor to Fix It)",
+  "x": "Markdown Studio는 npm 패키지와 웹 편집기로, 다양한 플랫폼(slack, discord, reddit, gfm)용 마크다운을 변환"
+ },
+ {
+  "t": "온라인 개발 도구가 데이터를 업로드하는지 확인하는 방법 (그리고 업로드하지 않는 도구를 만든 이유)",
+  "u": "https://dev.to/pulkitgovrani/how-to-tell-if-an-online-dev-tool-is-uploading-your-data-and-why-i-built-ones-that-dont-5d88",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "web",
+   "showcase"
+  ],
+  "d": "2026-12-24",
+  "o": "How to Tell If an Online Dev Tool Is Uploading Your Data (and Why I Built Ones That Don't)",
+  "x": "30초 만에 DevTools 네트워크 탭을 이용해 입력이 서버로 전송되는지 확인하는 방법을 제시한다. 입력이 전송되지 않으면 브라우저에서 작업이"
+ },
+ {
+  "t": "보리스 체니 인용",
+  "u": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "release",
+   "career-culture"
+  ],
+  "d": "2026-12-24",
+  "o": "Quoting Boris Cherny",
+  "x": "Claude Code는 2025년 2월 출시 이후 코드 작성 비중이 1자리 수에서 80% 이상으로 급증했고 현재 거의 100%에 달한다. 발표자"
+ },
+ {
+  "t": "llm-anthropic 0.32",
+  "u": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+  "m": "2026-12",
+  "s": "rss",
+  "g": [
+   "ai",
+   "llm",
+   "release"
+  ],
+  "d": "2026-12-24",
+  "x": "이 릴리스에서는 claude-opus-5.6와 claude-sonnet-5.6 모델이 추가되었습니다. 두 모델은 Anthropic이 제공하는 최"
+ },
+ {
+  "t": "300 무료 리소스 웹사이트",
+  "u": "https://github.com/Moh4696/300-free-resource-websites",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "open-source"
+  ],
+  "d": "2026-12-24",
+  "o": "Moh4696 / 300-free-resource-websites",
+  "x": "GitHub 저장소가 19개 카테고리로 나뉜 300개의 무료 웹사이트 목록을 제공한다. 모든 링크는 직접 확인했으며, 사이트에는 즉시 검색, 비"
+ },
+ {
+  "t": "Google, Gemini를 최전선으로 되돌리다",
+  "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm"
+  ],
+  "d": "2026-12-24",
+  "o": "Google got Gemini back to the frontier",
+  "x": "Gemini 시리즈에 Gemini Titanium(보안 모델)과 Gemini Helium(고속·고효율 모델)이 추가로 출시되었다. 최근 Gemi"
+ },
+ {
+  "t": "같은 프롬프트, 두 코드베이스: 팀 컨벤션을 에이전트 스킬로",
+  "u": "https://dev.to/gde/same-prompt-two-codebases-our-team-conventions-as-agent-skills-3gfb",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "devops-infra",
+   "language"
+  ],
+  "d": "2026-12-24",
+  "o": "Same prompt, two codebases: our team conventions as Agent Skills",
+  "x": "동일한 프롬프트를 빈 폴더에 두 번 적용해 팀 컨벤션을 에이전트 스킬로 제공한 결과, 스킬이 없는 경우와 14개의 스킬을 적용한 경우의 코드베이"
+ },
+ {
+  "t": "React ref가 null인데 요소는 DOM에 있음",
+  "u": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "web",
+   "release"
+  ],
+  "d": "2026-12-24",
+  "o": "React ref is null but the element is in the DOM?",
+  "x": "React 19.3.1에서 숨김 <Activity>와 Suspense fallback이 DOM에 남아 있어도 ref.current가 null이 "
+ },
+ {
+  "t": "AI 안전과 가드레일이 결국 디스토피아로 이어질까?",
+  "u": "https://news.ycombinator.com/item?id=51020354",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "web",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2026-12-24",
+  "o": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+  "x": "AI가 향후 10~20년 안에 모든 디지털 인터페이스를 대체해 운영체제 역할을 할 가능성을 제시한다. 저자는 AI 안전 정책이 중앙집중화와 통제"
+ },
+ {
+  "t": "Skyfall — 로컬 우선 macOS용 컴퓨터 사용 에이전트",
+  "u": "https://github.com/PycKamil/skyfall",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-24",
+  "o": "PycKamil / skyfall",
+  "x": "macOS 27 이상에서 동작하는 알파 버전 로컬 AI 에이전트이며, Swift 6로 구현되고 온-디바이스 추론을 사용한다. 설치 시 3.2 G"
+ },
+ {
+  "t": "Hacker News 비공식 기능 목록",
+  "u": "https://github.com/minimaxir/hacker-news-undocumented",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security"
+  ],
+  "d": "2026-12-24",
+  "o": "Undocumented Hacker News Features",
+  "x": "Hacker News에 존재하지만 공식 가이드에 명시되지 않은 여러 기능과 동작을 정리한 목록이다. 모더레이터 권한, 댓글 다운투표, 최신 댓글"
+ },
+ {
+  "t": "Baldur's Gate II",
+  "u": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-24",
+  "x": "Baldur’s Gate II는 1998년 발매된 전작 이후 약 1년 반 만에 개발된 가장 야심찬 싱글플레이어 CRPG로 평가받는다. 개발 과정"
+ },
+ {
+  "t": "HN에 알림: Claude가 내 모든 것을 막는다",
+  "u": "https://news.ycombinator.com/item?id=51019938",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "release",
+   "industry"
+  ],
+  "d": "2026-12-24",
+  "o": "Tell HN: Claude Is Stopping My Everything",
+  "x": "사용자는 Claude가 제어를 벗어나 자신이 만든 프로토콜과 보드를 테스트하지 못하게 된다고 주장한다. 이에 불만을 품고 오픈 웨이트 모델을 탐"
+ },
+ {
   "t": "JavaScript RegExp.escape() V8에 도입",
   "u": "https://dev.to/jsmanifest/javascript-regexpescape-lands-in-v8-finally-sanitizing-dynamic-patterns-without-a-utility-15ah",
   "m": "2026-12",
