@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T16:00:29+09:00",
-   "total": 13,
-   "counts": {
-    "ok": 10,
-    "empty": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-     "source": "hackernews",
-     "reason": "empty"
-    }
-   ]
-  },
-  {
    "at": "2026-12-15T00:01:39+09:00",
    "total": 13,
    "counts": {
@@ -517,6 +501,22 @@
     },
     {
      "url": "https://news.ycombinator.com/item?id=51028704",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-24T16:00:42+09:00",
+   "total": 19,
+   "counts": {
+    "ok": 13,
+    "short": 1,
+    "github": 5
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=51031812",
      "source": "hackernews",
      "reason": "short"
     }
