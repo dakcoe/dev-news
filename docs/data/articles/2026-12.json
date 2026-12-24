@@ -1,5 +1,391 @@
 [
  {
+  "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+  "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798153095.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+  "link_status": "ok",
+  "ko_title": "dbshare.town에서 SQLite 데이터베이스 공유 (Datasette Advent Day 24)",
+  "summary": "dbshare.town은 AT Protocol을 이용해 SQLite 데이터베이스를 게시할 수 있는 서비스이다. 이 서비스는 Bluesky를 기반으로 하며, 운영자가 파일을 직접 호스팅할 필요가 없다. 또한 Datasette Lite와 통합되어 손쉽게 데이터베이스를 공유할 수 있다.",
+  "why": "데이터셋을 공유할 때 파일 호스팅 인프라를 직접 구축할 필요가 없다. AT 프로토콜 기반이라 운영자가 파일을 직접 저장하지 않아도 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "Cosmo / pectin",
+  "url": "https://github.com/Cosmo/pectin",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 872,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Cosmo/pectin"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 872,
+  "score": 61,
+  "image": "https://opengraph.githubassets.com/1/Cosmo/pectin",
+  "link_status": null,
+  "ko_title": "Cosmo / pectin 프로젝트",
+  "summary": "Pectin은 macOS 27.2.1을 라즈베리 파이 5·Compute Module 5·Raspberry Pi 500+에 직접 설치해 실행한다. 가상 머신 없이 자체 드라이브에서 부팅하며, USB와 GPIO는 정상 작동하고 UART·I제곱C·SPI는 진행 중이다. 현재 실험 단계이며, 사용자는 여분의 드라이브로 시작할 수 있다.",
+  "why": "macOS를 저가 하드웨어에 직접 구동해 개발·테스트 환경을 확장할 수 있다. 아직 실험 단계라 안정성에 제한이 있지만, 기존 가상 머신 방식보다 성능 이점이 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "source": "hackernews",
+  "upvotes": 369,
+  "comments": 173,
+  "published_at": 1798126971,
+  "discussion": "https://news.ycombinator.com/item?id=51039008",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "AMD RDNA3 GPU용 Metal 드라이버가 탑재된 Arm Hackintosh",
+  "summary": "Ampere Altra Max 128코어 CPU와 Thelio Astra 서버에 macOS를 네이티브로 부팅해 Arm 기반 Hackintosh를 구현했다. Raspberry Pi 5와 AMD RX 580·RX 6700 XT GPU에 맞춤형 Metal 드라이버를 적용해 LLM 토큰 생성 및 Metal 컴퓨팅 성능을 Apple 실리콘 대비 일부 우위로 보여준다. Xcode·iPhone 시뮬레이터, 120 Hz 듀얼 디스플레이, Rosetta 등 주요 macOS 기능을 일부 지원하지만, Apple 공식 지원이 없고 SIP 비활성화 등 제약이 있다.",
+  "why": "Arm 기반 Hackintosh는 Apple Silicon이 아닌 일반 Arm 서버에서 macOS를 구동해 AMD GPU로 LLM 추론을 수행할 수 있게 한다. Apple TV나 메시지 등 일부 서비스는 여전히 지원되지 않으므로 해당 기능이 필수인 환경에서는 제한적이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "Santa's route through eleven DigitalOcean regions",
+  "url": "https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 12,
+  "comments": 2,
+  "published_at": 1798136389.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8"
+  ],
+  "cross_source_count": 1,
+  "score": 56,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5sy2tbza391q39qj31iz.png",
+  "link_status": "ok",
+  "ko_title": "산타의 디지털오션 11개 지역 경로",
+  "summary": "산타가 토론토를 시작·종료점으로 11개 디지털오션 지역에 작은 Droplet을 배치해 경로 순서가 네트워크 지연에 미치는 영향을 실험했다. 각 Droplet은 1 vCPU·1 GB Ubuntu 24.04 환경이며, 80줄 파이썬 스크립트가 TCP 포트에서 요청을 받아 다음 지역으로 전달한다. 1 KB 편지와 10 MB 데이터를 전송하며, 5가지 경로(알파벳 순, 가장 가까운 다음, 자정 기준 등)를 비교했다.",
+  "why": "네트워크 지연 측정 시 경로 순서가 전체 처리 시간에 미치는 영향을 정량적으로 비교할 수 있다. 멀티리전 배포 구조의 성능 최적화 시 단순 알파벳 순서보다 지리적 근접성을 고려한 라우팅이 유리함을 확인한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "language"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "Build in Public: Lessons From Shipping 3 Micro-APIs on RapidAPI",
+  "url": "https://dev.to/startupcafe/build-in-public-lessons-from-shipping-3-micro-apis-on-rapidapi-2pa9",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 14,
+  "comments": 6,
+  "published_at": 1798130404.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/build-in-public-lessons-from-shipping-3-micro-apis-on-rapidapi-2pa9"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6zx27qaps5lq6gd9txhh.png",
+  "link_status": "ok",
+  "ko_title": "Build in Public: RapidAPI에 마이크로 API 3개 배포한 교훈",
+  "summary": "세 개의 마이크로 API(이커머스·회계 포맷 변환, 이메일·리드 정리, PDF 인보이스 추출)를 RapidAPI에 공개하고 각각의 구현 난관과 설계 선택을 정리했다. 각 API는 단일 기능에 집중해 빠른 응답과 경량 호스팅을 목표로 했다. 글에서는 좁은 범위, 명확한 문서, 인프라 최소화가 개발 효율을 높인다고 강조한다.",
+  "why": "단일 기능에 집중하는 마이크로 API 설계는 백엔드 개발 시 테스트와 문서화 부담을 줄여준다. API 문서의 명확성이 호출자의 채택 여부를 좌우하므로 샘플 페이로드와 엣지 케이스 설명을 우선시해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "devops-infra",
+   "industry"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "future-agi / future-agi",
+  "url": "https://github.com/future-agi/future-agi",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 900,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/future-agi/future-agi"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 900,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/future-agi/future-agi",
+  "link_status": null,
+  "ko_title": "future-agi / future-agi",
+  "summary": "Future AGI는 에이전트의 실행 기록, 평가 및 시뮬레이션을 활용해 에이전트를 스스로 개선하는 인프라를 제공한다. 오픈 소스이며 자체 호스팅이 가능하다. Docker 이미지와 Python·npm 패키지 형태로 배포된다.",
+  "why": "에이전트 실행 기록과 평가 데이터를 개선 루프로 활용하는 구조다. 자체 호스팅이 가능해 데이터 주권을 유지하면서 에이전트 품질을 관리할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-safety",
+   "research",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "AI Dev: Specs Don't Work",
+  "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 15,
+  "comments": 9,
+  "published_at": 1798128742.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zd3unab66t93f0lurgf.png",
+  "link_status": "ok",
+  "ko_title": "AI Dev: 사양은 통하지 않는다",
+  "summary": "저자는 AI 에이전트를 활용한 개발 과정에서 사양 기반 워터폴 방식이 실효성이 없다고 주장한다. 기존에 Kiro의 사양 중심 개발을 시도했지만 CI/CD 파손과 사양 미준수 문제를 겪었다. 최신 모델에서는 계획 모드 사용을 최소화하고, 반복적 탐색을 통해 요구사항을 도출한다.",
+  "why": "사양 기반 워터폴 방식은 CI/CD 파손과 요구사항 미준수 문제를 일으킨다. 최신 모델에서는 계획 모드 의존도를 낮추고 반복적 탐색으로 요구사항을 도출해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "devops-infra"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "Embroidery Samurai Meets Crochet Fox Wizard: Building a 98-Second Mixed-Media AI Animation with Nano Banana 3 & Veo 3.1 Fast",
+  "url": "https://dev.to/gde/embroidery-samurai-meets-crochet-fox-wizard-building-a-98-second-mixed-media-ai-animation-with-35n0",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1798133474.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/embroidery-samurai-meets-crochet-fox-wizard-building-a-98-second-mixed-media-ai-animation-with-35n0"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FRobinaMirbahar%2Fembroidery-samurai-nano-banana-veo%2Fmain%2Fassets%2Fcover_thumbnail_hd.png",
+  "link_status": "ok",
+  "ko_title": "Embroidery Samurai Meets Crochet Fox Wizard: 98초 혼합 미디어 AI 애니메이션 제작",
+  "summary": "Nano Banana 3와 Veo 3.1 Fast를 결합해 60초 연속 무컷 혼합 미디어 애니메이션을 만든다. 프로젝트는 Google Gemini와 Vertex AI 파이프라인을 사용하며, 전체 코드와 자산이 GitHub에 공개돼 있다.",
+  "why": "Nano Banana 3와 Veo 3.1 Fast를 조합해 60초 연속 무컷 영상을 만드는 파이프라인이 공개됐다. Google Gemini와 Vertex AI를 다루는 개발자는 GitHub의 코드를 바로 재사용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "My account got suspended, because of my own tool 😢",
+  "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 54,
+  "comments": 53,
+  "published_at": 1798126737.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7"
+  ],
+  "cross_source_count": 1,
+  "score": 42,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F96xf8ta8t16fuj3dlpgf.png",
+  "link_status": "ok",
+  "ko_title": "내 계정이 내 도구 때문에 정지되었습니다",
+  "summary": "VS Code 확장 ReptClip와 브라우저 자동 붙여넣기 도구를 사용해 챗봇에 빠르게 프롬프트를 보냈지만 DeepSeek와 Gemini에서 자동화 정책 위반으로 계정이 정지되었습니다. 자동화 도구 사용 시 각 서비스의 이용 약관을 확인해야 합니다.",
+  "why": "브라우저 확장으로 챗봇에 프롬프트를 자동 전송하면 각 서비스의 자동화 정책 위반으로 계정이 정지될 수 있다. 수동 복사·붙여넣기는 허용되지만 자동 제출 도구는 이용 약관을 반드시 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "web"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "url": "https://github.com/openai/codex/issues/70477",
+  "source": "hackernews",
+  "upvotes": 396,
+  "comments": 160,
+  "published_at": 1798142533,
+  "discussion": "https://news.ycombinator.com/item?id=51042083",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/openai/codex/issues/70477"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://opengraph.githubassets.com/55b27b59fa1e827643395551ab56d417d88c6e82706d222c95b2825ceeff6023/openai/codex/issues/70477",
+  "link_status": "ok",
+  "ko_title": "OpenAI Codex, 이제 MIDI·악보·코드로 원본 음악 작곡 거부",
+  "summary": "OpenAI Codex가 새 Sound 통합으로 인해 MIDI·악보·코드 형태의 원본 음악 작곡을 거부한다. 사용자는 Sound 플러그인을 비활성화해도 직접 MIDI 생성 기능을 복구할 수 없으며, 대신 wav 음성 생성 후 전사 시도를 한다. 이 문제는 Codex CLI 0.179.0, Astra-6.3 모델에서 보고됐다.",
+  "why": "Codex CLI 0.179.0에서 MIDI 작곡 기능이 사라졌다. Sound 플러그인을 비활성화해도 직접 생성이 막혀 있다. wav 변환으로 대체해야 하는 워크플로가 생겼다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-coding",
+   "dev-tools",
+   "release"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "An Ode to Header Files",
+  "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+  "source": "hackernews",
+  "upvotes": 82,
+  "comments": 60,
+  "published_at": 1798137237,
+  "discussion": "https://news.ycombinator.com/item?id=51041097",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "헤더 파일에 대한 송가",
+  "summary": "헤더 파일을 별도 파일로 두는 전통적인 C·C++ 방식이 현대 언어에서는 거의 사라졌지만, 저자는 이를 다시 도입해야 한다고 주장한다. 헤더 파일이 제공하는 선언·구현 분리의 장점을 설명하고, 최신 언어들이 이를 어떻게 부분적으로 구현하고 있는지 예시를 든다.",
+  "why": "백엔드 개발 시 공개 인터페이스와 내부 구현을 파일 단위로 분리하면 API 계약의 변경 범위를 명확히 가릴 수 있다. 단일 파일 구조에서는 공개 함수와 내부 헬퍼가 섞여 있어 외부에 노출할 선언만 빠르게 확인하기 어렵다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "language"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
+  "title": "Tell HN: Merry Christmas",
+  "url": "https://news.ycombinator.com/item?id=51039205",
+  "source": "hackernews",
+  "upvotes": 710,
+  "comments": 226,
+  "published_at": 1798127906,
+  "discussion": "https://news.ycombinator.com/item?id=51039205",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51039205"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Tell HN: 메리 크리스마스",
+  "summary": "",
+  "why": "백엔드나 AI 개발 업무와 직접적인 연관성이 없어 확인하거나 조치할 사항이 없다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-25T08:00:08.832156+09:00",
+  "batch_label": "12월 25일 08:00"
+ },
+ {
   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
   "url": "https://www.fermionresearch.com/research/neutrino-2/",
   "source": "hackernews",
