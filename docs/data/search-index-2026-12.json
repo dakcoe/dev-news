@@ -1,5 +1,196 @@
 [
  {
+  "t": "Neutrino-2: 4.8 GB에 26 억 파라미터 추론 모델",
+  "u": "https://www.fermionresearch.com/research/neutrino-2/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "research",
+   "hardware",
+   "science",
+   "showcase"
+  ],
+  "d": "2026-12-25",
+  "o": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "x": "Neutrino-2는 26.4 억 파라미터 모델을 4.8 GB로 압축해 16-bit 가중치 대비 11배 작게 만들었다. 9개 벤치마크에서 원본 "
+ },
+ {
+  "t": "Docker가 디스크를 잡아먹고 있습니다. 안전하게 삭제할 수 있는 항목",
+  "u": "https://dev.to/necoz/docker-is-eating-your-disk-heres-whats-safe-to-delete-2548",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "dev-tools",
+   "devops-infra"
+  ],
+  "d": "2026-12-25",
+  "o": "Docker Is Eating Your Disk. Here's What's Safe to Delete",
+  "x": "Docker 이미지, 볼륨, 빌드 캐시가 디스크를 차지한다는 점을 강조한다. Colima Desk 앱을 이용해 이미지와 볼륨을 시각적으로 확인하"
+ },
+ {
+  "t": "anthropics / sandbox-runtime",
+  "u": "https://github.com/anthropics/sandbox-runtime",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "devops-infra",
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-25",
+  "x": "OS 수준에서 파일시스템·네트워크 제한을 적용하는 경량 샌드박스 도구가 공개되었습니다. macOS의 sandbox-exec와 Linux의 bub"
+ },
+ {
+  "t": "pydantic / monty",
+  "u": "https://github.com/pydantic/monty",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "security",
+   "language",
+   "open-source"
+  ],
+  "d": "2026-12-25",
+  "x": "AI가 만든 코드를 안전하게 실행하는 Rust 기반 Python 샌드박스인 Monty가 공개되었습니다. OSS 형태로 pip 패키지(pydant"
+ },
+ {
+  "t": "AI 에이전트가 공개 README를 망치지 않게 하라 (수정 스킬 구축)",
+  "u": "https://dev.to/necoz/show-dev-stop-letting-ai-agents-ruin-your-public-readmes-i-built-a-skill-to-fix-it-53id",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "devops-infra",
+   "open-source",
+   "science",
+   "showcase"
+  ],
+  "d": "2026-12-25",
+  "o": "Show DEV: Stop Letting AI Agents Ruin Your Public READMEs (I Built a Skill to Fix It)",
+  "x": "공개 README를 자동 생성하도록 AI에 요청하면 배포 단계와 가짜 배너 등 부적절한 내용이 포함된 긴 문서가 생성된다. 이를 방지하기 위해 "
+ },
+ {
+  "t": "AI 침투파이프인가된 웹 보안 평가 도구킷",
+  "u": "https://github.com/khang99kl/ai-pentest",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "web",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "d": "2026-12-25",
+  "o": "khang99kl / ai-pentest",
+  "x": "AI 침투는 Python 기반 웹 보안 평가 도구킷으로, 수동 검사, SPA·JS AST 분석, 파라미터 퍼징, OpenAPI 테스트, 권한 상"
+ },
+ {
+  "t": "localtonet / elio — 빠른 터미널·SSH·원격 데스크톱 클라이언트",
+  "u": "https://github.com/localtonet/elio",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "security",
+   "dev-tools",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2026-12-25",
+  "o": "localtonet / elio",
+  "x": "Elio는 Windows, macOS, Linux, iOS, Android를 모두 지원하는 네이티브 터미널·SSH·원격 데스크톱 클라이언트다. "
+ },
+ {
+  "t": "파이썬 파일 잠금 프로그램 만들기",
+  "u": "https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "security",
+   "language",
+   "showcase"
+  ],
+  "d": "2026-12-25",
+  "o": "How I made a Python file locker that fights back",
+  "x": "ATLOCK은 Windows용 파이썬 단일 파일 암호화 앱으로 AES-256-GCM과 Argon2id를 사용한다. 재부팅 후에도 동작하는 락아웃"
+ },
+ {
+  "t": "Jensen Huang, 엔비디아가 이제 최전선 AI 모델 기업이 될 것이라고 말함",
+  "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "hardware",
+   "industry"
+  ],
+  "d": "2026-12-25",
+  "o": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "x": "엔비디아는 언어 외에도 물리 AI, 로봇, 바이오, 교통 등 5개 분야에서 오픈 모델을 출시하고, 그 중 4개 분야에서 선두를 주장한다. Nem"
+ },
+ {
+  "t": "네덜란드에서 메타 안경 즉시 금지",
+  "u": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [],
+  "d": "2026-12-25",
+  "o": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+  "x": "네덜란드 암스테르담 지방 법원이 메타와 에실로룩오티카의 메타 안경 판매를 금지하고, 안경으로 녹화된 영상·음성 자료를 메타 서버에서 처리하지 못"
+ },
+ {
+  "t": "OpenIHU",
+  "u": "https://github.com/x119/OpenIHU",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "dev-tools",
+   "open-source"
+  ],
+  "d": "2026-12-25",
+  "o": "x119 / OpenIHU",
+  "x": "Volvo가 SPA1 Sensus 플랫폼의 여러 연결 앱을 중단하면서, OpenIHU 커뮤니티가 해당 기능을 대체하고 새로운 앱을 개발하기 위해"
+ },
+ {
+  "t": "조용한 스캐너는 고정된 버그가 아니다. AI 수정기에 폭발 반경 예산을 부여하라",
+  "u": "https://dev.to/cyclopt_dimitrisk/a-quiet-scanner-is-not-a-fixed-bug-give-your-ai-fixer-a-blast-radius-budget-7p3",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "security"
+  ],
+  "d": "2026-12-25",
+  "o": "A quiet scanner is not a fixed bug. Give your AI fixer a blast-radius budget.",
+  "x": "자동 복구 데모는 스캐너가 경고를 표시하고 AI가 패치를 제안해 경고가 사라지는 것으로만 보여준다. 실제 운영에서는 경고가 사라졌다고 해서 취약"
+ },
+ {
+  "t": "다음 Lekha 업데이트 내부 살펴보기: 영지식 암호, DEK 회전, 커뮤니티 질문",
+  "u": "https://dev.to/hynaweb/inside-the-next-lekha-update-zero-knowledge-crypto-dek-rotation-and-a-question-for-the-community-21m6",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "security",
+   "web",
+   "release",
+   "career-culture"
+  ],
+  "d": "2026-12-25",
+  "o": "Inside the Next Lekha Update: Zero-Knowledge Crypto, DEK Rotation, and a Question for the Community",
+  "x": "Lekha는 모바일 환경에서도 엔터프라이즈 수준 보안을 제공하도록 암호화 엔진을 전면 개편했다. 로그인 시 256비트 AES-GCM DEK를 브"
+ },
+ {
   "t": "MLflow – 오픈소스 AI 엔지니어링 플랫폼",
   "u": "https://github.com/mlflow/mlflow",
   "m": "2026-12",
