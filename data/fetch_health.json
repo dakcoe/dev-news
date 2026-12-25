@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T16:00:37+09:00",
-   "total": 18,
-   "counts": {
-    "ok": 16,
-    "github": 2
-   },
-   "failures": []
-  },
-  {
    "at": "2026-12-16T00:00:51+09:00",
    "total": 17,
    "counts": {
@@ -530,6 +521,28 @@
    "failures": [
     {
      "url": "https://news.ycombinator.com/item?id=51039205",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-25T16:00:34+09:00",
+   "total": 12,
+   "counts": {
+    "ok": 8,
+    "robots": 1,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://status.zerotier.com/posts/details/PEAUZTB",
      "source": "hackernews",
      "reason": "short"
     }

@@ -1,5 +1,355 @@
 [
  {
+  "title": "What's New in Ruby 4.1",
+  "url": "https://nithinbekal.com/posts/ruby-4-1/",
+  "source": "hackernews",
+  "upvotes": 104,
+  "comments": 29,
+  "published_at": 1798167534,
+  "discussion": "https://news.ycombinator.com/item?id=51045612",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://nithinbekal.com/posts/ruby-4-1/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
+  "link_status": "ok",
+  "ko_title": "Ruby 4.1의 새로운 기능",
+  "summary": "Ruby 4.1.0이 오늘 출시돼 표준 라이브러리 메서드와 성능 개선이 추가됐다. ZJIT이 프로덕션 수준이 되어 YJIT보다 일부 벤치마크에서 앞서며, Ractor가 Rails 앱에서 실험적으로 사용 가능해졌다. 오류 표시용 gem이 지연 로드돼 부팅 속도가 3.8배 빨라졌다. 메서드 매개변수에 뒤쪽 콤마가 허용돼 코드 변경 시 diff가 깔끔해진다.",
+  "why": "ZJIT가 프로덕션 수준에 도달해 YJIT와 성능 비교 후 워크로드에 맞는 컴파일러를 선택해야 한다. Ractor는 Rails 앱에서 실험적으로 사용 가능하지만 복잡한 앱에서는 아직 안정적이지 않다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "release"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "How We Upgraded Our MCP Server Tool Descriptions for Glama TDQS (with Exact Before/After JSON Schema)",
+  "url": "https://dev.to/applecore2002sketch/how-we-upgraded-our-mcp-server-tool-descriptions-for-glama-tdqs-with-exact-beforeafter-json-230n",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 2,
+  "comments": 4,
+  "published_at": 1798173098.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/applecore2002sketch/how-we-upgraded-our-mcp-server-tool-descriptions-for-glama-tdqs-with-exact-beforeafter-json-230n"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxrnbn96r4tuu6uph63yr.png",
+  "link_status": "ok",
+  "ko_title": "MCP 서버 도구 설명을 업그레이드한 방법 (전후 JSON 스키마)",
+  "summary": "기존 도구 설명이 모델에게 필요한 입력 형식·출력·호출 조건을 명시하지 않아 잘못된 호출이 발생했다. 글에서는 locafact-render-mcp에서 모든 도구 설명을 한 규칙에 맞춰 재작성한 전후 JSON 스키마와 적용 규칙, 복사 가능한 체크리스트를 제공한다. 새 설명은 모델이 문서를 보지 않아도 올바른 호출과 거부를 할 수 있도록 설계되었다.",
+  "why": "MCP 서버 도구 설명에 입력 형식과 호출 조건을 명시해야 에이전트가 잘못된 호출을 줄인다. 40개 이상의 도구가 등록된 환경에서 설명이 불명확하면 로그에 오류가 남지 않고 도구 사용이 중단된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "source": "hackernews",
+  "upvotes": 1384,
+  "comments": 485,
+  "published_at": 1798053465,
+  "discussion": "https://news.ycombinator.com/item?id=51027595",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+  "link_status": "ok",
+  "ko_title": "오픈소스 AI 지지자들, 워싱턴에서 싸움 준비",
+  "summary": "오픈소스 AI 옹호 연합이 미국 의회에 교육·입법 대응을 목표로 조직을 구성하고 있다. 주요 참여자는 Hugging Face, Mozilla, Finney Foundation 등이며, TRACE 법안 등 특정 AI 모델 검증 요구 법안을 반대한다. 이들은 입법자 대상 사이버보안 정상회담 등으로 직접 영향력을 확대하려 한다.",
+  "why": "오픈소스 AI 모델 배포 플랫폼을 운영하거나 활용한다면, 미국 의회의 규제 입법 동향을 주시해야 한다. 특정 국가의 모델 업로드 시 신원 확인을 요구하는 법안이 통과되면 서비스 이용 조건이 바뀔 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "open-source"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "Your Kubernetes Pods Are Running. Why Is Your Application Still Down?",
+  "url": "https://dev.to/yash_sonawane25/your-kubernetes-pods-are-running-why-is-your-application-still-down-2gh4",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 5,
+  "comments": 4,
+  "published_at": 1798167420.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/yash_sonawane25/your-kubernetes-pods-are-running-why-is-your-application-still-down-2gh4"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkb9uz77d4xjwnm2voty5.png",
+  "link_status": "ok",
+  "ko_title": "쿠버네티스 파드가 실행 중인데 애플리케이션이 안 뜨는 이유",
+  "summary": "배포는 두 개의 레플리카가 준비됐고 파드도 실행 중이지만 서비스가 올바르게 매핑되지 않아 애플리케이션에 접근할 수 없는 상황을 설명한다. 의도적으로 잘못된 Service selector를 넣어 문제를 재현하고, 요청 흐름을 따라가며 원인을 찾는 과정을 보여준다.",
+  "why": "파드 상태만 확인하면 서비스 매핑 오류를 놓치므로 요청 흐름 전체를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "On-Device Semantic Retrieval with MediaPipe UniversalEmbedder and Gemma 4",
+  "url": "https://dev.to/gde/on-device-semantic-retrieval-with-mediapipe-universalembedder-and-gemma-4-10b0",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 4,
+  "comments": 2,
+  "published_at": 1798173796.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/on-device-semantic-retrieval-with-mediapipe-universalembedder-and-gemma-4-10b0"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frtje5akzqrn0b7ml61dm.jpg",
+  "link_status": "ok",
+  "ko_title": "디바이스 내 의미 검색: MediaPipe UniversalEmbedder와 Gemma 4 활용",
+  "summary": "기존 오프라인 개인 재무 도우미는 전체 지출 데이터를 4096 토큰 컨텍스트에 프라임해 속도가 느려졌고 잡음이 섞였다. 이번 업데이트에서는 Gemma 4가 검색 대상 핵심을 추출하고 MediaPipe UniversalEmbedder와 EmbeddingGemma 2(270M)가 런타임에 매칭 레코드를 필터링한다. 이를 위해 @mediapipe/tasks-retrieval 패키지를 설치하고 WASM 자산을 로컬에 캐시해 브라우저에서 오프라인으로 임베딩·코사인 유사도 계산이 가능하도록 구성한다.",
+  "why": "브라우저에서 4096 토큰 전체를 주입하던 방식과 달리, 검색 대상만 추출해 필터링한다. 이로써 특정 항목 질의 시 추론 속도가 빨라지고 불필요한 노이즈가 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "web",
+   "backend-data",
+   "language"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "Backdoor in upstream anacron since Dec 2025",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "source": "hackernews",
+  "upvotes": 470,
+  "comments": 129,
+  "published_at": 1798141685,
+  "discussion": "https://news.ycombinator.com/item?id=51041924",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+  ],
+  "cross_source_count": 1,
+  "score": 56,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "upstream anacron에 백도어 존재 (2025년 12월부터)",
+  "summary": "Debian 패키지 감사에서 anacron 2.3-46~2.3-53 버전에 백도어가 삽입된 것이 발견되었다. 해당 백도어는 특정 SHA-256 해시와 일치하는 4KB 파일이 존재하면 루트 권한으로 실행된다. 백도어는 readtab.c에 추가된 오류 메시지 배열에 숨겨져 있다.",
+  "why": "Debian 기반 환경에서 anacron 2.3-46부터 2.3-53 버전을 쓰고 있다면 즉시 업데이트를 확인해야 한다. 해당 버전을 사용하는 서버에서 /tmp 디렉토리에 4KB 크기의 파일이 생성되면 루트 권한으로 악성 코드가 실행될 위험이 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "xingrui7878-crypto / LokoSpace-AI-Desktop",
+  "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 484,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 484,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "link_status": null,
+  "ko_title": "LokoSpace AI 데스크톱",
+  "summary": "LokoSpace는 기업용 Forward Deployed Engineering 팀을 위한 AI 플러그인 플랫폼을 오픈소스로 제공한다. Node.js 22+ 환경에서 플러그인을 개발·테스트하고, 자체 마켓플레이스 또는 사설 배포를 통해 라이선스·구독 형태로 판매할 수 있다. 현재 데스크톱 버전 2.5.0과 17개의 비즈니스 사용 사례, 12개의 플러그인 예제가 포함되어 있다.",
+  "why": "Node.js 22+ 환경에서 AI 플러그인을 개발하고 사설 배포까지 가능한 오픈소스 도구다. 기업용 에이전트 워크플로를 플러그인으로 패키징해 라이선스나 구독 형태로 판매할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "devops-infra",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "We're Using StoreString on the Wire Here",
+  "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 3,
+  "published_at": 1798157833.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg",
+  "link_status": "ok",
+  "ko_title": "StoreString을 와이어 포맷으로 사용하기",
+  "summary": "StoreString은 Smalltalk-80의 #storeString와 !청크 프레이밍을 기반으로 만든 크로스-언어 스트리밍 로그 포맷이다. 기존 JSON 방식이 복잡한 메타데이터와 베이스64 인코딩을 요구하는 문제를 해결한다. 현재 AI 에이전트 워크플로우의 체크포인트와 크래시 복구에 적용 사례가 제시된다.",
+  "why": "AI 에이전트 워크플로우의 체크포인트와 크래시 복구 시 JSON의 베이스64 인코딩 부담을 덜 수 있다. 인코딩이 필요한 바이너리 데이터를 포함하는 스트리밍 로그를 작성할 때 대안으로 검토할 만하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "A bot restarted 354 times overnight, and every check said it was fine",
+  "url": "https://dev.to/mamalubitlal/a-bot-restarted-354-times-overnight-and-every-check-said-it-was-fine-66p",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 0,
+  "comments": 9,
+  "published_at": 1798171461.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/mamalubitlal/a-bot-restarted-354-times-overnight-and-every-check-said-it-was-fine-66p"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ajkkq82hhh7lybsby53.png",
+  "link_status": "ok",
+  "ko_title": "봇이 밤새 354번 재시작됐지만 모든 체크는 정상이라고 표시",
+  "summary": "Discord 개발자 포털에서 권한 인텐트를 활성화하지 않아 봇이 시작에 실패하고 systemd가 반복 재시작했다. 기존 “봇이 살아있는가” 체크는 프로세스가 실행 중인지만 확인해 문제를 놓쳤다. 제안된 방법은 일정 시간 내 재시작 횟수를 모니터링해 비정상적인 루프를 탐지한다.",
+  "why": "systemctl is-active만으로는 재시작 루프를 잡지 못한다. 15분 내 재시작 횟수를 추적하는 모니터링을 추가해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "farmerjiang / Cyber-Museum-Zihan-Meng",
+  "url": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 719,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 719,
+  "score": 20,
+  "image": "https://opengraph.githubassets.com/1/farmerjiang/Cyber-Museum-Zihan-Meng",
+  "link_status": null,
+  "ko_title": "farmerjiang / Cyber-Museum-Zihan-Meng",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "open-source"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
+  "title": "Zerotier Data Security Incident",
+  "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+  "source": "hackernews",
+  "upvotes": 72,
+  "comments": 35,
+  "published_at": 1798166967,
+  "discussion": "https://news.ycombinator.com/item?id=51045551",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://status.zerotier.com/posts/details/PEAUZTB"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Zerotier 데이터 보안 사고",
+  "summary": "",
+  "why": "Zerotier를 백엔드 네트워크 구성에 쓰는 경우 이번 데이터 보안 사고로 인한 서비스 중단이나 데이터 유출 가능성을 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-25T16:00:04.542525+09:00",
+  "batch_label": "12월 25일 16:00"
+ },
+ {
   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
   "source": "rss",

@@ -1,5 +1,152 @@
 [
  {
+  "t": "Ruby 4.1의 새로운 기능",
+  "u": "https://nithinbekal.com/posts/ruby-4-1/",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "research",
+   "release"
+  ],
+  "d": "2026-12-25",
+  "o": "What's New in Ruby 4.1",
+  "x": "Ruby 4.1.0이 오늘 출시돼 표준 라이브러리 메서드와 성능 개선이 추가됐다. ZJIT이 프로덕션 수준이 되어 YJIT보다 일부 벤치마크에서"
+ },
+ {
+  "t": "MCP 서버 도구 설명을 업그레이드한 방법 (전후 JSON 스키마)",
+  "u": "https://dev.to/applecore2002sketch/how-we-upgraded-our-mcp-server-tool-descriptions-for-glama-tdqs-with-exact-beforeafter-json-230n",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "dev-tools",
+   "backend-data"
+  ],
+  "d": "2026-12-25",
+  "o": "How We Upgraded Our MCP Server Tool Descriptions for Glama TDQS (with Exact Before/After JSON Schema)",
+  "x": "기존 도구 설명이 모델에게 필요한 입력 형식·출력·호출 조건을 명시하지 않아 잘못된 호출이 발생했다. 글에서는 locafact-render-mc"
+ },
+ {
+  "t": "오픈소스 AI 지지자들, 워싱턴에서 싸움 준비",
+  "u": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "security",
+   "open-source"
+  ],
+  "d": "2026-12-25",
+  "o": "Open-source AI backers are organizing for a Washington fight",
+  "x": "오픈소스 AI 옹호 연합이 미국 의회에 교육·입법 대응을 목표로 조직을 구성하고 있다. 주요 참여자는 Hugging Face, Mozilla, "
+ },
+ {
+  "t": "쿠버네티스 파드가 실행 중인데 애플리케이션이 안 뜨는 이유",
+  "u": "https://dev.to/yash_sonawane25/your-kubernetes-pods-are-running-why-is-your-application-still-down-2gh4",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "devops-infra"
+  ],
+  "d": "2026-12-25",
+  "o": "Your Kubernetes Pods Are Running. Why Is Your Application Still Down?",
+  "x": "배포는 두 개의 레플리카가 준비됐고 파드도 실행 중이지만 서비스가 올바르게 매핑되지 않아 애플리케이션에 접근할 수 없는 상황을 설명한다. 의도적"
+ },
+ {
+  "t": "디바이스 내 의미 검색: MediaPipe UniversalEmbedder와 Gemma 4 활용",
+  "u": "https://dev.to/gde/on-device-semantic-retrieval-with-mediapipe-universalembedder-and-gemma-4-10b0",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "llm",
+   "research",
+   "web",
+   "backend-data",
+   "language"
+  ],
+  "d": "2026-12-25",
+  "o": "On-Device Semantic Retrieval with MediaPipe UniversalEmbedder and Gemma 4",
+  "x": "기존 오프라인 개인 재무 도우미는 전체 지출 데이터를 4096 토큰 컨텍스트에 프라임해 속도가 느려졌고 잡음이 섞였다. 이번 업데이트에서는 Ge"
+ },
+ {
+  "t": "upstream anacron에 백도어 존재 (2025년 12월부터)",
+  "u": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security"
+  ],
+  "d": "2026-12-25",
+  "o": "Backdoor in upstream anacron since Dec 2025",
+  "x": "Debian 패키지 감사에서 anacron 2.3-46~2.3-53 버전에 백도어가 삽입된 것이 발견되었다. 해당 백도어는 특정 SHA-256 "
+ },
+ {
+  "t": "LokoSpace AI 데스크톱",
+  "u": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "devops-infra",
+   "language",
+   "open-source",
+   "release"
+  ],
+  "d": "2026-12-25",
+  "o": "xingrui7878-crypto / LokoSpace-AI-Desktop",
+  "x": "LokoSpace는 기업용 Forward Deployed Engineering 팀을 위한 AI 플러그인 플랫폼을 오픈소스로 제공한다. Node."
+ },
+ {
+  "t": "StoreString을 와이어 포맷으로 사용하기",
+  "u": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent"
+  ],
+  "d": "2026-12-25",
+  "o": "We're Using StoreString on the Wire Here",
+  "x": "StoreString은 Smalltalk-80의 #storeString와 !청크 프레이밍을 기반으로 만든 크로스-언어 스트리밍 로그 포맷이다. "
+ },
+ {
+  "t": "봇이 밤새 354번 재시작됐지만 모든 체크는 정상이라고 표시",
+  "u": "https://dev.to/mamalubitlal/a-bot-restarted-354-times-overnight-and-every-check-said-it-was-fine-66p",
+  "m": "2026-12",
+  "s": "devto",
+  "g": [],
+  "d": "2026-12-25",
+  "o": "A bot restarted 354 times overnight, and every check said it was fine",
+  "x": "Discord 개발자 포털에서 권한 인텐트를 활성화하지 않아 봇이 시작에 실패하고 systemd가 반복 재시작했다. 기존 “봇이 살아있는가” 체"
+ },
+ {
+  "t": "farmerjiang / Cyber-Museum-Zihan-Meng",
+  "u": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+  "m": "2026-12",
+  "s": "github",
+  "g": [
+   "security",
+   "open-source"
+  ],
+  "d": "2026-12-25"
+ },
+ {
+  "t": "Zerotier 데이터 보안 사고",
+  "u": "https://status.zerotier.com/posts/details/PEAUZTB",
+  "m": "2026-12",
+  "s": "hackernews",
+  "g": [
+   "security"
+  ],
+  "d": "2026-12-25",
+  "o": "Zerotier Data Security Incident"
+ },
+ {
   "t": "dbshare.town에서 SQLite 데이터베이스 공유 (Datasette Advent Day 24)",
   "u": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
   "m": "2026-12",
