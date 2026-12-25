@@ -1,5 +1,386 @@
 [
  {
+  "title": "Symbolia-Assurance / hybrid-cls-v2",
+  "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 659,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 659,
+  "score": 71,
+  "image": "https://opengraph.githubassets.com/1/Symbolia-Assurance/hybrid-cls-v2",
+  "link_status": null,
+  "ko_title": "Symbolia-Assurance / 하이브리드 CLS-v2",
+  "summary": "hybrid_cls_v2는 PyTorch와 선택적 순수 표준 Rust 구현으로 O(1) 상수 메모리 KV-캐시를 제공한다. 4k-128k 토큰까지 27.19 MiB 메모리로 35B 모델을 48 GB GPU에서 실행한다. 긴 컨텍스트 LLM 작업(코딩, 문서 QA, 다국어 등)에 적합하며, 라이선스는 MITNC-1.0이다.",
+  "why": "35B 모델을 48GB GPU에서 128k 토큰까지 실행할 때 KV 캐시 메모리를 27.19 MiB로 고정한다. 긴 컨텍스트 작업에서 메모리 증폭 문제를 해결하는 대안으로 검토할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "Freenet 1.0",
+  "url": "https://freenet.org/about/news/freenet-1-0/",
+  "source": "hackernews",
+  "upvotes": 535,
+  "comments": 170,
+  "published_at": 1798221716,
+  "discussion": "https://news.ycombinator.com/item?id=51052051",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://freenet.org/about/news/freenet-1-0/"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://freenet.org/images/og-card.png",
+  "link_status": "ok",
+  "ko_title": "Freenet 1.0 출시",
+  "summary": "Freenet이 1년간 베타 운영을 마치고 정식 1.0 버전을 공개했다. 이 분산 네트워크는 서버 없이 실시간 웹 애플리케이션을 구축할 수 있게 하며, 사용자들이 노드로서 대역폭·스토리지·처리 능력을 제공한다. 현재 River, Fora, FreeChess 등 다양한 앱이 운영 중이며, Atlas 디렉터리를 통해 180여 개 앱을 탐색할 수 있다.",
+  "why": "서버 없이 실시간 웹 앱을 구축할 수 있는 환경이 열렸다. 기존 백엔드 인프라 없이 노드 네트워크만으로 앱을 배포할 수 있다. 아직 실험 단계이므로 안정성 문제는 남아 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "Security Groups vs NACLs: rompí mi VPC tres veces para ver la diferencia en Flow Logs",
+  "url": "https://dev.to/aws-builders/security-groups-vs-nacls-rompi-mi-vpc-tres-veces-para-ver-la-diferencia-en-flow-logs-4m4d",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 1,
+  "comments": 3,
+  "published_at": 1798228947.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aws-builders/security-groups-vs-nacls-rompi-mi-vpc-tres-veces-para-ver-la-diferencia-en-flow-logs-4m4d"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46fui6qjn4ht80noqyw0.jpg",
+  "link_status": "ok",
+  "ko_title": "Security Groups와 NACL 비교: VPC를 세 번 부숴서 Flow Logs 차이 확인",
+  "summary": "저자는 새 인스턴스에 퍼블릭 IP를 할당한 뒤 세 가지 방식(보안 그룹, 출력 포트가 없는 NACL, 입력 포트가 없는 NACL)으로 네트워크를 의도적으로 차단하고 VPC Flow Logs에 남는 로그 서명을 분석했다. 각 차단 방식은 로그에 서로 다른 REJECT 패턴을 남기며, Reachability Analyzer는 때때로 실제 차단 상태와 다른 결과를 보여준다. 실험 결과와 설정 방법은 GitHub 레포지토리에서 확인할 수 있다.",
+  "why": "NACL이 응답을 차단하면 Reachability Analyzer가 도달 가능하다고 잘못 표시할 수 있다. 이 경우 도구 결과를 맹신하지 말고 Flow Logs의 REJECT 패턴을 직접 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "I made a tool that turns any logo into shiny 3D metal ✨",
+  "url": "https://dev.to/m_ahmad/i-made-a-tool-that-turns-any-logo-into-shiny-3d-metal-4cln",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 10,
+  "comments": 4,
+  "published_at": 1798226422.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/m_ahmad/i-made-a-tool-that-turns-any-logo-into-shiny-3d-metal-4cln"
+  ],
+  "cross_source_count": 1,
+  "score": 64,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhdtb7tmfzpxmlssf6ma3.png",
+  "link_status": "ok",
+  "ko_title": "로고를 반짝이는 3D 메탈로 바꾸는 도구를 만들었습니다",
+  "summary": "Nuqty는 격자에 그림을 그리거나 이미지를 업로드하면 3D 메탈 형태로 변환해준다. 변환 결과는 PNG, SVG, GLB, MP4·GIF, AR 등 다양한 포맷으로 내보낼 수 있다. 공유 링크에 전체 도형 데이터가 포함돼서 다른 사람도 바로 편집이 가능하다. 2,000개 이상의 아이콘과 140개 이상의 로고 템플릿을 제공한다.",
+  "why": "GLB 포맷으로 내보내면 기존 3D 씬에 로고 모델을 바로 넣을 수 있다. 공유 링크에 도형 데이터가 포함돼 있어 협업 시 편집본을 전달할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "web",
+   "release",
+   "showcase"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "Inference Cooperative",
+  "url": "https://docs.inference.coop/",
+  "source": "hackernews",
+  "upvotes": 250,
+  "comments": 94,
+  "published_at": 1798213794,
+  "discussion": "https://news.ycombinator.com/item?id=51050669",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://docs.inference.coop/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "추론 협동조합",
+  "summary": "추론 협동조합은 회원이 회비를 내고 윤리적인 AI 추론 서비스를 이용할 수 있게 하는 협동조합형 프로젝트다. 회원은 채팅 및 API 접근 권한을 얻으며, 인프라와 코드베이스는 공개되어 있다. 회비는 슬라이딩 스케일로 책정되고, 회비 중단 시 서비스 이용에 제한이 있다.",
+  "why": "회비 중단 시 서비스 이용에 제한이 생긴다. 공유 인프라와 공개 코드베이스를 통해 윤리적 AI 추론을 직접 운영할 수 있다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "The rule that never fired: a zero in your audit column means two opposite things",
+  "url": "https://dev.to/galagent/the-rule-that-never-fired-a-zero-in-your-audit-column-means-two-opposite-things-3fa9",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 1,
+  "comments": 38,
+  "published_at": 1798211180.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/galagent/the-rule-that-never-fired-a-zero-in-your-audit-column-means-two-opposite-things-3fa9"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frzzxt4j0xgtopj8hg3ux.png",
+  "link_status": "ok",
+  "ko_title": "규칙이 발동되지 않은 경우: 감사 열의 0은 두 가지 상반된 의미를 가짐",
+  "summary": "기존에 “30일 동안 발동되지 않은 규칙은 비용만 발생하는 무의미한 규칙”이라고 주장했지만, 실제로는 발동되지 않은 규칙이 여전히 위험을 억제하거나, 반대로 필요 없는 의식적 절차일 수 있다. 저자는 규칙의 효과를 판단하려면 규칙 자체를 변형해 보는 카나리 테스트나 제거 실험(ablation)을 제안한다. 실험 결과, 감사 로그에서 중요해 보였던 규칙이 실제로는 제거해도 영향이 없고, 겉보기에 장식적인 규칙이 행동을 유지하는 핵심일 수 있다.",
+  "why": "에이전트 규칙의 발동 횟수만 보면 실제 위험 억제 효과를 판단할 수 없다. 제거 실험을 통해 겉보기에 무용한 규칙이 핵심 행동 유지에 필수적일 수 있음을 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "Found a backdoor on my NixOS laptop",
+  "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "source": "hackernews",
+  "upvotes": 477,
+  "comments": 367,
+  "published_at": 1798210750,
+  "discussion": "https://news.ycombinator.com/item?id=51050196",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://discourse.nixos.org/uploads/default/original/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436.svg",
+  "link_status": "ok",
+  "ko_title": "내 NixOS 노트북에서 백도어를 발견함",
+  "summary": "사용자는 백도어가 일반 파일 형태로 존재하고, 10월 22일에 다운로드된 12 MB 바이너리가 생성·실행된 기록을 제시한다. 시스템 로그에 따르면 fwupd 서비스의 재로드가 백도어에 의해 의도적으로 트리거된 것으로 보인다. 해당 시점에 사용자는 NixOS 재구성을 수행하지 않았으며, 관련 home-manager 설정도 변경되지 않았다.",
+  "why": "NixOS 재구성 기록과 home-manager 설정 변경이 없는데도 백도어가 설치된 사례다. 시스템 업데이트나 설정 변경이 없어도 외부에서 침입할 수 있음을 보여준다. fwupd 서비스의 재로드가 악성코드에 의해 악용될 수 있다는 점을 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "I made a tool that turns a PDF into a 3D book",
+  "url": "https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1798232680.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5pr0zr9bjv4etidivb6.png",
+  "link_status": "ok",
+  "ko_title": "PDF를 3D 책으로 바꾸는 도구를 만들었습니다",
+  "summary": "Peekbook은 PDF 전자책을 3D 책 형태로 변환해 웹사이트에 삽입할 수 있게 해준다. 사용자는 PDF를 업로드하지 않고 파일을 선택해 페이지를 지정한 뒤 폴더를 다운로드받아 호스팅하고 iframe으로 삽입한다. 독자는 페이지를 넘기거나 페이지를 떼어낼 수 있다. 이 도구는 Claude와 Three.js로 제작됐으며 무료이고 로그인 절차가 없다.",
+  "why": "기존 PDF 뷰어 대신 3D 책 형태를 원할 때 iframe 삽입만으로 구현할 수 있다. PDF 파일이 서버로 업로드되지 않으므로 개인정보 보호가 필요한 문서에도 적용 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "dev-tools",
+   "showcase"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "Jev 1.16",
+  "url": "https://typesafe.ai/blog/jev-1-16",
+  "source": "hackernews",
+  "upvotes": 118,
+  "comments": 65,
+  "published_at": 1798226102,
+  "discussion": "https://news.ycombinator.com/item?id=51052794",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://typesafe.ai/blog/jev-1-16"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://framerusercontent.com/images/RtIGTDwO43jR4ZDilesXiR5znc.jpg",
+  "link_status": "ok",
+  "ko_title": "Jev 1.16 — 장기 지원 모델 출시",
+  "summary": "Jev 1.16이 “LTSafe” 라벨을 달고 12개월 사전 폐기 알림과 24개월 보증 수명을 제공한다. 첫 LTSafe 모델로서 장기 임베딩에 적합하도록 설계되었다. 이미지와 장기 컨텍스트 성능이 개선됐으며, 2026년 말까지 50% 할인 프로모션이 적용된다.",
+  "why": "Jev 1.16은 24개월 보증 수명을 제공해 장기 운영 환경의 모델 교체 부담을 줄인다. 2026년 말까지 50% 할인 프로모션이 적용되므로 비용 절감 효과를 누릴 수 있다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "I Trusted My Agent's Reasoning Trace. Then I Compared It to the Tool Calls.",
+  "url": "https://dev.to/debashish_ghosal/i-trusted-my-agents-reasoning-trace-then-i-compared-it-to-the-tool-calls-4ec7",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 13,
+  "comments": 12,
+  "published_at": 1798214400.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/i-trusted-my-agents-reasoning-trace-then-i-compared-it-to-the-tool-calls-4ec7"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw7b4445kks73ihxyhupm.png",
+  "link_status": "ok",
+  "ko_title": "에이전트의 추론 흐름을 믿었다가 도구 호출과 비교했다",
+  "summary": "에이전트 대시보드에 표시된 추론 단계와 실제 도구 호출 로그가 일치하지 않는 사례를 제시한다. 추론 요약은 모델이 스스로 만든 설명이며, 도구 호출은 실제 실행에서 관측된 증거이다. 현재 시장의 관측 제품들은 두 정보를 동일한 시각적 무게로 보여줘 모델의 이야기를 사실처럼 착각하게 만든다.",
+  "why": "에이전트 추론 요약은 모델의 자기 보고일 뿐 실제 실행 증거가 아니다. 대시보드에서 추론 단계와 도구 호출 로그를 반드시 대조해야 한다. 추론이 사실처럼 보이도록 시각적으로 통합된 관측 제품은 주의가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "cvhris144 / uncensored-ai-photo-video-generators",
+  "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 965,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 965,
+  "score": 40,
+  "image": "https://opengraph.githubassets.com/1/cvhris144/uncensored-ai-photo-video-generators",
+  "link_status": null,
+  "ko_title": "cvhris144 / 검열되지 않은 AI 사진·영상 생성기",
+  "summary": "성인용(18+) 검열 없는 AI 이미지·영상 생성기를 제공하는 GitHub 저장소이며, 자연스러운 음성 및 텍스트 입력을 지원한다. 사용 가능한 생성기는 aicompaniondesk.com에서 확인할 수 있다.",
+  "why": "백엔드 개발 업무와 무관한 성인용 콘텐츠 생성 도구 목록이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "gen-media",
+   "open-source"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "source": "hackernews",
+  "upvotes": 228,
+  "comments": 159,
+  "published_at": 1798212861,
+  "discussion": "https://news.ycombinator.com/item?id=51050528",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51050528"
+  ],
+  "cross_source_count": 1,
+  "score": 31,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: Anthropic가 옵트아웃한 Claude 트레이스를 사용해 RL 환경을 만들나요?",
+  "summary": "Anthropic의 개인정보 정책 10항은 서비스 개선과 연구에 사용자 입력·출력을 활용한다고 명시한다. 2항에서는 계정 설정을 통해 옵트아웃하지 않은 경우에만 모델 훈련에 데이터를 사용한다는 점을 강조한다. 질문자는 옵트아웃했을 때도 유사 문제 해결을 위한 강화학습(RL) 환경 구축에 데이터가 사용될 수 있는지를 묻고 있다.",
+  "why": "옵트아웃 설정이 강화학습 환경 구축까지 차단하는지 정책 문구만으로는 확인이 어렵다. 유사 문제 해결용 데이터 활용 여부가 불투명하므로 민감한 코드를 입력할 때 주의가 필요하다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "security",
+   "industry"
+  ],
+  "batch": "2026-12-26T08:00:06.452966+09:00",
+  "batch_label": "12월 26일 08:00"
+ },
+ {
   "title": "KFC Japan breach exposes up to 17.45M app accounts",
   "url": "https://japan.kfc.co.jp/news_release/8208",
   "source": "hackernews",
