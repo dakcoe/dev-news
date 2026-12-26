@@ -1,5 +1,427 @@
 [
  {
+  "title": "Building a Zero-Dependency Learned Index in Rust (0.5.0)",
+  "url": "https://dev.to/gilnett/building-a-zero-dependency-learned-index-in-rust-050-jk3",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 5,
+  "comments": 3,
+  "published_at": 1798314812.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gilnett/building-a-zero-dependency-learned-index-in-rust-050-jk3"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj81obvode3q0hbwlykia.png",
+  "link_status": "ok",
+  "ko_title": "Rust에서 제로 의존성 학습 인덱스 구축 (0.5.0)",
+  "summary": "v0.5.0이 crates.io에 배포되었으며, 외부 크레이트 없이 실용적인 스토리지 엔진 기능을 제공한다. 이전 버전에서는 정확 조회, 전임자 검색, 범위 스캔을 지원하고, v0.3.0에서 공정한 벤치마크와 Eytzinger 레이아웃을 도입했으며, v0.4.x에서는 다중 레벨 PGM 인덱스와 다양한 워크로드 프로파일을 추가했다. 이번 릴리즈는 이러한 기능들을 통합하고 의존성을 없앴다.",
+  "why": "Rust 스토리지 엔진 개발 시 외부 크레이트 의존성을 제거하고도 학습 인덱스 기능을 쓸 수 있게 됐다. 정확 조회, 전임자 검색, 범위 스캔을 제로 의존성으로 처리할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "source": "hackernews",
+  "upvotes": 650,
+  "comments": 265,
+  "published_at": 1798301959,
+  "discussion": "https://news.ycombinator.com/item?id=51062875",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+  "link_status": "ok",
+  "ko_title": "프론티어 AI가 노트북 크기의 오픈 모델에 약 11개월 뒤 도착",
+  "summary": "오픈 가중치 모델 중 400억 파라미터 이하 모델이 2027년 중반까지 48GB 맥북 프로에서 Claude Fable 5 수준에 근접할 것으로 예측된다. 2026년 12월에 출시된 Meta Muse Glimmer 1.5가 30억 파라미터로 40억 이하 기록을 세웠으며, 연간 성능 향상률은 전체 프론티어보다 낮지만 평균 11.2개월 뒤에 도달한다. 다중 토큰 예측, 오프로드 n-gram 테이블, 희소·선형 어텐션 등 새로운 아키텍처·학습 기법이 이 진전을 이끌었다.",
+  "why": "48GB 맥북 프로에서 25만 토큰 컨텍스트를 처리하는 오픈 모델을 직접 코딩 테스트로 검증했다. 에이전틱 코딩과 STEM 추론은 프론티어 대비 5~7개월 차이로 실용성이 높다. 반면 오프라인 사실 회상 성능은 28개월 뒤처져 있어 해당 용도에는 주의가 필요하다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+  "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 10,
+  "comments": 5,
+  "published_at": 1798308673.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fif4luycine0uwg4bt98e.png",
+  "link_status": "ok",
+  "ko_title": "픽셀은 토큰이다: 내 AI 튜터가 모든 답을 맞췄지만 Sentry가 토큰을 67% 낭비함을 보여줌",
+  "summary": "SnapSensei는 교과서 페이지나 노트 사진을 찍어 질문하면 답을 제공하는 AI 숙제 튜터이다. 최신 버전은 입력 토큰을 67% 줄이고 사진 토큰을 86% 절감했으며, 응답 시간을 13.5초에서 0.9초로 단축하면서도 68문제 모두 정답을 맞췄다. Sentry Python SDK와 Google GenAI 통합을 이용해 토큰 사용량을 시각화하고 최적화할 수 있다.",
+  "why": "이미지 기반 에이전트에서 사진 토큰 비용이 로그에 드러나지 않아 낭비가 발생하기 쉽다. Sentry Python SDK와 Google GenAI 통합으로 호출별 토큰 사용량을 수치화해 최적화할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "hardware",
+   "language"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "agegr / pi-web",
+  "url": "https://github.com/agegr/pi-web",
+  "source": "github",
+  "upvotes": 126,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/agegr/pi-web"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 126,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/agegr/pi-web",
+  "link_status": null,
+  "ko_title": "agegr / pi-web",
+  "summary": "Pi Web은 로컬 브라우저 UI로 pi 코딩 에이전트와 동일한 설정과 세션 파일을 사용한다. 대화 탐색·재개·분기·파일 업로드·Git 워크트리 전환·모델·API 키 관리 등을 웹에서 할 수 있다. 다국어 UI를 제공하며 프로젝트 파일 미리보기와 비용·컨텍스트 정보도 표시한다.",
+  "why": "pi 코딩 에이전트를 쓰는 개발자는 터미널 대신 브라우저에서 세션 분기나 Git 워크트리 전환을 할 수 있다. 모델 설정과 API 키 관리도 웹에서 처리되므로 별도 터미널 창을 띄울 필요가 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "Stop pushing 12 'fix jenkinsfile' commits: validating Declarative Pipelines locally",
+  "url": "https://dev.to/geeteshgupta/stop-pushing-12-fix-jenkinsfile-commits-validating-declarative-pipelines-locally-11dn",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 0,
+  "comments": 6,
+  "published_at": 1798307787.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/geeteshgupta/stop-pushing-12-fix-jenkinsfile-commits-validating-declarative-pipelines-locally-11dn"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdfisuocz6kfuig4ukbk4.png",
+  "link_status": "ok",
+  "ko_title": "12개의 ‘fix jenkinsfile’ 커밋을 멈추세요: 선언형 파이프라인을 로컬에서 검증",
+  "summary": "Jenkins Declarative Pipeline을 로컬에서 검증하기 어려운 세 가지 문제점(컨트롤러 접근 필요, Groovy 파서가 DSL을 인식 못함, 복잡한 병렬·post 구문 가독성 저하)을 소개한다. 네트워크가 가능한 경우 플러그인 없이 사용할 수 있는 CLI 기반 검증 스크립트를 제공한다.",
+  "why": "IntelliJ의 Groovy 파서는 선언형 DSL 구조를 인식하지 못해 잘못된 중첩을 놓친다. 네트워크가 닿는 환경에서는 플러그인 없이 CLI 스크립트로 로컬 검증을 돌릴 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "dev-tools",
+   "backend-data",
+   "hardware"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "NVlabs / nanolize",
+  "url": "https://github.com/NVlabs/nanolize",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 765,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/NVlabs/nanolize"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 765,
+  "score": 49,
+  "image": "https://opengraph.githubassets.com/1/NVlabs/nanolize",
+  "link_status": null,
+  "ko_title": "nanolize — 에이전트와 함께 코딩",
+  "summary": "nanolize는 코드에 에이전트를 적용해 작업을 자동화하는 도구이다. Code2Video 기능을 통해 텍스트 브리프를 영상으로 변환한다. nano-skill으로 새 프로젝트를 시작하거나 기존 저장소를 간소화할 수 있다.",
+  "why": "nanolize는 기존 저장소를 간소화하거나 새 프로젝트를 시작할 때 에이전트를 활용해 작업을 자동화한다. 백엔드 개발자는 반복적인 코드 정리를 에이전트에 맡겨 개발 시간을 줄일 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "open-source"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "Retrying a cron job after an API timeout without duplicating the write",
+  "url": "https://dev.to/reidmarlow/retrying-a-cron-job-after-an-api-timeout-without-duplicating-the-write-321h",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 3,
+  "comments": 9,
+  "published_at": 1798301289.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/reidmarlow/retrying-a-cron-job-after-an-api-timeout-without-duplicating-the-write-321h"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyj1ly4gvtvddixfch0p7.png",
+  "link_status": "ok",
+  "ko_title": "API 타임아웃 후 중복 없이 크론 작업 재시도",
+  "summary": "크론 워커가 API 호출 중 타임아웃될 경우, 서버가 실제로 데이터를 기록했는지 확인할 방법이 없어 중복 보고서 생성 위험이 있다. Kubernetes CronJob의 concurrencyPolicy: Forbid 설정은 동일 CronJob 내 동시 실행을 막지만, 다른 복구 작업과 겹칠 수 있다. 이를 해결하려면 작업 전 고유한 작업 아이덴티티를 정의해 완료 여부를 판단하고, 아이덴티티 기반으로 재시도 로직을 구현한다.",
+  "why": "타임아웃 후 재시도 시 서버 기록 여부를 확인하는 고유 작업 아이덴티티를 사전에 정의해야 한다. 중복 방지 설정만으로는 다른 복구 작업과의 겹침이나 다음 날 재실행을 막을 수 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "devops-infra",
+   "career-culture"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "Ask HN: What is with the whole stop reading code posts?",
+  "url": "https://news.ycombinator.com/item?id=51063238",
+  "source": "hackernews",
+  "upvotes": 259,
+  "comments": 245,
+  "published_at": 1798303337,
+  "discussion": "https://news.ycombinator.com/item?id=51063238",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51063238"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: 코드 읽기 중단 게시물은 왜 생겼나?",
+  "summary": "최근 “코딩은 죽었다”, “코드 읽지 말라”, “LLM에만 맡겨라”는 주장이 늘어나고 있다. 글쓴이는 전문가가 친숙한 코드베이스에서 코드 읽기와 문서 읽기에 비슷한 시간이 든다며, 코드가 시스템의 미묘한 결정과 세부를 가장 정확히 전달한다고 주장한다. 또한 코드 리뷰가 주니어·동료의 성장에 필수적이라고 강조한다.",
+  "why": "LLM이 동작을 결정하므로 컴파일러와 달리 미정된 행위를 부여한다. 코드를 읽지 않으면 시스템의 세부 결정에 대한 정확한 정신 모델을 구축하기 어렵다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "language"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "My claims agent would have paid LKR 3 million on claims it should have refused",
+  "url": "https://dev.to/mohamednizzad/my-claims-agent-would-have-paid-lkr-3-million-on-claims-it-should-have-refused-5ak6",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 9,
+  "comments": 5,
+  "published_at": 1798302442.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/mohamednizzad/my-claims-agent-would-have-paid-lkr-3-million-on-claims-it-should-have-refused-5ak6"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqo9iyvvzipme7pj97atd.png",
+  "link_status": "ok",
+  "ko_title": "내 청구 에이전트가 거부했어야 할 청구에 300만 루피를 지급했음",
+  "summary": "첫 번째 버전 AI 청구 에이전트가 34건의 가상 모터 보험 청구 중 304만 루피(약 9,100달러)를 잘못 승인했다. Sentry는 오류를 표시하지 않았으며, v2는 오류 건수는 줄였지만 큰 청구를 여전히 잘못 처리해 총 지급액은 비슷했다. 모델 실행 비용은 약 0.40달러였으며, 에이전트 트레이싱을 통해 원인 파악·수정·검증이 가능했다.",
+  "why": "에이전트 트레이싱으로 오류 건수만 줄이고 지급액이 그대로인 상황을 파악할 수 있다. 단순 오류 카운트 지표로는 큰 금액의 청구 오류를 놓칠 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "Tell HN: Everyone is building something and no one is using anything",
+  "url": "https://news.ycombinator.com/item?id=51061881",
+  "source": "hackernews",
+  "upvotes": 1126,
+  "comments": 816,
+  "published_at": 1798297846,
+  "discussion": "https://news.ycombinator.com/item?id=51061881",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51061881"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "모두가 무언가를 만들고 있지만 아무도 아무것도 사용하지 않는다",
+  "summary": "현재 소프트웨어 시장에 공급 과잉과 수요 부족 현상이 심각하다. 매일 수천 개의 뛰어난 프로젝트가 출시되지만 실제 설치와 사용은 거의 이루어지지 않는다. 커뮤니티 구성원들은 자신만의 도구를 만들면서도 서로의 도구를 사용하지 않아 자원 낭비가 발생한다.",
+  "why": "백엔드 개발자가 직접 도구를 만들더라도 다른 개발자의 도구를 설치하지 않는 구조가 굳어졌다. 자신이 만든 코드가 실제 사용자에게 도달할 통로가 부재하므로 배포 전략을 재검토해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "release"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "Ask HN: How are you hoping to build a business in the AI era?",
+  "url": "https://news.ycombinator.com/item?id=51063812",
+  "source": "hackernews",
+  "upvotes": 151,
+  "comments": 178,
+  "published_at": 1798305839,
+  "discussion": "https://news.ycombinator.com/item?id=51063812",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51063812"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "AI 시대에 비즈니스를 어떻게 구축할 계획인가?",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "showcase"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "jualatikah / rob",
+  "url": "https://github.com/jualatikah/rob",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 777,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/jualatikah/rob"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 777,
+  "score": 14,
+  "image": "https://opengraph.githubassets.com/1/jualatikah/rob",
+  "link_status": null,
+  "ko_title": "jualatikah / rob",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
+  "title": "If using Opus 5.6, check your projects and skills with a different provider",
+  "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+  "source": "hackernews",
+  "upvotes": 485,
+  "comments": 231,
+  "published_at": 1798299182,
+  "discussion": "https://news.ycombinator.com/item?id=51062162",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Opus 5.6을 사용한다면, 다른 공급자로 프로젝트와 기술을 확인하세요",
+  "summary": "",
+  "why": "Opus 5.6 사용 시 다른 공급자로 프로젝트와 기술을 확인해야 한다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-27T08:00:06.918824+09:00",
+  "batch_label": "12월 27일 08:00"
+ },
+ {
   "title": "Simpler, Faster, Alternative to Nix",
   "url": "https://namios.dev/#",
   "source": "hackernews",
