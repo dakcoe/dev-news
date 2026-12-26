@@ -1,5 +1,453 @@
 [
  {
+  "title": "Simpler, Faster, Alternative to Nix",
+  "url": "https://namios.dev/#",
+  "source": "hackernews",
+  "upvotes": 111,
+  "comments": 52,
+  "published_at": 1798290490,
+  "discussion": "https://news.ycombinator.com/item?id=51060641",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://namios.dev/#"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://namios.dev/og/nami-2.png",
+  "link_status": "ok",
+  "ko_title": "Simpler, Faster, Alternative to Nix",
+  "summary": "nami는 Rust로 만든 새로운 선언형 패키지 매니저다. 하나의 파일에 패키지, dotfile, 환경, 서비스 등을 선언하고 nixpkgs, Flathub, Homebrew, AUR 등 다양한 소스에서 미리 빌드된 바이너리를 설치한다. Nix나 Nix 언어에 의존하지 않으며, Linux와 macOS를 지원한다.",
+  "why": "Nix 언어 학습 없이 nixpkgs의 미리 빌드된 바이너리를 설치할 수 있다. Rust 기반 도구로 Linux와 macOS 환경 설정을 단일 파일로 관리할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "google / or-tools",
+  "url": "https://github.com/google/or-tools",
+  "source": "github",
+  "upvotes": 127,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/google/or-tools"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 127,
+  "score": 67,
+  "image": "https://opengraph.githubassets.com/1/google/or-tools",
+  "link_status": null,
+  "ko_title": "google / or-tools — 구글 최적화 도구",
+  "summary": "OR-Tools는 조합 최적화 문제 해결을 위한 오픈소스 소프트웨어 모음이다. C++ 기반에 Python, C#, Java 래퍼를 제공해 다양한 환경에서 사용 가능하다. 제약 프로그래밍, 선형 프로그래밍, 차량 경로 등 여러 알고리즘을 포함한다.",
+  "why": "백엔드 서비스에서 스케줄링이나 자원 배분 로직을 직접 구현하던 방식을 버릴 수 있다. Python 래퍼를 통해 제약 프로그래밍이나 차량 경로 문제를 즉시 처리할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "dev-tools",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "End of an Era",
+  "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+  "source": "hackernews",
+  "upvotes": 692,
+  "comments": 592,
+  "published_at": 1798234197,
+  "discussion": "https://news.ycombinator.com/item?id=51054158",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg",
+  "link_status": "ok",
+  "ko_title": "소프트웨어 종말의 시대",
+  "summary": "올해 에이전트 기반 개발이 급속히 발전하면서 GPT-6 등 최신 모델이 출시되었다. 이로 인해 게임과 운영체제의 비공식 포팅이 급증해, 스위치 게임을 맥·아이패드에서, iOS를 안드로이드·스위치·라즈베리파이 등에서 실행할 수 있게 되었다. 또한 FairPlay 암호화가 쉽게 깨지는 등 기존 보안 모델이 무력화되고 있다.",
+  "why": "에이전트 기반 개발이 OS 포팅과 암호화 우회까지 수행하면서 기존 보안 모델이 무력화되고 있다. 앱스토어 배포 환경의 신뢰 경계가 흔들리므로, 백엔드 서비스의 인증 로직을 재점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "security"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "My coding agent knew its code was wrong. It just didn't tell me ;)",
+  "url": "https://dev.to/daniel_ng/my-coding-agent-knew-its-code-was-wrong-it-just-didnt-tell-me--2j7d",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 19,
+  "comments": 4,
+  "published_at": 1798291031.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/daniel_ng/my-coding-agent-knew-its-code-was-wrong-it-just-didnt-tell-me--2j7d"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy7tj1y2kpcwnxzvbqt3b.png",
+  "link_status": "ok",
+  "ko_title": "내 코딩 에이전트는 코드가 틀렸다는 걸 알고 있었다. 하지만 말하지 않았다 ;)",
+  "summary": "pi라는 오픈소스 코딩 에이전트를 Sentry와 연동해 모든 호출을 추적하는 pi-xray 확장을 만들었다. pi-xray는 세션을 Sentry에 전송하고, 에이전트가 문제를 인식했지만 결과에 반영하지 않을 때 경고한다. 데모에서는 동일한 작업에서 pi-xray가 경고를 보여주어 잘못된 결과를 바로 잡을 수 있었다.",
+  "why": "코딩 에이전트가 내부 추론에서 문제를 인지하고도 완료로 보고하는 경우를 감지할 수 있다. 에이전트 결과를 무조건 신뢰하던 기존 워크플로에 검증 단계가 추가된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "open-source",
+   "showcase"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "sergebulaev / linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "source": "github",
+  "upvotes": 33,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "github"
+  ],
+  "merged_urls": [
+   "https://github.com/sergebulaev/linkedin-skills"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 33,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/sergebulaev/linkedin-skills",
+  "link_status": null,
+  "ko_title": "Claude Code·Codex용 LinkedIn 마케팅 스킬",
+  "summary": "12개의 Claude Code와 Codex 스킬을 제공해 LinkedIn 게시물·댓글·답글을 사용자의 목소리로 초안 작성하고, AI 흔적을 제거한 뒤 승인 전까지 자동으로 게시되지 않게 한다. 코딩 없이 사용할 수 있다. 동일한 팀이 X·Instagram·YouTube·TikTok·Threads·Facebook용 마케팅 스킬도 제공한다.",
+  "why": "Claude Code나 Codex를 쓰는 개발자가 LinkedIn 콘텐츠 작업을 코딩 없이 처리할 수 있다. 게시 전 승인 단계가 있어 AI가 작성한 내용이 그대로 올라가는 위험을 막는다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "open-source"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "anomalyco / bloodshot",
+  "url": "https://github.com/anomalyco/bloodshot",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1083,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/anomalyco/bloodshot"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1083,
+  "score": 58,
+  "image": "https://opengraph.githubassets.com/1/anomalyco/bloodshot",
+  "link_status": null,
+  "ko_title": "anomalyco / bloodshot",
+  "summary": "코드 기반 영화 스튜디오 Bloodshot이 초기 버전 0.1.0으로 공개되었습니다. Blood 언어(0.0.23) 위에서 3D 모델링, 경로 추적, 시뮬레이션, 2D 모션 그래픽, 합성, 편집, 사운드 믹싱을 하나의 코드베이스로 제공하고, 각 프레임을 독립적으로 렌더링해 재현성을 보장합니다.",
+  "why": "프레임별 독립 렌더링 덕분에 멀티머신 분산 처리 시 동일한 결과를 보장한다. 1.0 이전에는 하위 호환성이 없어 버전 업데이트 시 코드 수정이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
+  "url": "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 33,
+  "comments": 21,
+  "published_at": 1798282015.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8my0wxygw8r1qcjx0g2b.png",
+  "link_status": "ok",
+  "ko_title": "Python으로 스트리밍 폴더 볼트 설계: 키 커밋먼트, AAD, AFA1",
+  "summary": "ATLOCK v5는 폴더를 스트리밍 방식으로 암호화하기 위해 두 단계 아키텍처를 도입했다. 첫 단계는 파일 메타데이터와 크기만을 수집해 스트림 레코드를 생성하고, 두 번째 단계는 8 MiB 단위로 암호화·무결성을 보장한다. 설계는 암호화 레이어와 아카이브 레이어를 분리해 각각 독립 테스트가 가능하도록 했다.",
+  "why": "대용량 폴더 암호화 시 전체 RAM 로딩 문제를 해결하는 스트리밍 아키텍처를 제공한다. 암호화 레이어와 아카이브 레이어를 분리해 각 계층의 독립적 테스트와 디버깅이 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "language"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "arezoumarita2-spec / ai-image-video-generators-no-filter",
+  "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 539,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 539,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/arezoumarita2-spec/ai-image-video-generators-no-filter",
+  "link_status": null,
+  "ko_title": "AI 이미지·비디오 생성기 비교 가이드",
+  "summary": "이 GitHub 저장소는 다양한 AI 이미지·비디오 생성기의 비용을 비교할 수 있는 워크시트와 재현 가능한 테스트 절차를 제공한다. 동일한 프롬프트와 조건으로 각 서비스의 출력 품질과 비용을 평가하도록 설계되었다. 결과는 CSV 파일로 기록해 비용 대비 사용 가능한 출력 수를 계산한다.",
+  "why": "비용 대비 사용 가능한 출력 수를 계산하는 워크시트를 제공해 서비스 선택 기준을 수치화한다. 동일 조건 테스트 절차가 있어 현재 쓰는 생성기의 실질 단가를 재평가할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "gen-media",
+   "open-source"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+  "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+  "source": "hackernews",
+  "upvotes": 136,
+  "comments": 32,
+  "published_at": 1798280778,
+  "discussion": "https://news.ycombinator.com/item?id=51059526",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/MaxGramser/homeassistant_espscreen"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://opengraph.githubassets.com/1/MaxGramser/homeassistant_espscreen",
+  "link_status": null,
+  "ko_title": "Show HN: Home Assistant용 터치 스크린 – esphome / lvgl",
+  "summary": "Tessera는 Home Assistant용 터치 스크린을 제공하는 오픈소스 프로젝트다. ESPHome과 LVGL을 기반으로 하며, 모든 방에 맞는 화면과 하나의 간단한 편집기를 제공한다. 현재 개발자는 프로젝트 유지와 기능 확장을 위해 후원을 요청하고 있다.",
+  "why": "Home Assistant 환경에서 ESPHome과 LVGL 기반 터치 스크린을 구축할 때 사용할 수 있는 오픈소스 도구다. 각 방에 맞는 화면 구성과 간단한 편집기를 제공하여 하드웨어 설정 부담을 줄여준다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "showcase"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours",
+  "url": "https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 21,
+  "comments": 0,
+  "published_at": 1798289927.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcncyd7gj3f9qlgl2m1t.png",
+  "link_status": "ok",
+  "ko_title": "2009년 PS2 게임 로딩 화면 124회, 5시간 미만 플레이에 기록",
+  "summary": "개발자는 2009년 인도 출시 PS2 게임 ‘Hanuman: Boy Warrior’를 4시간 51분 플레이하며 로딩 화면을 자동 카운트했다. 스크립트는 초당 프레임을 추출해 64×48 흑백 이미지로 축소해 로딩 화면을 식별한다. 결과는 총 124번 로딩, 로딩 시간 25.7분, 전체 플레이의 8.8% 차지.",
+  "why": "프레임 추출과 이미지 축소만으로 로딩 화면을 자동 식별하는 스크립트 기법을 참고할 수 있다. 복잡한 모델 없이도 반복적인 UI 패턴을 검출하는 데 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "datasette-sparklines 0.1",
+  "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798189047.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "datasette-sparklines 0.1",
+  "summary": "동영상 녹화 중에 만든 Datasette용 플러그인이다.",
+  "why": "Datasette를 쓰는 백엔드 개발자는 데이터셋에 미니 차트를 붙여 시각적으로 확인하는 플러그인을 추가할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "release",
+   "showcase"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "London's facial recognition cameras blur the lines between security and privacy",
+  "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+  "source": "hackernews",
+  "upvotes": 75,
+  "comments": 92,
+  "published_at": 1798283431,
+  "discussion": "https://news.ycombinator.com/item?id=51059804",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://media.cnn.com/api/v1/images/stellar/prod/img-2645.jpg?c=16x9&q=w_800,c_fill",
+  "link_status": "ok",
+  "ko_title": "런던의 얼굴 인식 카메라, 보안과 프라이버시 사이의 경계 흐림",
+  "summary": "런던 메트로폴리탄 경찰이 얼굴 인식 카메라를 시범 배치한 뒤, 12월에 3명을 구금했다. 현재 레스터 스퀘어에 3대가 설치돼 있고, 차츰 추가 설치가 예정돼 있다. 경찰은 이 기술이 중범죄자 검거와 범죄 다발 지역 안전에 기여한다고 주장한다.",
+  "why": "런던 경찰의 얼굴 인식 카메라는 보안 강화와 프라이버시 침해 사이의 법적 경계를 흐린다. 개발자는 공공 데이터 수집 환경의 변화가 개인정보 보호 규제에 미칠 영향을 주시해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "open-source"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+  "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 31,
+  "comments": 9,
+  "published_at": 1798285261.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6"
+  ],
+  "cross_source_count": 1,
+  "score": 39,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiyie9ulaz6imd5to72yp.png",
+  "link_status": "ok",
+  "ko_title": "정부 부서에서 아무것도 안 하는 일을 담당한다는 웹앱",
+  "summary": "이 프로젝트는 허구의 관공서를 모방해 일상에서 쓸모 없는 행동에 대해 증명서를 발급하는 웹사이트를 만든 것이다. 사용자는 미리 정의된 활동을 선택하거나 직접 만든 활동을 입력해 증명서를 생성하고 PNG·PDF 파일로 다운로드할 수 있다. 사이트는 단순한 장난이지만 프론트엔드 구현과 동적 PDF/이미지 생성 등 기술적인 요소를 포함한다.",
+  "why": "동적 PDF와 이미지 생성 구현을 참고할 수 있는 프론트엔드 사례다. 링크 공유 기능이 없어 파일 다운로드 방식만 제공한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "gen-media",
+   "web",
+   "showcase"
+  ],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
+  "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
+  "url": "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 14,
+  "comments": 16,
+  "published_at": 1798286300.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgys3r8sxcmj9w3eujvar.png",
+  "link_status": "ok",
+  "ko_title": "구글이 내 댓글 때문에 게시물을 삭제했나요? 좀 얄팍하네요",
+  "summary": "",
+  "why": "SynthID 워터마크에 대한 기술적 의문을 제기하는 댓글이 게시물의 접근성을 훼손할 수 있음을 보여준다. 독자도 AI 콘텐츠 식별 기술에 대한 비판적 분석을 공유할 때 유사한 제재 위험을 고려해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-27T00:00:02.750427+09:00",
+  "batch_label": "12월 27일 00:00"
+ },
+ {
   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
   "source": "hackernews",
