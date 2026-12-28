@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T00:00:30+09:00",
-   "total": 20,
-   "counts": {
-    "ok": 15,
-    "github": 5
-   },
-   "failures": []
-  },
-  {
    "at": "2026-12-19T08:00:29+09:00",
    "total": 18,
    "counts": {
@@ -534,6 +525,34 @@
      "url": "https://news.ycombinator.com/item?id=51080177",
      "source": "hackernews",
      "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-29T00:00:23+09:00",
+   "total": 12,
+   "counts": {
+    "short": 1,
+    "ok": 7,
+    "robots": 1,
+    "blocked": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=51083345",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+     "source": "hackernews",
+     "reason": "blocked"
     }
    ]
   }

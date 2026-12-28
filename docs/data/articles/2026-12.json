@@ -1,5 +1,344 @@
 [
  {
+  "title": "Coming Soon: LastKey — The Zero-Knowledge \"Dead Man's Switch\" Built on Lekha's Engine",
+  "url": "https://dev.to/harunmanikandan/coming-soon-lastkey-the-zero-knowledge-dead-mans-switch-built-on-lekhas-engine-10kc",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 20,
+  "comments": 0,
+  "published_at": 1798466996.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/harunmanikandan/coming-soon-lastkey-the-zero-knowledge-dead-mans-switch-built-on-lekhas-engine-10kc"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftjgublb2i1g5pmiyngz5.jpg",
+  "link_status": "ok",
+  "ko_title": "곧 출시: LastKey — 제로 지식 “데드맨 스위치”",
+  "summary": "LastKey는 HYNAWEB이 개발 중인 제로 지식 기반 비상 연속성 금고 서비스다. 사용자는 암호화된 “버킷”에 중요한 데이터를 저장하고, 주간 체크인(이메일·WhatsApp)으로 생존 여부를 확인한다. 14일간 체크인 실패 시 지정한 상속인에게 복호화 링크가 전달된다. Shamir 비밀 분할·위협 PIN 등 추가 보안 기능을 제공한다.",
+  "why": "서버 접근 권한이나 암호화 키를 백업할 때, 본인 부재 시 팀이 잠금 해제에 실패하는 문제를 해결한다. 상속인 2명이 협력해야 복호화되는 Shamir 비밀 분할을 적용해 단일 실패 지점을 제거할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "⚔️ Arjuna vs Karna: Claude Fable 5.2 meets GPT-6.3 Astra",
+  "url": "https://dev.to/akhourianmolkumar/arjuna-vs-karna-claude-fable-52-meets-gpt-63-astra-38b2",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 34,
+  "comments": 88,
+  "published_at": 1798464888.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/akhourianmolkumar/arjuna-vs-karna-claude-fable-52-meets-gpt-63-astra-38b2"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F14zd5hzcbl2nu3o3w6wb.jpg",
+  "link_status": "ok",
+  "ko_title": "Arjuna vs Karna: Claude Fable 5.2와 GPT-6.3 Astra 대결",
+  "summary": "Claude Fable 5.2와 GPT-6.3 Astra가 각각 1M~1.05M 토큰 컨텍스트와 128K 출력 길이를 지원하며 2026년 말에 출시되었다. 두 모델의 가격은 입력·출력당 $8·$40이며 캐시 입력 비용은 각각 $0.20, $0.40이다. 독립 분석기관과 OpenAI 자체 평가에서 지능 지수는 비슷한 수준으로 나타났다.",
+  "why": "두 모델의 지능 지수가 독립 평가와 자체 평가 모두에서 비슷한 수준으로 나타났다. 따라서 성능 차이보다 캐시 입력 비용과 대량 처리 시 가격 구조를 비교해 비용을 결정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "industry"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",
+  "url": "https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 18,
+  "comments": 10,
+  "published_at": 1798441299.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpns9l3wbv0u99mclgcct.png",
+  "link_status": "ok",
+  "ko_title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms? — Node.js에서 DB 연결 대기 시간 문제",
+  "summary": "10개의 PostgreSQL 연결 풀로 120개의 동시 요청을 보냈을 때, 연결이 부족해 110개의 요청이 대기하면서 전체 응답 시간이 1.5초까지 늘어났다. 연결 풀 크기를 20으로 늘리면 대기 시간이 감소하지만 쿼리 자체 시간은 변하지 않는다.",
+  "why": "pool.query() 호출 시간이 길면 쿼리 실행이 아니라 연결 대기 때문일 수 있다. pool.connect()와 client.query()를 분리해 측정하면 병목 지점을 정확히 파악할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "language"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "canaone-ca / canada-one",
+  "url": "https://github.com/canaone-ca/canada-one",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 912,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/canaone-ca/canada-one"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 912,
+  "score": 54,
+  "image": "https://opengraph.githubassets.com/1/canaone-ca/canada-one",
+  "link_status": null,
+  "ko_title": "canaone-ca / canada-one",
+  "summary": "1.2.0 버전에서 이벤트를 하나의 캘린더 파일이나 CSV로 다운로드하고, 주별 체크리스트를 인쇄하거나 진행 상황을 CSV로 내보낼 수 있다. 데모는 샘플 데이터를 사용하며, 영문·러시아어 가이드 PDF와 토론토 도로 지도 영상도 제공한다.",
+  "why": "이벤트와 체크리스트를 캘린더 파일이나 CSV로 내보내는 기능이 추가됐다. 주별 진행 상황을 CSV로 내려받아 별도 관리 도구와 연동할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "release",
+   "science"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "BondCooperCatalog / Rob-Run-Cheats",
+  "url": "https://github.com/BondCooperCatalog/Rob-Run-Cheats",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 509,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/BondCooperCatalog/Rob-Run-Cheats"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 509,
+  "score": 52,
+  "image": "https://opengraph.githubassets.com/1/BondCooperCatalog/Rob-Run-Cheats",
+  "link_status": null,
+  "ko_title": "BondCooperCatalog / Rob-Run 치트",
+  "summary": "이 저장소는 Rob Run 게임용 치트 트레이너를 제공한다. 최신 버전은 Releases 페이지에서 `RobRun-HK.zip`만 다운로드하도록 안내한다. 에임봇, 플레이어·NPC·차량 ESP, 레이더, 무기 무반동·무확산 등 다양한 기능을 포함한다. 7일·30일 이용권을 각각 $5, $15에 판매한다.",
+  "why": "백엔드 개발자는 이 게임 치트 도구의 대상이 아니므로 직접적인 조치 사항이 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "release",
+   "industry"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "SomebodyGPT – Humans Replace AI",
+  "url": "https://somebodygpt.com/",
+  "source": "hackernews",
+  "upvotes": 147,
+  "comments": 75,
+  "published_at": 1798461581,
+  "discussion": "https://news.ycombinator.com/item?id=51086663",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://somebodygpt.com/"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://somebodygpt.com/og.png?v=2",
+  "link_status": "ok",
+  "ko_title": "SomebodyGPT – 인간이 AI를 대체한다",
+  "summary": "사람에게 질문을 보내면 60초 안에 다른 사람이 텍스트나 그림으로 답변한다. 질문당 크레딧을 사용하고 답변을 하면 크레딧을 얻으며, 초기 크레딧은 25개이다. 회원가입이나 이메일 없이 랜덤 이름과 코드만으로 이용할 수 있다. 질문 내용은 일반 AI와 동일하지만 혐오·성적 내용은 금지한다.",
+  "why": "기존 AI 응답과 동일한 질문을 해도 60초라는 시간 제한이 있다. 답변 품질은 사람의 기분에 따라 달라질 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "Billy Debug needs testers: will you play it with me?",
+  "url": "https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 21,
+  "comments": 2,
+  "published_at": 1798447985.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6"
+  ],
+  "cross_source_count": 1,
+  "score": 39,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnjxm9mfkl6pf12xjfbkm.png",
+  "link_status": "ok",
+  "ko_title": "Billy Debug 테스트 플레이어를 찾습니다",
+  "summary": "개발자가 직접 만든 Billy Debug 게임의 테스트 버전이 공개돼 첫 세 레벨을 브라우저에서 체험할 수 있다. 레벨 2부터는 에너지 코어를 찾아 로봇 형태로 변신할 수 있다. 플레이 후 피드백을 댓글이나 GitHub 이슈로 제출하면 버그 수정에 도움이 된다.",
+  "why": "브라우저에서 바로 실행되는 테스트 빌드라 별도 설치 과정이 없습니다. 버그 제보는 GitHub 이슈로 접수하면 됩니다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "hardware",
+   "showcase"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "I'm Exhausted",
+  "url": "https://news.ycombinator.com/item?id=51083345",
+  "source": "hackernews",
+  "upvotes": 1498,
+  "comments": 591,
+  "published_at": 1798443527,
+  "discussion": "https://news.ycombinator.com/item?id=51083345",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51083345"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "나는 지쳤다",
+  "summary": "",
+  "why": "원격 근무의 고립감에 AI가 더해져 동료와의 문제 해결 과정이 사라졌다. 속도 높은 작업이 도파민을 자극해 업무량을 늘리고 피로도를 높인다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "release"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "I Give Up on Games",
+  "url": "https://ivysly.com/blog/i-give-up-on-games",
+  "source": "hackernews",
+  "upvotes": 301,
+  "comments": 267,
+  "published_at": 1798454997,
+  "discussion": "https://news.ycombinator.com/item?id=51085372",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://ivysly.com/blog/i-give-up-on-games"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://ivysly.com/theme/images/card.png",
+  "link_status": "ok",
+  "ko_title": "게임에 대한 포기",
+  "summary": "",
+  "why": "AI 에이전트가 코드 작성 전 과정을 대체하면서 수동 디버깅의 의미가 희석된다. 직접 코드를 짤지 AI에 맡길지 매번 타협해야 하는 구조가 개발 워크플로에 남는다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "source": "hackernews",
+  "upvotes": 206,
+  "comments": 54,
+  "published_at": 1798461377,
+  "discussion": "https://news.ycombinator.com/item?id=51086611",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/centendwiz/status/2137249654743941211"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic, 전 세계 연구자들의 작업을 훔치고 계정을 차단한다",
+  "summary": "",
+  "why": "Anthropic이 연구자의 작업을 무단으로 가져가며 해당 계정을 차단하는 사례가 보고되고 있다. AI 모델 개발이나 연구 데이터를 다루는 환경에서 제3자의 데이터 무단 사용 및 계정 정지 위험을 고려해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "research"
+  ],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
+  "title": "Writing Leads to Thinking",
+  "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+  "source": "hackernews",
+  "upvotes": 601,
+  "comments": 138,
+  "published_at": 1798426746,
+  "discussion": "https://news.ycombinator.com/item?id=51081074",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+  ],
+  "cross_source_count": 1,
+  "score": 0,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "글쓰기는 사고를 촉진한다",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-29T00:00:01.499437+09:00",
+  "batch_label": "12월 29일 00:00"
+ },
+ {
   "title": "M4 Max on Linux: up to 2.8× the battery life",
   "url": "https://axxzywastaken.github.io/aurora-feed/",
   "source": "hackernews",
