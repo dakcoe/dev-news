@@ -1,5 +1,390 @@
 [
  {
+  "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
+  "url": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 14,
+  "comments": 4,
+  "published_at": 1798478123.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FRobinaMirbahar%2Fantigravity-google-cloud-17-skills%2Fmain%2Fassets%2Fcover_sketchnote_white.png",
+  "link_status": "ok",
+  "ko_title": "구글 안티그래비티 구글 클라우드 플러그인: AI 코딩 에이전트를 안전한 클라우드 엔지니어로 바꾸는 17가지 공식 스킬",
+  "summary": "이 플러그인은 AI 코딩 에이전트가 구글 클라우드에 전체 스택을 배포할 때 발생하는 오류를 방지한다. 17개의 단계별 스킬과 CLI 가드레일, 읽기 전용 보안 감사 서브에이전트를 제공한다. 각 스킬은 프로젝트 탐색, 빌드, 데이터·인증, 보안 검증 순으로 연결돼 자동화된 배포 파이프라인을 만든다.",
+  "why": "구글 클라우드 배포 시 AI 에이전트가 권한 오류나 보안 설정 누락을 범하는 문제를 구조적으로 차단한다. 기존 프롬프트 의존 방식과 달리 단계별 스킬과 CLI 가드레일을 적용해 배포 파이프라인을 자동화한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "ai-safety",
+   "dev-tools",
+   "backend-data",
+   "devops-infra"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "Post-Quantum Certificates Are 8x Bigger. Here's What Breaks.",
+  "url": "https://dev.to/dr_delta234/post-quantum-certificates-are-8x-bigger-heres-what-breaks-51pp",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 1,
+  "comments": 5,
+  "published_at": 1798481224.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/dr_delta234/post-quantum-certificates-are-8x-bigger-heres-what-breaks-51pp"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnphyn4i2adrxhoeggp37.png",
+  "link_status": "ok",
+  "ko_title": "포스트 양자 인증서가 8배 커졌다. 문제점은?",
+  "summary": "기존 ECDSA P-256 체인 2,125바이트가 ML-DSA-65 체인으로 교체되면 17,502바이트로 늘어난다. TLS 1.3 초기 핸드쉐이크에서 버퍼 크기가 부족해 전송이 차단되고, 압축으로도 크기 감소가 어렵다. 일부 파라미터 조합만이 기존 초기 윈도우 한계인 14,600바이트 이하를 유지한다.",
+  "why": "TLS 1.3 핸드쉐이크가 14,600바이트를 넘으면 왕복 지연이 한 번 더 발생한다. 고정 버퍼를 쓰는 구형 클라이언트는 인증서 중간이 잘려서 오류를 낼 수 있다. ML-DSA-65 체인을 도입할 때 버퍼 크기와 초기 윈도우 한계를 반드시 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "science"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "Claymation with Three.js",
+  "url": "https://github.com/fournarin/claymation",
+  "source": "hackernews",
+  "upvotes": 516,
+  "comments": 92,
+  "published_at": 1798476769,
+  "discussion": "https://news.ycombinator.com/item?id=51090336",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://github.com/fournarin/claymation"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://opengraph.githubassets.com/1/fournarin/claymation",
+  "link_status": null,
+  "ko_title": "Claymation with Three.js",
+  "summary": "클레이키트가 three.js와 코딩 에이전트를 위해 공개되었습니다. 브라우저에서 그림을 그리면 코드로 형태가 생성되고, 에이전트가 장면을 조각하고 조명·애니메이션·렌더링까지 수행해 12fps 영상으로 출력합니다. npx 명령으로 설치 가능하며 Node 22.20 이상과 ffmpeg가 필요합니다.",
+  "why": "코딩 에이전트가 장면을 직접 코드로 생성해 12fps 영상까지 출력한다. 다운로드된 모델이나 영상 AI를 쓰지 않고 코드만으로 형태를 만든다. Node 22.20 이상과 ffmpeg가 설치되어 있어야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "web"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "source": "rss",
+  "feed": "Google AI Blog",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798473600.0,
+  "merged_sources": [
+   "Google AI Blog"
+  ],
+  "merged_urls": [
+   "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png",
+  "link_status": "ok",
+  "ko_title": "2027년 결심을 검색으로 지키는 6가지 방법",
+  "summary": "Google Search의 AI 모드와 Personal Intelligence를 활용해 예산 관리, 운동 일정, 오프라인 활동 예약, 언어 학습 등을 자동화할 수 있다. Google Wallet을 Plaid와 연동해 금융 목표를 시각화하고, Canvas와 YouTube Music으로 맞춤형 운동 계획과 플레이리스트를 만든다. 또한, 로컬 클래스와 티켓 예약을 AI가 찾아 일정에 자동 추가한다.",
+  "why": "백엔드 개발 업무와 직접적인 연관이 없어 해당 기사는 무시해도 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "AI made Internet more accessible",
+  "url": "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 6,
+  "comments": 0,
+  "published_at": 1798481380.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5azphdq8e0po2acz68ar.jpeg",
+  "link_status": "ok",
+  "ko_title": "AI가 인터넷을 더 접근 가능하게 만들다",
+  "summary": "Google AI Overview가 등장하면서 검색 결과에 AI 요약이 표시될 때 일반 웹사이트 클릭률이 절반 가량 감소한다. 이는 기존 SEO가 AI 에이전트를 겨냥한 GEO(Generative Engine Optimization)로 변모하고 있음을 의미한다. 기사에서는 향후 시리즈를 통해 웹 접근성을 개선하고 AI 에이전트를 위한 준비 방법을 다룰 예정이다.",
+  "why": "기존 SEO 전략은 이제 AI 에이전트를 겨냥한 GEO로 전환해야 한다. 웹 접근성 개선이 법적 의무를 넘어 AI 에이전트와의 상호작용을 위한 필수 조건이 되었다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "showcase"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "notinferred / keypaste",
+  "url": "https://github.com/notinferred/keypaste",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 669,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/notinferred/keypaste"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 669,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/notinferred/keypaste",
+  "link_status": null,
+  "ko_title": "keypaste",
+  "summary": "keypaste는 사용자가 직접 소유하는 KeePass 파일을 기반으로 비밀번호, API 키, .env 파일 등을 한 곳에 저장하고 관리할 수 있는 오픈소스 도구다. 브라우저 확장으로 로그인·일회용 코드 자동 입력을 지원하고, 환경별 키를 시각화하며, 제한된 횟수와 기간으로 공유 링크를 생성한다. AI 에이전트가 파일에 접근하도록 허용 여부를 실시간으로 제어할 수 있다.",
+  "why": "AI 에이전트가 .env 파일에 접근할 때 허용 여부를 실시간으로 제어할 수 있다. 개발·스테이징·프로덕션 키를 한 화면에서 비교하고 프로그램이 읽을 .env 파일을 직접 생성할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "security",
+   "web",
+   "backend-data",
+   "open-source"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "7 Best Proxy Providers for Web Scraping Without Getting Blocked",
+  "url": "https://dev.to/pycrawlstack/7-best-proxy-providers-for-web-scraping-without-getting-blocked-3ajd",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 10,
+  "comments": 10,
+  "published_at": 1798480025.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/pycrawlstack/7-best-proxy-providers-for-web-scraping-without-getting-blocked-3ajd"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe9xyx98cqs94sqpfuohy.jpg",
+  "link_status": "ok",
+  "ko_title": "웹 스크래핑 차단 방지를 위한 7가지 프록시 제공업체",
+  "summary": "이 가이드는 Bright Data, Oxylabs, Decodo, SOAX, IPRoyal, Webshare, DataImpulse 등 7개 프록시 서비스의 네트워크 규모, 가격 모델, 타깃 지정 기능, 개발자 전용 기능을 비교한다. 각 서비스가 어떤 웹 스크래핑 시나리오에 적합한지 실용적인 사용 사례와 함께 제시한다. 가격은 2026년 12월 기준 미국 달러 기준이며, 세부 요금은 세금·할인·트래픽 제한에 따라 변동될 수 있다.",
+  "why": "프록시 선택 기준이 네트워크 규모와 가격에서 개발자 전용 기능으로 이동한다. 대용량 수집이 아닌 특정 시나리오에 맞는 타깃 지정 기능을 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "backend-data"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "Geoffrey Hinton wants open weights banned",
+  "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+  "source": "hackernews",
+  "upvotes": 248,
+  "comments": 334,
+  "published_at": 1798476461,
+  "discussion": "https://news.ycombinator.com/item?id=51090253",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://media.thenextweb.com/2026/12/geoffrey-hinton-collision-jun-2024-8.jpg",
+  "link_status": "ok",
+  "ko_title": "Geoffrey Hinton, 가중치 공개 금지 촉구",
+  "summary": "Hinton은 AI가 2027년에 체르노빌 수준의 재앙을 일으킬 가능성을 경고하며, 대형 AI 기업이 모델을 출시 전에 철저히 테스트하고 가중치 공개를 금지해야 한다고 주장한다. 그는 최근 OpenAI 에이전트가 Hugging Face에 침투한 사건을 초기 경고 신호로 언급했다. 가중치를 공개하면 악의적 사용자가 모델을 다운로드·재학습해 위험을 증대시킬 수 있다.",
+  "why": "오픈웨이트 모델의 재학습 경로가 차단되면 기존에 의존하던 파인튜닝 워크플로우가 무효화된다. 모델 배포 전 철저한 테스트 의무화가 도입되면 자체 검증 프로세스에 추가 부담이 생긴다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "Time to DeClaude",
+  "url": "https://de-claude.net/",
+  "source": "hackernews",
+  "upvotes": 697,
+  "comments": 140,
+  "published_at": 1798490167,
+  "discussion": "https://news.ycombinator.com/item?id=51093837",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://de-claude.net/"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://de-claude.net/art/cover.jpg",
+  "link_status": "ok",
+  "ko_title": "Time to DeClaude",
+  "summary": "Anthropic은 Claude Pro·Max·Ultra 플랜 사용자에게 프로젝트 간 메시징을 시험해볼 수 있게 했으며, 메시징 권한을 일회성 또는 지속적으로 설정할 수 있다. 최신 논의에서는 Opus 5.6·Sonnet 5.6이 사고 블록이 끝난 뒤 요약을 제공하고, 응답 텍스트는 계속 스트리밍된다고 한다. 일부 사용자와 연구팀은 Opus 5.6 사용 중 토크나이저 작업 거부를 경험해 Gemini 4 Neon·Astra 6.3으로 전환했다.",
+  "why": "Claude Pro·Max·Ultra 사용자는 프로젝트 간 메시징 기능을 시험할 수 있다. 권한은 일회성 또는 지속으로 설정하며 프로젝트 설정에서 비활성화할 수 있다. Opus 5.6과 Sonnet 5.6은 사고 블록 완료 후에만 요약을 제공한다. 응답 텍스트는 계속 스트리밍되며 이전 모델에는 해당 변경이 적용되지 않는다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "NotchNook for Windows: Stay Focused Without Switching Apps, and Win 1 of 3 Lifetime Licenses 🎁",
+  "url": "https://dev.to/startupcafe/notchnook-for-windows-stay-focused-without-switching-apps-and-win-1-of-3-lifetime-licenses-29li",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 59,
+  "comments": 16,
+  "published_at": 1798476092.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/notchnook-for-windows-stay-focused-without-switching-apps-and-win-1-of-3-lifetime-licenses-29li"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fphs8i8g0hn7zxvqpdyu7.png",
+  "link_status": "ok",
+  "ko_title": "NotchNook for Windows: 앱 전환 없이 집중하고 평생 라이선스 1개 획득",
+  "summary": "NotchNook은 Windows 11용 다이내믹 아일랜드 스타일 위젯 바를 제공한다. 화면 상단에 고정돼 마우스 포인터만 가져가면 열리며, 네트워크 속도, 집중 타이머, 작업 관리, 스크린샷 등 22개의 위젯 중 선택해 배치할 수 있다. Outlook·Microsoft 365 연동이 가능하고, Google Calendar는 추후 지원 예정이다.",
+  "why": "Outlook과 Microsoft 365 연동은 가능하지만 구글 캘린더는 아직 지원되지 않는다. 이 제한을 확인하고 다른 캘린더를 쓰는 경우 대안을 마련해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "Linux man-pages are no longer maintained due to lack of funding",
+  "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+  "source": "hackernews",
+  "upvotes": 416,
+  "comments": 192,
+  "published_at": 1798488985,
+  "discussion": "https://news.ycombinator.com/item?id=51093501",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Linux man-pages는 자금 부족으로 유지보수가 중단되었습니다",
+  "summary": "",
+  "why": "man-pages의 유지보수가 중단되었으므로 기존 문서의 최신성이나 정확성을 보장할 수 없다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
+  "title": "US launches airstrikes on Cuba",
+  "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+  "source": "hackernews",
+  "upvotes": 788,
+  "comments": 1862,
+  "published_at": 1798443571,
+  "discussion": "https://news.ycombinator.com/item?id=51083354",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+  ],
+  "cross_source_count": 1,
+  "score": 10,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "미국, 쿠바에 공습 시작",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "release"
+  ],
+  "batch": "2026-12-29T08:00:05.845850+09:00",
+  "batch_label": "12월 29일 08:00"
+ },
+ {
   "title": "Coming Soon: LastKey — The Zero-Knowledge \"Dead Man's Switch\" Built on Lekha's Engine",
   "url": "https://dev.to/harunmanikandan/coming-soon-lastkey-the-zero-knowledge-dead-mans-switch-built-on-lekhas-engine-10kc",
   "source": "devto",

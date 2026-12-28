@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T08:00:29+09:00",
-   "total": 18,
-   "counts": {
-    "github": 3,
-    "ok": 14,
-    "short": 1
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50954030",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-19T16:00:41+09:00",
    "total": 17,
    "counts": {
@@ -553,6 +537,28 @@
      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
      "source": "hackernews",
      "reason": "blocked"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-29T08:00:38+09:00",
+   "total": 12,
+   "counts": {
+    "blocked": 1,
+    "ok": 8,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+     "source": "hackernews",
+     "reason": "blocked"
+    },
+    {
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+     "source": "hackernews",
+     "reason": "robots"
     }
    ]
   }
