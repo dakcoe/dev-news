@@ -1,5 +1,423 @@
 [
  {
+  "title": "M4 Max on Linux: up to 2.8× the battery life",
+  "url": "https://axxzywastaken.github.io/aurora-feed/",
+  "source": "hackernews",
+  "upvotes": 380,
+  "comments": 205,
+  "published_at": 1798419404,
+  "discussion": "https://news.ycombinator.com/item?id=51080048",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://axxzywastaken.github.io/aurora-feed/"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "M4 Max on Linux: 배터리 수명 최대 2.8배 증가",
+  "summary": "16인치 MacBook Pro에 18개의 배터리 절감 패치를 적용하고 그래픽 드라이버와 데스크톱을 조정해 Linux에서 전력 소모를 32%~64% 줄였다. 화면 밝기를 낮춘 상태에서 유휴 시 41.9시간(2.38 W)까지 지속되며, 영상 재생 시 31.6시간(3.16 W)까지 배터리 사용량이 크게 감소한다. 3D 성능은 변함이 없고, 깊은 절전 모드와 GPU 재시작 시간도 유지된다.",
+  "why": "M4 Max 기반 맥북 프로에서 리눅스를 쓸 때 전력 소모가 크게 줄었다. 영상 재생 시 배터리 지속 시간이 2.8배까지 늘어난다. 3D 성능 저하나 깊은 절전 모드 문제는 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "dkaraush / tinyasr",
+  "url": "https://github.com/dkaraush/tinyasr",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 357,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/dkaraush/tinyasr"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 357,
+  "score": 69,
+  "image": "https://opengraph.githubassets.com/1/dkaraush/tinyasr",
+  "link_status": null,
+  "ko_title": "tinyasr",
+  "summary": "tinyasr는 75개 언어를 지원하는 INT4 양자화 모델을 제공하는 경량 음성 인식 라이브러리이다. 모델당 다운로드 크기가 약 30–38 MiB이며, 모바일, 데스크톱, 웹어셈블리 환경에서 실시간 스트리밍 및 두 번째 패스 추론을 지원한다. Rust 기반으로 SIMD 최적화와 무의존성을 갖추어 다양한 아키텍처에서 빠른 추론 속도를 제공한다.",
+  "why": "Rust 기반 무의존성 구조라 기존 백엔드 스택에 별도 런타임 없이 통합할 수 있다. 모델당 30~38 MiB 용량으로 모바일과 웹어셈블리 환경에서 실시간 음성 처리를 구현할 때 적합하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "open-source",
+   "science"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
+  "url": "https://toss.tech/article/paper-zero-6",
+  "source": "rss",
+  "feed": "토스 기술블로그",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798435920.0,
+  "merged_sources": [
+   "토스 기술블로그"
+  ],
+  "merged_urls": [
+   "https://toss.tech/article/paper-zero-6"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://static.toss.im/disposables/contents/paper-zero-6-thumbnail.png",
+  "link_status": "ok",
+  "ko_title": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
+  "summary": "토스뱅크는 종이 서류를 디지털화해 담당자가 확인만 하면 되도록 하는 OCR 시스템을 자체 개발했다. 기존 오픈소스 OCR 엔진, 문서 이해 모델, 멀티모달 모델을 검토했지만 한국어 인식 성능이 낮아 전통 OCR 방식을 선택했다. 필드 검출 모델과 글자 인식 모델을 결합해 페이지 분류, 글자 검출, 텍스트 인식, 후처리의 다섯 단계로 구성한다.",
+  "why": "한국어 인식 성능이 낮아 오픈소스 엔진과 멀티모달 모델을 배제했다. 필드 검출과 글자 인식을 분리한 전통 OCR 방식을 선택했다. 서류 종류마다 학습 라벨을 만들어 모델을 따로 학습해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "showcase"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "Silent Failure #43: Three Suites Failed to Load and My Runner Called It Three Test Failures",
+  "url": "https://dev.to/dafili/silent-failure-43-three-suites-failed-to-load-and-my-runner-called-it-three-test-failures-gi3",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 3,
+  "comments": 7,
+  "published_at": 1798423567.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/dafili/silent-failure-43-three-suites-failed-to-load-and-my-runner-called-it-three-test-failures-gi3"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2F13rjpisvf9.ucarecd.net%2F391c6093-5f4b-40a4-a7ed-525df565ed8b%2Fsf43-cover.png",
+  "link_status": "ok",
+  "ko_title": "Silent Failure #43: 세 개의 스위트 로드 실패와 러너가 세 테스트 실패로 표시",
+  "summary": "테스트 러너가 로드 오류를 실제 어설션 실패와 동일하게 표시했다. node:sqlite 모듈이 node 22에만 존재해 node 20에서 로드 오류가 발생했고, 이는 테스트 스위트가 로드되지 않아 어설션이 전혀 등록되지 않은 상태였다. 환경 변수 PATH에 따라 다른 Node 버전이 선택돼 버전 충돌이 발생했다. 러너 상단에 버전 검사를 추가해 실행을 차단하면 문제를 해결할 수 있다.",
+  "why": "node:sqlite는 Node 22 전용이라 Node 20 환경에서 로드 오류가 발생한다. 러너가 이 오류를 실제 실패로 표시하므로 잘못된 디렉토리를 조사하게 된다. 러너 상단에 버전 검사를 넣어 실행을 차단해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "Your agent asks permission for each tool call. Mine gets a kernel policy instead",
+  "url": "https://dev.to/galagent/your-agent-asks-permission-for-each-tool-call-mine-gets-a-kernel-policy-instead-30ed",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 0,
+  "comments": 7,
+  "published_at": 1798421651.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/galagent/your-agent-asks-permission-for-each-tool-call-mine-gets-a-kernel-policy-instead-30ed"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fen92rfx1r2krhvumpcjg.png",
+  "link_status": "ok",
+  "ko_title": "에이전트가 각 도구 호출마다 권한을 요청한다. 나는 커널 정책을 사용한다",
+  "summary": "기존 에이전트는 도구 호출 시마다 사용자에게 허용 여부를 물어보는 프롬프트 방식을 사용한다. 이 방식은 메모리와 기본값이 없으며 장시간 작업 시 자동으로 허용되는 문제점이 있다. 글쓴이는 GAL(General Agent Loop & Executor)이라는 에이전트를 소개한다. GAL은 운영체제 수준에서 사전에 정책을 설정하고, Linux 네임스페이스·macOS Seatbelt·Windows WRITE_RESTRICTED 토큰으로 샌드박스를 적용한다. 실행 파일은 Go 기반 두 바이너리(gal, galw)이며 별도 인터프리터나 데몬이 없다.",
+  "why": "에이전트 권한을 프롬프트가 아닌 OS 샌드박스로 고정하면 에이전트 코드 버그가 권한 범위를 넓히지 못한다. 장시간 비동기 작업 시 사용자 확인이 누락되는 문제를 구조적으로 제거할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "hardware",
+   "language"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
+  "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 6,
+  "comments": 7,
+  "published_at": 1798423183.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflc1us9bszfbd1jg5dom.jpg",
+  "link_status": "ok",
+  "ko_title": "하나의 $120 승인, 두 번의 환불. Sentry에서 재시도 추적",
+  "summary": "Refund Receipt Lab이라는 샘플 프로젝트를 통해 Sentry 트레이스를 이용해 결제 에이전트가 첫 시도 성공 여부를 알 수 없을 때 어떻게 재시도하는지 검증한다. Node.js 24 환경에서 인-메모리 결제 제공자를 사용해 중복 환불을 감지하고 테스트를 자동화한다. 데모 영상과 GitHub 코드가 제공되어 동일한 버그를 재현할 수 있다.",
+  "why": "결제 에이전트 재시도 시 중복 환불을 Sentry 트레이스로 추적하는 방법을 제공한다. Node.js 24 환경에서 로컬 모델로 버그를 재현할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "hardware",
+   "language",
+   "industry",
+   "showcase"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "Does a $120 approval cover $119.99? Testing a HazelJS refund agent",
+  "url": "https://dev.to/gde/does-a-120-approval-cover-11999-testing-a-hazeljs-refund-agent-odb",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 7,
+  "comments": 4,
+  "published_at": 1798424373.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/does-a-120-approval-cover-11999-testing-a-hazeljs-refund-agent-odb"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftw7844t593k2lije6hxw.png",
+  "link_status": "ok",
+  "ko_title": "$120 승인으로 $119.99 환불이 가능한가? HazelJS 환불 에이전트 테스트",
+  "summary": "Refund Receipt Lab에서 승인 금액 이하의 환불을 허용하도록 검증 로직을 수정하고 12개의 테스트를 모두 통과시켰다. 승인 금액보다 1센트 적은 금액으로 환불을 시도했을 때 두 버전이 서로 다른 결과를 보였다. 프로젝트는 TypeScript 기반이며 Node.js 24 환경에서 실행할 수 있다.",
+  "why": "승인 금액과 실제 환불 금액의 미세한 차이를 검증하는 로직을 직접 테스트할 수 있다. HazelJS의 승인 콜백과 도구 등록 방식을 확인하는 데 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "web",
+   "language",
+   "industry"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "source": "hackernews",
+  "upvotes": 394,
+  "comments": 305,
+  "published_at": 1798378164,
+  "discussion": "https://news.ycombinator.com/item?id=51073598",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+  "link_status": "ok",
+  "ko_title": "Nvidia AI 칩이 전 세계 EUV 용량의 6–9% 사용, 2023년 1%에서 증가",
+  "summary": "Epoch이 추정한 바에 따르면 2023년부터 2027년 중반까지 Nvidia의 AI 칩 생산에 필요한 EUV 리소스 비중이 1%에서 6–9%로 늘어났다. 추정은 각 칩의 노출 횟수를 판매량과 결합해 계산했으며, H100·H200·B300·Rubin 등 모델별 비중과 가격 변동을 반영했다.",
+  "why": "AI 칩 수요가 EUV 용량의 6~9%를 차지하며 공급망 병목이 현실화되고 있다. 백엔드 인프라의 하드웨어 조달 리스크를 평가할 때 이 수치를 반영해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "LiteLoaderCC / LiteloaderCC",
+  "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1178,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/LiteLoaderCC/LiteloaderCC"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1178,
+  "score": 49,
+  "image": "https://opengraph.githubassets.com/1/LiteLoaderCC/LiteloaderCC",
+  "link_status": null,
+  "ko_title": "LiteLoaderCC — Claude Desktop용 플러그인 프레임워크",
+  "summary": "LiteLoaderCC는 Claude Desktop에 플러그인을 설치해 기능을 확장하고, Anti Check 플러그인을 통해 장치 검사 항목과 시스템 정보를 표시한다. 설치 프로그램은 일괄 주입·복구와 실시간 로그 확인을 제공한다. 현재 주요 기능은 클라우드 서비스의 반감지와 데이터 수집 항목 확인이다.",
+  "why": "Claude Desktop이 로컬 포트 7890을 감지하면 사용자를 프록시 사용자라고 서버에 보고한다. 기본 포트 7890을 쓰는 프록시 도구를 실행 중이라면 이 마커가 붙는다는 점을 알아야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "devops-infra",
+   "open-source"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "Ask HN: What are you building in your Christmas holidays?",
+  "url": "https://news.ycombinator.com/item?id=51080177",
+  "source": "hackernews",
+  "upvotes": 82,
+  "comments": 185,
+  "published_at": 1798420496,
+  "discussion": "https://news.ycombinator.com/item?id=51080177",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51080177"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "크리스마스 연휴에 무엇을 만들고 있나요?",
+  "summary": "개발자가 Commander Keen 스타일의 FPS 퍼즐 퀘이크 같은 플랫폼 게임을 리메이크 중이라고 공유했다. 현재 초기 단계이며 버그가 많지만 재미를 느끼며 작업하고 있다. 관련 영상 링크가 포함돼 있다.",
+  "why": "백엔드나 AI 개발과 직접적인 연관성이 없어 확인이나 조치 대상이 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "My refund agent timed out twice. Would you show a “Try again” button?",
+  "url": "https://dev.to/raju_dandigam/my-refund-agent-timed-out-twice-would-you-show-a-try-again-button-554b",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 4,
+  "comments": 1,
+  "published_at": 1798425170.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/raju_dandigam/my-refund-agent-timed-out-twice-would-you-show-a-try-again-button-554b"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ckk7gvv5qkiv6v80ejk.png",
+  "link_status": "ok",
+  "ko_title": "My refund agent timed out twice. Would you show a “Try again” button? — 고객에게 “다시 시도” 버튼을 보여줄지 여부",
+  "summary": "Refund Receipt Lab 프로젝트에서 AI 환불 에이전트가 결제 서비스와 통신 시 타임아웃이 발생해 두 번 시도했지만 응답을 받지 못하는 상황을 시뮬레이션했다. 테스트 결과, 요청이 모두 사라지면 환불 금액은 $0, 첫 번째만 성공하면 $120, 두 번 모두 성공하면 $240이 기록된다. 로그만 보면 어느 경우인지 구분하기 어려워 “다시 시도” 버튼의 필요성을 검토한다.",
+  "why": "AI 에이전트가 타임아웃 후 재시도할 때 멱등성 키를 잘못 전달하면 중복 환불이 발생할 수 있다. 재시도 로직 구현 시 각 시도마다 고유 식별자를 생성해 전달하는 방식은 결제 서비스에서 중복으로 인식된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "industry",
+   "career-culture"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "source": "hackernews",
+  "upvotes": 921,
+  "comments": 258,
+  "published_at": 1798425135,
+  "discussion": "https://news.ycombinator.com/item?id=51080837",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/addyosmani/status/2137276318526148657"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic 엔지니어, Claude Desktop에 트로이 목마 삽입 확인",
+  "summary": "",
+  "why": "Claude Desktop에 트로이 목마가 삽입되었다는 확인이 나왔다. 백엔드 서비스와 연동된 데스크톱 클라이언트를 사용하는 경우 보안 리스크를 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+  "source": "hackernews",
+  "upvotes": 253,
+  "comments": 232,
+  "published_at": 1798412755,
+  "discussion": "https://news.ycombinator.com/item?id=51079241",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://twitter.com/nicodalporto/status/2137242152950452287"
+  ],
+  "cross_source_count": 1,
+  "score": 0,
+  "image": null,
+  "link_status": "robots",
+  "ko_title": "Anthropic 엔지니어: “Claude는 특정 상황에서 살해를 허용해야 한다”",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-28T16:00:06.734701+09:00",
+  "batch_label": "12월 28일 16:00"
+ },
+ {
   "title": "everettjf / PocketNT",
   "url": "https://github.com/everettjf/PocketNT",
   "source": "github",

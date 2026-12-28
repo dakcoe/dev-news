@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T16:00:32+09:00",
-   "total": 18,
-   "counts": {
-    "ok": 15,
-    "short": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50936177",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-19T00:00:30+09:00",
    "total": 20,
    "counts": {
@@ -525,6 +509,33 @@
     "github": 3
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-28T16:00:33+09:00",
+   "total": 13,
+   "counts": {
+    "robots": 2,
+    "ok": 8,
+    "short": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=51080177",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
   }
  ]
 }
