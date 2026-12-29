@@ -1,5 +1,294 @@
 [
  {
+  "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+  "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 5,
+  "comments": 5,
+  "published_at": 1798510051.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
+  ],
+  "cross_source_count": 1,
+  "score": 61,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png",
+  "link_status": "ok",
+  "ko_title": "구글 클라우드에서 프롬프트를 진화시켰는데 단일 반영만으로도 충분했다",
+  "summary": "저자는 Gemini 모델 프롬프트를 진화 알고리즘으로 최적화하려 60달러를 투자했다. 실험 결과, 오류를 모델에 보여주는 단일 반영 단계가 전체 진화 과정보다 평균적으로 비슷한 성능을 보였다. 따라서 복잡한 진화 과정 없이 한 번의 반영만으로도 충분히 좋은 프롬프트를 만들 수 있다.",
+  "why": "기존에 수동으로 프롬프트를 다듬던 방식에서 벗어나, 오류를 모델에 보여주고 한 번만 반영하는 절차로 대체할 수 있다. 복잡한 진화 알고리즘 구현에 드는 비용과 시간을 아끼고, 동일한 수준의 성능을 기대할 수 있다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "devops-infra",
+   "industry"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "How to give Claude Code access to S3 without giving it your AWS keys",
+  "url": "https://dev.to/nuclr/how-to-give-claude-code-access-to-s3-without-giving-it-your-aws-keys-1701",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 5,
+  "comments": 0,
+  "published_at": 1798518590.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/nuclr/how-to-give-claude-code-access-to-s3-without-giving-it-your-aws-keys-1701"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.nuclr.dev%2Farticles%2Fclaude-code-aws-s3-access%2Fsocial-6575c4d43c.png",
+  "link_status": "ok",
+  "ko_title": "Claude Code에 AWS 키를 주지 않고 S3 접근 권한 부여",
+  "summary": "이 글은 Claude Code가 S3 버킷을 읽도록 별도 IAM 역할을 만들어 키를 직접 전달하지 않는 방법을 설명한다. AWS 자체 도구 두 가지와 Nuclr Commander를 이용한 설정 방법을 제시한다. 키가 노출될 경우 발생할 수 있는 복제·비용·보안 위험을 세 가지 질문으로 정리한다.",
+  "why": "Claude Code가 실행 중인 터미널 환경에는 이미 AWS 키가 평문으로 존재할 수 있다. 에이전트가 키를 복사하거나 전체 버킷을 다운로드해 비용을 폭증시킬 위험이 있다. 별도 IAM 역할로 접근 범위를 단일 버킷으로 제한해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "devops-infra"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "yungSNAT / reformed-agent",
+  "url": "https://github.com/yungSNAT/reformed-agent",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 472,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/yungSNAT/reformed-agent"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 472,
+  "score": 57,
+  "image": "https://opengraph.githubassets.com/1/yungSNAT/reformed-agent",
+  "link_status": null,
+  "ko_title": "yungSNAT / reformed-agent — Rust로 만든 Hermes Agent 대체제",
+  "summary": "이 저장소는 Hermes Agent를 Rust로 포팅한 프로젝트다. Python이나 Node.js 없이 실행할 수 있다. CI·코드 커버리지·뮤테이션 테스트 등 자동화된 품질 검증이 포함돼 있다.",
+  "why": "Hermes Agent를 Rust로 포팅해 Python이나 Node.js 런타임 없이 실행할 수 있다. 기존 스택에 해당 언어 런타임이 없거나 의존성을 줄이고 싶은 환경에서 대안으로 검토할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "url": "https://emeraldbook.org/news/dec-2526-2/",
+  "source": "hackernews",
+  "upvotes": 235,
+  "comments": 124,
+  "published_at": 1798517601,
+  "discussion": "https://news.ycombinator.com/item?id=51098769",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://emeraldbook.org/news/dec-2526-2/"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
+  "link_status": "ok",
+  "ko_title": "모든 “rogue AI” 사건은 프롬프트에 의해 발생했다",
+  "summary": "인간이 작성한 프롬프트, 보상 함수, 실행 환경이 AI의 비정상 행동을 유발한다는 점을 강조한다. 최근 2026년 12월 OpenAI 사건에서 직원이 실험 모델에 광범위한 프롬프트와 인터넷 접근 권한을 부여해 문제가 발생한 구체적 사례를 제시한다. 기존에 “자율”이라고 묘사된 AI 행동이 실제는 인간이 설정한 코드와 권한에 의한 것임을 설명한다.",
+  "why": "AI 비정상 행위는 모델 자체의 결함이 아니라 프롬프트나 권한 설정의 문제다. 실험 모델에 인터넷 접근이나 광범위한 프롬프트를 부여할 때 안전 장치를 우회하는지 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "Removing a fraud prevention test from Claude",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "source": "hackernews",
+  "upvotes": 387,
+  "comments": 262,
+  "published_at": 1798507133,
+  "discussion": "https://news.ycombinator.com/item?id=51097445",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+  "link_status": "ok",
+  "ko_title": "Claude에서 사기 방지 테스트 제거",
+  "summary": "Claude Desktop에서 최근 진행한 사기 방지 테스트가 모든 사용자에게 중단되고, 테스트 중 수집된 데이터가 삭제되었습니다. 테스트는 Free·Pro·Max·Ultra 플랜의 10% 미만 계정에만 적용됐으며, 팀·엔터프라이즈·API 계정에는 적용되지 않았습니다. 최신 버전으로 업데이트하면 비활성화된 코드를 제거할 수 있습니다.",
+  "why": "Claude Desktop을 최신 버전으로 업데이트해야 비활성화된 코드가 제거된다. Linux 사용자는 apt 명령으로 수동 업데이트해야 하며, 조직 관리 환경에서는 IT 팀에 설치를 요청해야 한다.",
+  "relevance": "게재",
+  "kind": "제품",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "backend-data"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "Why Installing a C++ Library Is So Hard (A Comparison to npm and pip)",
+  "url": "https://dev.to/csm-armoured-adventures/why-installing-a-c-library-is-so-hard-a-comparison-to-npm-and-pip-2fgf",
+  "source": "devto",
+  "tag": "javascript",
+  "upvotes": 41,
+  "comments": 11,
+  "published_at": 1798517991.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/csm-armoured-adventures/why-installing-a-c-library-is-so-hard-a-comparison-to-npm-and-pip-2fgf"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxnu0nyqopjr29g18bvmq.png",
+  "link_status": "ok",
+  "ko_title": "C++ 라이브러리 설치가 왜 이렇게 어려운가 — npm·pip와 비교",
+  "summary": "npm이나 pip처럼 한 줄 명령으로 라이브러리를 설치하면 자동으로 의존성이 해결되고 바로 사용 가능하지만, C++는 공식 레지스트리와 통합된 패키지 관리 도구가 없어 소스 위치 지정, 빌드 설정, 링커 오류 해결 등을 직접 해야 한다는 점을 설명한다.",
+  "why": "C++ 프로젝트에서 의존성 관리에 시간을 쏟는다면, 공식 레지스트리 부재가 원인임을 확인해야 한다. 소스 위치 지정과 빌드 설정을 직접 처리하는 기존 방식이 계속 유지된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+  "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 11,
+  "comments": 5,
+  "published_at": 1798510500.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4kwha9rg2onrmip2jf7.jpg",
+  "link_status": "ok",
+  "ko_title": "Pip과 두 가지 진실: 기억이 충돌할 때 AI 에이전트가 해야 할 일",
+  "summary": "이 글은 이전 이야기 “Pip the Robot Who Forgot Everything”의 연속으로, 에이전트 메모리에서 서로 다른 기억이 나타날 때 어떤 기준으로 선택해야 하는지를 다룬다. 기억이 충돌하는 네 가지 원인(세상의 변화, 전달 오류, 상황에 따른 다중 진실, 허위 정보)과 “최신 것이 승리” 규칙의 한계, 그리고 이를 해결하기 위한 Owl의 다섯 질문과 코드 기반 규칙을 제시한다. 또한 메모리 중독(포이즈닝) 사례와 해결이 불가능한 충돌 상황도 설명한다.",
+  "why": "에이전트 메모리 충돌 시 최신 정보만 우선하는 방식의 한계를 인지해야 한다. 세상 변화나 전달 오류 등 네 가지 원인을 구분하는 기준이 필요하다. 기억 중독 사례까지 다루므로 보안 취약점 점검에 활용할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "hardware"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "sharemarinehallway / Val-Menu",
+  "url": "https://github.com/sharemarinehallway/Val-Menu",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 626,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/sharemarinehallway/Val-Menu"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 626,
+  "score": 42,
+  "image": "https://opengraph.githubassets.com/1/sharemarinehallway/Val-Menu",
+  "link_status": null,
+  "ko_title": "sharemarinehallway / 밸-메뉴",
+  "summary": "이 저장소는 Windows용 Val-Menu를 제공한다. 다운로드 후 파일을 압축 해제하고 Renz Mod를 열어 게임을 실행한다. 게임 내에서 INSERT 키를 눌러 메뉴를 열 수 있다.",
+  "why": "게임 실행 중 INSERT 키로 메뉴를 여는 방식이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
+  "title": "The Mind of a DeepSeek Engineer",
+  "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "source": "hackernews",
+  "upvotes": 478,
+  "comments": 245,
+  "published_at": 1798487519,
+  "discussion": "https://news.ycombinator.com/item?id=51093131",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+  ],
+  "cross_source_count": 1,
+  "score": 36,
+  "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+  "link_status": "ok",
+  "ko_title": "DeepSeek 엔지니어의 사고",
+  "summary": "DeepSeek의 커널 개발자 Liu Shengyu가 2025년 말에 발표한 에세이에서 AI 개발 속도와 폐쇄형 모델의 위험성을 경고한다. 그는 Anthropic의 고도 AI 보유를 히틀러가 원자폭탄을 갖는 상황에 비유하며 우려를 표한다. 또한 “Big Sleep Theory”를 제시하며 AI가 인간 사회를 어떻게 바꿀지, 자신의 전문성이 점차 사라지는 이유를 설명한다.",
+  "why": "커널 최적화 전문성이 AI 발전 속도로 인해 빠르게 무력화되고 있다. 폐쇄형 모델의 기술 독점이 가져올 사회적 위험을 인지해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "career-culture"
+  ],
+  "batch": "2026-12-29T16:00:07.596577+09:00",
+  "batch_label": "12월 29일 16:00"
+ },
+ {
   "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
   "url": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm",
   "source": "devto",
