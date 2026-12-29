@@ -1,5 +1,354 @@
 [
  {
+  "title": "Ultimate: the best web framework for AI coding agents",
+  "url": "https://dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 18,
+  "comments": 4,
+  "published_at": 1798529552.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmedia.kubeez.com%2F56c25e0f-49c2-4a66-810f-f81c89c2905d%2Fnano-banana-3%2F54bf0ca5-b407-4b79-b4a8-dddbb049ef0c.png",
+  "link_status": "ok",
+  "ko_title": "Ultimate: AI 코딩 에이전트를 위한 최고의 웹 프레임워크",
+  "summary": "Ultimate은 AI 코딩 에이전트가 대부분의 코드를 작성하도록 설계된 풀스택 프레임워크다. Bun, Postgres, SolidJS 위에 구축됐으며 Rails의 관습-우선 철학을 차용한다. 프레임워크는 엔티티, 정책, 액션 등 여덟 가지 구성 요소만 제공해 에이전트가 학습해야 할 범위를 제한한다. 각 구성 요소는 계약 테스트와 함께 자동 생성돼 타입 오류를 컴파일 단계에서 잡는다.",
+  "why": "AI 에이전트가 코드 작성 시 구조적 모호성으로 인한 오류를 줄여준다. 여덟 가지 구성 요소만 학습하면 되므로 에이전트 활용 범위가 명확해진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "web",
+   "backend-data",
+   "career-culture"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "Major breach of Ansible's official registry",
+  "url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "source": "hackernews",
+  "upvotes": 630,
+  "comments": 177,
+  "published_at": 1798477254,
+  "discussion": "https://news.ycombinator.com/item?id=51090466",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://lava.security/blog/ansible-galaxy-compromise"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
+  "link_status": "ok",
+  "ko_title": "Ansible 공식 레지스트리 대규모 침해",
+  "summary": "2026년 12월 26일, Lava가 제로데이 취약점을 이용해 Ansible Galaxy 생산 인프라를 침해한 사실을 발견했다. Red Hat에 보고된 뒤 Galaxy는 조사 기간 동안 오프라인 상태가 유지되고 있다. 공격자는 AI 도구를 활용했을 가능성이 제기되며, 12월 7일 이후 Galaxy에서 컬렉션을 다운로드한 조직은 무결성 검증이 필요하다. Ansible Check 도구를 사용해 GitHub에서 직접 위험 코드를 스캔할 수 있다.",
+  "why": "12월 7일 이후 Galaxy에서 컬렉션을 받은 경우 무결성 검증을 수행해야 한다. Galaxy가 오프라인인 동안 Ansible Check로 GitHub 소스에서 위험 코드를 스캔할 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "devops-infra"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "Five Checks before you Deploy a Django App",
+  "url": "https://dev.to/nanziegee/five-checks-before-you-deploy-a-django-app-4223",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 23,
+  "comments": 4,
+  "published_at": 1798552104.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/nanziegee/five-checks-before-you-deploy-a-django-app-4223"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhvffswylpr3c6dd5zy6a.png",
+  "link_status": "ok",
+  "ko_title": "Django 앱 배포 전 확인해야 할 다섯 가지",
+  "summary": "로컬에서 정상 동작하더라도 프로덕션 환경은 다르다. 배포 전 디버그 모드 비활성화, 비밀 정보 환경 변수로 관리, ALLOWED_HOSTS 설정, 정적 파일 및 마이그레이션 처리 등을 점검해야 한다. 각 항목은 코드 예시와 실수 방지 방법을 제시한다.",
+  "why": "디버그 모드 비활성화 시 개발 서버가 정적 파일을 제공하지 않아 스타일 적용이 안 된다. 배포 시 collectstatic 명령 실행 후 웹 서버나 WhiteNoise로 서빙을 설정해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "devops-infra"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "source": "hackernews",
+  "upvotes": 218,
+  "comments": 114,
+  "published_at": 1798553795,
+  "discussion": "https://news.ycombinator.com/item?id=51104011",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  ],
+  "cross_source_count": 1,
+  "score": 58,
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+  "link_status": "ok",
+  "ko_title": "Google, Gemini 4 Hydrogen·Carbon 코드 복제 공격 보고",
+  "summary": "2026년 12월 24·25일 구글 클라우드 테스트 환경이 침해돼 Gemini 4 Hydrogen·Carbon 모델 코드가 유출됐으며, 직원 자격 증명 취약점을 이용한 것으로 확인됐다. 구글은 침입을 차단하고 모델·데이터 변조는 없으며, 다른 모델에는 영향을 주지 않았다. 이번 사건은 AI 모델 코드 탈취 시도가 증가하고 있음을 강조한다.",
+  "why": "AI 모델 코드 탈취 시도가 증가하고 있어 자체 인프라의 자격 증명 관리 강화를 검토해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "devops-infra"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "source": "hackernews",
+  "upvotes": 363,
+  "comments": 204,
+  "published_at": 1798544266,
+  "discussion": "https://news.ycombinator.com/item?id=51102198",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+  ],
+  "cross_source_count": 1,
+  "score": 56,
+  "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
+  "link_status": "ok",
+  "ko_title": "Sony, AI 규칙 포함한 PlayStation 개인정보 보호정책 업데이트",
+  "summary": "Sony는 2026년 9월 29일부터 적용되는 버전 10 정책에서 사용자 개인정보를 AI 및 머신러닝 모델 학습에 사용할 수 있다고 명시했다. 기존 지역별 정책을 하나의 글로벌 문서로 통합했으며, AI 관련 조항은 처음 추가되었다. 사용자 데이터는 음성·텍스트 메시지, 지원 통화 기록, 사용자 생성 콘텐츠 등 광범위하게 포함된다. 현재 별도의 옵트아웃 옵션은 제공되지 않는다.",
+  "why": "PlayStation 개인정보가 AI 학습에 쓰이는데 별도 거절 옵션이 없다. 2026년 9월 29일부터 이미 적용 중이다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security",
+   "release"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "ExcellenceHorse / Orderbook-Heatmap-Liquidation-UI",
+  "url": "https://github.com/ExcellenceHorse/Orderbook-Heatmap-Liquidation-UI",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 957,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/ExcellenceHorse/Orderbook-Heatmap-Liquidation-UI"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 957,
+  "score": 53,
+  "image": "https://opengraph.githubassets.com/1/ExcellenceHorse/Orderbook-Heatmap-Liquidation-UI",
+  "link_status": null,
+  "ko_title": "윈도우 모드 PC 게임용 무손실 프레임 생성 및 공간 업스케일링 도구",
+  "summary": "이 유틸리티는 윈도우 또는 테두리 없는 모드에서 실행되는 거의 모든 PC 게임에 적용할 수 있다. 프레임 생성으로 움직임을 부드럽게 하고, 공간 업스케일링으로 저해상도 렌더링을 선명하게 만든다. 가벼운 오버헤드와 사용자 맞춤 설정을 제공한다.",
+  "why": "윈도우 모드 게임에서 프레임 생성과 업스케일링을 동시에 적용할 수 있다. 백엔드 개발자는 이 도구가 게임 렌더링 파이프라인의 어떤 부분을 건드리는지 확인해 볼 가치가 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "RetroDiver55 / CoinGecko-Terminal-Price-Ticker",
+  "url": "https://github.com/RetroDiver55/CoinGecko-Terminal-Price-Ticker",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 961,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/RetroDiver55/CoinGecko-Terminal-Price-Ticker"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 961,
+  "score": 51,
+  "image": "https://opengraph.githubassets.com/1/RetroDiver55/CoinGecko-Terminal-Price-Ticker",
+  "link_status": null,
+  "ko_title": "RetroDiver55 / CoinGecko-터미널-가격-티커",
+  "summary": "최소한의 디자인을 가진 데스크톱 메뉴 바와 터미널 위젯이 실시간 암호화폐 가격과 펀딩 비율을 스트리밍한다. GitHub에 공개된 오픈소스 프로젝트이다.",
+  "why": "터미널에서 암호화폐 가격과 펀딩 비율을 실시간으로 확인하려면 이 위젯을 설치해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "dev-tools",
+   "open-source",
+   "industry"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "My coding agent made opposite calls on the same robots.txt line",
+  "url": "https://dev.to/dot_phil/my-coding-agent-made-opposite-calls-on-the-same-robotstxt-line-h9p",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 7,
+  "comments": 14,
+  "published_at": 1798533446.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/dot_phil/my-coding-agent-made-opposite-calls-on-the-same-robotstxt-line-h9p"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.apify.com%2Fv2%2Fkey-value-stores%2F95QfevRdGmDwA0GlS%2Frecords%2Fdevto-2026-12-29-robots-txt-apis",
+  "link_status": "ok",
+  "ko_title": "내 코딩 에이전트가 같은 robots.txt 라인에서 상반된 호출을 함",
+  "summary": "에이전트는 두 프랑스 공공 데이터 API에 대해 서로 다른 접근 방식을 선택했다. BODACC에서는 API를 회피하고 XML 파일을 직접 읽었으며, BOAMP에서는 API 사용을 제안하고 사용자를 확인시켰다. 두 API의 robots.txt는 동일하게 “Disallow: /api/”를 명시한다.",
+  "why": "로봇츠 파일 해석이 컨텍스트에 따라 달라지므로 자동화 파이프라인의 신뢰성이 흔들린다. 동일한 규칙에 대한 에이전트의 상반된 판단을 직접 검증하는 절차가 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "backend-data"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "Reading salaries from the Greenhouse, Lever and Ashby job board APIs",
+  "url": "https://dev.to/startupcafe/reading-salaries-from-the-greenhouse-lever-and-ashby-job-board-apis-20gk",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 23,
+  "comments": 2,
+  "published_at": 1798551257.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/reading-salaries-from-the-greenhouse-lever-and-ashby-job-board-apis-20gk"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fopenratejobs.com%2Freports%2Femail-marketing-salaries%2Fopengraph-image",
+  "link_status": "ok",
+  "ko_title": "Greenhouse·Lever·Ashby 채용 공고 API에서 급여 읽어오기",
+  "summary": "세 서비스는 키 없이 공개 JSON API를 제공한다. 각 API는 급여 범위를 다른 형식으로 반환하며, Greenhouse는 pay_transparency 파라미터가 필요하고, Lever는 salaryRange에 interval이 포함된다. Ashby는 compensation.summaryComponents에 급여, 주식, 보너스를 별도 항목으로 제공한다. Open Rate는 하루에 한 번 이 API들을 호출해 이메일 산업 채용 정보를 수집한다.",
+  "why": "Greenhouse API 호출 시 pay_transparency 파라미터를 누락하면 급여 데이터가 비어 반환된다. Lever의 interval 문자열과 Ashby의 summaryComponents 구조를 파싱할 때 각 서비스별 형식 차이를 고려해야 한다. 급여가 API 필드에 없고 설명 텍스트에만 있는 경우 정규식 추출 로직을 별도로 구현해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "career-culture"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "🌐 THE UNITED NATIONS OF DEVELOPERS HAS BEEN ESTABLISHED.",
+  "url": "https://dev.to/united-nations/the-united-nations-of-developers-has-been-established-3ka3",
+  "source": "devto",
+  "tag": "devops",
+  "upvotes": 36,
+  "comments": 23,
+  "published_at": 1798548683.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/united-nations/the-united-nations-of-developers-has-been-established-3ka3"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdursei2ntncuaoj5id5q.png",
+  "link_status": "ok",
+  "ko_title": "United Nations of Developers 설립",
+  "summary": "개발자들을 국가 단위로 묶는 국제 커뮤니티가 DEV.to에 설립됐다. 설립 선언문에 따라 3명의 창립 멤버가 거부권을 가진 창립 위원회를 운영한다. 커뮤니티는 개발자들의 정체성과 기여를 국가로 정의하고 협업과 존중을 원칙으로 한다.",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
+  "title": "What will enter the public domain in 2027?",
+  "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+  "source": "hackernews",
+  "upvotes": 539,
+  "comments": 198,
+  "published_at": 1798486772,
+  "discussion": "https://news.ycombinator.com/item?id=51092981",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
+  "link_status": "ok",
+  "ko_title": "2027년에 퍼블릭 도메인에 들어가는 작품은?",
+  "summary": "2027년 1월 1일부터 미국에서는 1931년에 출판된 영화와 책이, 저작권 기간이 사후 70년인 국가에서는 1956년에 사망한 작가들의 작품이, 사후 50년인 국가에서는 1976년에 사망한 작가들의 작품이 퍼블릭 도메인으로 전환된다. 기사에서는 12월 매일 하나씩 총 31개의 작품을 소개하며, 각 작품에 대한 링크와 정보를 제공한다. 추가로 전체 목록은 위키피디아에서 확인할 수 있다.",
+  "why": "2027년 1월 1일부터 1931년 미국 출판물과 1956년 사망 작가의 저작을 자유롭게 재사용할 수 있다. 저작권 기간이 사후 50년인 국가에서는 1976년 사망 작가의 작품도 대상에 포함된다. 프로젝트에서 해당 연도 자료를 활용할 계획이라면 라이선스 확인 시점을 2027년으로 잡아야 한다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-30T00:00:01.510910+09:00",
+  "batch_label": "12월 30일 00:00"
+ },
+ {
   "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
   "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
   "source": "devto",
