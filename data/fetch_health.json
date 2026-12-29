@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T08:00:38+09:00",
-   "total": 13,
-   "counts": {
-    "github": 2,
-    "short": 1,
-    "robots": 2,
-    "ok": 8
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50968353",
-     "source": "hackernews",
-     "reason": "short"
-    },
-    {
-     "url": "https://twitter.com/mark_k/status/2134189805395120497",
-     "source": "hackernews",
-     "reason": "robots"
-    },
-    {
-     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-20T16:00:41+09:00",
    "total": 13,
    "counts": {
@@ -554,6 +527,28 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2026-12-30T08:00:27+09:00",
+   "total": 15,
+   "counts": {
+    "ok": 10,
+    "short": 1,
+    "robots": 1,
+    "github": 3
+   },
+   "failures": [
+    {
+     "url": "https://380kv.eu/",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
   }
  ]
 }
