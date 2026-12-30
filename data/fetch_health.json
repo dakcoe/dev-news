@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T08:00:32+09:00",
-   "total": 13,
-   "counts": {
-    "ok": 9,
-    "short": 1,
-    "github": 3
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50977627",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-21T16:00:37+09:00",
    "total": 12,
    "counts": {
@@ -541,6 +525,22 @@
      "url": "https://news.ycombinator.com/item?id=51090202",
      "source": "hackernews",
      "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T08:00:31+09:00",
+   "total": 12,
+   "counts": {
+    "ok": 9,
+    "blocked": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "source": "hackernews",
+     "reason": "blocked"
     }
    ]
   }

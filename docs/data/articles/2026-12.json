@@ -1,5 +1,380 @@
 [
  {
+  "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+  "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 52,
+  "comments": 18,
+  "published_at": 1798651369.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
+  "link_status": "ok",
+  "ko_title": "changelog-bot v1.0.0 출시",
+  "summary": "changelog-bot이 첫 정식 버전 1.0.0을 공개했다. CLI와 GitHub Action을 통해 Git 히스토리·PR·릴리즈 노트를 자동으로 읽기 쉬운 changelog로 변환한다. AI를 이용한 문장 보조 기능이 선택적으로 제공되며, AI 키 없이도 결정론적 생성이 가능하다. Node.js 24.x 이상을 권장한다.",
+  "why": "기존 v0 사용자는 전용 워크플로우를 유지해야 하며, v1은 별도 트랙으로 관리된다. 프로덕션 워크플로우에서는 리다이렉트를 따르지 않는 GitHub Action의 특성상 정확한 버전 고정과 저장소 경로 확인이 필수다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools",
+   "language",
+   "release"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.",
+  "url": "https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 9,
+  "comments": 6,
+  "published_at": 1798654019.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd"
+  ],
+  "cross_source_count": 1,
+  "score": 57,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqr1k91fsifig6o8svo9l.png",
+  "link_status": "ok",
+  "ko_title": "데이터베이스를 최적화했더니 PostgreSQL이 더 좋은 질문을 던졌다.",
+  "summary": "기존 SQLite 벤치마크에서 SQL 실행 횟수를 크게 줄인 뒤, 독자들의 질문에 답하기 위해 PostgreSQL으로 실험을 재구성했다. 이번에는 애플리케이션 측 실행과 실제 DB 문장, 동시 배치 실행, 감사 이벤트와 히스토리 일치 여부, 트랜잭션 성공 후 응답 미수신 상황 등을 측정·검증했다.",
+  "why": "애플리케이션 측 커서 실행 횟수와 실제 데이터베이스 문장 호출은 층위가 다르다. 동시 배치 실행이나 트랜잭션 성공 후 응답 미수신 같은 경계 조건을 검증해야 한다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "research",
+   "backend-data"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "constantterm / gln",
+  "url": "https://github.com/constantterm/gln",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 270,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/constantterm/gln"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 270,
+  "score": 55,
+  "image": "https://opengraph.githubassets.com/1/constantterm/gln",
+  "link_status": null,
+  "ko_title": "상수항 / gln",
+  "summary": "이 GitHub 저장소에는 `Challenge.lean` 파일에 GLn에 대한 Langlands 호환성, Ramanujan, Selberg 등 다양한 수론 주제가 형식화되어 있다. 람다 = 1/4 Maass 형태의 대수성, 대리만스키 가설, 동기와 동형성 등에 대한 내용도 포함한다. 또한 cusp form을 커버로 다루고 anabelian reciprocity를 실험할 수 있다.",
+  "why": "수론의 난제들을 Lean으로 검증하는 형식화 사례를 제공한다. AI 기반 코드 생성 모델의 수학 논리 검증 정확도를 테스트할 때 참고자료로 쓸 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "Ladybird is now available for Windows",
+  "url": "https://ladybird.org/posts/windows-alpha/",
+  "source": "hackernews",
+  "upvotes": 793,
+  "comments": 393,
+  "published_at": 1798649414,
+  "discussion": "https://news.ycombinator.com/item?id=51120999",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://ladybird.org/posts/windows-alpha/"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://ladybird.org/assets/img/logo-new.webp",
+  "link_status": "ok",
+  "ko_title": "Ladybird가 이제 Windows에서 사용 가능",
+  "summary": "새 알파 버전 2026.53.0이 Windows용으로 출시돼 x64 PC에서 직접 다운로드 가능하다. Direct3D로 페이지를 그리고 GPU로 영상 디코딩, 샌드박스 웹 콘텐츠 등 Windows 서비스와 통합한다. 업데이트 시 자동 다운로드·설치 기능을 제공한다.",
+  "why": "알파 버전이라 macOS·Linux에는 없는 버그가 나올 수 있다. 보안도 보장되지 않으므로 민감한 작업에는 쓰지 않는 게 안전하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "hardware",
+   "release"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "10 heuristics for AX: reviewing a product whose user is an agent",
+  "url": "https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 1,
+  "comments": 4,
+  "published_at": 1798664292.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmsotqp24tp8rg9thxcvl.png",
+  "link_status": "ok",
+  "ko_title": "AX를 위한 10가지 휴리스틱 – 사용자가 에이전트인 제품 검토",
+  "summary": "에이전트가 도구를 호출하고 오류를 읽어 다음 행동을 결정하도록 설계된 인터페이스를 위한 휴리스틱 목록을 제시한다. 기존 UX 체크리스트와 달리 AX 전용 체크리스트가 없던 상황에 대한 첫 시도이며, Next.js·TypeScript 기반 B2B SaaS와 여러 오픈소스 레포지터스에서 실제 코드 라인에 적용된 사례를 포함한다. 각 휴리스틱은 오류 메시지에 다음 행동을 명시하거나 빈 결과를 오류로 처리하지 않는 등 에이전트가 효율적으로 회복하도록 돕는다.",
+  "why": "에이전트가 도구를 호출하는 백엔드 API를 만들 때 오류 메시지에 다음 행동을 명시해야 한다. 빈 결과를 오류로 처리하면 에이전트가 불필요한 재시도를 반복하게 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "web",
+   "open-source"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "poteto / noodle",
+  "url": "https://github.com/poteto/noodle",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 765,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/poteto/noodle"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 765,
+  "score": 54,
+  "image": "https://opengraph.githubassets.com/1/poteto/noodle",
+  "link_status": null,
+  "ko_title": "poteto / noodle — Skill 기반 에이전트 오케스트레이션 도구",
+  "summary": "Noodle은 Go로 구현된 스킬 기반 에이전트 오케스트레이션 도구이다. 설치 방법은 제공된 스크립트를 사용하거나 가이드에 따라 수동으로 설정할 수 있다. 전체 문서는 별도 웹사이트에 공개돼 있으며, 기여 시 pnpm 명령어로 빌드·검증이 가능하다.",
+  "why": "Go 기반이라 백엔드 스택에 통합하기 쉽다. 에이전트 오케스트레이션을 스킬 단위로 구성하는 방식이 기존 워크플로와 다르다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "open-source"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "source": "hackernews",
+  "upvotes": 402,
+  "comments": 339,
+  "published_at": 1798654174,
+  "discussion": "https://news.ycombinator.com/item?id=51121955",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+  ],
+  "cross_source_count": 1,
+  "score": 52,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "SpaceX, Anthropic AI로 Grok을 훈련",
+  "summary": "SpaceX가 Anthropic의 AI 플랫폼을 활용해 자체 AI 모델인 Grok을 훈련시켰다. 이번 협업은 우주 산업에서 외부 대형 언어 모델을 적용해 자동화와 의사결정 지원을 강화하려는 시도로 보인다. 구체적인 기술 스택이나 구현 방식은 공개되지 않았다.",
+  "why": "구체적인 기술 스택이나 구현 방식이 공개되지 않았다. 따라서 현재 백엔드나 AI 개발 환경에 직접 적용할 변경 사항이 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "science"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else.",
+  "url": "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 13,
+  "comments": 13,
+  "published_at": 1798646400.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43"
+  ],
+  "cross_source_count": 1,
+  "score": 51,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft3xkmogl5olnqpss1nvy.png",
+  "link_status": "ok",
+  "ko_title": "MCP 서버를 찾으러 갔다. 실제 표면은 다른 곳에 있었다.",
+  "summary": "작성자는 레포와 하네스 설정을 검사해 선언된 MCP 서버가 전혀 없음을 확인했다. 그러나 에이전트는 파일 입출력, 셸 명령, 네트워크 요청 등을 통해 사용자 권한으로 광범위하게 작동한다. 선언된 서버가 없어도 하네스가 제공하는 기본 도구들로 인해 실제 공격 표면은 크게 남아 있다.",
+  "why": "MCP 서버 목록이 비어 있어도 에이전트는 하네스의 기본 도구로 파일과 셸, 네트워크에 접근한다. 사용자 권한이 있는 셸 명령은 내부 서비스까지 도달할 수 있어 공격 표면이 사라지지 않는다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "How LLMs work, an intuitive and visual guide",
+  "url": "https://www.jonathanlhuang.com/llms/",
+  "source": "hackernews",
+  "upvotes": 599,
+  "comments": 122,
+  "published_at": 1798648709,
+  "discussion": "https://news.ycombinator.com/item?id=51120884",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.jonathanlhuang.com/llms/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "LLMs 작동 방식, 직관적·시각적 가이드",
+  "summary": "LLM이 다음 단어를 예측하는 원리를 설명하고, 빅그램 언어 모델과 비교한다. 빅그램은 현재 단어와 다음 단어의 확률표를 만들고, 이를 반복 적용해 문장을 생성한다. LLM은 대규모 가중치를 학습해 토큰 확률을 예측한다.",
+  "why": "빅그램 모델은 전 단어만 보고 다음 단어를 추측하지만, LLM은 학습된 가중치로 토큰 확률을 예측한다. 이 차이를 이해하면 컨텍스트 윈도우 내에서의 예측 신뢰도를 판단하는 기준이 달라진다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+  "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+  "source": "hackernews",
+  "upvotes": 241,
+  "comments": 197,
+  "published_at": 1798653153,
+  "discussion": "https://news.ycombinator.com/item?id=51121758",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://lawcommentary.sfo3.cdn.digitaloceanspaces.com/.cache/articles/01MAXMKWQN7VANSB1EQBWKW8JJ.jpeg/806d1cb4d0a91454",
+  "link_status": "ok",
+  "ko_title": "IBM, 컨설팅 부문 대부분 직무의 미국 비자 후원 종료",
+  "summary": "IBM은 컨설팅 부문에서 대부분 직무에 대한 미국 비자·그린카드 후원을 중단하고, 해당 직원들에게 2026년 12월 31일까지 해외 근무를 지속하거나 회사를 떠나도록 통보했다. 후원 중단은 수년간 숙련 노동자 비자 프로그램 사용 감소와 인력 및 고객 요구 변화 때문이며, 영향을 받는 직원 수는 공개되지 않았다. 비자 후원을 받지 못한 직원은 해외 전근을 선택하거나 3개월의 퇴직 위로금을 받고 12월 31일에 퇴사한다.",
+  "why": "미국 내 고용 비자 후원이 줄어드는 추세는 해외 인력 의존도가 높은 프로젝트의 리스크를 높인다. 2026년 12월 31일이라는 명확한 마감일이 있어 장기 계약 시 인력 확보 전략을 재검토해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "industry"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "Down the USB-C rabbit hole",
+  "url": "https://chuck.is/usb-c/",
+  "source": "hackernews",
+  "upvotes": 262,
+  "comments": 160,
+  "published_at": 1798651288,
+  "discussion": "https://news.ycombinator.com/item?id=51121362",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://chuck.is/usb-c/"
+  ],
+  "cross_source_count": 1,
+  "score": 36,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "USB-C 사용 시 주의할 점",
+  "summary": "저가 무명 브랜드 USB-C 이더넷 스위치는 CC 저항이 없어 USB-C-to-USB-C 케이블로 전원이 공급되지 않는다. USB-A-to-USB-C 케이블은 전원 차단 검사가 없어 동작한다. 저자는 저항을 직접 납땜하는 대신 제품을 반품하고 사양을 준수하는 다른 스위치를 구매했다.",
+  "why": "USB-C to USB-C 케이블로 전원을 공급할 때 CC 저항이 없는 기기는 전원이 들어오지 않는다. 저가 브랜드의 USB-C 액세서리를 구매할 때 이 사양을 반드시 확인해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
+  "title": "Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉",
+  "url": "https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 56,
+  "comments": 9,
+  "published_at": 1798650000.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3"
+  ],
+  "cross_source_count": 1,
+  "score": 22,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr9dulsixzvp2yowu21rj.png",
+  "link_status": "ok",
+  "ko_title": "DEV 새해 챌린지 — 1,000달러 상금 10명에게",
+  "summary": "2026년 12월 말부터 1월 17일까지 DEV 커뮤니티가 새해 챌린지를 진행한다. 개발자는 “2026년 아카이브 만들기”와 “2027년 목표 작성” 두 주제 중 선택해 작품을 제출하고, 총 1,000달러 상금 풀에서 10명에게 상금과 DEV++ 멤버십, 배지를 제공한다. 특정 기술을 활용한 제출물은 별도 카테고리에서 추가 선정될 수 있다.",
+  "why": "1월 17일까지 제출해야 하며, 특정 기술을 활용한 아카이브 작품은 별도 카테고리에서 추가 선정 기회를 얻는다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "industry"
+  ],
+  "batch": "2026-12-31T08:00:06.473544+09:00",
+  "batch_label": "12월 31일 08:00"
+ },
+ {
   "title": "How to Detect Hallucinated Citations in LLM Answers With Python",
   "url": "https://dev.to/lateefahmad53/how-to-detect-hallucinated-citations-in-llm-answers-with-python-1lep",
   "source": "devto",
