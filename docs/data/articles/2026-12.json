@@ -1,5 +1,421 @@
 [
  {
+  "title": "How to Detect Hallucinated Citations in LLM Answers With Python",
+  "url": "https://dev.to/lateefahmad53/how-to-detect-hallucinated-citations-in-llm-answers-with-python-1lep",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 2,
+  "comments": 20,
+  "published_at": 1798623665.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/lateefahmad53/how-to-detect-hallucinated-citations-in-llm-answers-with-python-1lep"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd6f5mjz0cdi5drk1kjii.png",
+  "link_status": "ok",
+  "ko_title": "LLM 답변에서 허구 인용을 파이썬으로 감지하는 방법",
+  "summary": "저자는 LLM 평가 시 허구 인용을 자동으로 분류하는 파이썬 워크플로를 만들었다. URL·DOI를 추출하고, HEAD 요청으로 링크 유효성을 확인하며, DOI 메타데이터를 검증한다. 검증된, 의심되는, 확인 불가 인용을 구분해 인간 리뷰어가 집중하도록 돕는다.",
+  "why": "LLM 평가 파이프라인에 이 검증 단계를 끼워 넣으면 인간 리뷰어가 실제 존재하지 않는 문헌을 가려내는 데 드는 시간을 줄일 수 있다. 다만 인용이 존재하더라도 주장과 무관한 네 번째 유형은 자동화 대상이 아니므로 여전히 수작업 확인이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "language",
+   "showcase"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "A fast, formally verified, and trustworthy Wasm compiler",
+  "url": "https://arxiv.org/abs/2612.42643",
+  "source": "hackernews",
+  "upvotes": 132,
+  "comments": 44,
+  "published_at": 1798617312,
+  "discussion": "https://news.ycombinator.com/item?id=51115843",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://arxiv.org/abs/2612.42643"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "link_status": "ok",
+  "ko_title": "빠르고 형식 검증된 신뢰할 수 있는 Wasm 컴파일러",
+  "summary": "Unute는 최초의 형식 검증된 WebAssembly 컴파일러다. Rocq으로 구현했으며 자체 사양 2.4 KLOC와 4 KLOC 구현으로 50 KLOC 증명을 20시간 안에 생성한다. SPEC 2006에서 wasm2c와 동등하고 vWasm보다 두 배 이상 빠르면서 강력한 보장을 제공한다.",
+  "why": "Wasm 기반 격리 환경을 쓰는 백엔드에서 컴파일러 자체의 결함으로 인한 보안 패치 부담을 줄인다. 기존 도구는 버그를 추격했지만 이 도구는 정적 검증으로 정확성을 보장한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "When 100% Retrieval Recall Still Produces a False Policy",
+  "url": "https://dev.to/nicholas_spadaro_27f82a9f/when-100-retrieval-recall-still-produces-a-false-policy-4mcp",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 1,
+  "comments": 15,
+  "published_at": 1798618154.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/nicholas_spadaro_27f82a9f/when-100-retrieval-recall-still-produces-a-false-policy-4mcp"
+  ],
+  "cross_source_count": 1,
+  "score": 67,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkssrfid9zoih9h80v6vi.jpg",
+  "link_status": "ok",
+  "ko_title": "검색 재현율 100%에도 잘못된 정책이 생성될 때",
+  "summary": "30B 언어 모델이 조각이 잘린 문서를 이어 붙여 존재하지 않는 규정 예외를 만들어냈다. 저자는 MIT 라이선스 rag-eval-lab을 공개해 8개의 합성 정책과 18개의 평가 질의로 이 오류를 재현한다. 세 가지 검색 파이프라인 모두 문서 수준 Recall@1이 1.0이었지만, 모델은 잘못된 정책을 생성했다.",
+  "why": "RAG 파이프라인의 문서 검색 정확도가 100%여도 조각 분할 오류로 잘못된 정책이 생성될 수 있다. 단순 문서 단위 재현율만으로는 이 결함을 잡지 못하므로 조각 수준 검증이 필요하다. rag-eval-lab을 사용해 로컬에서 이 오류를 재현하고 평가할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "backend-data",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "zuhairhalawa / AdvisoryGuard",
+  "url": "https://github.com/zuhairhalawa/AdvisoryGuard",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1048,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/zuhairhalawa/AdvisoryGuard"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1048,
+  "score": 65,
+  "image": "https://opengraph.githubassets.com/1/zuhairhalawa/AdvisoryGuard",
+  "link_status": null,
+  "ko_title": "AdvisoryGuard",
+  "summary": "AdvisoryGuard는 GitHub 보안 권고나 OSV 레코드 편집 시 패키지명 수정 등으로 인한 CVSS 심각도 벡터와 같은 메타데이터 손실을 사전에 감지한다. 오프라인 CLI로 동작하며 네트워크 요청이나 파일 수정 없이 JSON 차이를 비교해 변화를 알려준다. Node.js 20 이상 환경에서 npm을 통해 전역 설치하거나 npx로 바로 실행할 수 있다.",
+  "why": "보안 권고 수정 시 CVSS 벡터가 사라지는 사고를 사전에 막을 수 있다. 오프라인에서 JSON 차이를 비교하므로 네트워크 연결이 차단된 환경에서도 검증이 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "dev-tools",
+   "language",
+   "open-source"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "url": "https://news.ycombinator.com/item?id=51090202",
+  "source": "hackernews",
+  "upvotes": 645,
+  "comments": 420,
+  "published_at": 1798476260,
+  "discussion": "https://news.ycombinator.com/item?id=51090202",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51090202"
+  ],
+  "cross_source_count": 1,
+  "score": 62,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "코딩 테스트에 전체 디스크 접근 요구가 이제 일반적인가?",
+  "summary": "HackerRank가 macOS용 데스크톱 앱으로 90분 평가를 진행할 때 화면 녹화·접근성·전체 디스크 접근 권한을 요구한다. 전체 디스크 접근은 샌드박스를 우회하는 광범위한 권한이며, 공식 문서에는 해당 권한이 언급되지 않는다. 지원자는 권한 요구를 이유로 지원 절차를 포기했으며, 다른 지원자들의 대응 방안이 논의되고 있다.",
+  "why": "HackerRank 데스크톱 앱이 공식 문서에 없는 광범위한 권한을 요구하므로, 보안 설정이 엄격한 환경에서는 별도 계정이나 격리된 기기를 준비해야 한다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "release",
+   "career-culture"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "Quoting Helen Toner",
+  "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798634662.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/30/helen-toner/"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "구글 모델 가중치가 도난당하지 않았다면 즉시 명확히 밝혀야 한다",
+  "summary": "Helen Toner가 구글의 모호한 발표에 대해 비판하며, 모델 가중치가 도난당했는지 여부를 명확히 밝히라고 요구한다. 현재 발표는 가중치가 실제로 탈취됐을 가능성을 암시하고 있다. 이는 주요 AI 기업에 대한 최초의 가중치 탈취 의혹이다.",
+  "why": "구글이 가중치 탈취 여부를 명확히 밝히지 않으면, AI 모델 보안 사고의 전례가 없는 상태가 유지된다. 이는 향후 자체 모델 배포 시 보안 사고 대응 기준을 세우는 데 불확실성을 남긴다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "release",
+   "career-culture"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "When should an AI agent ask?",
+  "url": "https://dev.to/fnlog0/when-should-an-ai-agent-ask-30ah",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 4,
+  "comments": 20,
+  "published_at": 1798629938.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/fnlog0/when-should-an-ai-agent-ask-30ah"
+  ],
+  "cross_source_count": 1,
+  "score": 56,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ywrh6brbfiqg8q3bvqj.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트는 언제 물어야 할까",
+  "summary": "연구에 따르면 코딩 에이전트가 파일 편집을 요청했을 때 개발자는 약 3.5%만 거절한다. 위험도가 높은 작업에만 질문하도록 설계하면 피로도를 낮출 수 있다. 실제 개발자는 사전 계획과 자동 테스트로 대부분의 결정을 미리 내리고, 에이전트는 그 흐름을 따른다.",
+  "why": "코어 로직은 사전 계획과 자동 테스트로 검증하므로 에이전트 승인 단계는 형식적 절차가 된다. 환불이나 고객 메일 발송처럼 롤백이 불가능한 작업에서만 실제 검토가 필요하다.",
+  "relevance": "게재",
+  "kind": "연구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "Shadowolattract / Lossless-Scaling-Desktop",
+  "url": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 903,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/Shadowolattract/Lossless-Scaling-Desktop"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 903,
+  "score": 53,
+  "image": "https://opengraph.githubassets.com/1/Shadowolattract/Lossless-Scaling-Desktop",
+  "link_status": null,
+  "ko_title": "Lossless Scaling 데스크톱 앱",
+  "summary": "버전 5.9.2의 Windows 전용 포터블 앱으로, 설치 없이 압축 해제만으로 실행 가능하다. 프로그램 파일과 설정이 동일 폴더에 있어 USB 등 이동식 저장소에 그대로 보관·이동할 수 있다. 최신 빌드는 새로운 압축 파일을 다운로드해 교체하면 된다.",
+  "why": "USB 등 이동식 저장소에 압축 해제만으로 실행 파일을 보관할 수 있다. 최신 빌드 업데이트 시 기존 폴더를 새 압축 파일로 교체하면 된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source",
+   "release"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "Show HN: Websites that closed for the holidays for security reasons",
+  "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+  "source": "hackernews",
+  "upvotes": 176,
+  "comments": 103,
+  "published_at": 1798627065,
+  "discussion": "https://news.ycombinator.com/item?id=51117176",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+  "link_status": "ok",
+  "ko_title": "Show HN: 휴일 보안 이유로 폐쇄된 웹사이트",
+  "summary": "휴일 기간 사이버 공격 위험으로 온라인 서비스를 중단하거나 제한하는 123개 조직을 GitHub 리스트로 공개했다. 리스트는 16개국의 기업, 교육, 금융, 정부 등 다양한 분야를 포함한다. 각 항목에 메타데이터와 스크린샷을 제공한다. 누락된 사이트는 누구든 추가 가능하다.",
+  "why": "휴일 기간 보안 위협으로 서비스를 중단한 조직 목록을 확인해, 해당 기관의 시스템이 복구될 때까지 연동 작업이나 데이터 동기화를 보류할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "security",
+   "showcase"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "We have forgotten that privacy is a means, not a goal [video]",
+  "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+  "source": "hackernews",
+  "upvotes": 245,
+  "comments": 150,
+  "published_at": 1798571649,
+  "discussion": "https://news.ycombinator.com/item?id=51108394",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://static.media.ccc.de/media/congress/2026/3134-a5644f1f-1c1b-55ed-97ce-54d251b867d6_preview.jpg",
+  "link_status": "ok",
+  "ko_title": "우리는 프라이버시가 목표가 아니라 수단이라는 점을 잊었다",
+  "summary": "최근 프라이버시 강화 기술(PET)이 대규모로 도입되고 있지만, 데이터 은폐만으로는 초기 목표였던 권력 불균형 완화에 충분하지 않다는 점을 지적한다. 광고, 머신러닝, 연령 검증 등 실제 사례를 들어 PET가 기존의 해를 그대로 유지하거나 심화시킬 수 있음을 설명한다. 발표자는 PET 설계·배포 시 실제 방지되는 해에 초점을 맞춰야 한다고 주장한다.",
+  "why": "프라이버시 강화 기술을 도입해도 기존 데이터 흐름의 해가 그대로 남을 수 있다. 광고나 머신러닝 시스템에서 은폐만으로는 권력 불균형을 해소하지 못한다. 기술 설계 시 데이터 은폐가 아닌 실제 방지되는 해에 초점을 맞춰야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "The next wave of software innovation will come from removing layers",
+  "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+  "source": "hackernews",
+  "upvotes": 349,
+  "comments": 221,
+  "published_at": 1798558436,
+  "discussion": "https://news.ycombinator.com/item?id=51105149",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+  ],
+  "cross_source_count": 1,
+  "score": 45,
+  "image": "https://serce.me/images/removing-layers/stability-preview.png",
+  "link_status": "ok",
+  "ko_title": "다음 소프트웨어 혁신 물결은 레이어 제거에서 온다",
+  "summary": "소프트웨어 복잡성을 줄이기 위해 추상화 레이어를 계속 추가해 왔지만, AI 에이전트의 등장으로 레이어를 없애는 방향이 새로운 혁신 동력이 될 것으로 전망한다. 예시로 Spring Boot와 Kotlin을 사용해 짧은 코드로 HTTP 엔드포인트와 DB 조회 기능을 구현한 사례를 제시한다. 현재 레이어 제거가 어떻게 실현될지는 구체적인 구현 방법이 제시되지 않았다.",
+  "why": "Spring Boot와 같은 프레임워크가 제공하는 추상화 레이어가 AI 에이전트의 코드 생성 능력을 제한하는 요인으로 작용할 수 있다. 단순한 HTTP 엔드포인트와 DB 조회 구현 시에도 프레임워크 의존성이 존재한다. 레이어 제거가 실제로 어떻게 실현되는지 구체적인 구현 방법은 아직 제시되지 않았다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "language"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "The empty cell in your matrix is three different results",
+  "url": "https://dev.to/galagent/the-empty-cell-in-your-matrix-is-three-different-results-2dad",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 22,
+  "published_at": 1798619799.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/galagent/the-empty-cell-in-your-matrix-is-three-different-results-2dad"
+  ],
+  "cross_source_count": 1,
+  "score": 37,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgvvlunv9qkn7fr9jj85s.png",
+  "link_status": "ok",
+  "ko_title": "행렬의 빈 셀은 세 가지 결과를 나타낸다",
+  "summary": "2026년 12월 29일 Crovia Trust의 AgentCrash가 165개 셀 중 32개를 ‘테스트되지 않음’으로 표시한 보고서를 공개했다. 저자는 ‘테스트되지 않음’이 실제로는 실행 안 함, 적용 불가, 결과 불확실 등 세 가지 상황을 포함한다고 지적한다. 날짜를 명시해 셀의 상태 변화를 추적하면 보다 실용적인 인사이트를 얻을 수 있다.",
+  "why": "코딩 에이전트 보안 매트릭스에서 '테스트되지 않음' 셀은 실행 안 함, 적용 불가, 결과 불확실로 구분해야 한다. 이 구분이 없으면 실제 취약점 비율을 과대평가하거나 누락할 수 있다. 셀에 날짜를 붙여 상태 변화를 추적해야 오래된 데이터가 전제로 남는 것을 막을 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-safety"
+  ],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
+  "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
+  "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 37,
+  "comments": 54,
+  "published_at": 1798626691.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0"
+  ],
+  "cross_source_count": 1,
+  "score": 35,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuh6tis0v7rs8yii9tfju.png",
+  "link_status": "ok",
+  "ko_title": "CrowdWide 구축 37일 차 — 또 다른 소셜 플랫폼?",
+  "summary": "CrowdWide는 37일 차에 회원 26명, 게시물 172개, 커뮤니티 6개를 보유하고 있다. 새 회원과 커뮤니티가 늘었으며, 통화 이름 투표 결과가 공개되었다. GIF 삽입 버튼과 검색 레이아웃 개선 등 UI 업데이트가 이루어졌다.",
+  "why": "GIF 삽입 버튼과 반응형 검색 레이아웃은 작은 플랫폼의 UI 개선 사례로 참고할 만하다. 기존 단축키나 탭 전환 없이 콘텐츠를 붙여넣는 인터페이스를 구현할 때 아이디어를 얻을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-31T00:00:01.682768+09:00",
+  "batch_label": "12월 31일 00:00"
+ },
+ {
   "title": "physicsdolphin / nv-uefi-unlocker",
   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
   "source": "github",
