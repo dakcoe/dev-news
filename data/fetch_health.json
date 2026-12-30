@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T16:00:41+09:00",
-   "total": 13,
-   "counts": {
-    "ok": 10,
-    "short": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=50968901",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-21T00:00:30+09:00",
    "total": 14,
    "counts": {
@@ -545,6 +529,28 @@
     },
     {
      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "source": "hackernews",
+     "reason": "robots"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T16:00:29+09:00",
+   "total": 14,
+   "counts": {
+    "ok": 10,
+    "short": 1,
+    "robots": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=51109767",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
      "source": "hackernews",
      "reason": "robots"
     }

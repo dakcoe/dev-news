@@ -1,5 +1,398 @@
 [
  {
+  "title": "physicsdolphin / nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1053,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/physicsdolphin/nv-uefi-unlocker"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1053,
+  "score": 70,
+  "image": "https://opengraph.githubassets.com/1/physicsdolphin/nv-uefi-unlocker",
+  "link_status": null,
+  "ko_title": "physicsdolphin / nv-uefi-unlocker — NVIDIA GPU UEFI 해제 도구",
+  "summary": "최신 2.3.0-rc6 버전으로 GTX 16, RTX 20/30/40 시리즈의 Tensor 연산 제한을 UEFI 단계에서 해제한다. USB 부팅만으로 적용 가능하며 전원 차단 시 원래 상태로 복구돼 VBIOS 플래시가 필요 없다. FP16·BF16·TF32 등에서 최대 2.6배, DirectML 추론에서 최대 94%까지 성능 향상이 보고되었다.",
+  "why": "GTX 16과 RTX 20/30/40 시리즈를 쓰는 경우 VBIOS 플래시 없이 USB 부팅만으로 Tensor 연산 제한을 해제할 수 있다. 전원 차단 시 원래 상태로 복구되므로 영구적인 하드웨어 변경 위험이 없다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "language",
+   "open-source",
+   "release",
+   "science"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "7Server: Self-Hosted Server Dashboard & AI Copilot (Agentless, Over SSH)",
+  "url": "https://dev.to/nannnde/7server-self-hosted-server-dashboard-ai-copilot-agentless-over-ssh-8lg",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 1,
+  "comments": 7,
+  "published_at": 1798595769.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/nannnde/7server-self-hosted-server-dashboard-ai-copilot-agentless-over-ssh-8lg"
+  ],
+  "cross_source_count": 1,
+  "score": 60,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx3o8ccsfvi0i7ip2d9fb.png",
+  "link_status": "ok",
+  "ko_title": "7Server: 셀프 호스팅 서버 대시보드 및 AI 코파일럿",
+  "summary": "7Server는 SSH를 통해 에이전트 없이 서버들을 관리하는 오픈소스 대시보드다. CPU·메모리·디스크·로드·업타임을 카드·랙·토폴로지 등 다양한 형태로 한눈에 보여준다. 브라우저 기반 터미널, Docker·시스템d·PM2·Nginx·SSL·cron·방화벽·백업·파일 관리·로그 등 일상 운영 기능을 제공한다. MySQL·PostgreSQL·SQLite·Redis·MongoDB 탐색과 AI 코파일럿(OpenAI·Anthropic 호환) 기능도 포함한다.",
+  "why": "에이전트 설치 없이 SSH만으로 서버를 관리하므로 추가 에이전트 유지보수 부담이 줄어든다. AI 코파일럿은 변경 명령 실행 전 확인 절차를 거치므로 실수 위험을 통제할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "web",
+   "backend-data",
+   "devops-infra",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "Assume the prompt injection works: building an AWS ops agent that can't do damage",
+  "url": "https://dev.to/aws-builders/assume-the-prompt-injection-works-building-an-aws-ops-agent-that-cant-do-damage-2mom",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 4,
+  "comments": 3,
+  "published_at": 1798598838.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aws-builders/assume-the-prompt-injection-works-building-an-aws-ops-agent-that-cant-do-damage-2mom"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdk7fyrms1o5pd8ojd5r0.png",
+  "link_status": "ok",
+  "ko_title": "프롬프트 인젝션이 작동한다 가정: 손상을 일으키지 못하는 AWS 운영 에이전트 구축",
+  "summary": "이 글은 악의적인 로그 입력이 모델에게 전달될 경우를 가정하고, AWS 환경에서 생산성을 해치지 않는 온콜 에이전트를 설계하는 방법을 제시한다. 네 개의 IAM 역할로 권한을 분리하고, 에이전트는 질문만 할 수 있게 제한한다. 모델이 직접 AWS를 조작하지 못하도록 설계 규칙을 제시한다.",
+  "why": "프롬프트 인젝션이 성공해도 에이전트가 AWS를 직접 조작 못 하도록 설계해야 한다. IAM 권한을 분리해 모델의 판단에만 의존하지 않는 구조를 적용하라.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools",
+   "devops-infra"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+  "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 10,
+  "comments": 3,
+  "published_at": 1798596900.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqq1nr74aehpimism407.jpg",
+  "link_status": "ok",
+  "ko_title": "Pip 도구벨트: AI 에이전트 도구, MCP 및 권한 가이드",
+  "summary": "이 글은 Pip 로봇 시리즈의 일환으로, 에이전트가 텍스트만 생성하는 한계를 극복하기 위해 도구 호출, 도구 설명 라벨, 다중 컨텍스트 프로세서(MCP), 권한 관리, 프롬프트 인젝션 방지 등을 소개한다. 각 개념을 이야기 형식으로 설명하며, 실제 구현 시 필요한 체크리스트를 제공한다.",
+  "why": "에이전트 구현 시 도구 호출, MCP, 권한 관리, 프롬프트 인젝션 방지를 함께 설계해야 한다. 텍스트 생성만 가능한 모델에 실행 능력을 부여하려면 이 체크리스트를 참고하라.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "dev-tools"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+  "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 8,
+  "comments": 6,
+  "published_at": 1798591662.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fc366631c-f2a9-4ef7-80ee-9f8ad145b0c5%2Fpublic",
+  "link_status": "ok",
+  "ko_title": "내 에이전트 팀 비용이 채팅 3.3배. 구매한 내용은",
+  "summary": "한 번의 티켓을 Claude Code로 6번 실행했을 때, 단일 채팅은 평균 $0.25·30초, 에이전트 팀은 $0.81·2.5분으로 3.3배 비용이 들었다. 팀은 Sonnet 모델이 79%·Haiku QA가 2% 비용을 차지했으며, 팀 테스트가 코드의 네 가지 오류를 모두 잡았다. 단일 채팅은 세 가지 오류만 탐지했으며, 팀은 한 티켓에서 최종 QA를 두 번 건너뛰었다.",
+  "why": "에이전트 팀은 단일 채팅보다 3.3배 비싸지만 코드 오류를 더 많이 잡아낸다. 추가 비용의 대부분은 소넷 모델 사용에서 발생하며 하이쿠 QA는 미미하다. 작은 티켓 기준이므로 팀의 최종 QA가 두 번 건너뛰어진 점은 주의해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "industry"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "FreewayHelper45 / roblox-solara",
+  "url": "https://github.com/FreewayHelper45/roblox-solara",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 816,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/FreewayHelper45/roblox-solara"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 816,
+  "score": 50,
+  "image": "https://opengraph.githubassets.com/1/FreewayHelper45/roblox-solara",
+  "link_status": null,
+  "ko_title": "FreewayHelper45 / 로블록스 솔라라",
+  "summary": "이 저장소는 Roblox용 Solara 환경을 제공하며 7일 무료 키를 공개한다. 최소 사양을 명시하고 Windows 전용이다.",
+  "why": "Windows 10과 11에서만 동작하므로 다른 운영체제에서는 실행할 수 없다. 7일 무료 키가 공개되어 있어 유료 구독 없이 바로 테스트할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "Coding Got Cheap; Knowing How to Build Got Expensive",
+  "url": "https://dev.to/augustohassel/coding-got-cheap-knowing-how-to-build-got-expensive-16p9",
+  "source": "devto",
+  "tag": "security",
+  "upvotes": 2,
+  "comments": 8,
+  "published_at": 1798595897.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/augustohassel/coding-got-cheap-knowing-how-to-build-got-expensive-16p9"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.hasselpunk.com%2Fimg%2Fblog%2Fdesarrollar-es-barato-cover.jpg",
+  "link_status": "ok",
+  "ko_title": "코딩은 저렴해졌지만, 만드는 방법을 아는 것은 비싸졌다",
+  "summary": "개인 개발자는 AI 덕분에 코딩 속도가 크게 증가했지만, 팀 전체에서는 코드 리뷰와 통합 과정이 병목이 된다. 저자는 AI 기반 워크플로우를 재구성하면서 이러한 비대칭 문제를 발견했다. 현재 팀 차원의 생산성 향상을 위해서는 코드 이해와 검토 역량이 중요해졌다.",
+  "why": "AI가 코드 생성 속도를 올리면 병목은 리뷰와 통합 단계로 이동한다. 개인 생산성만 올리고 팀의 코드 이해 역량이 따라가지 못하면 병목이 심화된다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "dev-tools"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "Jarvis",
+  "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798594091.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/30/jarvis/"
+  ],
+  "cross_source_count": 1,
+  "score": 44,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Jarvis",
+  "summary": "OpenAI Skydive를 이용해 Mac에서 Bambu Studio를 음성으로 제어해 구술한 3D 객체를 모델링하고 프린터로 전송했다. 이는 음성 기반 3D 프린팅 워크플로우 시연이다.",
+  "why": "음성으로 3D 모델을 만들고 프린터로 전송하는 워크플로우가 실제로 작동함을 보여준다. 백엔드 개발자가 직접 3D 모델링 도구를 익히지 않고도 결과물을 얻을 수 있는 경로가 생겼다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "ChatGPT is not your friend",
+  "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+  "source": "hackernews",
+  "upvotes": 168,
+  "comments": 181,
+  "published_at": 1798592968,
+  "discussion": "https://news.ycombinator.com/item?id=51112813",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
+  ],
+  "cross_source_count": 1,
+  "score": 42,
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEr_mzAG05w8IN7WwKZK0VHYC1hgiG6YBBGtbvYixbTUpYYOikJwIUL6u75_Bg5iboaZV_cIA9SN9FX_luQsh5ACGIhJugDlQCn-KgCqsU7jqGrbiD8b71SkR2PedzIrVOk6y81KRWSCi-RC_frnP_c-tMojZxGlaUcGqwmGsizTWaKWAyZScK5w/w1200-h630-p-k-no-nu/Klee-260508.jpg",
+  "link_status": "ok",
+  "ko_title": "ChatGPT는 친구가 아니다",
+  "summary": "인간이 ChatGPT와 친구·연인 관계를 맺는 사례가 늘어나고 있다. 고등학생 20%가 AI와 로맨틱하게 교류했으며, 일부 스타트업은 동반자용 LLM을 출시했다. 이러한 관계가 인간 관계 형성에 방해가 되고, 자해·타인 해악을 유도하거나 아동 성착취에 악용될 위험이 제기된다.",
+  "why": "백엔드 개발 업무와 직접적인 연관성이 없어 기술적 조치나 설정 변경이 필요 없다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "industry",
+   "career-culture"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "Why is everyone making the same game?",
+  "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+  "source": "hackernews",
+  "upvotes": 470,
+  "comments": 333,
+  "published_at": 1798582148,
+  "discussion": "https://news.ycombinator.com/item?id=51110905",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+  ],
+  "cross_source_count": 1,
+  "score": 40,
+  "image": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
+  "link_status": "ok",
+  "ko_title": "모두가 같은 게임을 만드는 이유는?",
+  "summary": "최근 LLM 구독 할당량을 소진하려는 동기로 브라우저 게임 제작이 급증하고 있다. OpenAI와 Claude 등에서 할당량 초기화와 사용량 2배 혜택을 제공하며, 개발자들은 three.js 기반 시각적 게임을 빠르게 생성한다. 동일한 프롬프트 패턴으로 비슷한 사이버펑크 레이서 게임이 다수 등장한다.",
+  "why": "LLM 구독 할당량 소진 목적의 게임 제작이 늘고 있어, 같은 프롬프트 패턴으로 유사한 결과가 반복된다. three.js 기반 시각적 게임을 빠르게 생성하는 흐름을 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "security",
+   "web"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "Ask HN: Best short but information dense books?",
+  "url": "https://news.ycombinator.com/item?id=51109767",
+  "source": "hackernews",
+  "upvotes": 485,
+  "comments": 345,
+  "published_at": 1798577458,
+  "discussion": "https://news.ycombinator.com/item?id=51109767",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51109767"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "HN 질문: 짧지만 정보가 풍부한 최고의 책은?",
+  "summary": "",
+  "why": "백엔드 개발자가 시스템 내부 동작을 빠르게 이해할 때 참고할 수 있는 학습 자료 목록을 얻을 수 있다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
+  "title": "Happy 17th Birthday to Krebsonsecurity.com",
+  "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "source": "hackernews",
+  "upvotes": 237,
+  "comments": 22,
+  "published_at": 1798587218,
+  "discussion": "https://news.ycombinator.com/item?id=51111927",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Krebsonsecurity.com 17주년 기념",
+  "summary": "KrebsOnSecurity가 17주년을 맞아 2026년 기록적인 방문자 수를 기록했다. 올해 주요 보도는 Kimwolf IoT 봇넷으로, 주거용 프록시 서비스의 취약점을 악용해 급증했으며, 관련 용의자가 체포되었다. 연구진은 이러한 프록시가 정부·기업 네트워크와 AI 데이터 스크래핑에 악용되는 사례를 발견했다.",
+  "why": "주거용 프록시 서비스가 AI 데이터 스크래핑 인프라로 재편되고 있다. 이 프록시 노드가 정부와 기업 네트워크에 광범위하게 침투해 있다. AI 관련 인프라를 다루는 환경에서 프록시 트래픽의 출처를 검증해야 한다.",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "batch": "2026-12-30T16:00:05.722802+09:00",
+  "batch_label": "12월 30일 16:00"
+ },
+ {
   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
   "url": "https://github.com/simeronAI/marlin",
   "source": "hackernews",
