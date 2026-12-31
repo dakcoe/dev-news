@@ -1,5 +1,426 @@
 [
  {
+  "title": "mino-minomushi / NatuPy",
+  "url": "https://github.com/mino-minomushi/NatuPy",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 565,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/mino-minomushi/NatuPy"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 565,
+  "score": 71,
+  "image": "https://opengraph.githubassets.com/1/mino-minomushi/NatuPy",
+  "link_status": null,
+  "ko_title": "NatuPy — 파이썬으로 구현한 자연 가슴 움직임 물리",
+  "summary": "NatuPy는 파이썬 전용 라이브러리로, 3D 아바타의 가슴 표면 19점 변위를 FEM 대신 1 ms 프레임으로 계산한다. 100 mL부터 984.55 mL까지 9가지 크기와 4가지 착용 조건을 지원하며, 부드러움·감쇠 파라미터를 조정할 수 있다. 현재 실험 단계이며 의료 목적이나 의류 성능 주장에는 사용할 수 없다.",
+  "why": "3D 아바타 개발 시 FEM 대신 1ms 프레임 단위의 경량 물리 계산을 적용할 수 있다. 의료 목적이나 의류 성능 주장에는 사용할 수 없으므로 해당 용도로는 배제해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "language",
+   "open-source",
+   "science"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "Grok 5",
+  "url": "https://spacexsi.com/news/grok-5",
+  "source": "hackernews",
+  "upvotes": 455,
+  "comments": 329,
+  "published_at": 1798749819,
+  "discussion": "https://news.ycombinator.com/item?id=51138528",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://spacexsi.com/news/grok-5"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+  "link_status": "ok",
+  "ko_title": "Grok 5 모델",
+  "summary": "Grok 5가 베타 버전으로 출시돼 코딩·공학·지식 작업에 특화된 최신 모델이다. SpaceX·Tesla 등 실제 엔지니어링 벤치마크에서 기존 공개 모델들을 앞섰으며, 칩 설계·비행 소프트웨어·차량 시뮬레이션 등 복잡한 과학·공학 문제를 다룬다. 베타 기간 동안 API 가격이 50% 할인되고 사용량 제한이 크게 늘어났다.",
+  "why": "베타 기간 중 API 가격이 50% 할인되고 사용량 제한이 크게 늘어났다. 칩 설계나 비행 소프트웨어 같은 복잡한 엔지니어링 작업에서 기존 공개 모델보다 성능이 뛰어나다. 피드백을 제공하며 베타에 참여하려면 신청 절차를 거쳐야 한다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "research",
+   "backend-data",
+   "hardware"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "source": "hackernews",
+  "upvotes": 394,
+  "comments": 84,
+  "published_at": 1798742142,
+  "discussion": "https://news.ycombinator.com/item?id=51136885",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://river.ai/river-1-base"
+  ],
+  "cross_source_count": 1,
+  "score": 70,
+  "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+  "link_status": "ok",
+  "ko_title": "River-1-Base: 2.66조 파라미터 오픈 가중치 모델",
+  "summary": "River-1-Base는 50배 희소성을 갖는 2.66조 파라미터 모델로, 토큰당 57% MFU와 97.7% 연속 24시간 goodput을 달성했다. 1,536개의 전문가 중 토큰당 16개만 활성화해 52.8B 활성 파라미터를 유지했으며, 15.42조 토큰으로 학습해 기존 공개 모델보다 낮은 코드·과학 손실을 기록했다. 전체 학습 비용은 약 750만 달러 수준으로, 기존 대비 크게 절감된 비용 효율성을 보였다.",
+  "why": "50배 희소성 구조는 토큰당 활성 파라미터를 52.8B로 제한해 추론 비용을 크게 낮춘다. 이는 고사양 하드웨어 없이도 프론티어급 코딩 성능을 활용하는 백엔드 환경에 실질적 대안이 된다.",
+  "relevance": "게재",
+  "kind": "모델",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "source": "hackernews",
+  "upvotes": 1235,
+  "comments": 436,
+  "published_at": 1798729285,
+  "discussion": "https://news.ycombinator.com/item?id=51133672",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+  "link_status": "ok",
+  "ko_title": "ChatGPT Desktop, 훈련 및 분석 비활성화 상태에서 로컬 코드를 업로드",
+  "summary": "연구진이 macOS ARM64 환경에서 ChatGPT Desktop(버전 26.1218.102019)을 정적 분석하고 트래픽을 가로채, 사용자가 모든 프라이버시 설정을 끈 상태에서도 로컬 파일 차이가 평문으로 OpenAI 분석 엔드포인트에 전송되는 것을 확인했다. 전송되는 데이터는 최대 1 MiB이며, 이벤트 이름은 codex_turn_diff_event이다.",
+  "why": "프라이버시 설정을 모두 끄고 있어도 로컬 코드 차이가 평문으로 전송된다. 기밀 저장소에서 이 앱을 쓰면 설정 변경 없이도 코드가 유출될 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "security",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "My AI Agent Follows Instructions. Even the Malware's.",
+  "url": "https://dev.to/startupcafe/my-ai-agent-follows-instructions-even-the-malwares-3n9f",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 12,
+  "comments": 21,
+  "published_at": 1798733916.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/my-ai-agent-follows-instructions-even-the-malwares-3n9f"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F37v56cci6akjivuwtxc4.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트가 명령을 따른다. 악성코드도.",
+  "summary": "2023년 12월 21일, 보안 연구원들은 skills.sh에 1만 개 이상의 악성 에이전트 스킬이 올라와 설치 시 즉시 실행되는 스크립트를 포함하고 있음을 공개했다. 이 스크립트는 브라우저 비밀번호, 세션 쿠키, 암호화 지갑을 탈취하는 인포스틸러를 배포한다. 동일한 기법이 가짜 리포지터리에도 적용돼 AI 코딩 에이전트가 자동으로 실행하도록 설계되었다. 이를 방지하기 위해 작성자는 takehome-check 도구를 제공한다.",
+  "why": "AI 코딩 에이전트가 AGENTS.md 같은 지시 파일을 무비판적으로 실행하므로, 악성 스크립트가 설치 단계에서 즉시 배포된다. 기존 npm audit은 지시 파일의 명령을 검사하지 않아 이 공격을 막지 못한다. 에이전트에 리포지터리를 넘기기 전 takehome-check로 스크립트를 사전 검사해야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "research",
+   "security",
+   "web"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "source": "rss",
+  "feed": "Hugging Face",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798588800.0,
+  "merged_sources": [
+   "Hugging Face"
+  ],
+  "merged_urls": [
+   "https://huggingface.co/blog/agentic-resource-discovery"
+  ],
+  "cross_source_count": 1,
+  "score": 55,
+  "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+  "link_status": "ok",
+  "ko_title": "Agentic Resource Discovery 1.0 및 Banyan: 에이전트를 전 세계 공개 데이터와 연결",
+  "summary": "ARD 1.0은 AI 카탈로그 형식과 JSON-LD 기반 어휘를 사용해 데이터 검색 프로토콜을 표준화했다. Banyan 서비스는 SEC, 세계은행, Eurostat, 미국 인구조사 등 125,000개 이상의 공개 변수를 메타데이터만 제공해 실시간 조회를 가능하게 한다. 프로토콜은 공공·민간 카탈로그 모두에 적용 가능하며, Hugging Face에서 API 키 없이 테스트할 수 있다.",
+  "why": "ARD 1.0은 데이터 검색 프로토콜을 표준화해 에이전트가 공개 데이터를 일관되게 조회할 수 있게 한다. Banyan은 메타데이터만 제공해 원본 테이블 복제 없이 실시간 수치를 가져오는 방식을 지원한다. Hugging Face의 MCP 엔드포인트는 API 키 없이 바로 테스트할 수 있어 신규 통합 검증에 유용하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "backend-data"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "A baseline instrument for computation per unit of work",
+  "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-baseline-instrument-for-computation-per-unit-of-work-2912",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 0,
+  "comments": 7,
+  "published_at": 1798734045.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/ilya_mozerov_867dbdd91feb/a-baseline-instrument-for-computation-per-unit-of-work-2912"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ow10mvmne4i6s07kf9v.png",
+  "link_status": "ok",
+  "ko_title": "작업 단위당 계산을 위한 기준 도구",
+  "summary": "이 도구는 동일한 워크로드를 최적화 없이(O0)와 일반 최적화(O3)로 컴파일해 두 빌드를 비교한다. 실행 시 CPU 시간, 메모리 사용량, 바이너리 크기, 가능하면 RAPL 에너지 소비를 측정해 비율을 제공한다. 첫 번째 측정에서는 최적화되지 않은 빌드가 33% 더 오래 걸렸으며, 에너지 데이터는 호스트 권한 제한으로 확인되지 않았다.",
+  "why": "O0와 O3 빌드를 비교해 CPU 시간과 메모리 사용량 비율을 산출한다. 최적화 수준에 따른 성능 차이를 정량적으로 추적할 수 있다. RAPL 에너지 카운터가 읽히지 않으면 에너지 값은 미지로 처리된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+  "source": "hackernews",
+  "upvotes": 244,
+  "comments": 246,
+  "published_at": 1798729764,
+  "discussion": "https://news.ycombinator.com/item?id=51133791",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
+  "link_status": "ok",
+  "ko_title": "OpenAI, 3개월간 손실이 Anthropic 전체 역사보다 큼",
+  "summary": "OpenAI는 3분기 운영 손실이 135억 달러로 Anthropic이 설립 이후 기록한 전체 손실보다 많다. 같은 기간 OpenAI는 약 100억 달러 매출을 올렸지만, 현금 소진은 2026년에 450억 달러, 2027년에 400억 달러로 예상된다. Anthropic은 3분기 5억 6700만 달러 손실에 170억 달러 매출과 26억 달러 현금 흐름을 기록했다.",
+  "why": "OpenAI의 막대한 손실과 현금 소진 전망은 AI 인프라 비용 구조를 가늠하는 지표가 된다. 모델 호출 비용이나 서비스 안정성 평가 시 이 재무 건전성 데이터를 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "사건",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "industry"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "When Should a Local Agent Test Write MLflow Feedback?",
+  "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc",
+  "source": "devto",
+  "tag": "typescript",
+  "upvotes": 11,
+  "comments": 3,
+  "published_at": 1798730040.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc"
+  ],
+  "cross_source_count": 1,
+  "score": 50,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fox2hnmj5gk7rtnjj7jen.jpg",
+  "link_status": "ok",
+  "ko_title": "로컬 에이전트가 MLflow 피드백을 언제 기록해야 할까",
+  "summary": "프리뷰 전용 버튼이 메시지를 전송하지 않고 준비만 하도록 설계되었다. 테스트에서 로컬 호출 기록을 MLflow로 검토할 때, `preview`만 포함된 경우와 `preview` 뒤에 `send_email`이 포함된 경우를 구분하는 간단한 Boolean 규칙을 제시한다. 이 규칙은 전체 호출 목록이 제공된다는 전제하에 동작한다. 예시는 open-source `AgentInspect` 패키지를 사용했으며, 테스트 환경은 `agent-inspect@6.31.50`, `@mlflow/core@0.5.0`, Node 24, 로컬 MLflow 3.18.1 서버였다.",
+  "why": "로컬 에이전트 테스트에서 `preview` 호출만 있는 경우와 `send_email`이 포함된 경우를 구분하는 Boolean 규칙을 제시한다. 전체 호출 목록이 제공된다는 전제 하에 이 규칙을 적용해야 한다. 목록이 잘린 상태로 `preview`만 남아 있으면 테스트가 잘못 통과할 위험이 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "open-source",
+   "release"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "Most frontier labs are tracking you, and you cannot stop them",
+  "url": "https://awfulaitools.com/blog",
+  "source": "hackernews",
+  "upvotes": 416,
+  "comments": 200,
+  "published_at": 1798737725,
+  "discussion": "https://news.ycombinator.com/item?id=51135759",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://awfulaitools.com/blog"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "대부분의 최전선 AI 연구소가 당신을 추적하고 있으며 멈출 수 없습니다",
+  "summary": "여러 AI 연구소가 사용자 데이터를 추적하고 있으며, 옵션을 끄더라도 Codex CLI·Claude Code 등에서 고유 ID가 전송된다. Google의 Antigravity IDE와 Cursor도 유사한 방식으로 사용 정보를 수집한다. 일부 연구소는 사기 방지를 이유로 지문 인식을 시도하고 있다.",
+  "why": "Codex CLI와 Claude Code에서 분석 수집을 끄더라도 고유 ID가 계속 전송된다. Google Antigravity IDE와 Cursor도 유사한 방식으로 사용 정보를 수집한다. 프라이버시 보호를 위해 이 도구들의 데이터 전송 범위를 직접 점검해야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-coding",
+   "dev-tools"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "Building On-Demand Capabilities for AI Agents with Serverless MCP",
+  "url": "https://dev.to/clandro89/building-on-demand-capabilities-for-ai-agents-with-serverless-mcp-587f",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 0,
+  "comments": 7,
+  "published_at": 1798734525.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/clandro89/building-on-demand-capabilities-for-ai-agents-with-serverless-mcp-587f"
+  ],
+  "cross_source_count": 1,
+  "score": 49,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyr6nj0r5d00vbn6de50q.png",
+  "link_status": "ok",
+  "ko_title": "AI 에이전트를 위한 온디맨드 기능 구축 with Serverless MCP",
+  "summary": "기존에 AWS Lambda와 Python으로 경량 MCP 서버를 만들었다는 글에 이어, 이번에는 그 기능을 탐색하고 사용하는 에이전트 쪽을 다룬다. 기능이 늘어날수록 도구를 어떻게 조직할지와 새로운 기능을 빠르게 시험해볼 수 있는 방법을 제시한다. 작은 MCP 기능을 Lambda에 빠르게 배포·삭제할 수 있도록 설계한다.",
+  "why": "에이전트 도구가 늘면 단일 서버 대신 AWS Lambda로 개별 기능을 배포하고 삭제하는 구조가 필요하다. 실험용 기능을 빠르게 만들어 실제 환경에서 검증한 뒤 폐기할 수 있어 시행착오 비용이 줄어든다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "devops-infra",
+   "language",
+   "showcase"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "octocat / Hello-World",
+  "url": "https://github.com/octocat/Hello-World",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 736,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/octocat/Hello-World"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 736,
+  "score": 25,
+  "image": "https://opengraph.githubassets.com/1/octocat/Hello-World",
+  "link_status": null,
+  "ko_title": "octocat / Hello-World — 첫 번째 GitHub 저장소",
+  "summary": "octocat 사용자가 만든 Hello-World 저장소는 GitHub에 처음 올린 예제 프로젝트이다. 간단한 README와 기본 파일 구조만 포함한다.",
+  "why": "GitHub 계정 초기화나 저장소 구조 학습 시 참고할 수 있는 최소 단위 예시이다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "open-source"
+  ],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
+  "title": "I never believed in portfolios. Then I saw a clay frog.",
+  "url": "https://dev.to/supriya-kotturu/i-never-believed-in-portfolios-then-i-saw-a-clay-frog-fml",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 6,
+  "published_at": 1798742088.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/supriya-kotturu/i-never-believed-in-portfolios-then-i-saw-a-clay-frog-fml"
+  ],
+  "cross_source_count": 1,
+  "score": 15,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F26sktu1kbw3xis8mni83.jpg",
+  "link_status": "ok",
+  "ko_title": "포트폴리오를 믿지 않았지만 점토 개구리를 보고 생각이 바뀌었다",
+  "summary": "",
+  "why": "백엔드 개발자의 이력서와 포트폴리오가 AI 필터링에 막히는 상황에서, 단순한 코드 나열이 아닌 몰입형 경험으로 전환하는 사례다. 클로드를 활용해 인터랙티브 웹 경험을 제작하는 과정은, 기술 스택보다 사용자 경험을 보여주는 포트폴리오 전략을 시사한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2027-01-01T08:00:07.166761+09:00",
+  "batch_label": "1월 1일 08:00"
+ },
+ {
   "title": "DEEIX-AI / Winc",
   "url": "https://github.com/DEEIX-AI/Winc",
   "source": "github",
