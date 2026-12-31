@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T16:00:37+09:00",
-   "total": 12,
-   "counts": {
-    "ok": 9,
-    "robots": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-22T00:00:35+09:00",
    "total": 19,
    "counts": {
@@ -541,6 +525,33 @@
      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
      "source": "hackernews",
      "reason": "blocked"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T16:01:22+09:00",
+   "total": 12,
+   "counts": {
+    "robots": 1,
+    "github": 3,
+    "unavailable": 2,
+    "ok": 6
+   },
+   "failures": [
+    {
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+     "source": "hackernews",
+     "reason": "robots"
+    },
+    {
+     "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+     "source": "hackernews",
+     "reason": "unavailable"
+    },
+    {
+     "url": "https://csrc.nist.gov/projects/crypto-transitions",
+     "source": "hackernews",
+     "reason": "unavailable"
     }
    ]
   }
