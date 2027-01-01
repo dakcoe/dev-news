@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T16:00:35+09:00",
-   "total": 18,
-   "counts": {
-    "ok": 15,
-    "robots": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://twitter.com/littmath/status/2135122318204526837",
-     "source": "hackernews",
-     "reason": "robots"
-    }
-   ]
-  },
-  {
    "at": "2026-12-23T00:01:31+09:00",
    "total": 15,
    "counts": {
@@ -540,6 +524,38 @@
     "github": 2
    },
    "failures": []
+  },
+  {
+   "at": "2027-01-01T16:00:34+09:00",
+   "total": 14,
+   "counts": {
+    "ok": 8,
+    "short": 3,
+    "empty": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://news.ycombinator.com/item?id=51139671",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=51142125",
+     "source": "hackernews",
+     "reason": "short"
+    },
+    {
+     "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+     "source": "hackernews",
+     "reason": "empty"
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=51139409",
+     "source": "hackernews",
+     "reason": "short"
+    }
+   ]
   }
  ]
 }

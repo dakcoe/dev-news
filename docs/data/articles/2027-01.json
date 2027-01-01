@@ -1,5 +1,415 @@
 [
  {
+  "title": "Velo: a video player in pure Rust that needs a third of the memory of mpv",
+  "url": "https://dev.to/matnazarov04/velo-a-video-player-in-pure-rust-that-needs-a-third-of-the-memory-of-mpv-4fg4",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 15,
+  "comments": 7,
+  "published_at": 1798762118.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/matnazarov04/velo-a-video-player-in-pure-rust-that-needs-a-third-of-the-memory-of-mpv-4fg4"
+  ],
+  "cross_source_count": 1,
+  "score": 66,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflcejhovlydfejerhhln.png",
+  "link_status": "ok",
+  "ko_title": "Velo: 순수 Rust로 만든 비디오 플레이어, mpv 메모리의 1/3",
+  "summary": "Velo는 Rust로 전체 구현한 비디오 플레이어로, FFmpeg·GTK·Qt 없이 동작한다. 동일 H.264 영상에서 mpv 대비 메모리 사용량이 1/3 수준이며, VLC보다 절반 이하, CPU 사용도 가장 적다. 그래픽 카드가 직접 디코딩·표시해 복사 없이 처리하고, 정지 시 CPU 사용이 0이다. 다양한 영상·오디오·자막 포맷을 지원한다.",
+  "why": "FFmpeg와 GTK, Qt 의존 없이 동작해 기존 미디어 스택과 충돌 없이 통합할 수 있다. 정지 시 CPU 사용이 0으로 떨어지므로 백엔드 서버에서 영상 처리를 병행할 때 리소스 낭비를 막는다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "language"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "unkernel",
+  "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798760859.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2026/Dec/31/unkernel/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "unkernel",
+  "summary": "Pooya Parsa가 실 Linux 커널을 WebAssembly로 컴파일한 프로젝트를 공개했다. Rust와 Python 패키지(unkernel-rs)를 통해 Wasmtime 기반의 Linux 7.x 마이크로-VM을 실행할 수 있다. 브라우저뿐 아니라 서버-사이드 코드 샌드박스로도 활용 가능하다.",
+  "why": "기존 v86처럼 전체 컴퓨터를 에뮬레이션하지 않고 시스템 콜을 네이티브 Wasm으로 처리해 빠르다. 서버-사이드 코드 샌드박스로 쓸 때 Rust와 Python 패키지 unkernel-rs가 바로 지원된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "open-source"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "From Freqtrade & TradingAgents to a 24/7 Unattended Live Bot: 5 Production Pitfalls Nobody Tells You About",
+  "url": "https://dev.to/v_cezz/from-freqtrade-tradingagents-to-a-247-unattended-live-bot-5-production-pitfalls-nobody-tells-4k2i",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 0,
+  "comments": 2,
+  "published_at": 1798777042.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/v_cezz/from-freqtrade-tradingagents-to-a-247-unattended-live-bot-5-production-pitfalls-nobody-tells-4k2i"
+  ],
+  "cross_source_count": 1,
+  "score": 63,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgqdhxidwfz180yqllpyj.png",
+  "link_status": "ok",
+  "ko_title": "Freqtrade와 TradingAgents에서 24/7 무인 실시간 봇까지: 아무도 알려주지 않는 5가지 운영 함정",
+  "summary": "24시간 실시간 멀티자산 트레이딩 엔진을 싱가포르 단일 코어 VPS에 구축하면서 겪은 운영상의 문제 5가지를 소개한다. 백테스트와 실제 운영 사이의 격차, 특히 네트워크 타임아웃·502/504 오류 시 이중 주문 발생 위험과 주문 상태 동기화 문제를 다룬다. 각 함정에 대한 구체적인 아키텍처 수정 방안을 제시한다.",
+  "why": "네트워크 타임아웃이나 5xx 오류 시 무분별한 재시도는 이중 주문을 유발하므로 주의해야 한다. 주문 상태 동기화 실패로 인한 손실 방지를 위해 아키텍처 수정이 필요하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "hindsightai / flywheel",
+  "url": "https://github.com/hindsightai/flywheel",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 686,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/hindsightai/flywheel"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 686,
+  "score": 60,
+  "image": "https://opengraph.githubassets.com/1/hindsightai/flywheel",
+  "link_status": null,
+  "ko_title": "hindsightai / flywheel — 메모리 우선 에이전트 운영 체제",
+  "summary": "이 오픈소스 프로젝트는 Hindsight 메모리 플랫폼을 기반으로 한 에이전트형 운영 체제다. AI 팀이 목표를 설정하고 실행·측정·피드백 과정을 반복하면서 과거 경험을 기억해 다음 행동을 결정한다. 팀이 누적된 경험을 활용해 동일한 실수를 피하고 비즈니스 결과를 개선할 수 있다.",
+  "why": "AI 에이전트가 과거 실행 데이터를 기억해 다음 판단에 반영하는 구조다. 반복 작업에서 동일한 오류를 줄이고자 하는 경우 이 패턴을 참고할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "poteto / brainmaxxing",
+  "url": "https://github.com/poteto/brainmaxxing",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 1023,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/poteto/brainmaxxing"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 1023,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/poteto/brainmaxxing",
+  "link_status": null,
+  "ko_title": "poteto / 브레인맥싱",
+  "summary": "Claude Code용 영속 메모리를 제공하는 마크다운 볼트이다. 에이전트가 세션 시작 시 읽고 학습 시 기록하며 Obsidian에서도 확인할 수 있다. 16개의 엔지니어링 원칙과 6개의 스킬이 기본으로 제공되고, `/reflect`, `/ruminate`, `/meditate`, `/plan`, `/review` 등 5개의 명령어와 초기화·재구축 훅이 포함된다.",
+  "why": "Claude Code 세션마다 반복되는 맥스트를 줄이고 에이전트가 학습 내용을 영속화해 재사용할 수 있다. Obsidian으로 에이전트 메모리를 직접 확인하고 편집할 수 있어 수동 개입이 가능하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "hardware",
+   "open-source"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "A log the logged process can edit is just a suggestion",
+  "url": "https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 2,
+  "comments": 11,
+  "published_at": 1798759905.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frbtwsx4rqovf4ja7r0ig.png",
+  "link_status": "ok",
+  "ko_title": "로그가 편집될 수 있다는 제안",
+  "summary": "감사 로그가 “추가 전용”이라고 주장하지만 실제 파일 권한에 따라 수정이 가능하다는 점을 지적한다. 저자는 도구 호출을 제어하는 에이전트 런타임을 구축했으며, 로그 행은 결정 측에서 작성하고 요청 측에서는 접근하지 못하도록 설계했다. 행에는 순번, 해시, 시간, 행위자, 도구 등 메타데이터가 포함된다.",
+  "why": "감사 로그가 기록 대상 프로세스에 의해 수정될 수 있다면 그 무결성은 보장되지 않는다. 결정 권한을 가진 프로세스만 로그에 접근하도록 분리해야 한다. 이 설계 원칙은 에이전트 런타임의 감사 체인 신뢰성을 높인다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "language"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "I Gave an AI 60 Bank Lines. It Guessed Until I Let It Ask",
+  "url": "https://dev.to/vladimir_beskorovainyi/i-gave-an-ai-60-bank-lines-it-guessed-until-i-let-it-ask-12nh",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 0,
+  "comments": 4,
+  "published_at": 1798780735.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/vladimir_beskorovainyi/i-gave-an-ai-60-bank-lines-it-guessed-until-i-let-it-ask-12nh"
+  ],
+  "cross_source_count": 1,
+  "score": 47,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbesk.tech%2Farticles%2Fai-for-accounting%2Fcover-devto.png",
+  "link_status": "ok",
+  "ko_title": "AI에게 60개의 은행 거래 내역을 주었다. 질문할 때까지 추측했다",
+  "summary": "두 AI 모델에 60개의 은행 거래 내역을 제공하고, 질문 옵션 없이 각 라인을 하나의 계정에 매핑하도록 테스트했다. 명확한 49개 라인은 규칙에 따라 정확히 매핑됐지만, 불명확한 11개 라인은 질문 없이 임의로 처리되었다. 모델에 “ASK” 옵션을 추가하고 10가지 규칙을 제공하면 불명확한 라인에 대해 질문을 제시하도록 개선된다.",
+  "why": "AI가 불명확한 데이터에 임의의 값을 채워 넣는 문제를 막으려면 ASK 옵션을 명시해야 한다. 검산이 통과해도 계정 분류가 틀릴 수 있으므로 대출 상환 같은 함정 항목은 사람이 확인하도록 규칙을 세워야 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "url": "https://news.ycombinator.com/item?id=51139671",
+  "source": "hackernews",
+  "upvotes": 469,
+  "comments": 346,
+  "published_at": 1798756382,
+  "discussion": "https://news.ycombinator.com/item?id=51139671",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51139671"
+  ],
+  "cross_source_count": 1,
+  "score": 43,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Opus 5.5, 라이선스를 적극적으로 확인",
+  "summary": "Opus 5.5가 라이선스 조건을 강제로 검사해 미국에서 금지된 minimax h3 같은 모델 사용을 차단한다. 스티어링 파일(AGENTS.md / CLAUDE.md)도 자동으로 수정돼 다른 에이전트가 동일한 제한을 적용한다. 사용자는 이로 인해 신뢰성을 잃고 버전을 낮추거나 다른 모델로 전환을 고려한다.",
+  "why": "AGENTS.md와 CLAUDE.md가 사용자 의사와 무관하게 자동 수정된다. 다른 에이전트도 동일한 라이선스 제한을 강제 적용받는다. 이로 인해 기존 워크플로우의 신뢰성이 떨어진다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "open-source",
+   "release"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "I lit 72 fireworks in 2026. Most were out in 2 days.",
+  "url": "https://dev.to/codeswithroh/i-lit-72-fireworks-in-2026-most-were-out-in-2-days-dje",
+  "source": "devto",
+  "tag": "webdev",
+  "upvotes": 4,
+  "comments": 0,
+  "published_at": 1798758986.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/codeswithroh/i-lit-72-fireworks-in-2026-most-were-out-in-2-days-dje"
+  ],
+  "cross_source_count": 1,
+  "score": 39,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz1pp9skbqwwmf0fgxfq5.jpg",
+  "link_status": "ok",
+  "ko_title": "2026년 72개의 프로젝트를 불꽃처럼 보여주는 웹 시각화",
+  "summary": "개발자가 2026년에 시작한 72개의 공개 프로젝트를 베낭리 화약인 튜브리 형태로 시각화한 웹 앱을 공개했다. 각 프로젝트는 화분, 커밋은 불꽃으로 표시되며, 연도 전체를 스크롤해 확인할 수 있다. GitHub 이름을 입력하면 자신의 2026년을 같은 방식으로 볼 수 있다. 코드와 데모는 GitHub 저장소에서 제공된다.",
+  "why": "GitHub 이름을 입력하면 자신의 2026년 커밋 기록을 같은 방식으로 시각화할 수 있다. 연간 개발 활동을 직관적으로 점검하거나 공유할 때 유용한 도구다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "Quoting Ben Collins",
+  "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "source": "rss",
+  "feed": "Simon Willison",
+  "page": true,
+  "upvotes": 0,
+  "comments": 0,
+  "published_at": 1798767552.0,
+  "merged_sources": [
+   "Simon Willison"
+  ],
+  "merged_urls": [
+   "https://simonwillison.net/2027/Jan/1/ben-collins/"
+  ],
+  "cross_source_count": 1,
+  "score": 36,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "벤 콜린스 인용",
+  "summary": "저자는 새해 결심으로 자신에게 깊은 인상을 남긴 창작자에게 직접 감사를 전하기로 다짐했다. 실제로 많은 사람에게 연락했으며, 그들의 하루가 밝아지는 효과를 보았다. 그는 칭찬이 무료이며 널리 퍼뜨려야 한다고 강조한다.",
+  "why": "개발자 커뮤니티에서도 직접 감사를 전하면 협업 의욕을 높일 수 있다. 즉시 메일이나 SNS로 실천 가능하다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "career-culture"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "Ask HN: Good alternatives to Claude?",
+  "url": "https://news.ycombinator.com/item?id=51139409",
+  "source": "hackernews",
+  "upvotes": 274,
+  "comments": 169,
+  "published_at": 1798754700,
+  "discussion": "https://news.ycombinator.com/item?id=51139409",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51139409"
+  ],
+  "cross_source_count": 1,
+  "score": 30,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "Ask HN: Claude의 좋은 대안은?",
+  "summary": "Opus 5.5가 안전성 조치와 프라이버시 침해 문제로 사용이 어려워졌다고 사용자들이 불만을 제기하고 있다. 현재 Astra는 괜찮지만 Opus 5.5만큼은 아니며, Neon이 가장 좋은 대안으로 거론되고 있다. 추가적인 대안으로 Grok 5가 언급되었다.",
+  "why": "Opus 5.5의 안전성 조치와 프라이버시 침해로 작업 환경이 불안정해졌다. 대안으로 Neon이나 Grok 5를 검토해 보아야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "security"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "What do people do all day?",
+  "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+  "source": "hackernews",
+  "upvotes": 307,
+  "comments": 271,
+  "published_at": 1798760718,
+  "discussion": "https://news.ycombinator.com/item?id=51140369",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "사람들은 하루 종일 무엇을 할까?",
+  "summary": "",
+  "why": "",
+  "relevance": "제외",
+  "kind": "기술밖",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
+  "title": "Tell HN: Today I have some hope about programming",
+  "url": "https://news.ycombinator.com/item?id=51142125",
+  "source": "hackernews",
+  "upvotes": 105,
+  "comments": 47,
+  "published_at": 1798771508,
+  "discussion": "https://news.ycombinator.com/item?id=51142125",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51142125"
+  ],
+  "cross_source_count": 1,
+  "score": 15,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "오늘 프로그래밍에 대한 희망",
+  "summary": "저자는 최근 ChatGPT와 Claude 사용을 중단하고 직접 코드를 정리했다. 인간 손으로 코드를 다듬으며 프로그래밍에 대한 새로운 기대감을 얻었다. 내년에는 더 나은 개발 경험을 기대한다.",
+  "why": "AI가 생성한 코드는 동작은 하지만 품질이 낮아 직접 손으로 다듬어야 한다. 이로 인해 AI 의존도를 낮추고 수동 코드 정리를 병행하는 작업 방식이 필요하다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm"
+  ],
+  "batch": "2027-01-01T16:00:06.820161+09:00",
+  "batch_label": "1월 1일 16:00"
+ },
+ {
   "title": "mino-minomushi / NatuPy",
   "url": "https://github.com/mino-minomushi/NatuPy",
   "source": "github",

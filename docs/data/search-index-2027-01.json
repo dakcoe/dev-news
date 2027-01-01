@@ -1,5 +1,175 @@
 [
  {
+  "t": "Velo: 순수 Rust로 만든 비디오 플레이어, mpv 메모리의 1/3",
+  "u": "https://dev.to/matnazarov04/velo-a-video-player-in-pure-rust-that-needs-a-third-of-the-memory-of-mpv-4fg4",
+  "m": "2027-01",
+  "s": "devto",
+  "g": [
+   "hardware",
+   "language"
+  ],
+  "d": "2027-01-01",
+  "o": "Velo: a video player in pure Rust that needs a third of the memory of mpv",
+  "x": "Velo는 Rust로 전체 구현한 비디오 플레이어로, FFmpeg·GTK·Qt 없이 동작한다. 동일 H.264 영상에서 mpv 대비 메모리 사용"
+ },
+ {
+  "t": "unkernel",
+  "u": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "m": "2027-01",
+  "s": "rss",
+  "g": [
+   "web",
+   "language",
+   "open-source"
+  ],
+  "d": "2027-01-01",
+  "x": "Pooya Parsa가 실 Linux 커널을 WebAssembly로 컴파일한 프로젝트를 공개했다. Rust와 Python 패키지(unkernel"
+ },
+ {
+  "t": "Freqtrade와 TradingAgents에서 24/7 무인 실시간 봇까지: 아무도 알려주지 않는 5가지 운영 함정",
+  "u": "https://dev.to/v_cezz/from-freqtrade-tradingagents-to-a-247-unattended-live-bot-5-production-pitfalls-nobody-tells-4k2i",
+  "m": "2027-01",
+  "s": "devto",
+  "g": [],
+  "d": "2027-01-01",
+  "o": "From Freqtrade & TradingAgents to a 24/7 Unattended Live Bot: 5 Production Pitfalls Nobody Tells You About",
+  "x": "24시간 실시간 멀티자산 트레이딩 엔진을 싱가포르 단일 코어 VPS에 구축하면서 겪은 운영상의 문제 5가지를 소개한다. 백테스트와 실제 운영 사"
+ },
+ {
+  "t": "hindsightai / flywheel — 메모리 우선 에이전트 운영 체제",
+  "u": "https://github.com/hindsightai/flywheel",
+  "m": "2027-01",
+  "s": "github",
+  "g": [
+   "ai",
+   "ai-agent",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2027-01-01",
+  "o": "hindsightai / flywheel",
+  "x": "이 오픈소스 프로젝트는 Hindsight 메모리 플랫폼을 기반으로 한 에이전트형 운영 체제다. AI 팀이 목표를 설정하고 실행·측정·피드백 과정"
+ },
+ {
+  "t": "poteto / 브레인맥싱",
+  "u": "https://github.com/poteto/brainmaxxing",
+  "m": "2027-01",
+  "s": "github",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "hardware",
+   "open-source"
+  ],
+  "d": "2027-01-01",
+  "o": "poteto / brainmaxxing",
+  "x": "Claude Code용 영속 메모리를 제공하는 마크다운 볼트이다. 에이전트가 세션 시작 시 읽고 학습 시 기록하며 Obsidian에서도 확인할 "
+ },
+ {
+  "t": "로그가 편집될 수 있다는 제안",
+  "u": "https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol",
+  "m": "2027-01",
+  "s": "devto",
+  "g": [
+   "ai",
+   "ai-agent",
+   "language"
+  ],
+  "d": "2027-01-01",
+  "o": "A log the logged process can edit is just a suggestion",
+  "x": "감사 로그가 “추가 전용”이라고 주장하지만 실제 파일 권한에 따라 수정이 가능하다는 점을 지적한다. 저자는 도구 호출을 제어하는 에이전트 런타임"
+ },
+ {
+  "t": "AI에게 60개의 은행 거래 내역을 주었다. 질문할 때까지 추측했다",
+  "u": "https://dev.to/vladimir_beskorovainyi/i-gave-an-ai-60-bank-lines-it-guessed-until-i-let-it-ask-12nh",
+  "m": "2027-01",
+  "s": "devto",
+  "g": [
+   "ai"
+  ],
+  "d": "2027-01-01",
+  "o": "I Gave an AI 60 Bank Lines. It Guessed Until I Let It Ask",
+  "x": "두 AI 모델에 60개의 은행 거래 내역을 제공하고, 질문 옵션 없이 각 라인을 하나의 계정에 매핑하도록 테스트했다. 명확한 49개 라인은 규칙"
+ },
+ {
+  "t": "Opus 5.5, 라이선스를 적극적으로 확인",
+  "u": "https://news.ycombinator.com/item?id=51139671",
+  "m": "2027-01",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "open-source",
+   "release"
+  ],
+  "d": "2027-01-01",
+  "o": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "x": "Opus 5.5가 라이선스 조건을 강제로 검사해 미국에서 금지된 minimax h3 같은 모델 사용을 차단한다. 스티어링 파일(AGENTS.md"
+ },
+ {
+  "t": "2026년 72개의 프로젝트를 불꽃처럼 보여주는 웹 시각화",
+  "u": "https://dev.to/codeswithroh/i-lit-72-fireworks-in-2026-most-were-out-in-2-days-dje",
+  "m": "2027-01",
+  "s": "devto",
+  "g": [],
+  "d": "2027-01-01",
+  "o": "I lit 72 fireworks in 2026. Most were out in 2 days.",
+  "x": "개발자가 2026년에 시작한 72개의 공개 프로젝트를 베낭리 화약인 튜브리 형태로 시각화한 웹 앱을 공개했다. 각 프로젝트는 화분, 커밋은 불꽃"
+ },
+ {
+  "t": "벤 콜린스 인용",
+  "u": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "m": "2027-01",
+  "s": "rss",
+  "g": [
+   "career-culture"
+  ],
+  "d": "2027-01-01",
+  "o": "Quoting Ben Collins",
+  "x": "저자는 새해 결심으로 자신에게 깊은 인상을 남긴 창작자에게 직접 감사를 전하기로 다짐했다. 실제로 많은 사람에게 연락했으며, 그들의 하루가 밝아"
+ },
+ {
+  "t": "Ask HN: Claude의 좋은 대안은?",
+  "u": "https://news.ycombinator.com/item?id=51139409",
+  "m": "2027-01",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm",
+   "ai-safety",
+   "security"
+  ],
+  "d": "2027-01-01",
+  "o": "Ask HN: Good alternatives to Claude?",
+  "x": "Opus 5.5가 안전성 조치와 프라이버시 침해 문제로 사용이 어려워졌다고 사용자들이 불만을 제기하고 있다. 현재 Astra는 괜찮지만 Opus"
+ },
+ {
+  "t": "사람들은 하루 종일 무엇을 할까?",
+  "u": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+  "m": "2027-01",
+  "s": "hackernews",
+  "g": [],
+  "d": "2027-01-01",
+  "o": "What do people do all day?"
+ },
+ {
+  "t": "오늘 프로그래밍에 대한 희망",
+  "u": "https://news.ycombinator.com/item?id=51142125",
+  "m": "2027-01",
+  "s": "hackernews",
+  "g": [
+   "ai",
+   "llm"
+  ],
+  "d": "2027-01-01",
+  "o": "Tell HN: Today I have some hope about programming",
+  "x": "저자는 최근 ChatGPT와 Claude 사용을 중단하고 직접 코드를 정리했다. 인간 손으로 코드를 다듬으며 프로그래밍에 대한 새로운 기대감을 "
+ },
+ {
   "t": "NatuPy — 파이썬으로 구현한 자연 가슴 움직임 물리",
   "u": "https://github.com/mino-minomushi/NatuPy",
   "m": "2027-01",
