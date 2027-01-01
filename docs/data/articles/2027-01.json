@@ -1,5 +1,361 @@
 [
  {
+  "title": "I Cut My MCP Server's Context Overhead by 97% Using a 5-Tool Progressive Router (Grepless v1.0)",
+  "url": "https://dev.to/raghurammrsd/i-cut-my-mcp-servers-context-overhead-by-97-using-a-5-tool-progressive-router-grepless-v10-f0o",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 5,
+  "comments": 9,
+  "published_at": 1798838117.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/raghurammrsd/i-cut-my-mcp-servers-context-overhead-by-97-using-a-5-tool-progressive-router-grepless-v10-f0o"
+  ],
+  "cross_source_count": 1,
+  "score": 69,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feyn60vujq5g7qq2slzjj.png",
+  "link_status": "ok",
+  "ko_title": "Grepless v1.0으로 MCP 서버의 컨텍스트 오버헤드 97% 감소",
+  "summary": "Grepless는 Tree-sitter와 SQLite WAL 기반의 로컬 MCP 서버로, 97개의 도구 스키마 대신 5개의 핵심 도구만 노출해 컨텍스트 토큰 사용량을 크게 줄인다. 주요 도구는 심볼 해석, 호출 추적, 영향 분석, 도구 검색, 맞춤 분석 실행을 제공한다. 정적 분석 결과에 대해 AST_VERIFIED·DATAFLOW_VERIFIED·FRAMEWORK_VERIFIED 등 명시적 라벨을 붙여 추론 오류를 방지한다.",
+  "why": "MCP 서버에 50~100개 도구를 연결하면 스키마만 15,000~25,000 토큰을 차지한다. Grepless는 5개 도구로 이를 600 토큰 수준으로 줄여 코드 분석에 집중할 수 있게 한다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "llm",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "backend-data"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "TRELLIS.3",
+  "url": "https://microsoft.github.io/TRELLIS.3/",
+  "source": "hackernews",
+  "upvotes": 571,
+  "comments": 185,
+  "published_at": 1798823218,
+  "discussion": "https://news.ycombinator.com/item?id=51148915",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://microsoft.github.io/TRELLIS.3/"
+  ],
+  "cross_source_count": 1,
+  "score": 65,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "TRELLIS.3",
+  "summary": "TRELLIS.3는 VAE 없이 명시적 기하학에 직접 작동하는 통합 3D 흐름 매칭 모델이다. 동일한 모델 가중치를 사용해 전체 형태 생성, 영역 편집, 세부 정제 등 다양한 작업을 하나의 문제로 처리한다. 에이전트가 현재 기하학을 검토하고 원하는 변화를 지정해 모델을 호출함으로써 추론 단계에서 3D 워크플로를 자유롭게 구성한다.",
+  "why": "에이전트가 기하학을 검토하고 변경 사항을 지정해 모델을 호출하는 구조다. 3D 워크플로를 추론 단계에서 자유롭게 구성할 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "iagoesteevezz / toysRust",
+  "url": "https://github.com/iagoesteevezz/toysRust",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 822,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/iagoesteevezz/toysRust"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 822,
+  "score": 59,
+  "image": "https://opengraph.githubassets.com/1/iagoesteevezz/toysRust",
+  "link_status": null,
+  "ko_title": "ToysRust – PowerToys 유틸리티를 Rust로 재작성해 메모리 사용량을 크게 낮춤",
+  "summary": "ToysRust는 PowerToys의 42개 유틸리티를 동일한 설정 파일과 단축키로 제공하면서 메모리 사용량을 3.6 MB 수준으로 줄인다. 전체가 하나의 백그라운드 프로세스로 동작해 디스크 용량도 9 MB에 불과하다. 현재 Windows 11 x64·ARM64용 바이너리를 제공한다.",
+  "why": "PowerToys를 쓰던 개발자는 설정 파일과 단축키를 그대로 유지하면서 전환할 수 있다. 백그라운드 프로세스 하나에 메모리 3.6 MB로 동작해 시스템 자원을 크게 아낀다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "hardware",
+   "language",
+   "open-source"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "How I Stopped My Coding Agent From Leaving Broken Files on Main When Quota Runs Out",
+  "url": "https://dev.to/startupcafe/how-i-stopped-my-coding-agent-from-leaving-broken-files-on-main-when-quota-runs-out-30bh",
+  "source": "devto",
+  "tag": "ai",
+  "upvotes": 12,
+  "comments": 21,
+  "published_at": 1798815873.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/startupcafe/how-i-stopped-my-coding-agent-from-leaving-broken-files-on-main-when-quota-runs-out-30bh"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpvia43yzzdzj8d9mya7p.png",
+  "link_status": "ok",
+  "ko_title": "코딩 에이전트가 할당량 소진 시 메인에 깨진 파일을 남기는 것을 막는 방법",
+  "summary": "QuotaHarvest는 MIT 라이선스의 Node이상18 기반 CLI 도구로, 코드 에이전트의 할당량 초과 시 작업을 중단하고 남은 할당량에 맞는 작업만 선택해 실행한다. 0/1 배낭 DP를 사용해 TODO·IDEAS 파일에서 작업을 패킹하고, 10% 예비량을 유지하며 실패 시 회로 차단기로 전환한다. 기존 ccusage, Ralph 루프, work-until-limit 도구와 달리 할당량 초과 전 미리 작업을 제한한다.",
+  "why": "코딩 에이전트가 할당량 초과 시 메인 브랜치에 깨진 파일을 남기는 문제를 해결한다. 작업 시작 전 남은 할당량에 맞는 작업만 선택하므로 중간 실패 위험을 줄인다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "dev-tools",
+   "open-source"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "DEV.to Reviewers Kept Breaking My AI Coding Agent Guardrail. So I Shipped Everything They Caught in v1.4.5",
+  "url": "https://dev.to/aaryanrwt/devto-reviewers-kept-breaking-my-ai-coding-agent-guardrail-so-i-shipped-everything-they-caught-in-37in",
+  "source": "devto",
+  "tag": "rust",
+  "upvotes": 6,
+  "comments": 9,
+  "published_at": 1798821165.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/aaryanrwt/devto-reviewers-kept-breaking-my-ai-coding-agent-guardrail-so-i-shipped-everything-they-caught-in-37in"
+  ],
+  "cross_source_count": 1,
+  "score": 59,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxvzl4mdvapxi46ud3wyx.png",
+  "link_status": "ok",
+  "ko_title": "DEV.to 리뷰어들이 내 AI 코딩 에이전트 가드레일을 계속 깨뜨렸다. 그래서 v1.4.5에 모두 반영했다",
+  "summary": "Athena 1.4.5 버전은 커뮤니티 리뷰와 PR을 반영해 가드 로그, 슬라이스 SHA-256 해시, 인라인 스냅샷 해시, .athena/assertion_ledger.json 보호 기능을 추가했다. PyPI에 배포돼 pip 또는 uvx로 설치 가능하며, 실제 TypeScript 모노레포와 세 개의 API 모델에 테스트했다.",
+  "why": "Athena v1.4.5를 쓰면 가드 트리거 이력을 JSONL로 남기며 인라인 스냅샷 해시 검증이 지원된다. 전체 파일 해싱 대신 슬라이스 단위로 검증해 포맷터 변경으로 인한 오작동을 막을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "ai-agent",
+   "ai-coding",
+   "ai-safety",
+   "web",
+   "backend-data",
+   "release"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "zzzgydi / verge",
+  "url": "https://github.com/zzzgydi/verge",
+  "source": "github",
+  "feed": "Trendshift",
+  "upvotes": 812,
+  "comments": 0,
+  "published_at": null,
+  "merged_sources": [
+   "Trendshift"
+  ],
+  "merged_urls": [
+   "https://github.com/zzzgydi/verge"
+  ],
+  "cross_source_count": 1,
+  "delta_stars": 812,
+  "score": 53,
+  "image": "https://opengraph.githubassets.com/1/zzzgydi/verge",
+  "link_status": null,
+  "ko_title": "Verge — 프록시 관리·라우트 테스트·HTTP 트래픽 검사 네이티브 데스크톱 앱",
+  "summary": "Rust와 GPUI로 만든 네이티브 앱으로 macOS, Linux, Windows에서 동작한다. Light·Dark 테마와 영·중문 인터페이스를 제공한다. 프로파일·노드 풀·파이프라인·스크립트 기능으로 프록시 그룹·체인·라우팅을 자유롭게 구성한다. 시스템 프록시·PAC·TUN 모드도 지원한다.",
+  "why": "Mihomo 코어 기반이라 기존 Mihomo 설정을 그대로 이식해 쓸 수 있다. 파이프라인과 스크립트 기능으로 구독 갱신 후에도 라우팅 규칙이 유지된다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "backend-data",
+   "language",
+   "open-source"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
+  "url": "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn",
+  "source": "devto",
+  "tag": "python",
+  "upvotes": 15,
+  "comments": 2,
+  "published_at": 1798816500.0,
+  "merged_sources": [
+   "devto"
+  ],
+  "merged_urls": [
+   "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn"
+  ],
+  "cross_source_count": 1,
+  "score": 53,
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fongzin82066qz8dqfikv.jpg",
+  "link_status": "ok",
+  "ko_title": "Python MLflow 기대값을 TypeScript에서 false를 잃지 않고 읽는 방법",
+  "summary": "Python 테스트에서 false와 true 값을 같은 이름 bool로 기록한 뒤, TypeScript 회귀 테스트가 어떤 값을 사용해야 하는지 논의한다. 동일 이름 사용이 읽기 오류를 일으키는 두 버그를 보여준다. 예시 코드와 MLflow 3.18.1, Node 24, @mlflow/core@0.5.0 환경을 제시한다.",
+  "why": "MLflow 3.18.1과 @mlflow/core 0.5.0 환경에서 동일 이름의 기대값과 피드백을 구분해야 한다. false 값을 필터링하거나 첫 번째 행만 읽으면 회귀 테스트에서 기대값이 사라진다. 이름 충돌을 피하기 위해 should_escalate처럼 명확한 이름을 지정하는 것이 안전하다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "web",
+   "language",
+   "release"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "What if the bottleneck is software demand, not supply?",
+  "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "source": "hackernews",
+  "upvotes": 384,
+  "comments": 407,
+  "published_at": 1798818182,
+  "discussion": "https://news.ycombinator.com/item?id=51147917",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+  ],
+  "cross_source_count": 1,
+  "score": 48,
+  "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
+  "link_status": "ok",
+  "ko_title": "소프트웨어 병목 현상이 공급이 아니라 수요일 수도 있다",
+  "summary": "앱 스토어 데이터에 따르면 최근 앱 추가는 가속화됐지만 사용자 다운로드와 사용량은 거의 변동이 없었다. 이는 소프트웨어 가치를 창출하는 병목이 공급이 아니라 수요에 있음을 시사한다. 개발자들이 더 빠른 코드 생성에 집중해도 수요가 없으면 효과가 제한적이다.",
+  "why": "LLM 기반 코드 생성 속도를 높여도 사용자 다운로드와 사용량이 늘지 않으면 실질적 가치가 제한적이다. 개발 역량을 더 빠른 코드 작성에 집중하기보다, 아직 충족되지 않은 사용자 니즈를 찾는 데 우선순위를 두어야 한다.",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "The frustrations of Show HN in the AI age",
+  "url": "https://timjansen.id/p/feed/post/21",
+  "source": "hackernews",
+  "upvotes": 243,
+  "comments": 162,
+  "published_at": 1798818140,
+  "discussion": "https://news.ycombinator.com/item?id=51147905",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://timjansen.id/p/feed/post/21"
+  ],
+  "cross_source_count": 1,
+  "score": 31,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "AI 시대의 Show HN 좌절감",
+  "summary": "이 글은 Show HN 페이지가 JavaScript 없이 동작하지 않으며, 스크립트를 사용하지 않을 경우 게시물은 feed.json 파일에서, 프로필 정보는 about.md, contact.vcf, following.opml 파일에서 확인할 수 있음을 설명한다. 이러한 파일들은 일반 피드 리더로도 접근 가능하다.",
+  "why": "JavaScript를 비활성화한 환경에서 Show HN을 열면 feed.json이나 about.md 같은 원본 파일만 보인다. 피드 리더로 해당 주소를 구독하면 스크립트 없이 게시물을 읽을 수 있다.",
+  "relevance": "게재",
+  "kind": "도구",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "web",
+   "showcase"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "url": "https://news.ycombinator.com/item?id=51146328",
+  "source": "hackernews",
+  "upvotes": 347,
+  "comments": 747,
+  "published_at": 1798808689,
+  "discussion": "https://news.ycombinator.com/item?id=51146328",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://news.ycombinator.com/item?id=51146328"
+  ],
+  "cross_source_count": 1,
+  "score": 20,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "AI가 개발자를 대체한다면 어떤 직업으로 전환할까?",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "career-culture"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
+  "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+  "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+  "source": "hackernews",
+  "upvotes": 423,
+  "comments": 371,
+  "published_at": 1798815889,
+  "discussion": "https://news.ycombinator.com/item?id=51147543",
+  "merged_sources": [
+   "hackernews"
+  ],
+  "merged_urls": [
+   "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+  ],
+  "cross_source_count": 1,
+  "score": 18,
+  "image": null,
+  "link_status": "ok",
+  "ko_title": "실리콘밸리의 AI 집착, 종교와 닮았다",
+  "summary": "",
+  "why": "",
+  "relevance": "게재",
+  "kind": "의견",
+  "llm_done": true,
+  "tags": [
+   "ai",
+   "hardware"
+  ],
+  "batch": "2027-01-02T08:00:07.101913+09:00",
+  "batch_label": "1월 2일 08:00"
+ },
+ {
   "title": "Grok 5 and River-1-Base",
   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
   "source": "rss",

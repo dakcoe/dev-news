@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T08:00:31+09:00",
-   "total": 14,
-   "counts": {
-    "ok": 11,
-    "short": 1,
-    "github": 2
-   },
-   "failures": [
-    {
-     "url": "https://news.ycombinator.com/item?id=51010756",
-     "source": "hackernews",
-     "reason": "short"
-    }
-   ]
-  },
-  {
    "at": "2026-12-23T16:00:31+09:00",
    "total": 14,
    "counts": {
@@ -554,6 +538,22 @@
      "url": "https://news.ycombinator.com/item?id=51145835",
      "source": "hackernews",
      "reason": "short"
+    }
+   ]
+  },
+  {
+   "at": "2027-01-02T08:00:43+09:00",
+   "total": 12,
+   "counts": {
+    "ok": 9,
+    "blocked": 1,
+    "github": 2
+   },
+   "failures": [
+    {
+     "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+     "source": "hackernews",
+     "reason": "blocked"
     }
    ]
   }
